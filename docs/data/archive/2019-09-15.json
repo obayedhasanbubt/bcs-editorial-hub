@@ -1,0 +1,61 @@
+[
+  {
+    "id": "desh-rupantor-bn-6bd43de6bd",
+    "date": "2019-09-15",
+    "newspaperId": "desh-rupantor-bn",
+    "newspaper": "Desh Rupantor (দেশ রূপান্তর)",
+    "shortName": "দেশ রূপান্তর",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও মতামত",
+    "accent": "#ea580c",
+    "paywall": false,
+    "title": "চিন্তা",
+    "author": "Editorial Desk",
+    "publishedAt": "Sun, 15 Sep 2019 08:19:46 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5ZMkdlc0RJdUxTT2RiVkotajloX1BkZ1BRUUlaWHp1aWhXZjd3TE9iU2RCUlNUZnV6X0tqZGpwTm9uX2ZyMXhOWUQxUUU?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "চিন্তা দেশ রূপান্তর",
+        "bn": "চিন্তা দেশ রূপান্তর"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Desh Rupantor (দেশ রূপান্তর): চিন্তা",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "চিন্তা"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"চিন্তা\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Desh Rupantor (দেশ রূপান্তর) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"চিন্তা\"?"
+      }
+    ],
+    "translationPractice": null
+  }
+]

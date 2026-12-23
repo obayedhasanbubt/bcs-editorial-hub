@@ -3,8 +3,9 @@
 
 const fs = require('node:fs');
 const path = require('node:path');
-const { NEWSPAPER_SOURCES, BCS_CATEGORIES } = require('../lib/sources');
+const { NEWSPAPER_SOURCES, CURRENT_AFFAIRS_SOURCES, BCS_CATEGORIES } = require('../lib/sources');
 const { BUILTIN_DICTIONARY } = require('../lib/dictionary');
+const { BCS_SPELLING_BANK } = require('../lib/spelling-data');
 const { SEED_ARCHIVES, BCS_NEWSPAPER_BLUEPRINT } = require('../lib/seed-data');
 const {
   ARCHIVE_DIR,
@@ -13,7 +14,8 @@ const {
   loadDayArchive,
   saveDayArchive,
   listAvailableDates,
-  syncAllLiveSources
+  syncAllLiveSources,
+  syncCurrentAffairsLive
 } = require('../lib/fetcher');
 const { translateToBanglaFree, generateDeepNotesWithGemini } = require('../lib/study-engine');
 
@@ -103,7 +105,7 @@ function pruneOldArchives() {
   }
 }
 
-function writeStaticBundleFiles(syncReport) {
+function writeStaticBundleFiles(syncReport, currentAffairsData) {
   if (!fs.existsSync(DATA_ROOT)) fs.mkdirSync(DATA_ROOT, { recursive: true });
   const dates = listAvailableDates().map(date => ({
     date,
@@ -116,6 +118,7 @@ function writeStaticBundleFiles(syncReport) {
     dates,
     categories: BCS_CATEGORIES,
     sources: NEWSPAPER_SOURCES,
+    currentAffairsSources: CURRENT_AFFAIRS_SOURCES,
     lastSyncReport: syncReport
       ? {
           syncedAt: syncReport.syncedAt,
@@ -129,6 +132,10 @@ function writeStaticBundleFiles(syncReport) {
   fs.writeFileSync(path.join(DATA_ROOT, 'manifest.json'), JSON.stringify(manifest, null, 2), 'utf8');
   fs.writeFileSync(path.join(DATA_ROOT, 'blueprint.json'), JSON.stringify(BCS_NEWSPAPER_BLUEPRINT, null, 2), 'utf8');
   fs.writeFileSync(path.join(DATA_ROOT, 'dictionary.json'), JSON.stringify(BUILTIN_DICTIONARY, null, 2), 'utf8');
+  fs.writeFileSync(path.join(DATA_ROOT, 'spelling.json'), JSON.stringify(BCS_SPELLING_BANK, null, 2), 'utf8');
+  if (currentAffairsData) {
+    fs.writeFileSync(path.join(DATA_ROOT, 'current-affairs.json'), JSON.stringify(currentAffairsData, null, 2), 'utf8');
+  }
 }
 
 async function main() {
@@ -141,11 +148,14 @@ async function main() {
     console.log(`  - ${r.name}: ${r.ok ? `OK (+${r.added} new / ${r.found} found)` : `SKIP (${r.error})`}`);
   }
 
-  const enriched = await enrichNewArticles();
+  const caData = await syncCurrentAffairsLive(8);
+  console.log(`Live Current Affairs Sync: ${caData.count} BD & World items collected.`);
+
+  const enriched = await enrichNewArticles(18, 5);
   console.log(`Enriched: ${enriched.translatedCount} Bangla translations, ${enriched.aiCount} Gemini AI analyses.`);
 
   pruneOldArchives();
-  writeStaticBundleFiles(report);
+  writeStaticBundleFiles(report, caData);
   console.log('Static GitHub Pages data bundle updated in docs/data/.');
 }
 

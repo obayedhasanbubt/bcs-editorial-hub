@@ -1,0 +1,86 @@
+[
+  {
+    "id": "daily-star-editorial-01071f3167",
+    "date": "2026-01-09",
+    "newspaperId": "daily-star-editorial",
+    "newspaper": "The Daily Star",
+    "shortName": "Daily Star",
+    "region": "BD English",
+    "language": "en",
+    "section": "Editorial & Opinion",
+    "accent": "#1d4ed8",
+    "paywall": false,
+    "title": "Baaji: The cost of Indigenous representation in Coke Studio Bangla",
+    "author": "Editorial Desk",
+    "publishedAt": "Fri, 09 Jan 2026 06:24:42 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSFprcHJyZ3NVS3E0dWI1ZDBsRTB6NE5zbTU3SVoyaU44TkE2STZBYUdtX3pyVE5pX1pleXlnYkhUd3UtUS10c1FwZTZNZHpGdDA0OU8yMnNlRDJQUGwxUjg4ZnU5MVd0MzQ1a0dxcEZSUktpUUlhRTF0VkhWazhsck5jb1AyWUxGSW9CN0J0TGIwbWJicmtLYWRqUUxDUlE3OGk0Wkt4WTJGMDVvdGwwbg?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Baaji: The cost of Indigenous representation in Coke Studio Bangla The Daily Star",
+        "bn": ""
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Baaji: The cost of Indigenous representation in Coke Studio Bangla The Daily Star"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Daily Star): \"Baaji: The cost of Indigenous representation in Coke Studio Bangla\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [
+      {
+        "word": "indigenous",
+        "uccharon": "ইন্ডিজেনাস (in-DIJ-uh-nuhs)",
+        "pos": "adjective",
+        "bn": "দেশীয় / স্বদেশজাত / আদিবাসী",
+        "en": "Originating or occurring naturally in a particular place; native.",
+        "synonyms": [
+          "native",
+          "local",
+          "aboriginal",
+          "domestic"
+        ],
+        "antonyms": [
+          "foreign",
+          "alien",
+          "exotic",
+          "imported"
+        ],
+        "bcsRef": "30th & 39th BCS",
+        "example": "Promoting indigenous cottage industries creates rural jobs."
+      }
+    ],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Baaji: The cost of Indigenous representation in Coke Studio Bangla\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Daily Star highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Baaji: The cost of Indigenous representation in Coke Studio Bangla\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Baaji: The cost of Indigenous representation in Coke Studio Bangla The Daily Star",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  }
+]

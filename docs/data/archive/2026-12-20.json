@@ -1,5 +1,244 @@
 [
   {
+    "id": "new-age-bd-fc1963cd16",
+    "date": "2026-12-20",
+    "newspaperId": "new-age-bd",
+    "newspaper": "New Age Bangladesh",
+    "shortName": "New Age",
+    "region": "BD English",
+    "language": "en",
+    "section": "Editorial & Opinion",
+    "accent": "#334155",
+    "paywall": false,
+    "title": "Cybersecurity risks disrupt digital services of several banks",
+    "author": "Editorial Desk",
+    "publishedAt": "Sun, 20 Dec 2026 16:08:00 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONEM4dFY5OXdvVUFwM0VoRGpOVkdkamx6TUZTQUpfenFiZDB6V0lmcjI3QlhZZ2p1OGRINE5iV0oxNWtYTGpFNTZFdnU2RkVMdHpFXzFJTktDUnJGckVkRXRQUm1wY1FDelU5SHhUOEtLZUltVE9MRzYxSlJENVlZczVSc3k0cG53dTRoSUVxVHhSUFVndnZNcHpPT3BMaDJWN2I5VGVYaGI3UQ?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Cybersecurity risks disrupt digital services of several banks New Age BD",
+        "bn": ""
+      }
+    ],
+    "bcsTags": [
+      "Science & ICT",
+      "Economy & Banking"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Cybersecurity risks disrupt digital services of several banks New Age BD"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (New Age Bangladesh): \"Cybersecurity risks disrupt digital services of several banks\" — এই সম্পাদকীয়টি বিসিএস-এর Science & ICT, Economy & Banking অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Cybersecurity risks disrupt digital services of several banks\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of New Age Bangladesh highlighting urgent reforms related to Science & ICT."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Cybersecurity risks disrupt digital services of several banks\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Cybersecurity risks disrupt digital services of several banks New Age BD",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "prothom-alo-bn-e343d08da1",
+    "date": "2026-12-20",
+    "newspaperId": "prothom-alo-bn",
+    "newspaper": "Prothom Alo (প্রথম আলো)",
+    "shortName": "প্রথম আলো",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "মতামত ও সম্পাদকীয়",
+    "accent": "#dc2626",
+    "paywall": false,
+    "title": "ট্রাম্প-পুতিন কি এখন সবচেয়ে বিপজ্জনক অবস্থানে",
+    "author": "Editorial Desk",
+    "publishedAt": "Sun, 20 Dec 2026 02:00:00 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9NUUV4M3VoVURXM1JLYi03RFZWQXJOMWl5WlVGRUpKWm1BVjR6cUpwYlV2NmM4WU5mb1lKX0VZeFV6WjdHVXhmYlB0VVhxOTB0bGY3RWttU1VSdVhiVnlndkVR0gFvQVVfeXFMT0FyWTlhRGdCZ1Y2ZkdFbXp4M2I2U3ZCbW1KRE1KZE9GdGpQTEVfSHdhSlREQXg2Y0JyaGgwdy0zRU1WZHBEQjZGQ0dGTTdTcVJSR0hYQW82UGs5ZVJSTEExWGlFZW5jYm9YYUVaWTBF?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "ট্রাম্প-পুতিন কি এখন সবচেয়ে বিপজ্জনক অবস্থানে প্রথম আলো",
+        "bn": "ট্রাম্প-পুতিন কি এখন সবচেয়ে বিপজ্জনক অবস্থানে প্রথম আলো"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Prothom Alo (প্রথম আলো): ট্রাম্প-পুতিন কি এখন সবচেয়ে বিপজ্জনক অবস্থানে",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "ট্রাম্প-পুতিন কি এখন সবচেয়ে বিপজ্জনক অবস্থানে প্রথম আলো"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"ট্রাম্প-পুতিন কি এখন সবচেয়ে বিপজ্জনক অবস্থানে\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Prothom Alo (প্রথম আলো) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"ট্রাম্প-পুতিন কি এখন সবচেয়ে বিপজ্জনক অবস্থানে\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "naya-diganta-bn-af6f09eb4b",
+    "date": "2026-12-20",
+    "newspaperId": "naya-diganta-bn",
+    "newspaper": "Daily Naya Diganta (নয়া দিগন্ত)",
+    "shortName": "নয়া দিগন্ত",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও উপ-সম্পাদকীয়",
+    "accent": "#047857",
+    "paywall": false,
+    "title": "বিরোধী দল বনাম সরকারের সঙ্কট",
+    "author": "Editorial Desk",
+    "publishedAt": "Sun, 20 Dec 2026 07:32:18 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9oLTNNSUJuUHZET3RaQ0FTQm0wSEhRWWxSR2dJTEhUWGhsaV9USF9WNklfQWpfV3d1OV94SVdCaG5TLXBHcmwwMklpN0hJenYtRHotZmJn?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "বিরোধী দল বনাম সরকারের সঙ্কট Daily Naya Diganta",
+        "bn": "বিরোধী দল বনাম সরকারের সঙ্কট Daily Naya Diganta"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Daily Naya Diganta (নয়া দিগন্ত): বিরোধী দল বনাম সরকারের সঙ্কট",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "বিরোধী দল বনাম সরকারের সঙ্কট Daily Naya Diganta"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"বিরোধী দল বনাম সরকারের সঙ্কট\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Daily Naya Diganta (নয়া দিগন্ত) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"বিরোধী দল বনাম সরকারের সঙ্কট\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "naya-diganta-bn-2d403e14b9",
+    "date": "2026-12-20",
+    "newspaperId": "naya-diganta-bn",
+    "newspaper": "Daily Naya Diganta (নয়া দিগন্ত)",
+    "shortName": "নয়া দিগন্ত",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও উপ-সম্পাদকীয়",
+    "accent": "#047857",
+    "paywall": false,
+    "title": "প্রজননক্ষেত্র ধ্বংস করা হোক",
+    "author": "Editorial Desk",
+    "publishedAt": "Sun, 20 Dec 2026 12:35:01 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5XRFd3UGdOWDBlY01zY3NhTE1aLW40X1V0Sk1GMDhfekZlY3FBQjlINEhYc3d5RWNuTURXVlVBX05iZENaUld0THNOX2RUMi15ZFhVMGxEY28?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "প্রজননক্ষেত্র ধ্বংস করা হোক Daily Naya Diganta",
+        "bn": "প্রজননক্ষেত্র ধ্বংস করা হোক Daily Naya Diganta"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Daily Naya Diganta (নয়া দিগন্ত): প্রজননক্ষেত্র ধ্বংস করা হোক",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "প্রজননক্ষেত্র ধ্বংস করা হোক Daily Naya Diganta"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"প্রজননক্ষেত্র ধ্বংস করা হোক\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Daily Naya Diganta (নয়া দিগন্ত) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"প্রজননক্ষেত্র ধ্বংস করা হোক\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
     "id": "bonik-barta-66d3a73e34",
     "date": "2026-12-20",
     "newspaperId": "bonik-barta",

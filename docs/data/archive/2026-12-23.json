@@ -1,5 +1,780 @@
 [
   {
+    "id": "daily-star-editorial-8416d8faec",
+    "date": "2026-12-23",
+    "newspaperId": "daily-star-editorial",
+    "newspaper": "The Daily Star",
+    "shortName": "Daily Star",
+    "region": "BD English",
+    "language": "en",
+    "section": "Editorial & Opinion",
+    "accent": "#1d4ed8",
+    "paywall": false,
+    "title": "Bangladesh’s green-certified factories are not as sustainable as they seem",
+    "author": "Editorial Desk",
+    "publishedAt": "Wed, 23 Dec 2026 05:47:43 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdHJrNDZva2RnV1JyUld1eG9VdjFSSU5peHJORDRwX3phaVFDcUJQYWFzdGZBRzB6TkxkTEhxb1FvUlhRTW5raU1waHhlVzFRaWZwTGdKQkVpSzZtblEwZ3p3Q19yZXZRWHE0ZHJaZjRDYTViMnZnMnlEOXBfNXNiOHpGNDhWRkF5X0lpaUppS3VmN0dCMTdScmotODI4aGFHOUJIdkRqOE4tZVEtRGptUm1nSzk2ckFTRTJoMEhsQTI?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Bangladesh’s green-certified factories are not as sustainable as they seem The Daily Star",
+        "bn": "বাংলাদেশের সবুজ-প্রত্যয়িত কারখানাগুলো টেকসই নয় যতটা তারা মনে করছে ডেইলি স্টার"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "Bangladesh’s green-certified factories are not as sustainable as they seem The Daily Star"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Daily Star): \"Bangladesh’s green-certified factories are not as sustainable as they seem\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [
+      {
+        "word": "sustainable",
+        "uccharon": "সাসটেইনেবল (suh-STAY-nuh-buhl)",
+        "pos": "adjective",
+        "bn": "টেকসই / দীর্ঘমেয়াদী ও পরিবেশবান্ধব",
+        "en": "Able to be maintained at a certain rate or level without depleting resources.",
+        "synonyms": [
+          "viable",
+          "durable",
+          "eco-friendly",
+          "enduring"
+        ],
+        "antonyms": [
+          "unsustainable",
+          "temporary",
+          "depleting"
+        ],
+        "bcsRef": "35th–46th BCS Core",
+        "example": "Sustainable urban planning must prioritize public transit and green parks."
+      }
+    ],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Bangladesh’s green-certified factories are not as sustainable as they seem\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Daily Star highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Bangladesh’s green-certified factories are not as sustainable as they seem\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Bangladesh’s green-certified factories are not as sustainable as they seem The Daily Star",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "manabzamin-bn-e800b69300",
+    "date": "2026-12-23",
+    "newspaperId": "manabzamin-bn",
+    "newspaper": "Manab Zamin (মানবজমিন)",
+    "shortName": "মানবজমিন",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "মতামত ও সম্পাদকীয়",
+    "accent": "#b91c1c",
+    "paywall": false,
+    "title": "ভিন্ন চিত্র কাশিয়ানীতে",
+    "author": "Editorial Desk",
+    "publishedAt": "Tue, 22 Dec 2026 18:57:01 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5hbWdVcUhfSWltUGVFSllwNFNybWY1Sk1iV2g5VkxmRV9IU2o1R3N6ZjdyeF9zazQ5eXpwMW1hYk4xZlY3N2FoZW9adkE?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "ভিন্ন চিত্র কাশিয়ানীতে Manab Zamin",
+        "bn": "ভিন্ন চিত্র কাশিয়ানীতে Manab Zamin"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Manab Zamin (মানবজমিন): ভিন্ন চিত্র কাশিয়ানীতে",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "ভিন্ন চিত্র কাশিয়ানীতে Manab Zamin"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"ভিন্ন চিত্র কাশিয়ানীতে\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Manab Zamin (মানবজমিন) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"ভিন্ন চিত্র কাশিয়ানীতে\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "samakal-bn-f24cf23544",
+    "date": "2026-12-23",
+    "newspaperId": "samakal-bn",
+    "newspaper": "Samakal (সমকাল)",
+    "shortName": "সমকাল",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও মতামত",
+    "accent": "#7c3aed",
+    "paywall": false,
+    "title": "অভিযোগে নাহি দায়হীনতার অবকাশ",
+    "author": "Editorial Desk",
+    "publishedAt": "Wed, 23 Dec 2026 01:30:00 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMihgNBVV95cUxNU2VNRk8xemRXLWhLZDJ4R3hwY0gwcnBuUUpael90MmlDcWxSVnJ6X2RnNFNDNFhxN0tLcURmSkRNa1pHSXZheWpfd3hCVi0ta21iVVNBU3ZNUXgyNjN4VFdxa19qOGJsNmNXVVg5ajVfdmczRFNpV3BFY1N6Rm1MOVF5ZTVEYUFsZTl5NW9mc2pRTlpsZjlxUzR2Q2k0ODdrT1RWNEgxaFBzOHF1TkVWUm5jVHRkTUZRM04tZTEzNnVkMFE1OG8tUDZ2ZExUZlJHdWlVb2VoNUZSWHVWbVdvcVE3WG8xTXFrcG9aMTl5RGlXaGQtcVhKNG5uOWZSd19zY1c4Z3lSX0hNQU53MnNGbmZMMmhubWctYVVvTEYzaG51b3VoWmhDMEFyREFXYlQtaFkzRmpyS1NxVjlCUUJlVENGcmE4Q1VqZkRwWDhpZHlBQTVjQnBmcTRjN2tUNU15YXUxMHpXVDRsekNZWjI4N0dVZWV4S2RwTFhKaUZMN1dUMmlXUVE?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "অভিযোগে নাহি দায়হীনতার অবকাশ SAMAKAL",
+        "bn": "অভিযোগে নাহি দায়হীনতার অবকাশ SAMAKAL"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Samakal (সমকাল): অভিযোগে নাহি দায়হীনতার অবকাশ",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "অভিযোগে নাহি দায়হীনতার অবকাশ SAMAKAL"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"অভিযোগে নাহি দায়হীনতার অবকাশ\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Samakal (সমকাল) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"অভিযোগে নাহি দায়হীনতার অবকাশ\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "bangla-tribune-bn-b8e0567789",
+    "date": "2026-12-23",
+    "newspaperId": "bangla-tribune-bn",
+    "newspaper": "Bangla Tribune (বাংলা ট্রিবিউন)",
+    "shortName": "বাংলা ট্রিবিউন",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "কলাম ও মতামত",
+    "accent": "#c2410c",
+    "paywall": false,
+    "title": "শিক্ষাপ্রতিষ্ঠানে ভর্তিতে বাড়তি ফি: নীতিমালা আছে, জবাবদিহি নেই",
+    "author": "Editorial Desk",
+    "publishedAt": "Wed, 23 Dec 2026 06:00:00 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi1wRBVV95cUxOZWI4TEU5MEktTGMtSXFrN3cxMlppc3FQUFltUnJ6UkwwTDFBejVzOUZIdlpxd1Budml2anhJR1lsVERqa0FPbXdsVUFTM0dNRXQyTHJfbTJwdHMtUzdhREZlemlBQzNwQmtPQjNUbzJYUmJOZWUwMlZ3UUZWdDBmUnBXeExBMnRaQVNZRGVxS1Qza3EyWFUwdE5sOE1MVnVtUW03eXl5eHdjei1yS05JRU1yWnpTbU5WZHFtZEVLTnM5aFdBeGJBeHlabE5kNUR1V3JrMlI5c0RiaHZiS0ZpQ202bDQyeGt0dHRWTFcyV0FnOTdKaWo5V1dHanJQSjJ1R016bDBYZ19ZdXhibm53ZXpIUHVjUEpTbUpkaWl3X0wyVW0zM1k3WXN0RkJFNklsendHU1h1SVpEa3NVc2EwYTQzTTllMkdJZlBkQlB5dFB5MmxBemdiM1Y4cTJfVVNpeUZBV0F5VU9nMkJmVUpCSTJ4eVE1RXA5Vk0ySTlkenlqX0tQWDVNX0VVX2V2aE1xTmV6NVRCa0NRTkpYc3Y4Y3hYcEJLTkxyMXlpd0pjQlV4WE16WTRjUVc0bWtNekUzdEJ3Q2IxMGo0MUJ3M2hiN2ZiZnhRcjJjTlVTd1haWXM2aFk4TURuSWpOanFkRndTc3dxTnk2eE5rYkpCTXRtcFZjOHRod0dCOU1RLUlhdkhKZmRFWXlQYXl2TmpJTnZvWWhZY0JKVTUzZkxkMDBETTdlNnQwVWV2ZjExUkRVdXpyelJDdUo2eTZ2dnJxUWNCWkhoeDlhVdIB3ARBVV95cUxPdi0wV0lDbzhCRXFVNnlMYjJlWWs1Nl95THhNU2ZQeU1LNjI4OUU5Wjc1WXc0MkVCYkVuMk1KbHFqNGtNanRSd3U5S0hZbmlmaUhvOUppSU5fWi1yeUtDcmVCb2hYNmRFRE00cDMyQTlHVjFicV9KeUllN1FrT3dVRGlCOG1sUzZ2Wk1ZODIzV2haLWRhSHVQb3Fob1RBYldfVnBCRjJwbklEenFYSnJKQzI3N3FYUzZaUkZSNnpkcnc1VG1xTmY4OF9ONHM2bUYxR3NmT25NR0x0SUVDM00wZFVYUEpsb3JocC04d01DZ3ZhOGJ4bXJzdVVKWnBzLXNQeXBZd3lmTUh5bXc2RTdOMm5WN1NERE1LdGhNNlp3ajVkWHRCTDVRRVl5R1pwM1JrcXd0VjNfTzVWY1FyYXd4aDJKNU13UDRVUEdDUlRsQ05CUlpTVDNfVzQ4NThXMll3a040SnpBeUtSU2J5M0FKWXVDaVdEZHNLeFIya0t1R29HRzlMd25UNkdkMUlyQm5WYnUzTXVCNk1WRi1ZX2tCN09UbFRsdzlOSGJYMzRpT21rSGUySjlDMjYzOUx5aER4eFlzR19rOVcwNHVHd1dDWFpsdE9fTjFwTnNOejdWZHBpUlp0SWpZTDJlZVNjSVY4TlYtN0pBNU9qcVF3Vi1vdWFHcFo0WUtuTTM3RUtqTzNSU0FHUHZlbW5LRXdfZ0lpQ1dHNVlHcFdlMGVCSGxTNmtqcEpEYkJIVnJUSzNZZFhBQ0tZTnBCTkxtTndqdEdpZk1OMm5rejNNcklq?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "শিক্ষাপ্রতিষ্ঠানে ভর্তিতে বাড়তি ফি: নীতিমালা আছে, জবাবদিহি নেই Bangla Tribune",
+        "bn": "শিক্ষাপ্রতিষ্ঠানে ভর্তিতে বাড়তি ফি: নীতিমালা আছে, জবাবদিহি নেই Bangla Tribune"
+      }
+    ],
+    "bcsTags": [
+      "Society & Education"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "Core theme from Bangla Tribune (বাংলা ট্রিবিউন): শিক্ষাপ্রতিষ্ঠানে ভর্তিতে বাড়তি ফি: নীতিমালা আছে, জবাবদিহি নেই",
+      "Relevant for BCS Society & Education preparation."
+    ],
+    "summaryBn": [
+      "শিক্ষাপ্রতিষ্ঠানে ভর্তিতে বাড়তি ফি: নীতিমালা আছে, জবাবদিহি নেই Bangla Tribune"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "শিক্ষাপ্রতিষ্ঠানে ভর্তিতে বাড়তি ফি: নীতিমালা আছে, জবাবদিহি নেই Bangla Tribune"
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"শিক্ষাপ্রতিষ্ঠানে ভর্তিতে বাড়তি ফি: নীতিমালা আছে, জবাবদিহি নেই\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Bangla Tribune (বাংলা ট্রিবিউন) highlighting urgent reforms related to Society & Education."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"শিক্ষাপ্রতিষ্ঠানে ভর্তিতে বাড়তি ফি: নীতিমালা আছে, জবাবদিহি নেই\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "inqilab-bn-339bb3521b",
+    "date": "2026-12-23",
+    "newspaperId": "inqilab-bn",
+    "newspaper": "Daily Inqilab (দৈনিক ইনকিলাব)",
+    "shortName": "ইনকিলাব",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও মতামত",
+    "accent": "#0f766e",
+    "paywall": false,
+    "title": "সামাজিক যোগাযোগের মাধ্যমে ছবি আপলোডে সতর্কতা",
+    "author": "Editorial Desk",
+    "publishedAt": "Tue, 22 Dec 2026 18:04:02 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5GMmlLajdmVWdlcDc4WXE3dDdSRDdmQXJybWxfcElVaHFLYnVpSndIanRCcDFPSF9tVFV6SzBzVWx3WDRYU3JtQVJjTWVNVWEzTmZZQ19wTzFWRkZISWc?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "সামাজিক যোগাযোগের মাধ্যমে ছবি আপলোডে সতর্কতা দৈনিক ইনকিলাব",
+        "bn": "সামাজিক যোগাযোগের মাধ্যমে ছবি আপলোডে সতর্কতা দৈনিক ইনকিলাব"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Daily Inqilab (দৈনিক ইনকিলাব): সামাজিক যোগাযোগের মাধ্যমে ছবি আপলোডে সতর্কতা",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "সামাজিক যোগাযোগের মাধ্যমে ছবি আপলোডে সতর্কতা দৈনিক ইনকিলাব"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"সামাজিক যোগাযোগের মাধ্যমে ছবি আপলোডে সতর্কতা\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Daily Inqilab (দৈনিক ইনকিলাব) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"সামাজিক যোগাযোগের মাধ্যমে ছবি আপলোডে সতর্কতা\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "guardian-opinion-78eb9c653c",
+    "date": "2026-12-23",
+    "newspaperId": "guardian-opinion",
+    "newspaper": "The Guardian (UK)",
+    "shortName": "The Guardian",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinion & Editorial",
+    "accent": "#052962",
+    "paywall": false,
+    "title": "The best year: Before Thatcher triumphed and found her footing, in 1975, a different Britain seemed possible | Helen McCarthy",
+    "author": "Helen McCarthy",
+    "publishedAt": "Wed, 23 Dec 2026 07:00:26 GMT",
+    "sourceUrl": "https://www.theguardian.com/commentisfree/2026/dec/23/the-best-year-margaret-thatcher-tory-leader-1975-labour-equality",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Employment rights, benefit increases and equal pay all arrived in the same year as a new Tory leader. She was soon to take the country on a very different path",
+        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+      },
+      {
+        "original": "Margaret Thatcher very nearly didn’t become leader of the Conservative party in February 1975. The smart money was on her friend Keith Joseph, a former cabinet minister and the intellectual prophet of the new right. But when a controversial and clumsy speech – he suggested that poor people should have fewer children – forced Joseph out of the race, Thatcher stepped in, unexpectedly beating the sitting leader, Ted Heath, by 11 votes in the first ballot of MPs, and getting across the line in the second round with just 53% of votes. As another male colleague, Enoch Powell, observed: “She didn’t rise to power: she was opposite the spot on the roulette wheel at the right time, and she didn’t funk it.”",
+        "bn": "মার্গারেট থ্যাচার 1975 সালের ফেব্রুয়ারিতে কনজারভেটিভ পার্টির প্রায় নেতা হননি। স্মার্ট অর্থ ছিল তার বন্ধু কিথ জোসেফের উপর, যিনি একজন প্রাক্তন ক্যাবিনেট মন্ত্রী এবং নতুন অধিকারের বুদ্ধিজীবী নবী। কিন্তু যখন একটি বিতর্কিত এবং আনাড়ি বক্তৃতা - তিনি পরামর্শ দিয়েছিলেন যে দরিদ্র লোকদের কম সন্তান থাকা উচিত - জোসেফকে দৌড় থেকে বাদ দিতে বাধ্য করেন, থ্যাচার পদত্যাগ করেন, অপ্রত্যাশিতভাবে বর্তমান নেতা টেড হিথকে এমপিদের প্রথম ব্যালটে 11 ভোটে পরাজিত করেন এবং দ্বিতীয় রাউন্ডে মাত্র 53% ভোট পেয়ে লাইন পেরিয়ে যান। অন্য একজন পুরুষ সহকর্মী হিসাবে, এনোক পাওয়েল, পর্যবেক্ষণ করেছেন: \"তিনি ক্ষমতায় আসেননি: তিনি সঠিক সময়ে রুলেট চাকার স্পটটির বিপরীতে ছিলেন, এবং তিনি এটিকে মজা করেননি।\""
+      },
+      {
+        "original": "There is, of course, no one best year in history, but historians are drawn to inflection points in the timeline, moments where counterfactuals gather and it seems the world could have been set on a different course. How might Britain’s political trajectory have been altered, had Thatcher not prevailed in 1975? The decade’s ideological faultlines were already well exposed by its midpoint. The postwar era of consensus between left and right was well and truly over. Oil shocks, currency crises and capital moving overseas were ripping up the rulebook for managing Britain’s mixed economy. What Thatcher’s success at the roulette wheel determined was how the choices lying ahead would be framed for the public. Was it to be the dead hand of the state, or the liberating power of the market? The permissive society run amok, or family values and self-help?",
+        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+      },
+      {
+        "original": "Helen McCarthy is a historian and the author of Double Lives: A History of Working Motherhood",
+        "bn": "হেলেন ম্যাকার্থি একজন ইতিহাসবিদ এবং ডাবল লাইভস: এ হিস্ট্রি অফ ওয়ার্কিং মাদারহুড এর লেখক"
+      }
+    ],
+    "bcsTags": [
+      "Economy & Banking",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Employment rights, benefit increases and equal pay all arrived in the same year as a new Tory leader.",
+      "She was soon to take the country on a very different path Margaret Thatcher very nearly didn’t become leader of the Conservative party in February 1975.",
+      "The smart money was on her friend Keith Joseph, a former cabinet minister and the intellectual prophet of the new right."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Guardian (UK)): \"The best year: Before Thatcher triumphed and found her footing, in 1975, a different Britain seemed possible | Helen McCarthy\" — এই সম্পাদকীয়টি বিসিএস-এর Economy & Banking, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [
+      {
+        "word": "trajectory",
+        "uccharon": "ট্রাজেক্টরি (truh-JEK-tuh-ree)",
+        "pos": "noun",
+        "bn": "গতিপথ / অগ্রগতির ধারা",
+        "en": "The path followed by an economy or historical process.",
+        "synonyms": [
+          "course",
+          "path",
+          "trend",
+          "direction"
+        ],
+        "antonyms": [
+          "stagnation",
+          "standstill"
+        ],
+        "bcsRef": "41st–46th BCS Editorial",
+        "example": "Skill-driven productivity will shape Bangladesh’s growth trajectory."
+      },
+      {
+        "word": "consensus",
+        "uccharon": "কনসেনসাস (kuhn-SEN-suhs)",
+        "pos": "noun",
+        "bn": "সর্বসম্মতি / ঐকমত্য",
+        "en": "General agreement among stakeholders or nations.",
+        "synonyms": [
+          "accord",
+          "harmony",
+          "unanimity",
+          "concurrence"
+        ],
+        "antonyms": [
+          "discord",
+          "dissent",
+          "conflict"
+        ],
+        "bcsRef": "34th & 44th BCS",
+        "example": "National consensus is essential for enduring constitutional reforms."
+      }
+    ],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "The best year: Before Thatcher triumphed and found her footing, in 1975, a different Britain seemed possible | Helen McCarthy."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "She was soon to take the country on a very different path Margaret Thatcher very nearly didn’t become leader of the Conservative party in February 1975."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "How might Britain’s political trajectory have been altered, had Thatcher not prevailed in 1975?"
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "The permissive society run amok, or family values and self-help?"
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"The best year: Before Thatcher triumphed and found her footing, in 1975, a different Britain seemed possible | Helen McCarthy\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Guardian (UK) highlighting urgent reforms related to Economy & Banking."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"The best year: Before Thatcher triumphed and found her footing, in 1975, a different Britain seemed possible | Helen McCarthy\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Employment rights, benefit increases and equal pay all arrived in the same year as a new Tory leader. She was soon to take the country on a very different path",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "the-hindu-editorial-74ee820746",
+    "date": "2026-12-23",
+    "newspaperId": "the-hindu-editorial",
+    "newspaper": "The Hindu (Editorial)",
+    "shortName": "The Hindu",
+    "region": "World English",
+    "language": "en",
+    "section": "Editorial",
+    "accent": "#1e3a8a",
+    "paywall": true,
+    "title": "All in a name: on the CBFC and the film Makkal Kavalan",
+    "author": "Editorial Desk",
+    "publishedAt": "Wed, 23 Dec 2026 01:13:00 +0530",
+    "sourceUrl": "https://www.thehindu.com/opinion/editorial/all-in-a-name-on-the-cbfc-and-the-film-makkal-kavalan/article71845230.ece",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "The CBFC’s muting of the name “Ambethkar” in Makkal Kavalan had no basis in law",
+        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "The CBFC’s muting of the name “Ambethkar” in Makkal Kavalan had no basis in law"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Hindu (Editorial)): \"All in a name: on the CBFC and the film Makkal Kavalan\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"All in a name: on the CBFC and the film Makkal Kavalan\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Hindu (Editorial) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"All in a name: on the CBFC and the film Makkal Kavalan\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "The CBFC’s muting of the name “Ambethkar” in Makkal Kavalan had no basis in law",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "the-hindu-editorial-cdfd00f8c0",
+    "date": "2026-12-23",
+    "newspaperId": "the-hindu-editorial",
+    "newspaper": "The Hindu (Editorial)",
+    "shortName": "The Hindu",
+    "region": "World English",
+    "language": "en",
+    "section": "Editorial",
+    "accent": "#1e3a8a",
+    "paywall": true,
+    "title": "Weakest link: on banks and the December cyber attacks",
+    "author": "Editorial Desk",
+    "publishedAt": "Wed, 23 Dec 2026 01:16:02 +0530",
+    "sourceUrl": "https://www.thehindu.com/opinion/editorial/weakest-link-on-banks-and-the-december-cyber-attacks/article71845199.ece",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Banks must assess critical vulnerabilities periodically to deal with cyber attacks",
+        "bn": "সাইবার আক্রমণ মোকাবেলা করার জন্য ব্যাঙ্কগুলিকে পর্যায়ক্রমে গুরুতর দুর্বলতাগুলি মূল্যায়ন করতে হবে"
+      }
+    ],
+    "bcsTags": [
+      "Economy & Banking",
+      "Science & ICT"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Banks must assess critical vulnerabilities periodically to deal with cyber attacks"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Hindu (Editorial)): \"Weakest link: on banks and the December cyber attacks\" — এই সম্পাদকীয়টি বিসিএস-এর Economy & Banking, Science & ICT অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Weakest link: on banks and the December cyber attacks\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Hindu (Editorial) highlighting urgent reforms related to Economy & Banking."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Weakest link: on banks and the December cyber attacks\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Banks must assess critical vulnerabilities periodically to deal with cyber attacks",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "al-jazeera-1a53918e1b",
+    "date": "2026-12-23",
+    "newspaperId": "al-jazeera",
+    "newspaper": "Al Jazeera English",
+    "shortName": "Al Jazeera",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinions & Global Affairs",
+    "accent": "#d97706",
+    "paywall": false,
+    "title": "US military kills two people in strike on alleged drug boat in Caribbean",
+    "author": "Editorial Desk",
+    "publishedAt": "Wed, 23 Dec 2026 06:49:52 +0000",
+    "sourceUrl": "https://www.aljazeera.com/news/2026/12/23/us-military-kills-two-people-in-strike-on-alleged-drug-boat-in-caribbean?traffic_source=rss",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Rights groups say US's continued campaign of striking alleged drug trafficking boats amounts to extrajudicial killing.",
+        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+      }
+    ],
+    "bcsTags": [
+      "Society & Education"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "Rights groups say US's continued campaign of striking alleged drug trafficking boats amounts to extrajudicial killing."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (Al Jazeera English): \"US military kills two people in strike on alleged drug boat in Caribbean\" — এই সম্পাদকীয়টি বিসিএস-এর Society & Education অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "Rights groups say US's continued campaign of striking alleged drug trafficking boats amounts to extrajudicial killing."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"US military kills two people in strike on alleged drug boat in Caribbean\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Al Jazeera English highlighting urgent reforms related to Society & Education."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"US military kills two people in strike on alleged drug boat in Caribbean\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Rights groups say US's continued campaign of striking alleged drug trafficking boats amounts to extrajudicial killing.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "al-jazeera-66d5c32809",
+    "date": "2026-12-23",
+    "newspaperId": "al-jazeera",
+    "newspaper": "Al Jazeera English",
+    "shortName": "Al Jazeera",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinions & Global Affairs",
+    "accent": "#d97706",
+    "paywall": false,
+    "title": "Afghan Taliban says 12 killed in Pakistani air strike",
+    "author": "Editorial Desk",
+    "publishedAt": "Wed, 23 Dec 2026 07:05:53 +0000",
+    "sourceUrl": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike?traffic_source=rss",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Pakistan has launched repeated attacks on Afghanistan, alleging that armed groups operate from the country.",
+        "bn": "পাকিস্তান আফগানিস্তানে বারবার হামলা চালিয়েছে, অভিযোগ করেছে যে দেশটি থেকে সশস্ত্র গোষ্ঠীগুলি কাজ করে।"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Pakistan has launched repeated attacks on Afghanistan, alleging that armed groups operate from the country."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (Al Jazeera English): \"Afghan Taliban says 12 killed in Pakistani air strike\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "Pakistan has launched repeated attacks on Afghanistan, alleging that armed groups operate from the country."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Afghan Taliban says 12 killed in Pakistani air strike\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Al Jazeera English highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Afghan Taliban says 12 killed in Pakistani air strike\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Pakistan has launched repeated attacks on Afghanistan, alleging that armed groups operate from the country.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "al-jazeera-a107933544",
+    "date": "2026-12-23",
+    "newspaperId": "al-jazeera",
+    "newspaper": "Al Jazeera English",
+    "shortName": "Al Jazeera",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinions & Global Affairs",
+    "accent": "#d97706",
+    "paywall": false,
+    "title": "Qatar’s hedge against Hormuz, and the opportunity beyond it",
+    "author": "Editorial Desk",
+    "publishedAt": "Wed, 23 Dec 2026 07:23:19 +0000",
+    "sourceUrl": "https://www.aljazeera.com/opinions/2026/12/23/qatars-hedge-against-hormuz-and-the-opportunity-beyond-it?traffic_source=rss",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Buying American LNG can help Qatar diversify supplies, but long-term economic resilience requires investing beyond gas.",
+        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Buying American LNG can help Qatar diversify supplies, but long-term economic resilience requires investing beyond gas."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (Al Jazeera English): \"Qatar’s hedge against Hormuz, and the opportunity beyond it\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [
+      {
+        "word": "resilience",
+        "uccharon": "রেজিলিয়েন্স (ri-ZIL-yuhns)",
+        "pos": "noun",
+        "bn": "সহনশীলতা / ঘুরে দাঁড়ানোর ক্ষমতা",
+        "en": "Capacity to withstand or recover quickly from difficulties.",
+        "synonyms": [
+          "adaptability",
+          "toughness",
+          "buoyancy",
+          "elasticity"
+        ],
+        "antonyms": [
+          "fragility",
+          "vulnerability",
+          "brittleness"
+        ],
+        "bcsRef": "43rd–46th BCS Trend",
+        "example": "Climate resilience must be embedded into coastal infrastructure."
+      }
+    ],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "Qatar’s hedge against Hormuz, and the opportunity beyond it."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Qatar’s hedge against Hormuz, and the opportunity beyond it\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Al Jazeera English highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Qatar’s hedge against Hormuz, and the opportunity beyond it\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Buying American LNG can help Qatar diversify supplies, but long-term economic resilience requires investing beyond gas.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
     "id": "dawn-opinion-294fb85430",
     "date": "2026-12-23",
     "newspaperId": "dawn-opinion",
@@ -143,7 +918,7 @@
       },
       {
         "original": "The multilateral agenda has split, with deep divides that prevent consensus from forming, leaving nations at a crossroads. How do smaller, weaker nations then protect themselves? In some senses, what is happening at the global level is also happening within countries. Take Pakistan for example. The weak and vulnerable continue to face unabated challenges, while the elite look down from their double-height ceilings and positions of power, and grumble about the presence of low-income housing in posh areas.",
-        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+        "bn": "বহুপাক্ষিক এজেন্ডা বিভক্ত হয়েছে, গভীর বিভাজন যা ঐক্যমত্য গঠনে বাধা দেয়, জাতিগুলিকে একটি চৌরাস্তায় ফেলে দেয়। তাহলে ছোট, দুর্বল জাতিগুলো কীভাবে নিজেদের রক্ষা করবে? কিছু অর্থে, বৈশ্বিক পর্যায়ে যা ঘটছে তা দেশের মধ্যেও ঘটছে। উদাহরণ হিসেবে পাকিস্তানের কথাই ধরা যাক। দুর্বল এবং অরক্ষিতরা অবিরাম চ্যালেঞ্জের মুখোমুখি হচ্ছে, যখন অভিজাতরা তাদের দ্বিগুণ উচ্চতার সিলিং এবং ক্ষমতার অবস্থান থেকে নিচের দিকে তাকায় এবং পশ এলাকায় স্বল্প আয়ের আবাসনের উপস্থিতি নিয়ে বিড়বিড় করে।"
       }
     ],
     "bcsTags": [
@@ -1290,7 +2065,7 @@
     "paragraphs": [
       {
         "original": "Bashar al-Assad is living an isolated life in Russia, but his extradition is still a longshot, analysts say.",
-        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+        "bn": "বাশার আল-আসাদ রাশিয়ায় বিচ্ছিন্ন জীবনযাপন করছেন, তবে তার প্রত্যর্পণ এখনও দীর্ঘস্থায়ী, বিশ্লেষকরা বলছেন।"
       }
     ],
     "bcsTags": [

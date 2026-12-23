@@ -928,6 +928,137 @@ body {
 .hidden { display: none !important; }
 .empty-state { text-align: center; padding: 50px 20px; color: var(--ink-muted); font-size: 14px; }
 
+/* Pronunciation, Current Affairs & Spelling Master Additions */
+.speak-btn {
+  border: 1px solid var(--border);
+  background: var(--surface-alt);
+  color: var(--ink);
+  border-radius: 6px;
+  padding: 2px 7px;
+  font-size: 12px;
+  cursor: pointer;
+  margin-left: 4px;
+}
+.speak-btn:hover { border-color: var(--primary); background: var(--primary-soft); }
+
+.uccharon-line {
+  font-family: 'Hind Siliguri', sans-serif;
+  font-size: 12.5px;
+  color: var(--blue);
+  font-weight: 600;
+}
+
+.bcs-ref-pill {
+  display: inline-block;
+  font-size: 10.5px;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 5px;
+  background: var(--amber-soft);
+  color: var(--amber);
+}
+
+.ca-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 14px;
+}
+
+.ca-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--primary);
+  border-radius: 10px;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.ca-title {
+  font-family: 'Newsreader', 'Hind Siliguri', serif;
+  font-size: 16.5px;
+  font-weight: 700;
+  color: var(--navy);
+  line-height: 1.38;
+}
+
+.ca-actions {
+  margin-top: auto;
+  padding-top: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  border-top: 1px dashed var(--border);
+}
+
+.spelling-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+  gap: 14px;
+}
+
+.spell-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 11px;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.spell-right-word {
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--primary);
+}
+
+.wrong-pill {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 6px;
+  background: var(--red-soft);
+  color: var(--red);
+  text-decoration: line-through;
+  font-size: 12.5px;
+  font-weight: 600;
+  margin: 2px 4px 0 0;
+}
+
+.trick-box {
+  background: var(--amber-soft);
+  border-radius: 7px;
+  padding: 7px 10px;
+  font-size: 12.5px;
+  color: var(--ink);
+  font-family: 'Hind Siliguri', sans-serif;
+}
+
+.quiz-options-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  max-width: 540px;
+  margin: 16px auto;
+}
+
+.quiz-opt-btn {
+  padding: 12px 16px;
+  border-radius: 10px;
+  border: 1.5px solid var(--border);
+  background: var(--surface-alt);
+  color: var(--ink);
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: inherit;
+}
+.quiz-opt-btn:hover { border-color: var(--primary); }
+.quiz-opt-btn.correct { background: var(--primary-soft); border-color: var(--primary); color: var(--primary); }
+.quiz-opt-btn.wrong { background: var(--red-soft); border-color: var(--red); color: var(--red); }
+
 @media (max-width: 1040px) {
   .app-shell { grid-template-columns: 1fr; }
   .sidebar { position: static; height: auto; border-right: none; border-bottom: 1px solid var(--border); }

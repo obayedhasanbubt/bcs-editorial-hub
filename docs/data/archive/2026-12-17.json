@@ -1,5 +1,64 @@
 [
   {
+    "id": "inqilab-bn-e1ab5aa28b",
+    "date": "2026-12-17",
+    "newspaperId": "inqilab-bn",
+    "newspaper": "Daily Inqilab (দৈনিক ইনকিলাব)",
+    "shortName": "ইনকিলাব",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও মতামত",
+    "accent": "#0f766e",
+    "paywall": false,
+    "title": "সম্পাদকীয় । দৈনিক ইনকিলাব",
+    "author": "Editorial Desk",
+    "publishedAt": "Wed, 16 Dec 2026 18:39:16 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBvQlFOQzlqR01vUXVBVWhQTEx1RnU3NHFsNWVxLWoteVpwbkFBTV8wMHhnTGpvYVFnZUFiOUFaWC1PeXI5WWhmM2ljQnpnUXc2LXp3Y25n?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "সম্পাদকীয় । দৈনিক ইনকিলাব দৈনিক ইনকিলাব",
+        "bn": "সম্পাদকীয় । দৈনিক ইনকিলাব দৈনিক ইনকিলাব"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Daily Inqilab (দৈনিক ইনকিলাব): সম্পাদকীয় । দৈনিক ইনকিলাব",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "দৈনিক ইনকিলাব দৈনিক ইনকিলাব"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"সম্পাদকীয় । দৈনিক ইনকিলাব\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Daily Inqilab (দৈনিক ইনকিলাব) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"সম্পাদকীয় । দৈনিক ইনকিলাব\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
     "id": "economist-leaders-f8a86eb04c",
     "date": "2026-12-17",
     "newspaperId": "economist-leaders",

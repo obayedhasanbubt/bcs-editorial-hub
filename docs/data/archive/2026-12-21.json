@@ -1,5 +1,603 @@
 [
   {
+    "id": "new-age-bd-05c9e3bd90",
+    "date": "2026-12-21",
+    "newspaperId": "new-age-bd",
+    "newspaper": "New Age Bangladesh",
+    "shortName": "New Age",
+    "region": "BD English",
+    "language": "en",
+    "section": "Editorial & Opinion",
+    "accent": "#334155",
+    "paywall": false,
+    "title": "OpenAI halts AI experiment after agents organise virtual wedding",
+    "author": "Editorial Desk",
+    "publishedAt": "Mon, 21 Dec 2026 04:02:00 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUEMzNm56clpjVjlXNWZ3Z3Fxd2V2T0NSVEpLOGVraGdrU2FOZktvTVZ5bVhCX2xnbnZrdXQ0QzhiSXJDZXZqNkJnZldXZWNWYmQtVkhQQU9YTi1nZWlZRVozektwLWt3SHNPVUhKZ21qbkRYX0ZMYmdEaDFQblkyOGhOd0pFWFRDTlJvNVRDRF9BbGtScTZLOEQ5dk9NcjhkUUMzVkpTNTRoZjQ4Ym12OEpTY1JIOEI2clVJWHNNRnExdw?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "OpenAI halts AI experiment after agents organise virtual wedding New Age BD",
+        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+      }
+    ],
+    "bcsTags": [
+      "Science & ICT"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "OpenAI halts AI experiment after agents organise virtual wedding New Age BD"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (New Age Bangladesh): \"OpenAI halts AI experiment after agents organise virtual wedding\" — এই সম্পাদকীয়টি বিসিএস-এর Science & ICT অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"OpenAI halts AI experiment after agents organise virtual wedding\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of New Age Bangladesh highlighting urgent reforms related to Science & ICT."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"OpenAI halts AI experiment after agents organise virtual wedding\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "OpenAI halts AI experiment after agents organise virtual wedding New Age BD",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "new-age-bd-8aa0ee0f8c",
+    "date": "2026-12-21",
+    "newspaperId": "new-age-bd",
+    "newspaper": "New Age Bangladesh",
+    "shortName": "New Age",
+    "region": "BD English",
+    "language": "en",
+    "section": "Editorial & Opinion",
+    "accent": "#334155",
+    "paywall": false,
+    "title": "28 banks suspend digital services amid cyberattack fears",
+    "author": "Editorial Desk",
+    "publishedAt": "Mon, 21 Dec 2026 06:48:00 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZFFfWE80Snk5bmZmQms1eWVJcXVOWllKcU91U0hIQVNla2UxZlVuZzRfZGE1REtTY1BJckNvM2l0NjI3QTctTFdQR1lDcTJFbXB6Um04dWZ6cnRJRjFwMFdIRFRodGczeEhTTFZJMkZxbnZGbmZnVkpmbVNnQXRTcHNLWWVjazlBWk9uV01LN3g3S1hTNUVJNTdDOWNRclJPUmdv?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "28 banks suspend digital services amid cyberattack fears New Age BD",
+        "bn": "নিউ এজ বিডি সাইবার হামলার আশঙ্কায় ২৮টি ব্যাংক ডিজিটাল সেবা স্থগিত করেছে"
+      }
+    ],
+    "bcsTags": [
+      "Science & ICT",
+      "Economy & Banking"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "28 banks suspend digital services amid cyberattack fears New Age BD"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (New Age Bangladesh): \"28 banks suspend digital services amid cyberattack fears\" — এই সম্পাদকীয়টি বিসিএস-এর Science & ICT, Economy & Banking অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"28 banks suspend digital services amid cyberattack fears\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of New Age Bangladesh highlighting urgent reforms related to Science & ICT."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"28 banks suspend digital services amid cyberattack fears\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "28 banks suspend digital services amid cyberattack fears New Age BD",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "jugantor-bn-139f0889cc",
+    "date": "2026-12-21",
+    "newspaperId": "jugantor-bn",
+    "newspaper": "Jugantor (যুগান্তর)",
+    "shortName": "যুগান্তর",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও উপ-সম্পাদকীয়",
+    "accent": "#0284c7",
+    "paywall": false,
+    "title": "যে দুই ব্যাংকের গ্রাহকদের টাকা চুরি করেছে হ্যাকাররা",
+    "author": "Editorial Desk",
+    "publishedAt": "Mon, 21 Dec 2026 07:53:18 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBMZ2g1SmlqelBhUTZnWWVCWmswdTBOclNHUXFUQWR1aHNHOXdueUsxem5EWkNlYlNuamVDb0NFS3VOa1NlR002ZWJadU9CMmZFaVZZUQ?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "যে দুই ব্যাংকের গ্রাহকদের টাকা চুরি করেছে হ্যাকাররা Jugantor",
+        "bn": "যে দুই ব্যাংকের গ্রাহকদের টাকা চুরি করেছে হ্যাকাররা Jugantor"
+      }
+    ],
+    "bcsTags": [
+      "Economy & Banking"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "Core theme from Jugantor (যুগান্তর): যে দুই ব্যাংকের গ্রাহকদের টাকা চুরি করেছে হ্যাকাররা",
+      "Relevant for BCS Economy & Banking preparation."
+    ],
+    "summaryBn": [
+      "যে দুই ব্যাংকের গ্রাহকদের টাকা চুরি করেছে হ্যাকাররা Jugantor"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"যে দুই ব্যাংকের গ্রাহকদের টাকা চুরি করেছে হ্যাকাররা\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Jugantor (যুগান্তর) highlighting urgent reforms related to Economy & Banking."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"যে দুই ব্যাংকের গ্রাহকদের টাকা চুরি করেছে হ্যাকাররা\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "prothom-alo-bn-266c6d04ca",
+    "date": "2026-12-21",
+    "newspaperId": "prothom-alo-bn",
+    "newspaper": "Prothom Alo (প্রথম আলো)",
+    "shortName": "প্রথম আলো",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "মতামত ও সম্পাদকীয়",
+    "accent": "#dc2626",
+    "paywall": false,
+    "title": "গঙ্গা চুক্তি: স্ববিরোধী অবস্থান নিয়ে আলোচনা কি সফল হবে",
+    "author": "Editorial Desk",
+    "publishedAt": "Mon, 21 Dec 2026 07:38:22 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1iOWRWVmp4bU1mZWN4NE9BR0E3SDlPaW9LdVZvMEZoRVJDc2ljaEdSUjdNQ1JPZkN2LW9aZE53V0tNNlotTFh4QWp5eW1ueGV1Y281OEFFZmJQcTJlS05aYk9B0gFvQVVfeXFMUEJEcjkxWGczRUpxa094dk9TQ0ZPYUZRcE1tY0ZXZkpXd0Z4QXhQY29RQjJ0QjRkS1lhTjFkNWFCRHNGLTd0NEpzMDI1Y2RzZEM0ODRfZTN4RExCbXRXOURkYXJLQUFfeEp1U21SeVVz?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "গঙ্গা চুক্তি: স্ববিরোধী অবস্থান নিয়ে আলোচনা কি সফল হবে প্রথম আলো",
+        "bn": "গঙ্গা চুক্তি: স্ববিরোধী অবস্থান নিয়ে আলোচনা কি সফল হবে প্রথম আলো"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Prothom Alo (প্রথম আলো): গঙ্গা চুক্তি: স্ববিরোধী অবস্থান নিয়ে আলোচনা কি সফল হবে",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "গঙ্গা চুক্তি: স্ববিরোধী অবস্থান নিয়ে আলোচনা কি সফল হবে প্রথম আলো"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"গঙ্গা চুক্তি: স্ববিরোধী অবস্থান নিয়ে আলোচনা কি সফল হবে\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Prothom Alo (প্রথম আলো) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"গঙ্গা চুক্তি: স্ববিরোধী অবস্থান নিয়ে আলোচনা কি সফল হবে\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "financial-express-f479ed148c",
+    "date": "2026-12-21",
+    "newspaperId": "financial-express",
+    "newspaper": "The Financial Express",
+    "shortName": "Financial Express",
+    "region": "BD English",
+    "language": "en",
+    "section": "Views & Editorial",
+    "accent": "#0369a1",
+    "paywall": false,
+    "title": "Elimination of child labour",
+    "author": "Editorial Desk",
+    "publishedAt": "Sun, 20 Dec 2026 18:01:35 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMFNYSXJCdmJNNlpySlFvWk0zbl82bjktRXdQbGtiM25PUUVadVhmOEYyUWJQdkpSOWJHcGNUVHpuYnRMY0Rsd003eW5IMVFtc25BaHRfZVI4WVIySFpRLWRJRXB0NkpPdHhLOXVtTjAzenVuTHRkNDlQZmNBbFlOQUJsaDhRanJyc3Nsd0JTQm5JRE3SAZ8BQVVfeXFMTVJIbDVORzE0UV9KMkJxZ3kxVjNodzcyTFpfTzRsQ1NDNnBERXBDREhxTG50Y3A1WjVOZDc0cWoxcHZlb043NGRWR09qWVdGREFKeWVCcnVocTdGeXQtZnl1U1dOTTUxU29WN0Q1YU1RQnl1UzdBRnpVelFOZ2tNMS1PMjhMc2ZfanFaUzZvOGpLZ25SaUw2bS1iaDdfRTRR?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Elimination of child labour The Financial Express",
+        "bn": ""
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Elimination of child labour The Financial Express"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Financial Express): \"Elimination of child labour\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Elimination of child labour\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Financial Express highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Elimination of child labour\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Elimination of child labour The Financial Express",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "kaler-kantho-bn-1bda835428",
+    "date": "2026-12-21",
+    "newspaperId": "kaler-kantho-bn",
+    "newspaper": "Kaler Kantho (কালের কণ্ঠ)",
+    "shortName": "কালের কণ্ঠ",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "মতামত ও উপ-সম্পাদকীয়",
+    "accent": "#be123c",
+    "paywall": false,
+    "title": "কার্যকর নিয়ন্ত্রণ প্রয়োজন",
+    "author": "Editorial Desk",
+    "publishedAt": "Sun, 20 Dec 2026 18:00:00 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBsUWJlaWc3YzIyX3dnNlUxUmVwWTNBVjE4bHhJX2pHb29SNFozMzNUNmlLT0tCN3BpZDRhbXFEeFduMzhnVEtfQlJHRGhYbVNHQ2xNTGtQbjQ5WG85Uy1SR181VjNFVXdNaXQyNjVMUFNfaExmTWtKY0FR?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "কার্যকর নিয়ন্ত্রণ প্রয়োজন কালের কণ্ঠ",
+        "bn": "কার্যকর নিয়ন্ত্রণ প্রয়োজন কালের কণ্ঠ"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Kaler Kantho (কালের কণ্ঠ): কার্যকর নিয়ন্ত্রণ প্রয়োজন",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "কার্যকর নিয়ন্ত্রণ প্রয়োজন কালের কণ্ঠ"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"কার্যকর নিয়ন্ত্রণ প্রয়োজন\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Kaler Kantho (কালের কণ্ঠ) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"কার্যকর নিয়ন্ত্রণ প্রয়োজন\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "bonik-barta-c0fe1bd6b9",
+    "date": "2026-12-21",
+    "newspaperId": "bonik-barta",
+    "newspaper": "Bonik Barta (বণিক বার্তা)",
+    "shortName": "বণিক বার্তা",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও অভিমত",
+    "accent": "#9a3412",
+    "paywall": false,
+    "title": "স্কাউটিংয়ের শিক্ষা দর্শন ও সমাজ পরিবর্তনের প্রত্যয়",
+    "author": "Editorial Desk",
+    "publishedAt": "Mon, 21 Dec 2026 05:21:00 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBtUFYzQmRFajNFOWNiVDEweW9INEFGSEw5ZFBHVzRYQUpWa2V1dlVpUzhfb0VIVnJqN1BnYTRHT0ZhaTJUMVZ4QWNETkFORkh1dmk3S29HWVRVUmtjbXc?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "স্কাউটিংয়ের শিক্ষা দর্শন ও সমাজ পরিবর্তনের প্রত্যয় Daily Bonik Barta",
+        "bn": "স্কাউটিংয়ের শিক্ষা দর্শন ও সমাজ পরিবর্তনের প্রত্যয় Daily Bonik Barta"
+      }
+    ],
+    "bcsTags": [
+      "Society & Education"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "Core theme from Bonik Barta (বণিক বার্তা): স্কাউটিংয়ের শিক্ষা দর্শন ও সমাজ পরিবর্তনের প্রত্যয়",
+      "Relevant for BCS Society & Education preparation."
+    ],
+    "summaryBn": [
+      "স্কাউটিংয়ের শিক্ষা দর্শন ও সমাজ পরিবর্তনের প্রত্যয় Daily Bonik Barta"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"স্কাউটিংয়ের শিক্ষা দর্শন ও সমাজ পরিবর্তনের প্রত্যয়\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Bonik Barta (বণিক বার্তা) highlighting urgent reforms related to Society & Education."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"স্কাউটিংয়ের শিক্ষা দর্শন ও সমাজ পরিবর্তনের প্রত্যয়\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "bonik-barta-6d63246b6a",
+    "date": "2026-12-21",
+    "newspaperId": "bonik-barta",
+    "newspaper": "Bonik Barta (বণিক বার্তা)",
+    "shortName": "বণিক বার্তা",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও অভিমত",
+    "accent": "#9a3412",
+    "paywall": false,
+    "title": "দেশে প্রযুক্তিগত অব্যবস্থাপনা সাইবার নিরাপত্তার বড় চ্যালেঞ্জ",
+    "author": "Editorial Desk",
+    "publishedAt": "Sun, 20 Dec 2026 22:16:09 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE40ejdxSENJOTFJUklpY1NObldpUG9oWExiTEkzNURHVEo2cTJXMlVuN2Y1MUVTTVJLbzZrNFBBc1VKOXRmQmZjRmc0RlpGUEtpWm8td0JjdXRWZ2NhRmc?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "দেশে প্রযুক্তিগত অব্যবস্থাপনা সাইবার নিরাপত্তার বড় চ্যালেঞ্জ Daily Bonik Barta",
+        "bn": "দেশে প্রযুক্তিগত অব্যবস্থাপনা সাইবার নিরাপত্তার বড় চ্যালেঞ্জ Daily Bonik Barta"
+      }
+    ],
+    "bcsTags": [
+      "Science & ICT"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "Core theme from Bonik Barta (বণিক বার্তা): দেশে প্রযুক্তিগত অব্যবস্থাপনা সাইবার নিরাপত্তার বড় চ্যালেঞ্জ",
+      "Relevant for BCS Science & ICT preparation."
+    ],
+    "summaryBn": [
+      "দেশে প্রযুক্তিগত অব্যবস্থাপনা সাইবার নিরাপত্তার বড় চ্যালেঞ্জ Daily Bonik Barta"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"দেশে প্রযুক্তিগত অব্যবস্থাপনা সাইবার নিরাপত্তার বড় চ্যালেঞ্জ\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Bonik Barta (বণিক বার্তা) highlighting urgent reforms related to Science & ICT."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"দেশে প্রযুক্তিগত অব্যবস্থাপনা সাইবার নিরাপত্তার বড় চ্যালেঞ্জ\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "tbs-thoughts-93d542e1d9",
+    "date": "2026-12-21",
+    "newspaperId": "tbs-thoughts",
+    "newspaper": "The Business Standard",
+    "shortName": "TBS",
+    "region": "BD English",
+    "language": "en",
+    "section": "Thoughts & Economy",
+    "accent": "#0f766e",
+    "paywall": false,
+    "title": "World Meditation Day: From inner peace to social harmony",
+    "author": "Editorial Desk",
+    "publishedAt": "Sun, 20 Dec 2026 18:33:30 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORzItdG0yTVZFMG1raWppVHBoVWZBRWc0X0c2RW1UdVRtcE5NUVFmSHlPY05rOFBXYUdnaXZsV0Jfd3N1SUo1Vl9iaTJMUFRWbVhmbUh6SGdvMUEzU19tTFZhVFJhOXRpcnRjN3N6Ylk1WEJ0WEtxYmVGaDA3R0hSQWVBZTZFc2hvMzVfbzFPalcydw?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "World Meditation Day: From inner peace to social harmony The Business Standard",
+        "bn": ""
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "World Meditation Day: From inner peace to social harmony The Business Standard"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Business Standard): \"World Meditation Day: From inner peace to social harmony\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"World Meditation Day: From inner peace to social harmony\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Business Standard highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"World Meditation Day: From inner peace to social harmony\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "World Meditation Day: From inner peace to social harmony The Business Standard",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "inqilab-bn-44a45287a6",
+    "date": "2026-12-21",
+    "newspaperId": "inqilab-bn",
+    "newspaper": "Daily Inqilab (দৈনিক ইনকিলাব)",
+    "shortName": "ইনকিলাব",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও মতামত",
+    "accent": "#0f766e",
+    "paywall": false,
+    "title": "সম্পাদকীয় । দৈনিক ইনকিলাব",
+    "author": "Editorial Desk",
+    "publishedAt": "Mon, 21 Dec 2026 08:41:55 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5vSmllaW9HME1MVXR0QXFod3FMeXoyMG51X0RYZ2lUQ0JOUVhCZ0xQWUFBd08wZHlXTVlMc0RNSm1uS1JGLVpfVE0teng0ZjhCZlFPM0hB?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "সম্পাদকীয় । দৈনিক ইনকিলাব দৈনিক ইনকিলাব",
+        "bn": "সম্পাদকীয় । দৈনিক ইনকিলাব দৈনিক ইনকিলাব"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Daily Inqilab (দৈনিক ইনকিলাব): সম্পাদকীয় । দৈনিক ইনকিলাব",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "দৈনিক ইনকিলাব দৈনিক ইনকিলাব"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"সম্পাদকীয় । দৈনিক ইনকিলাব\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Daily Inqilab (দৈনিক ইনকিলাব) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"সম্পাদকীয় । দৈনিক ইনকিলাব\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
     "id": "financial-express-80f5a33b40",
     "date": "2026-12-21",
     "newspaperId": "financial-express",

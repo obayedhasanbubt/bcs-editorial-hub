@@ -1,204 +1,7 @@
 {
-  "inflation": {
-    "pos": "noun",
-    "bn": "মুদ্রাস্ফীতি / দ্রব্যমূল্যের ক্রমাগত ঊর্ধ্বগতি",
-    "en": "A general increase in prices and fall in the purchasing value of money.",
-    "synonyms": [
-      "price hike",
-      "escalation",
-      "stagflation (related)"
-    ],
-    "antonyms": [
-      "deflation",
-      "price stability"
-    ],
-    "example": "Persistent food inflation erodes the real income of fixed-wage households in Bangladesh."
-  },
-  "resilience": {
-    "pos": "noun",
-    "bn": "সহনশীলতা / ঘুরে দাঁড়ানোর সক্ষমতা",
-    "en": "The capacity to withstand or recover quickly from difficulties.",
-    "synonyms": [
-      "adaptability",
-      "toughness",
-      "buoyancy",
-      "elasticity"
-    ],
-    "antonyms": [
-      "fragility",
-      "vulnerability",
-      "brittleness"
-    ],
-    "example": "Climate resilience must be embedded into coastal infrastructure planning."
-  },
-  "pragmatic": {
-    "pos": "adjective",
-    "bn": "বাস্তববাদী / প্রায়োগিক",
-    "en": "Dealing with things sensibly and realistically rather than theoretically.",
-    "synonyms": [
-      "practical",
-      "realistic",
-      "sensible",
-      "matter-of-fact"
-    ],
-    "antonyms": [
-      "idealistic",
-      "impractical",
-      "utopian"
-    ],
-    "example": "Bangladesh needs a pragmatic foreign policy balancing regional powers."
-  },
-  "structural": {
-    "pos": "adjective",
-    "bn": "কাঠামোগত",
-    "en": "Relating to the fundamental framework or underlying system of an economy or institution.",
-    "synonyms": [
-      "systemic",
-      "fundamental",
-      "institutional",
-      "deep-seated"
-    ],
-    "antonyms": [
-      "superficial",
-      "temporary",
-      "cosmetic"
-    ],
-    "example": "Without structural reforms in revenue collection, fiscal deficits will widen."
-  },
-  "accountability": {
-    "pos": "noun",
-    "bn": "জবাবদিহিতা / দায়বদ্ধতা",
-    "en": "The obligation of individuals or institutions to explain and justify their actions.",
-    "synonyms": [
-      "responsibility",
-      "answerability",
-      "transparency",
-      "liability"
-    ],
-    "antonyms": [
-      "impunity",
-      "unaccountability",
-      "irresponsibility"
-    ],
-    "example": "Public sector accountability is the cornerstone of good governance."
-  },
-  "impunity": {
-    "pos": "noun",
-    "bn": "দায়মুক্তি / শাস্তিহীনতার সংস্কৃতি",
-    "en": "Exemption from punishment or freedom from the injurious consequences of an action.",
-    "synonyms": [
-      "immunity",
-      "exemption",
-      "licence"
-    ],
-    "antonyms": [
-      "accountability",
-      "liability",
-      "punishment"
-    ],
-    "example": "Ending the culture of impunity in loan defaults is vital for banking stability."
-  },
-  "diversification": {
-    "pos": "noun",
-    "bn": "বৈচিত্র্যকরণ / বহুমুখীকরণ",
-    "en": "The process of expanding into new products, markets, or sectors to reduce risk.",
-    "synonyms": [
-      "broadening",
-      "expansion",
-      "variation"
-    ],
-    "antonyms": [
-      "concentration",
-      "monopolization",
-      "specialization"
-    ],
-    "example": "Export diversification beyond RMG is critical ahead of LDC graduation."
-  },
-  "vulnerability": {
-    "pos": "noun",
-    "bn": "ঝুঁকিপ্রবণতা / নাজুক অবস্থা",
-    "en": "The quality or state of being exposed to the possibility of being harmed.",
-    "synonyms": [
-      "susceptibility",
-      "fragility",
-      "exposure",
-      "weakness"
-    ],
-    "antonyms": [
-      "resilience",
-      "invulnerability",
-      "strength"
-    ],
-    "example": "Low-lying deltas face acute climate vulnerability due to sea-level rise."
-  },
-  "geopolitical": {
-    "pos": "adjective",
-    "bn": "ভূ-রাজনৈতিক",
-    "en": "Relating to politics, especially international relations, as influenced by geographical factors.",
-    "synonyms": [
-      "strategic",
-      "diplomatic",
-      "international"
-    ],
-    "antonyms": [
-      "domestic",
-      "local",
-      "parochial"
-    ],
-    "example": "The Bay of Bengal has emerged as a pivotal geopolitical maritime corridor."
-  },
-  "sovereignty": {
-    "pos": "noun",
-    "bn": "সার্বভৌমত্ব",
-    "en": "Supreme power or authority of a state to govern itself without external interference.",
-    "synonyms": [
-      "autonomy",
-      "independence",
-      "self-governance"
-    ],
-    "antonyms": [
-      "subjugation",
-      "dependence",
-      "servitude"
-    ],
-    "example": "International law upholds the territorial sovereignty of every UN member state."
-  },
-  "mitigation": {
-    "pos": "noun",
-    "bn": "প্রশমন / তীব্রতা হ্রাসকরণ",
-    "en": "The action of reducing the severity, seriousness, or painfulness of something.",
-    "synonyms": [
-      "alleviation",
-      "reduction",
-      "abatement",
-      "lessening"
-    ],
-    "antonyms": [
-      "aggravation",
-      "intensification",
-      "exacerbation"
-    ],
-    "example": "Global climate finance must balance carbon mitigation with local adaptation."
-  },
-  "exacerbate": {
-    "pos": "verb",
-    "bn": "আরও তীব্র বা অবনতি করা",
-    "en": "To make a problem, bad situation, or negative feeling worse.",
-    "synonyms": [
-      "aggravate",
-      "worsen",
-      "intensify",
-      "compound"
-    ],
-    "antonyms": [
-      "alleviate",
-      "mitigate",
-      "ameliorate",
-      "soothe"
-    ],
-    "example": "Supply-chain bottlenecks can exacerbate inflationary pressures."
-  },
   "ameliorate": {
+    "word": "ameliorate",
+    "uccharon": "অ্যামিলিওরেট (uh-MEEL-yuh-rayt)",
     "pos": "verb",
     "bn": "উন্নতি সাধন করা / লাঘব করা",
     "en": "To make something bad or unsatisfactory better.",
@@ -211,192 +14,449 @@
     "antonyms": [
       "exacerbate",
       "worsen",
-      "deteriorate"
+      "aggravate"
     ],
+    "bcsRef": "35th & 43rd BCS / Editorial",
     "example": "Targeted social safety nets help ameliorate rural poverty."
   },
-  "fiscal": {
+  "pragmatic": {
+    "word": "pragmatic",
+    "uccharon": "প্র্যাগম্যাটিক (prag-MAT-ik)",
     "pos": "adjective",
-    "bn": "রাজস্ব সংক্রান্ত / আর্থিক নীতি-বিষয়ক",
-    "en": "Relating to government revenue, especially taxes and public spending.",
+    "bn": "বাস্তববাদী / প্রায়োগিক",
+    "en": "Dealing with things sensibly and realistically.",
     "synonyms": [
-      "budgetary",
-      "financial",
-      "monetary (related)",
-      "economic"
+      "practical",
+      "realistic",
+      "sensible",
+      "rational"
     ],
     "antonyms": [
-      "non-financial"
+      "idealistic",
+      "impractical",
+      "utopian"
     ],
-    "example": "Tight fiscal discipline is necessary to curb public borrowing."
+    "bcsRef": "40th & 45th BCS / Daily Star",
+    "example": "Bangladesh needs a pragmatic foreign policy balancing global powers."
   },
-  "monetary": {
+  "resilience": {
+    "word": "resilience",
+    "uccharon": "রেজিলিয়েন্স (ri-ZIL-yuhns)",
+    "pos": "noun",
+    "bn": "সহনশীলতা / ঘুরে দাঁড়ানোর ক্ষমতা",
+    "en": "Capacity to withstand or recover quickly from difficulties.",
+    "synonyms": [
+      "adaptability",
+      "toughness",
+      "buoyancy",
+      "elasticity"
+    ],
+    "antonyms": [
+      "fragility",
+      "vulnerability",
+      "brittleness"
+    ],
+    "bcsRef": "43rd–46th BCS Trend",
+    "example": "Climate resilience must be embedded into coastal infrastructure."
+  },
+  "exacerbate": {
+    "word": "exacerbate",
+    "uccharon": "এগজ্যাসারবেট (ig-ZAS-er-bayt)",
+    "pos": "verb",
+    "bn": "আরও তীব্র বা অবনতি করা",
+    "en": "To make a problem or negative situation worse.",
+    "synonyms": [
+      "aggravate",
+      "worsen",
+      "intensify",
+      "compound"
+    ],
+    "antonyms": [
+      "alleviate",
+      "mitigate",
+      "ameliorate"
+    ],
+    "bcsRef": "38th & 44th BCS / Economist",
+    "example": "Supply-chain bottlenecks exacerbate inflationary pressure."
+  },
+  "mitigate": {
+    "word": "mitigate",
+    "uccharon": "মিটিগেট (MIT-i-gayt)",
+    "pos": "verb",
+    "bn": "প্রশমিত করা / তীব্রতা কমানো",
+    "en": "To make less severe, serious, or painful.",
+    "synonyms": [
+      "alleviate",
+      "reduce",
+      "abate",
+      "lessen"
+    ],
+    "antonyms": [
+      "aggravate",
+      "exacerbate",
+      "intensify"
+    ],
+    "bcsRef": "37th & 41st BCS / Guardian",
+    "example": "Early warning systems mitigate cyclone casualties significantly."
+  },
+  "ubiquitous": {
+    "word": "ubiquitous",
+    "uccharon": "ইউবিকুইটাস (yoo-BIK-wi-tuhs)",
     "pos": "adjective",
-    "bn": "মুদ্রানীতি সংক্রান্ত",
-    "en": "Relating to money, currency, and central bank interest-rate policy.",
+    "bn": "সর্বব্যাপী / সব জায়গায় বিদ্যমান",
+    "en": "Present, appearing, or found everywhere.",
     "synonyms": [
-      "pecuniary",
-      "financial",
-      "currency-related"
+      "omnipresent",
+      "pervasive",
+      "universal",
+      "all-pervading"
     ],
     "antonyms": [
-      "non-monetary"
+      "rare",
+      "scarce",
+      "uncommon"
     ],
-    "example": "A contractionary monetary policy raises interest rates to cool demand."
+    "bcsRef": "36th & 44th BCS",
+    "example": "Mobile financial services have become ubiquitous across rural Bangladesh."
   },
-  "liquidity": {
-    "pos": "noun",
-    "bn": "তারল্য / নগদ অর্থের প্রাপ্যতা",
-    "en": "The availability of liquid assets or cash to a market or financial institution.",
-    "synonyms": [
-      "solvency",
-      "cash flow",
-      "fluidity"
-    ],
-    "antonyms": [
-      "illiquidity",
-      "insolvency",
-      "crunch"
-    ],
-    "example": "Several commercial banks faced a severe liquidity crunch due to defaulted loans."
-  },
-  "unprecedented": {
+  "ephemeral": {
+    "word": "ephemeral",
+    "uccharon": "ইফেমেরাল (ih-FEM-er-uhl)",
     "pos": "adjective",
-    "bn": "নজিরবিহীন / অভূতপূর্ব",
-    "en": "Never done or known before.",
+    "bn": "ক্ষণস্থায়ী / স্বল্পমেয়াদী",
+    "en": "Lasting for a very short time.",
     "synonyms": [
-      "unparalleled",
-      "unmatched",
-      "extraordinary",
-      "novel"
+      "transient",
+      "fleeting",
+      "short-lived",
+      "momentary"
     ],
     "antonyms": [
-      "commonplace",
-      "familiar",
-      "routine",
-      "precedented"
+      "permanent",
+      "enduring",
+      "perpetual",
+      "eternal"
     ],
-    "example": "Global temperatures hit unprecedented highs over the last decade."
+    "bcsRef": "35th & 42nd BCS",
+    "example": "Speculative market rallies often prove ephemeral without real growth."
   },
-  "inequity": {
+  "panacea": {
+    "word": "panacea",
+    "uccharon": "প্যানাসিয়া (pan-uh-SEE-uh)",
     "pos": "noun",
-    "bn": "বৈষম্য / অসাম্য",
-    "en": "Lack of fairness or justice; systemic inequality.",
+    "bn": "সর্বরোগহর ঔষধ / সব সমস্যার একমাত্র সমাধান",
+    "en": "A solution or remedy for all difficulties or diseases.",
     "synonyms": [
-      "disparity",
-      "injustice",
-      "imbalance",
-      "bias"
+      "cure-all",
+      "universal remedy",
+      "elixir"
     ],
     "antonyms": [
-      "equity",
-      "fairness",
-      "parity",
-      "justice"
+      "poison",
+      "toxin",
+      "bane"
     ],
-    "example": "Climate finance inequity leaves developing nations carrying disproportionate burdens."
+    "bcsRef": "31st & 39th BCS",
+    "example": "Raising interest rates alone is not a panacea for food inflation."
   },
-  "hegemony": {
-    "pos": "noun",
-    "bn": "আধিপত্য / কর্তৃত্ববাদ",
-    "en": "Leadership or dominance, especially by one state or social group over others.",
-    "synonyms": [
-      "dominance",
-      "supremacy",
-      "ascendancy",
-      "predominance"
-    ],
-    "antonyms": [
-      "subordination",
-      "equality",
-      "multipolarity"
-    ],
-    "example": "Rising economies are challenging traditional dollar hegemony in global trade."
-  },
-  "multilateralism": {
-    "pos": "noun",
-    "bn": "বহুপাক্ষিকতাবাদ",
-    "en": "The principle of participation by three or more nations in international cooperation.",
-    "synonyms": [
-      "internationalism",
-      "global cooperation",
-      "coalition"
-    ],
-    "antonyms": [
-      "unilateralism",
-      "isolationism",
-      "protectionism"
-    ],
-    "example": "Small economies rely heavily on rules-based multilateralism at the WTO."
-  },
-  "protectionism": {
-    "pos": "noun",
-    "bn": "রক্ষণশীল বাণিজ্যনীতি / দেশীয় শিল্প সুরক্ষানীতি",
-    "en": "The policy of shielding domestic industries from foreign competition via tariffs.",
-    "synonyms": [
-      "trade barrier",
-      "mercantilism",
-      "tariff wall"
-    ],
-    "antonyms": [
-      "free trade",
-      "liberalization",
-      "open market"
-    ],
-    "example": "Rising protectionism in Western markets threatens export-led growth in Asia."
-  },
-  "regulatory": {
+  "magnanimous": {
+    "word": "magnanimous",
+    "uccharon": "ম্যাগন্যানিমাস (mag-NAN-uh-muhs)",
     "pos": "adjective",
-    "bn": "নিয়ন্ত্রণমূলক / তদারকিমূলক",
-    "en": "Serving or intended to regulate or enforce legal and industry rules.",
+    "bn": "উদার / মহানুভব",
+    "en": "Generous or forgiving, especially toward a rival.",
     "synonyms": [
-      "supervisory",
-      "governing",
-      "oversight"
+      "generous",
+      "benevolent",
+      "charitable",
+      "noble"
     ],
     "antonyms": [
-      "deregulated",
-      "unrestricted"
+      "petty",
+      "selfish",
+      "vindictive",
+      "mean"
     ],
-    "example": "Stronger regulatory oversight by Bangladesh Bank is non-negotiable."
+    "bcsRef": "26th & 38th BCS",
+    "example": "True statesmen display magnanimous leadership during national transitions."
   },
-  "imperative": {
-    "pos": "noun / adjective",
-    "bn": "অপরিহার্য / অত্যাবশ্যকীয় কর্তব্য",
-    "en": "Of vital importance; crucial and unavoidable.",
+  "clandestine": {
+    "word": "clandestine",
+    "uccharon": "ক্ল্যান্ডেস্টাইন (klan-DES-tin)",
+    "pos": "adjective",
+    "bn": "গোপন / গুপ্ত",
+    "en": "Kept secret or done secretively, especially illicitly.",
     "synonyms": [
-      "crucial",
-      "essential",
-      "mandatory",
-      "urgent"
+      "secret",
+      "covert",
+      "stealthy",
+      "furtive"
     ],
     "antonyms": [
-      "optional",
-      "trivial",
-      "dispensable"
+      "overt",
+      "open",
+      "public",
+      "transparent"
     ],
-    "example": "Transitioning to clean energy has become both an ecological and economic imperative."
+    "bcsRef": "34th & 43rd BCS",
+    "example": "Authorities cracked down on clandestine money-laundering channels."
   },
-  "trajectory": {
-    "pos": "noun",
-    "bn": "গতিপথ / অগ্রগতির ধারা",
-    "en": "The path followed by a process, economy, or historical development.",
+  "benevolent": {
+    "word": "benevolent",
+    "uccharon": "বেনেভোলেন্ট (buh-NEV-uh-luhnt)",
+    "pos": "adjective",
+    "bn": "দয়ালু / পরোপকারী / হিতৈষী",
+    "en": "Well-meaning and kindly.",
     "synonyms": [
-      "course",
-      "path",
-      "trend",
-      "direction"
+      "kind",
+      "charitable",
+      "altruistic",
+      "compassionate"
     ],
     "antonyms": [
-      "stagnation",
-      "deviation"
+      "malevolent",
+      "cruel",
+      "selfish",
+      "hostile"
     ],
-    "example": "Bangladesh’s post-LDC growth trajectory depends on productivity gains."
+    "bcsRef": "18th, 32nd & 40th BCS",
+    "example": "Benevolent social policies protect vulnerable elderly citizens."
+  },
+  "sporadic": {
+    "word": "sporadic",
+    "uccharon": "স্পোর্যাডিক (spuh-RAD-ik)",
+    "pos": "adjective",
+    "bn": "বিক্ষিপ্ত / মাঝে মাঝে ঘটে এমন",
+    "en": "Occurring at irregular intervals or only in a few places.",
+    "synonyms": [
+      "occasional",
+      "infrequent",
+      "scattered",
+      "intermittent"
+    ],
+    "antonyms": [
+      "frequent",
+      "continuous",
+      "constant",
+      "regular"
+    ],
+    "bcsRef": "31st & 37th BCS",
+    "example": "Sporadic rainfall delayed the seasonal aman rice harvest."
+  },
+  "lucid": {
+    "word": "lucid",
+    "uccharon": "লুসিড (LOO-sid)",
+    "pos": "adjective",
+    "bn": "স্পষ্ট / প্রাঞ্জল / সহজবোধ্য",
+    "en": "Expressed clearly; easy to understand.",
+    "synonyms": [
+      "clear",
+      "coherent",
+      "pellucid",
+      "transparent"
+    ],
+    "antonyms": [
+      "obscure",
+      "ambiguous",
+      "vague",
+      "muddled"
+    ],
+    "bcsRef": "29th & 38th BCS",
+    "example": "The editorial offered a lucid explanation of post-LDC trade rules."
+  },
+  "concise": {
+    "word": "concise",
+    "uccharon": "কনসাইস (kuhn-SYSE)",
+    "pos": "adjective",
+    "bn": "সংক্ষিপ্ত অথচ অর্থবহ",
+    "en": "Giving a lot of information clearly in few words.",
+    "synonyms": [
+      "brief",
+      "succinct",
+      "terse",
+      "laconic"
+    ],
+    "antonyms": [
+      "verbose",
+      "wordy",
+      "prolix",
+      "lengthy"
+    ],
+    "bcsRef": "24th & 35th BCS",
+    "example": "BCS written answers should be analytical, data-rich, and concise."
+  },
+  "verbose": {
+    "word": "verbose",
+    "uccharon": "ভার্বোস (ver-BOHS)",
+    "pos": "adjective",
+    "bn": "বাগাড়ম্বরপূর্ণ / অতিরিক্ত শব্দবহুল",
+    "en": "Using or expressed in more words than are needed.",
+    "synonyms": [
+      "wordy",
+      "prolix",
+      "garrulous",
+      "long-winded"
+    ],
+    "antonyms": [
+      "concise",
+      "succinct",
+      "brief",
+      "terse"
+    ],
+    "bcsRef": "33rd & 41st BCS",
+    "example": "Avoid verbose introductions in precis and summary writing."
+  },
+  "meticulous": {
+    "word": "meticulous",
+    "uccharon": "মেটিকিউলাস (muh-TIK-yuh-luhs)",
+    "pos": "adjective",
+    "bn": "অত্যন্ত খুঁতখুঁতে ও যত্নশীল",
+    "en": "Showing great attention to detail; very careful and precise.",
+    "synonyms": [
+      "thorough",
+      "scrupulous",
+      "fastidious",
+      "precise"
+    ],
+    "antonyms": [
+      "careless",
+      "sloppy",
+      "negligent",
+      "haphazard"
+    ],
+    "bcsRef": "38th & 45th BCS",
+    "example": "Meticulous auditing is required to curb public procurement waste."
+  },
+  "ambiguous": {
+    "word": "ambiguous",
+    "uccharon": "অ্যামবিগিউয়াস (am-BIG-yoo-uhs)",
+    "pos": "adjective",
+    "bn": "অস্পষ্ট / দ্ব্যর্থবোধক",
+    "en": "Open to more than one interpretation; not having one obvious meaning.",
+    "synonyms": [
+      "vague",
+      "equivocal",
+      "unclear",
+      "cryptic"
+    ],
+    "antonyms": [
+      "clear",
+      "explicit",
+      "unambiguous",
+      "lucid"
+    ],
+    "bcsRef": "27th & 40th BCS",
+    "example": "Ambiguous tax rules discourage foreign direct investment."
+  },
+  "eloquent": {
+    "word": "eloquent",
+    "uccharon": "এলোকোয়েন্ট (EL-uh-kwuhnt)",
+    "pos": "adjective",
+    "bn": "বাগ্মী / সাবলীল ও প্রভাবশালী",
+    "en": "Fluent or persuasive in speaking or writing.",
+    "synonyms": [
+      "articulate",
+      "expressive",
+      "fluent",
+      "persuasive"
+    ],
+    "antonyms": [
+      "inarticulate",
+      "hesitant",
+      "halting"
+    ],
+    "bcsRef": "22nd & 36th BCS",
+    "example": "The delegate delivered an eloquent plea for climate justice at COP."
+  },
+  "frugal": {
+    "word": "frugal",
+    "uccharon": "ফ্রুগাল (FROO-guhl)",
+    "pos": "adjective",
+    "bn": "মিতব্যয়ী",
+    "en": "Sparing or economical with regard to money or food.",
+    "synonyms": [
+      "thrifty",
+      "economical",
+      "sparing",
+      "prudent"
+    ],
+    "antonyms": [
+      "extravagant",
+      "lavish",
+      "prodigal",
+      "wasteful"
+    ],
+    "bcsRef": "25th & 38th BCS",
+    "example": "Frugal public expenditure is essential during inflationary cycles."
+  },
+  "extravagant": {
+    "word": "extravagant",
+    "uccharon": "এক্সট্রাভ্যাগ্যান্ট (ik-STRAV-uh-guhnt)",
+    "pos": "adjective",
+    "bn": "অপব্যয়ী / বিলাসবহুল",
+    "en": "Lacking restraint in spending money or resources.",
+    "synonyms": [
+      "lavish",
+      "prodigal",
+      "spendthrift",
+      "wasteful"
+    ],
+    "antonyms": [
+      "frugal",
+      "thrifty",
+      "economical"
+    ],
+    "bcsRef": "17th & 34th BCS",
+    "example": "Extravagant subsidies strain developing national budgets."
+  },
+  "diligent": {
+    "word": "diligent",
+    "uccharon": "ডিলিজেন্ট (DIL-i-juhnt)",
+    "pos": "adjective",
+    "bn": "পরিশ্রমী ও অধ্যবসায়ী",
+    "en": "Having or showing care and conscientiousness in work.",
+    "synonyms": [
+      "industrious",
+      "assiduous",
+      "hardworking",
+      "persevering"
+    ],
+    "antonyms": [
+      "lazy",
+      "indolent",
+      "negligent",
+      "lethargic"
+    ],
+    "bcsRef": "15th & 31st BCS",
+    "example": "Diligent daily reading of editorials sharpens analytical skills."
+  },
+  "obsolete": {
+    "word": "obsolete",
+    "uccharon": "অবসোলিট (ob-suh-LEET)",
+    "pos": "adjective",
+    "bn": "অপ্রচলিত / সেকেলে",
+    "en": "No longer produced or used; out of date.",
+    "synonyms": [
+      "outdated",
+      "antiquated",
+      "archaic",
+      "outmoded"
+    ],
+    "antonyms": [
+      "modern",
+      "contemporary",
+      "current",
+      "up-to-date"
+    ],
+    "bcsRef": "28th & 40th BCS",
+    "example": "Obsolete university syllabi fail to prepare graduates for AI jobs."
   },
   "paradigm": {
+    "word": "paradigm",
+    "uccharon": "প্যারাডাইম (PAR-uh-dyme)",
     "pos": "noun",
     "bn": "দৃষ্টান্ত / মৌলিক কাঠামো বা ধারা",
-    "en": "A typical pattern, model, or overarching framework of thinking.",
+    "en": "A typical example, pattern, or framework of thinking.",
     "synonyms": [
       "model",
       "framework",
@@ -405,14 +465,18 @@
     ],
     "antonyms": [
       "anomaly",
-      "exception"
+      "exception",
+      "deviation"
     ],
-    "example": "Generative AI is triggering a paradigm shift in higher education and labor markets."
+    "bcsRef": "41st & 45th BCS / Economist",
+    "example": "Digital governance creates a new paradigm for citizen service delivery."
   },
   "precarious": {
+    "word": "precarious",
+    "uccharon": "প্রিকেরিয়াস (pri-KAIR-ee-uhs)",
     "pos": "adjective",
     "bn": "অনিশ্চিত / ঝুঁকিপূর্ণ / নড়বড়ে",
-    "en": "Not securely held or in position; dangerously likely to fall or collapse.",
+    "en": "Not securely held or in position; dangerously likely to collapse.",
     "synonyms": [
       "unstable",
       "insecure",
@@ -425,12 +489,15 @@
       "firm",
       "robust"
     ],
-    "example": "Informal urban workers live in precarious economic conditions."
+    "bcsRef": "37th & 44th BCS / Daily Star",
+    "example": "Informal urban workers live in precarious financial conditions."
   },
   "complacency": {
+    "word": "complacency",
+    "uccharon": "কমপ্লেসেন্সি (kuhm-PLAY-suhn-see)",
     "pos": "noun",
     "bn": "আত্মতুষ্টি / উদাসীনতা",
-    "en": "A feeling of smug or uncritical satisfaction with oneself, ignoring real dangers.",
+    "en": "Smug or uncritical satisfaction while ignoring real danger.",
     "synonyms": [
       "smugness",
       "self-satisfaction",
@@ -439,14 +506,18 @@
     "antonyms": [
       "vigilance",
       "alertness",
-      "urgency"
+      "urgency",
+      "concern"
     ],
-    "example": "There is no room for complacency regarding dengue prevention before monsoon."
+    "bcsRef": "39th & 45th BCS",
+    "example": "There is zero room for complacency on dengue prevention."
   },
   "corroborate": {
+    "word": "corroborate",
+    "uccharon": "করোবোরেট (kuh-ROB-uh-rayt)",
     "pos": "verb",
     "bn": "সত্যতা নিশ্চিত করা / সমর্থন করা",
-    "en": "To confirm or give support to a statement, theory, or finding.",
+    "en": "To confirm or give support to a statement or finding.",
     "synonyms": [
       "verify",
       "substantiate",
@@ -458,16 +529,1741 @@
       "refute",
       "disprove"
     ],
-    "example": "Independent audits corroborate the need for transparent public procurement."
+    "bcsRef": "36th & 43rd BCS",
+    "example": "Independent audits corroborate the need for transparent tenders."
+  },
+  "disparity": {
+    "word": "disparity",
+    "uccharon": "ডিস্প্যারিটি (dih-SPAR-i-tee)",
+    "pos": "noun",
+    "bn": "অসামঞ্জস্য / বৈষম্য",
+    "en": "A great difference or inequality between groups.",
+    "synonyms": [
+      "gap",
+      "inequality",
+      "imbalance",
+      "inequity"
+    ],
+    "antonyms": [
+      "parity",
+      "equality",
+      "uniformity"
+    ],
+    "bcsRef": "35th & 42nd BCS",
+    "example": "Urban-rural educational disparity widens income inequality."
+  },
+  "hegemony": {
+    "word": "hegemony",
+    "uccharon": "হেজেমনি (hi-JEM-uh-nee)",
+    "pos": "noun",
+    "bn": "আধিপত্য / কর্তৃত্ববাদ",
+    "en": "Leadership or dominance by one state or group over others.",
+    "synonyms": [
+      "dominance",
+      "supremacy",
+      "ascendancy",
+      "predominance"
+    ],
+    "antonyms": [
+      "subordination",
+      "equality",
+      "multipolarity"
+    ],
+    "bcsRef": "40th–46th BCS Intl Affairs",
+    "example": "Emerging economies are debating alternatives to dollar hegemony."
+  },
+  "impunity": {
+    "word": "impunity",
+    "uccharon": "ইমপিউনিটি (im-PYOO-ni-tee)",
+    "pos": "noun",
+    "bn": "দায়মুক্তি / শাস্তিহীনতার সংস্কৃতি",
+    "en": "Exemption from punishment or freedom from consequences.",
+    "synonyms": [
+      "immunity",
+      "exemption",
+      "licence"
+    ],
+    "antonyms": [
+      "accountability",
+      "liability",
+      "punishment"
+    ],
+    "bcsRef": "38th & 45th BCS / Daily Star",
+    "example": "Ending the culture of impunity is crucial for road safety."
+  },
+  "indigenous": {
+    "word": "indigenous",
+    "uccharon": "ইন্ডিজেনাস (in-DIJ-uh-nuhs)",
+    "pos": "adjective",
+    "bn": "দেশীয় / স্বদেশজাত / আদিবাসী",
+    "en": "Originating or occurring naturally in a particular place; native.",
+    "synonyms": [
+      "native",
+      "local",
+      "aboriginal",
+      "domestic"
+    ],
+    "antonyms": [
+      "foreign",
+      "alien",
+      "exotic",
+      "imported"
+    ],
+    "bcsRef": "30th & 39th BCS",
+    "example": "Promoting indigenous cottage industries creates rural jobs."
+  },
+  "jeopardy": {
+    "word": "jeopardy",
+    "uccharon": "জেপার্ডি (JEP-er-dee)",
+    "pos": "noun",
+    "bn": "বিপদ / ঝুঁকি / সংকট",
+    "en": "Danger of loss, harm, or failure.",
+    "synonyms": [
+      "peril",
+      "danger",
+      "hazard",
+      "risk"
+    ],
+    "antonyms": [
+      "safety",
+      "security",
+      "protection"
+    ],
+    "bcsRef": "29th & 37th BCS",
+    "example": "Unchecked river encroachment puts urban flood drainage in jeopardy."
+  },
+  "lethargy": {
+    "word": "lethargy",
+    "uccharon": "লেথার্জি (LETH-er-jee)",
+    "pos": "noun",
+    "bn": "অলসতা / নিস্তেজ ভাব / জড়তা",
+    "en": "A lack of energy and enthusiasm.",
+    "synonyms": [
+      "sluggishness",
+      "apathy",
+      "inertia",
+      "torpor"
+    ],
+    "antonyms": [
+      "vigor",
+      "energy",
+      "vitality",
+      "enthusiasm"
+    ],
+    "bcsRef": "23rd & 36th BCS",
+    "example": "Bureaucratic lethargy slows down critical development projects."
+  },
+  "notorious": {
+    "word": "notorious",
+    "uccharon": "নোটোরিয়াস (noh-TOR-ee-uhs)",
+    "pos": "adjective",
+    "bn": "কুখ্যাত",
+    "en": "Famous or well known for some bad quality or deed.",
+    "synonyms": [
+      "infamous",
+      "disreputable",
+      "scandalous"
+    ],
+    "antonyms": [
+      "reputable",
+      "renowned",
+      "esteemed",
+      "celebrated"
+    ],
+    "bcsRef": "14th & 32nd BCS",
+    "example": "The highway is notorious for fatal reckless-driving accidents."
+  },
+  "ostracize": {
+    "word": "ostracize",
+    "uccharon": "অস্ট্রাসাইজ (OS-truh-syze)",
+    "pos": "verb",
+    "bn": "একঘরে করা / সমাজচ্যুত করা",
+    "en": "To exclude someone from a society or group.",
+    "synonyms": [
+      "exclude",
+      "shun",
+      "banish",
+      "boycott"
+    ],
+    "antonyms": [
+      "welcome",
+      "embrace",
+      "include",
+      "accept"
+    ],
+    "bcsRef": "35th & 41st BCS",
+    "example": "International sanctions can diplomatically ostracize rogue states."
+  },
+  "paradox": {
+    "word": "paradox",
+    "uccharon": "প্যারাডক্স (PAR-uh-doks)",
+    "pos": "noun",
+    "bn": "আপাতবিরোধী সত্য / কূটাভাস",
+    "en": "A seemingly absurd or contradictory statement that proves true.",
+    "synonyms": [
+      "contradiction",
+      "irony",
+      "anomaly",
+      "enigma"
+    ],
+    "antonyms": [
+      "consistency",
+      "harmony",
+      "certainty"
+    ],
+    "bcsRef": "33rd & 43rd BCS",
+    "example": "High GDP growth alongside rising youth unemployment is an economic paradox."
+  },
+  "plausible": {
+    "word": "plausible",
+    "uccharon": "প্লজিবল (PLAW-zuh-buhl)",
+    "pos": "adjective",
+    "bn": "বিশ্বাসযোগ্য / যুক্তিসঙ্গত",
+    "en": "Seeming reasonable or probable.",
+    "synonyms": [
+      "credible",
+      "believable",
+      "feasible",
+      "reasonable"
+    ],
+    "antonyms": [
+      "implausible",
+      "unlikely",
+      "absurd",
+      "incredible"
+    ],
+    "bcsRef": "34th & 42nd BCS",
+    "example": "The committee presented a plausible roadmap for power-sector reform."
+  },
+  "reciprocal": {
+    "word": "reciprocal",
+    "uccharon": "রেসিপ্রোকাল (ri-SIP-ruh-kuhl)",
+    "pos": "adjective",
+    "bn": "পারস্পরিক / বিনিময়মূলক",
+    "en": "Given, felt, or done in return; mutual.",
+    "synonyms": [
+      "mutual",
+      "shared",
+      "corresponding",
+      "complementary"
+    ],
+    "antonyms": [
+      "one-sided",
+      "unilateral",
+      "asymmetric"
+    ],
+    "bcsRef": "38th & 44th BCS",
+    "example": "Bilateral trade pacts should rest on fair and reciprocal tariffs."
+  },
+  "scrutinize": {
+    "word": "scrutinize",
+    "uccharon": "স্ক্রুটিনাইজ (SKROO-tuh-nyze)",
+    "pos": "verb",
+    "bn": "সূক্ষ্মভাবে পরীক্ষা বা যাচাই করা",
+    "en": "To examine or inspect closely and thoroughly.",
+    "synonyms": [
+      "examine",
+      "inspect",
+      "audit",
+      "investigate"
+    ],
+    "antonyms": [
+      "ignore",
+      "overlook",
+      "skim",
+      "neglect"
+    ],
+    "bcsRef": "37th & 45th BCS",
+    "example": "Parliamentary committees must scrutinize mega-project budgets carefully."
+  },
+  "substantiate": {
+    "word": "substantiate",
+    "uccharon": "সাবস্ট্যানশিয়েট (suhb-STAN-shee-ayt)",
+    "pos": "verb",
+    "bn": "প্রমাণ দ্বারা প্রতিষ্ঠা করা",
+    "en": "To provide evidence to prove the truth of a claim.",
+    "synonyms": [
+      "prove",
+      "corroborate",
+      "verify",
+      "validate"
+    ],
+    "antonyms": [
+      "refute",
+      "disprove",
+      "contradict"
+    ],
+    "bcsRef": "39th & 44th BCS",
+    "example": "Policy proposals should be substantiated with verified BBS data."
+  },
+  "tentative": {
+    "word": "tentative",
+    "uccharon": "টেন্টেটিভ (TEN-tuh-tiv)",
+    "pos": "adjective",
+    "bn": "অস্থায়ী / পরীক্ষামূলক / অনিশ্চিত",
+    "en": "Not certain or fixed; provisional.",
+    "synonyms": [
+      "provisional",
+      "uncertain",
+      "preliminary",
+      "hesitant"
+    ],
+    "antonyms": [
+      "definite",
+      "certain",
+      "final",
+      "conclusive"
+    ],
+    "bcsRef": "30th & 41st BCS",
+    "example": "Both nations reached a tentative agreement on border trade hubs."
+  },
+  "turbulent": {
+    "word": "turbulent",
+    "uccharon": "টার্বুলেন্ট (TUR-byuh-luhnt)",
+    "pos": "adjective",
+    "bn": "অশান্ত / উত্তাল / বিশৃঙ্খল",
+    "en": "Characterized by conflict, disorder, or confusion.",
+    "synonyms": [
+      "chaotic",
+      "stormy",
+      "tumultuous",
+      "volatile"
+    ],
+    "antonyms": [
+      "calm",
+      "peaceful",
+      "stable",
+      "serene"
+    ],
+    "bcsRef": "28th & 39th BCS",
+    "example": "Central banks face tough choices during turbulent global markets."
+  },
+  "unanimous": {
+    "word": "unanimous",
+    "uccharon": "ইউন্যানিমাস (yoo-NAN-uh-muhs)",
+    "pos": "adjective",
+    "bn": "সর্বসম্মত / একমত",
+    "en": "Fully in agreement by all people involved.",
+    "synonyms": [
+      "united",
+      "agreed",
+      "consensual",
+      "harmonious"
+    ],
+    "antonyms": [
+      "divided",
+      "split",
+      "dissenting"
+    ],
+    "bcsRef": "20th & 35th BCS",
+    "example": "The resolution passed with unanimous support at the UN General Assembly."
+  },
+  "versatile": {
+    "word": "versatile",
+    "uccharon": "ভার্সাটাইল (VUR-suh-tyle)",
+    "pos": "adjective",
+    "bn": "বহুমুখী প্রতিভাসম্পন্ন",
+    "en": "Able to adapt or be used for many different functions.",
+    "synonyms": [
+      "adaptable",
+      "flexible",
+      "multitalented",
+      "all-round"
+    ],
+    "antonyms": [
+      "limited",
+      "inflexible",
+      "rigid"
+    ],
+    "bcsRef": "21st & 36th BCS",
+    "example": "Modern economies reward versatile digital and analytical skills."
+  },
+  "vindicate": {
+    "word": "vindicate",
+    "uccharon": "ভিন্ডিকেট (VIN-di-kayt)",
+    "pos": "verb",
+    "bn": "নির্দোষ প্রমাণ করা / ন্যায্যতা প্রতিপন্ন করা",
+    "en": "To clear of blame or prove right by evidence.",
+    "synonyms": [
+      "justify",
+      "exonerate",
+      "defend",
+      "validate"
+    ],
+    "antonyms": [
+      "condemn",
+      "incriminate",
+      "blame",
+      "refute"
+    ],
+    "bcsRef": "37th & 43rd BCS",
+    "example": "Recent climate data vindicate early warnings from scientists."
+  },
+  "zealous": {
+    "word": "zealous",
+    "uccharon": "জেলাস (ZEL-uhs)",
+    "pos": "adjective",
+    "bn": "অতি উৎসাহী / একনিষ্ঠ",
+    "en": "Having or showing great energy or enthusiasm in pursuit of a cause.",
+    "synonyms": [
+      "ardent",
+      "fervent",
+      "passionate",
+      "enthusiastic"
+    ],
+    "antonyms": [
+      "apathetic",
+      "indifferent",
+      "lukewarm"
+    ],
+    "bcsRef": "25th & 38th BCS",
+    "example": "Zealous civic volunteers helped clean flood-affected neighborhoods."
+  },
+  "anomaly": {
+    "word": "anomaly",
+    "uccharon": "অ্যানোমালি (uh-NOM-uh-lee)",
+    "pos": "noun",
+    "bn": "অসংগতি / ব্যতিক্রম",
+    "en": "Something that deviates from what is standard, normal, or expected.",
+    "synonyms": [
+      "irregularity",
+      "aberration",
+      "exception",
+      "oddity"
+    ],
+    "antonyms": [
+      "norm",
+      "regularity",
+      "standard"
+    ],
+    "bcsRef": "36th & 44th BCS",
+    "example": "Auditors flagged a major pricing anomaly in fertilizer imports."
+  },
+  "apathy": {
+    "word": "apathy",
+    "uccharon": "অ্যাপাথি (AP-uh-thee)",
+    "pos": "noun",
+    "bn": "উদাসীনতা / অনীহা",
+    "en": "Lack of interest, enthusiasm, or concern.",
+    "synonyms": [
+      "indifference",
+      "unconcern",
+      "passivity",
+      "lethargy"
+    ],
+    "antonyms": [
+      "enthusiasm",
+      "interest",
+      "concern",
+      "passion"
+    ],
+    "bcsRef": "24th & 38th BCS",
+    "example": "Civic apathy allows urban pollution to go unchecked."
+  },
+  "arbitrary": {
+    "word": "arbitrary",
+    "uccharon": "আর্বিট্রারি (AR-bi-trer-ee)",
+    "pos": "adjective",
+    "bn": "খেয়ালখুশিমতো / স্বেচ্ছাচারী",
+    "en": "Based on random choice or personal whim rather than law or reason.",
+    "synonyms": [
+      "capricious",
+      "whimsical",
+      "autocratic",
+      "unreasonable"
+    ],
+    "antonyms": [
+      "rational",
+      "systematic",
+      "fair",
+      "lawful"
+    ],
+    "bcsRef": "32nd & 42nd BCS",
+    "example": "Rule of law prevents arbitrary detention and abuse of power."
+  },
+  "austere": {
+    "word": "austere",
+    "uccharon": "অস্টিয়ার (aw-STEER)",
+    "pos": "adjective",
+    "bn": "কঠোর / অনাড়ম্বর / কৃচ্ছ্রসাধনমূলক",
+    "en": "Severe or strict in manner; having no comforts or luxuries.",
+    "synonyms": [
+      "strict",
+      "severe",
+      "frugal",
+      "spartan"
+    ],
+    "antonyms": [
+      "lavish",
+      "luxurious",
+      "ornate",
+      "indulgent"
+    ],
+    "bcsRef": "35th & 43rd BCS",
+    "example": "Governments adopt austere budgets to contain sovereign debt."
+  },
+  "bolster": {
+    "word": "bolster",
+    "uccharon": "বোলস্টার (BOHL-ster)",
+    "pos": "verb",
+    "bn": "শক্তিশালী করা / সমর্থন জোগানো",
+    "en": "To support or strengthen; prop up.",
+    "synonyms": [
+      "strengthen",
+      "reinforce",
+      "boost",
+      "fortify"
+    ],
+    "antonyms": [
+      "undermine",
+      "weaken",
+      "sabotage"
+    ],
+    "bcsRef": "39th & 45th BCS / Daily Star",
+    "example": "Formal remittance inflows bolster foreign exchange reserves."
+  },
+  "candid": {
+    "word": "candid",
+    "uccharon": "ক্যান্ডিড (KAN-did)",
+    "pos": "adjective",
+    "bn": "অকপট / খোলামেলা / স্পষ্টভাষী",
+    "en": "Truthful and straightforward; frank.",
+    "synonyms": [
+      "frank",
+      "outspoken",
+      "honest",
+      "forthright"
+    ],
+    "antonyms": [
+      "evasive",
+      "deceptive",
+      "guarded",
+      "secretive"
+    ],
+    "bcsRef": "22nd & 37th BCS",
+    "example": "The report offered a candid assessment of healthcare gaps."
+  },
+  "coerce": {
+    "word": "coerce",
+    "uccharon": "কোয়ার্স (koh-URS)",
+    "pos": "verb",
+    "bn": "জোরপূর্বক বাধ্য করা",
+    "en": "To persuade an unwilling person to do something using force or threats.",
+    "synonyms": [
+      "compel",
+      "force",
+      "pressure",
+      "intimidate"
+    ],
+    "antonyms": [
+      "persuade",
+      "coax",
+      "encourage"
+    ],
+    "bcsRef": "34th & 41st BCS",
+    "example": "Trade diplomacy must never coerce developing nations into unfair terms."
+  },
+  "coherent": {
+    "word": "coherent",
+    "uccharon": "কোহেরেন্ট (koh-HEER-uhnt)",
+    "pos": "adjective",
+    "bn": "সুসংগত / যুক্তিসম্পন্ন ও ধারাবাহিক",
+    "en": "Logical and consistent; unified.",
+    "synonyms": [
+      "logical",
+      "consistent",
+      "lucid",
+      "unified"
+    ],
+    "antonyms": [
+      "incoherent",
+      "disjointed",
+      "confused",
+      "chaotic"
+    ],
+    "bcsRef": "33rd & 40th BCS",
+    "example": "Bangladesh needs a coherent long-term energy master plan."
+  },
+  "curb": {
+    "word": "curb",
+    "uccharon": "কার্ব (KURB)",
+    "pos": "verb / noun",
+    "bn": "দমন করা / লাগাম টানা / নিয়ন্ত্রণ",
+    "en": "To restrain or keep in check.",
+    "synonyms": [
+      "restrain",
+      "check",
+      "control",
+      "contain"
+    ],
+    "antonyms": [
+      "encourage",
+      "unleash",
+      "fuel",
+      "accelerate"
+    ],
+    "bcsRef": "36th & 45th BCS / Editorial",
+    "example": "Strict enforcement is vital to curb air pollution in Dhaka."
+  },
+  "debilitate": {
+    "word": "debilitate",
+    "uccharon": "ডেবিলিটেট (di-BIL-i-tayt)",
+    "pos": "verb",
+    "bn": "দুর্বল বা নিস্তেজ করে ফেলা",
+    "en": "To make someone or something very weak and infirm.",
+    "synonyms": [
+      "weaken",
+      "enfeeble",
+      "cripple",
+      "sap"
+    ],
+    "antonyms": [
+      "strengthen",
+      "invigorate",
+      "fortify"
+    ],
+    "bcsRef": "37th & 43rd BCS",
+    "example": "Chronic loan defaults debilitate state-owned commercial banks."
+  },
+  "deplete": {
+    "word": "deplete",
+    "uccharon": "ডিপ্লিট (di-PLEET)",
+    "pos": "verb",
+    "bn": "নিঃশেষ করা / কমিয়ে ফেলা",
+    "en": "To use up the supply or resources of.",
+    "synonyms": [
+      "exhaust",
+      "drain",
+      "diminish",
+      "consume"
+    ],
+    "antonyms": [
+      "replenish",
+      "augment",
+      "restore",
+      "increase"
+    ],
+    "bcsRef": "31st & 40th BCS",
+    "example": "Unplanned groundwater extraction depletes urban aquifers."
+  },
+  "deterrent": {
+    "word": "deterrent",
+    "uccharon": "ডিটারেন্ট (di-TER-uhnt)",
+    "pos": "noun / adj",
+    "bn": "প্রতিবন্ধক / ভীতিপ্রদর্শক নিবারণ ব্যবস্থা",
+    "en": "A thing that discourages or is intended to discourage an action.",
+    "synonyms": [
+      "disincentive",
+      "obstacle",
+      "hindrance",
+      "restraint"
+    ],
+    "antonyms": [
+      "incentive",
+      "stimulus",
+      "encouragement"
+    ],
+    "bcsRef": "38th & 44th BCS",
+    "example": "Swift legal punishment serves as an effective deterrent to corruption."
+  },
+  "dogmatic": {
+    "word": "dogmatic",
+    "uccharon": "ডগম্যাটিক (dog-MAT-ik)",
+    "pos": "adjective",
+    "bn": "গোঁড়া / অন্ধভাবে মতবাদ আঁকড়ে ধরা",
+    "en": "Inclined to lay down principles as undeniably true without evidence.",
+    "synonyms": [
+      "rigid",
+      "opinionated",
+      "doctrinaire",
+      "inflexible"
+    ],
+    "antonyms": [
+      "open-minded",
+      "flexible",
+      "pragmatic"
+    ],
+    "bcsRef": "35th & 42nd BCS",
+    "example": "Economic policymaking should be evidence-based rather than dogmatic."
+  },
+  "dubious": {
+    "word": "dubious",
+    "uccharon": "ডিউবিয়াস (DOO-bee-uhs)",
+    "pos": "adjective",
+    "bn": "সন্দেহজনক / অনিশ্চিত",
+    "en": "Hesitating or doubting; not to be relied upon.",
+    "synonyms": [
+      "doubtful",
+      "uncertain",
+      "skeptical",
+      "questionable"
+    ],
+    "antonyms": [
+      "certain",
+      "reliable",
+      "trustworthy",
+      "definite"
+    ],
+    "bcsRef": "30th & 39th BCS",
+    "example": "Regulators rejected the firm’s dubious financial disclosures."
+  },
+  "emulate": {
+    "word": "emulate",
+    "uccharon": "এমিউলেট (EM-yuh-layt)",
+    "pos": "verb",
+    "bn": "অনুকরণ করে সমকক্ষ বা শ্রেষ্ঠ হতে চাওয়া",
+    "en": "To match or surpass a person or achievement by imitation.",
+    "synonyms": [
+      "imitate",
+      "rival",
+      "mirror",
+      "follow"
+    ],
+    "antonyms": [
+      "neglect",
+      "shun",
+      "differ"
+    ],
+    "bcsRef": "34th & 41st BCS",
+    "example": "Emerging exporters aim to emulate Vietnam’s electronics boom."
+  },
+  "endorse": {
+    "word": "endorse",
+    "uccharon": "এন্ডোর্স (en-DORS)",
+    "pos": "verb",
+    "bn": "অনুমোদন বা সমর্থন করা",
+    "en": "To declare one’s public approval or support of.",
+    "synonyms": [
+      "approve",
+      "support",
+      "back",
+      "ratify"
+    ],
+    "antonyms": [
+      "oppose",
+      "reject",
+      "condemn",
+      "veto"
+    ],
+    "bcsRef": "27th & 38th BCS",
+    "example": "Regional leaders endorsed the joint maritime connectivity charter."
+  },
+  "enigma": {
+    "word": "enigma",
+    "uccharon": "এনিগমা (i-NIG-muh)",
+    "pos": "noun",
+    "bn": "রহস্য / ধাঁধা",
+    "en": "A person or thing that is mysterious or difficult to understand.",
+    "synonyms": [
+      "mystery",
+      "riddle",
+      "puzzle",
+      "conundrum"
+    ],
+    "antonyms": [
+      "clarity",
+      "solution",
+      "explanation"
+    ],
+    "bcsRef": "26th & 37th BCS",
+    "example": "Why retail prices stay high despite bumper crops remains an enigma."
+  },
+  "eradicate": {
+    "word": "eradicate",
+    "uccharon": "ইর্যাডিকেট (i-RAD-i-kayt)",
+    "pos": "verb",
+    "bn": "সমূলে উৎপাটন করা / নির্মূল করা",
+    "en": "To destroy completely; put an end to.",
+    "synonyms": [
+      "eliminate",
+      "exterminate",
+      "abolish",
+      "uproot"
+    ],
+    "antonyms": [
+      "preserve",
+      "foster",
+      "perpetuate",
+      "maintain"
+    ],
+    "bcsRef": "19th, 33rd & 41st BCS",
+    "example": "Universal literacy is key to eradicating extreme poverty."
+  },
+  "erratic": {
+    "word": "erratic",
+    "uccharon": "ইর্যাটিক (i-RAT-ik)",
+    "pos": "adjective",
+    "bn": "অনিয়মিত / খামখেয়ালি / অস্থির",
+    "en": "Not even or regular in pattern or movement; unpredictable.",
+    "synonyms": [
+      "unpredictable",
+      "irregular",
+      "inconsistent",
+      "volatile"
+    ],
+    "antonyms": [
+      "consistent",
+      "steady",
+      "predictable",
+      "regular"
+    ],
+    "bcsRef": "31st & 40th BCS",
+    "example": "Erratic monsoon patterns disrupt South Asian agriculture."
+  },
+  "escalate": {
+    "word": "escalate",
+    "uccharon": "এস্কেলেট (ES-kuh-layt)",
+    "pos": "verb",
+    "bn": "ক্রমশ বৃদ্ধি পাওয়া বা তীব্রতর হওয়া",
+    "en": "To increase rapidly or become more intense.",
+    "synonyms": [
+      "intensify",
+      "surge",
+      "soar",
+      "heighten"
+    ],
+    "antonyms": [
+      "de-escalate",
+      "diminish",
+      "subside",
+      "decline"
+    ],
+    "bcsRef": "35th & 44th BCS",
+    "example": "Geopolitical tensions could escalate global oil prices."
+  },
+  "fallacy": {
+    "word": "fallacy",
+    "uccharon": "ফ্যালাসি (FAL-uh-see)",
+    "pos": "noun",
+    "bn": "ভ্রান্ত ধারণা / ভ্রান্ত যুক্তি",
+    "en": "A mistaken belief, especially one based on unsound argument.",
+    "synonyms": [
+      "misconception",
+      "delusion",
+      "illusion",
+      "myth"
+    ],
+    "antonyms": [
+      "truth",
+      "fact",
+      "reality",
+      "veracity"
+    ],
+    "bcsRef": "32nd & 41st BCS",
+    "example": "Assuming economic growth automatically reduces inequality is a fallacy."
+  },
+  "feasible": {
+    "word": "feasible",
+    "uccharon": "ফিজিবল (FEE-zuh-buhl)",
+    "pos": "adjective",
+    "bn": "বাস্তবায়নযোগ্য / সম্ভাব্য",
+    "en": "Possible to do easily or conveniently.",
+    "synonyms": [
+      "viable",
+      "practical",
+      "achievable",
+      "workable"
+    ],
+    "antonyms": [
+      "impractical",
+      "unfeasible",
+      "impossible"
+    ],
+    "bcsRef": "23rd & 36th BCS",
+    "example": "Solar rooftop microgrids are economically feasible for rural schools."
+  },
+  "fluctuate": {
+    "word": "fluctuate",
+    "uccharon": "ফ্লাকচুয়েট (FLUK-choo-ayt)",
+    "pos": "verb",
+    "bn": "ওঠানামা করা / অস্থির থাকা",
+    "en": "To rise and fall irregularly in number or amount.",
+    "synonyms": [
+      "vary",
+      "oscillate",
+      "waver",
+      "swing"
+    ],
+    "antonyms": [
+      "stabilize",
+      "remain steady",
+      "plateau"
+    ],
+    "bcsRef": "29th & 38th BCS",
+    "example": "Global commodity prices fluctuate sharply during supply shocks."
+  },
+  "formidable": {
+    "word": "formidable",
+    "uccharon": "ফর্মিডেবল (FOR-mi-duh-buhl)",
+    "pos": "adjective",
+    "bn": "দুর্দমনীয় / ভীতিকর / বিশাল চ্যালেঞ্জিং",
+    "en": "Inspiring fear or respect through being impressively large or powerful.",
+    "synonyms": [
+      "daunting",
+      "intimidating",
+      "mighty",
+      "redoubtable"
+    ],
+    "antonyms": [
+      "trivial",
+      "weak",
+      "feeble",
+      "harmless"
+    ],
+    "bcsRef": "36th & 43rd BCS",
+    "example": "Post-LDC tariff competition poses a formidable test for exporters."
+  },
+  "foster": {
+    "word": "foster",
+    "uccharon": "ফস্টার (FOS-ter)",
+    "pos": "verb",
+    "bn": "লালন করা / উৎসাহিত ও বিকশিত করা",
+    "en": "To encourage the development of something desirable.",
+    "synonyms": [
+      "promote",
+      "encourage",
+      "nurture",
+      "cultivate"
+    ],
+    "antonyms": [
+      "hinder",
+      "impede",
+      "suppress",
+      "discourage"
+    ],
+    "bcsRef": "34th & 42nd BCS",
+    "example": "Research grants foster technological innovation in universities."
+  },
+  "futile": {
+    "word": "futile",
+    "uccharon": "ফিউটাইল (FYOO-tyle)",
+    "pos": "adjective",
+    "bn": "ব্যর্থ / নিষ্ফল / অকার্যকর",
+    "en": "Incapable of producing any useful result; pointless.",
+    "synonyms": [
+      "vain",
+      "pointless",
+      "fruitless",
+      "ineffective"
+    ],
+    "antonyms": [
+      "effective",
+      "fruitful",
+      "useful",
+      "productive"
+    ],
+    "bcsRef": "16th & 35th BCS",
+    "example": "Short-term price caps prove futile without supply reform."
+  },
+  "hamper": {
+    "word": "hamper",
+    "uccharon": "হ্যাম্পার (HAM-per)",
+    "pos": "verb",
+    "bn": "বাধাগ্রস্ত করা / ব্যাহত করা",
+    "en": "To hinder or impede the movement or progress of.",
+    "synonyms": [
+      "hinder",
+      "impede",
+      "obstruct",
+      "thwart"
+    ],
+    "antonyms": [
+      "facilitate",
+      "assist",
+      "aid",
+      "promote"
+    ],
+    "bcsRef": "28th & 39th BCS",
+    "example": "Frequent power outages hamper small manufacturing units."
+  },
+  "imminent": {
+    "word": "imminent",
+    "uccharon": "ইমিনেন্ট (IM-uh-nuhnt)",
+    "pos": "adjective",
+    "bn": "আসন্ন / সন্নিকট",
+    "en": "About to happen very soon.",
+    "synonyms": [
+      "impending",
+      "approaching",
+      "looming",
+      "forthcoming"
+    ],
+    "antonyms": [
+      "distant",
+      "remote",
+      "far-off"
+    ],
+    "bcsRef": "31st & 41st BCS",
+    "example": "Coastal districts braced for the imminent landfall of the cyclone."
+  },
+  "impartial": {
+    "word": "impartial",
+    "uccharon": "ইমপার্শিয়াল (im-PAR-shuhl)",
+    "pos": "adjective",
+    "bn": "নিরপেক্ষ / পক্ষপাতহীন",
+    "en": "Treating all rivals or disputants equally.",
+    "synonyms": [
+      "unbiased",
+      "neutral",
+      "objective",
+      "fair"
+    ],
+    "antonyms": [
+      "biased",
+      "partial",
+      "prejudiced"
+    ],
+    "bcsRef": "22nd & 37th BCS",
+    "example": "An impartial judiciary guarantees citizens’ constitutional rights."
+  },
+  "impede": {
+    "word": "impede",
+    "uccharon": "ইমপিড (im-PEED)",
+    "pos": "verb",
+    "bn": "ব্যাহত করা / বাধা দেওয়া",
+    "en": "To delay or prevent someone or something by obstructing.",
+    "synonyms": [
+      "obstruct",
+      "hinder",
+      "hamper",
+      "block"
+    ],
+    "antonyms": [
+      "facilitate",
+      "expedite",
+      "advance",
+      "assist"
+    ],
+    "bcsRef": "33rd & 42nd BCS",
+    "example": "Red tape and customs delays impede cross-border trade."
+  },
+  "proliferate": {
+    "word": "proliferate",
+    "uccharon": "প্রোলিফারেট (pruh-LIF-uh-rayt)",
+    "pos": "verb",
+    "bn": "দ্রুত বংশবৃদ্ধি বা বিস্তার লাভ করা",
+    "en": "To increase rapidly in number; multiply.",
+    "synonyms": [
+      "multiply",
+      "mushroom",
+      "expand",
+      "surge"
+    ],
+    "antonyms": [
+      "dwindle",
+      "decline",
+      "decrease",
+      "shrink"
+    ],
+    "bcsRef": "38th & 45th BCS",
+    "example": "Unregulated digital lending apps have proliferated online."
+  },
+  "prudent": {
+    "word": "prudent",
+    "uccharon": "প্রুডেন্ট (PROO-duhnt)",
+    "pos": "adjective",
+    "bn": "বিচক্ষণ / দূরদর্শী / সাবধানী",
+    "en": "Acting with or showing care and thought for the future.",
+    "synonyms": [
+      "wise",
+      "judicious",
+      "sagacious",
+      "cautious"
+    ],
+    "antonyms": [
+      "reckless",
+      "imprudent",
+      "rash",
+      "foolish"
+    ],
+    "bcsRef": "27th & 40th BCS",
+    "example": "Prudent debt management shields economies from balance-of-payments crises."
+  },
+  "ratify": {
+    "word": "ratify",
+    "uccharon": "র‍্যাটিফাই (RAT-uh-fy)",
+    "pos": "verb",
+    "bn": "আনুষ্ঠানিকভাবে অনুমোদন বা সমর্থন করা",
+    "en": "To sign or give formal consent to a treaty or agreement.",
+    "synonyms": [
+      "approve",
+      "confirm",
+      "sanction",
+      "endorse"
+    ],
+    "antonyms": [
+      "reject",
+      "repeal",
+      "revoke",
+      "veto"
+    ],
+    "bcsRef": "36th & 44th BCS Intl Affairs",
+    "example": "Over 190 nations ratified the Paris Climate Agreement."
+  },
+  "refute": {
+    "word": "refute",
+    "uccharon": "রিফিউট (ri-FYOOT)",
+    "pos": "verb",
+    "bn": "যুক্তি বা প্রমাণ দিয়ে খণ্ডন করা",
+    "en": "To prove a statement or theory to be wrong or false.",
+    "synonyms": [
+      "disprove",
+      "rebut",
+      "debunk",
+      "contradict"
+    ],
+    "antonyms": [
+      "confirm",
+      "corroborate",
+      "prove",
+      "substantiate"
+    ],
+    "bcsRef": "32nd & 41st BCS",
+    "example": "Empirical studies refute the claim that green energy hurts growth."
+  },
+  "reluctant": {
+    "word": "reluctant",
+    "uccharon": "রিলাকট্যান্ট (ri-LUK-tuhnt)",
+    "pos": "adjective",
+    "bn": "অনিচ্ছুক / দ্বিধান্বিত",
+    "en": "Unwilling and hesitant; disinclined.",
+    "synonyms": [
+      "hesitant",
+      "unwilling",
+      "averse",
+      "loath"
+    ],
+    "antonyms": [
+      "eager",
+      "willing",
+      "enthusiastic",
+      "keen"
+    ],
+    "bcsRef": "20th & 34th BCS",
+    "example": "Wealthy emitters remain reluctant to commit grant-based climate funds."
+  },
+  "rigorous": {
+    "word": "rigorous",
+    "uccharon": "রিগোরাস (RIG-er-uhs)",
+    "pos": "adjective",
+    "bn": "কঠোর / পুঙ্খানুপুঙ্খ / নিখুঁত",
+    "en": "Extremely thorough, exhaustive, or accurate.",
+    "synonyms": [
+      "strict",
+      "thorough",
+      "stringent",
+      "exacting"
+    ],
+    "antonyms": [
+      "lax",
+      "lenient",
+      "sloppy",
+      "careless"
+    ],
+    "bcsRef": "35th & 43rd BCS",
+    "example": "Food safety demands rigorous laboratory testing across markets."
+  },
+  "skeptical": {
+    "word": "skeptical",
+    "uccharon": "স্কেপ্টিক্যাল (SKEP-ti-kuhl)",
+    "pos": "adjective",
+    "bn": "সন্দিহান / সংশয়ী",
+    "en": "Not easily convinced; having doubts or reservations.",
+    "synonyms": [
+      "doubtful",
+      "dubious",
+      "cynical",
+      "questioning"
+    ],
+    "antonyms": [
+      "credulous",
+      "convinced",
+      "trusting",
+      "certain"
+    ],
+    "bcsRef": "34th & 42nd BCS",
+    "example": "Economists remain skeptical of overly optimistic revenue targets."
+  },
+  "stagnant": {
+    "word": "stagnant",
+    "uccharon": "স্ট্যাগন্যান্ট (STAG-nuhnt)",
+    "pos": "adjective",
+    "bn": "স্থবির / গতিহীন / বদ্ধ",
+    "en": "Showing no activity; dull and sluggish.",
+    "synonyms": [
+      "sluggish",
+      "static",
+      "dormant",
+      "inert"
+    ],
+    "antonyms": [
+      "dynamic",
+      "vibrant",
+      "growing",
+      "booming"
+    ],
+    "bcsRef": "33rd & 41st BCS",
+    "example": "Stagnant private investment slows down formal job creation."
+  },
+  "stringent": {
+    "word": "stringent",
+    "uccharon": "স্ট্রিনজেন্ট (STRIN-juhnt)",
+    "pos": "adjective",
+    "bn": "কঠোর / কড়াকড়ি",
+    "en": "Strict, precise, and exacting (of regulations or standards).",
+    "synonyms": [
+      "strict",
+      "rigorous",
+      "severe",
+      "tight"
+    ],
+    "antonyms": [
+      "lenient",
+      "lax",
+      "mild",
+      "flexible"
+    ],
+    "bcsRef": "37th & 45th BCS",
+    "example": "Exporting to the EU requires stringent labor and environmental compliance."
+  },
+  "subtle": {
+    "word": "subtle",
+    "uccharon": "সাটল (SUT-uhl)",
+    "pos": "adjective",
+    "bn": "সূক্ষ্ম / চতুর / সহজে ধরা যায় না এমন",
+    "en": "So delicate or precise as to be difficult to analyze or describe.",
+    "synonyms": [
+      "delicate",
+      "nuanced",
+      "understated",
+      "refined"
+    ],
+    "antonyms": [
+      "obvious",
+      "blatant",
+      "crude",
+      "glaring"
+    ],
+    "bcsRef": "29th & 39th BCS",
+    "example": "There is a subtle distinction between fiscal and monetary tightening."
+  },
+  "superficial": {
+    "word": "superficial",
+    "uccharon": "সুপারফিশিয়াল (soo-per-FISH-uhl)",
+    "pos": "adjective",
+    "bn": "উপরি-উপরি / অগভীর / বাহ্যিক",
+    "en": "Existing or occurring at or on the surface; not thorough.",
+    "synonyms": [
+      "shallow",
+      "cursory",
+      "surface-level",
+      "cosmetic"
+    ],
+    "antonyms": [
+      "profound",
+      "deep",
+      "thorough",
+      "structural"
+    ],
+    "bcsRef": "26th & 38th BCS",
+    "example": "Superficial policy tweaks cannot cure deep institutional rot."
+  },
+  "sustainable": {
+    "word": "sustainable",
+    "uccharon": "সাসটেইনেবল (suh-STAY-nuh-buhl)",
+    "pos": "adjective",
+    "bn": "টেকসই / দীর্ঘমেয়াদী ও পরিবেশবান্ধব",
+    "en": "Able to be maintained at a certain rate or level without depleting resources.",
+    "synonyms": [
+      "viable",
+      "durable",
+      "eco-friendly",
+      "enduring"
+    ],
+    "antonyms": [
+      "unsustainable",
+      "temporary",
+      "depleting"
+    ],
+    "bcsRef": "35th–46th BCS Core",
+    "example": "Sustainable urban planning must prioritize public transit and green parks."
+  },
+  "tacit": {
+    "word": "tacit",
+    "uccharon": "ট্যাসিট (TAS-it)",
+    "pos": "adjective",
+    "bn": "নীরব / অনুক্ত / মৌন সম্মতিসূচক",
+    "en": "Understood or implied without being stated openly.",
+    "synonyms": [
+      "implicit",
+      "unspoken",
+      "implied",
+      "silent"
+    ],
+    "antonyms": [
+      "explicit",
+      "stated",
+      "overt",
+      "express"
+    ],
+    "bcsRef": "38th & 44th BCS",
+    "example": "Regulatory inaction often amounts to tacit approval of cartels."
+  },
+  "tangible": {
+    "word": "tangible",
+    "uccharon": "ট্যানজিবল (TAN-juh-buhl)",
+    "pos": "adjective",
+    "bn": "স্পর্শযোগ্য / বাস্তব / দৃশ্যমান",
+    "en": "Perceptible by touch; clear and definite; real.",
+    "synonyms": [
+      "concrete",
+      "palpable",
+      "real",
+      "substantial"
+    ],
+    "antonyms": [
+      "intangible",
+      "abstract",
+      "vague",
+      "elusive"
+    ],
+    "bcsRef": "31st & 40th BCS",
+    "example": "Citizens want tangible relief from rising utility and food bills."
+  },
+  "thwart": {
+    "word": "thwart",
+    "uccharon": "থওয়ার্ট (THWORT)",
+    "pos": "verb",
+    "bn": "নস্যাৎ করা / ব্যর্থ করে দেওয়া",
+    "en": "To prevent someone from accomplishing something.",
+    "synonyms": [
+      "foil",
+      "frustrate",
+      "obstruct",
+      "block"
+    ],
+    "antonyms": [
+      "assist",
+      "facilitate",
+      "aid",
+      "enable"
+    ],
+    "bcsRef": "35th & 43rd BCS",
+    "example": "Strong cyber firewalls helped thwart the banking malware attack."
+  },
+  "transparent": {
+    "word": "transparent",
+    "uccharon": "ট্রান্সপারেন্ট (trans-PAR-uhnt)",
+    "pos": "adjective",
+    "bn": "স্বচ্ছ / স্পষ্ট",
+    "en": "Open to public scrutiny; easy to perceive or detect.",
+    "synonyms": [
+      "open",
+      "clear",
+      "candid",
+      "accountable"
+    ],
+    "antonyms": [
+      "opaque",
+      "secretive",
+      "obscure"
+    ],
+    "bcsRef": "30th–45th BCS Governance",
+    "example": "Transparent e-procurement reduces project cost overruns."
+  },
+  "trivial": {
+    "word": "trivial",
+    "uccharon": "ট্রিভিয়াল (TRIV-ee-uhl)",
+    "pos": "adjective",
+    "bn": "তুচ্ছ / নগণ্য",
+    "en": "Of little value or importance.",
+    "synonyms": [
+      "insignificant",
+      "minor",
+      "petty",
+      "negligible"
+    ],
+    "antonyms": [
+      "crucial",
+      "significant",
+      "vital",
+      "major"
+    ],
+    "bcsRef": "19th & 34th BCS",
+    "example": "Do not waste study hours on trivial gossip instead of policy editorials."
+  },
+  "undermine": {
+    "word": "undermine",
+    "uccharon": "আন্ডারমাইন (un-der-MYNE)",
+    "pos": "verb",
+    "bn": "ভেতর থেকে দুর্বল করা / ক্ষুণ্ণ করা",
+    "en": "To lessen the effectiveness, power, or ability of gradually.",
+    "synonyms": [
+      "weaken",
+      "erode",
+      "sabotage",
+      "subvert"
+    ],
+    "antonyms": [
+      "bolster",
+      "strengthen",
+      "reinforce",
+      "uphold"
+    ],
+    "bcsRef": "37th & 45th BCS / Guardian",
+    "example": "Corruption and nepotism undermine public trust in institutions."
+  },
+  "unprecedented": {
+    "word": "unprecedented",
+    "uccharon": "আনপ্রেসিডেন্টেড (un-PRES-i-den-tid)",
+    "pos": "adjective",
+    "bn": "নজিরবিহীন / অভূতপূর্ব",
+    "en": "Never done or known before.",
+    "synonyms": [
+      "unparalleled",
+      "unmatched",
+      "extraordinary",
+      "novel"
+    ],
+    "antonyms": [
+      "commonplace",
+      "familiar",
+      "routine"
+    ],
+    "bcsRef": "38th & 44th BCS",
+    "example": "Global temperatures reached unprecedented highs across Asia."
+  },
+  "viable": {
+    "word": "viable",
+    "uccharon": "ভায়াবল (VY-uh-buhl)",
+    "pos": "adjective",
+    "bn": "কার্যকর / টিকে থাকার উপযোগী / সম্ভাব্য",
+    "en": "Capable of working successfully; feasible.",
+    "synonyms": [
+      "feasible",
+      "workable",
+      "practical",
+      "sustainable"
+    ],
+    "antonyms": [
+      "unviable",
+      "impractical",
+      "unworkable"
+    ],
+    "bcsRef": "35th & 42nd BCS",
+    "example": "Inland river transport is a cost-viable alternative to congested highways."
+  },
+  "vigilant": {
+    "word": "vigilant",
+    "uccharon": "ভিজিল্যান্ট (VIJ-uh-luhnt)",
+    "pos": "adjective",
+    "bn": "সতর্ক / সজাগ / প্রহরীসুলভ",
+    "en": "Keeping careful watch for possible danger or difficulties.",
+    "synonyms": [
+      "watchful",
+      "alert",
+      "attentive",
+      "observant"
+    ],
+    "antonyms": [
+      "negligent",
+      "careless",
+      "complacent",
+      "inattentive"
+    ],
+    "bcsRef": "28th & 40th BCS",
+    "example": "Central banks must stay vigilant against cross-border cyber fraud."
+  },
+  "volatile": {
+    "word": "volatile",
+    "uccharon": "ভোলাটাইল (VOL-uh-tyle)",
+    "pos": "adjective",
+    "bn": "অস্থির / পরিবর্তনশীল / বিস্ফোরণোন্মুখ",
+    "en": "Liable to change rapidly and unpredictably, especially for the worse.",
+    "synonyms": [
+      "unstable",
+      "unpredictable",
+      "erratic",
+      "turbulent"
+    ],
+    "antonyms": [
+      "stable",
+      "steady",
+      "calm",
+      "constant"
+    ],
+    "bcsRef": "36th & 44th BCS / TBS",
+    "example": "Middle East conflict keeps global energy markets highly volatile."
+  },
+  "vulnerable": {
+    "word": "vulnerable",
+    "uccharon": "ভালনারেবল (VUL-ner-uh-buhl)",
+    "pos": "adjective",
+    "bn": "ঝুঁকিপূর্ণ / অরক্ষিত / নাজুক",
+    "en": "Exposed to the possibility of being attacked or harmed.",
+    "synonyms": [
+      "susceptible",
+      "exposed",
+      "fragile",
+      "defenseless"
+    ],
+    "antonyms": [
+      "resilient",
+      "invulnerable",
+      "protected",
+      "secure"
+    ],
+    "bcsRef": "33rd & 45th BCS",
+    "example": "Low-lying deltaic nations are acutely vulnerable to sea-level rise."
+  },
+  "inflation": {
+    "word": "inflation",
+    "uccharon": "ইনফ্লেশন (in-FLAY-shuhn)",
+    "pos": "noun",
+    "bn": "মুদ্রাস্ফীতি / দ্রব্যমূল্যের ক্রমাগত ঊর্ধ্বগতি",
+    "en": "General increase in prices and fall in purchasing value of money.",
+    "synonyms": [
+      "price hike",
+      "escalation",
+      "price spiral"
+    ],
+    "antonyms": [
+      "deflation",
+      "price stability"
+    ],
+    "bcsRef": "38th–46th BCS Economy",
+    "example": "Persistent food inflation erodes the real income of fixed-wage households."
+  },
+  "structural": {
+    "word": "structural",
+    "uccharon": "স্ট্রাকচারাল (STRUK-cher-uhl)",
+    "pos": "adjective",
+    "bn": "কাঠামোগত",
+    "en": "Relating to the fundamental underlying system of an economy.",
+    "synonyms": [
+      "systemic",
+      "fundamental",
+      "institutional"
+    ],
+    "antonyms": [
+      "superficial",
+      "cosmetic",
+      "temporary"
+    ],
+    "bcsRef": "41st–46th BCS Written",
+    "example": "Without structural tax reforms, Bangladesh’s tax-to-GDP ratio stays low."
+  },
+  "accountability": {
+    "word": "accountability",
+    "uccharon": "অ্যাকাউন্ট্যাবিলিটি (uh-kown-tuh-BIL-i-tee)",
+    "pos": "noun",
+    "bn": "জবাবদিহিতা / দায়বদ্ধতা",
+    "en": "Obligation to explain and justify actions transparently.",
+    "synonyms": [
+      "responsibility",
+      "answerability",
+      "liability"
+    ],
+    "antonyms": [
+      "impunity",
+      "irresponsibility"
+    ],
+    "bcsRef": "35th–46th BCS Governance",
+    "example": "Institutional accountability is the backbone of democratic governance."
+  },
+  "diversification": {
+    "word": "diversification",
+    "uccharon": "ডাইভার্সিফিকেশন (di-vur-si-fi-KAY-shuhn)",
+    "pos": "noun",
+    "bn": "বৈচিত্র্যকরণ / বহুমুখীকরণ",
+    "en": "Expanding into new products or markets to reduce risk.",
+    "synonyms": [
+      "broadening",
+      "expansion",
+      "variation"
+    ],
+    "antonyms": [
+      "concentration",
+      "monopolization"
+    ],
+    "bcsRef": "40th–46th BCS Economy",
+    "example": "Export diversification beyond RMG is vital post-LDC graduation."
+  },
+  "sovereignty": {
+    "word": "sovereignty",
+    "uccharon": "সভরেন্টি (SOV-rin-tee)",
+    "pos": "noun",
+    "bn": "সার্বভৌমত্ব",
+    "en": "Supreme independent authority of a state to govern itself.",
+    "synonyms": [
+      "autonomy",
+      "independence",
+      "self-rule"
+    ],
+    "antonyms": [
+      "subjugation",
+      "dependence"
+    ],
+    "bcsRef": "10th–45th BCS Constitution",
+    "example": "UN Charter Article 2 upholds the sovereign equality of all states."
+  },
+  "fiscal": {
+    "word": "fiscal",
+    "uccharon": "ফিস্ক্যাল (FIS-kuhl)",
+    "pos": "adjective",
+    "bn": "রাজস্ব ও সরকারি বাজেট সংক্রান্ত",
+    "en": "Relating to government revenue, taxes, and public expenditure.",
+    "synonyms": [
+      "budgetary",
+      "financial",
+      "tax-related"
+    ],
+    "antonyms": [
+      "non-financial"
+    ],
+    "bcsRef": "37th–46th BCS Economy",
+    "example": "Fiscal discipline curbs excessive government borrowing from banks."
+  },
+  "monetary": {
+    "word": "monetary",
+    "uccharon": "মনিটারি (MON-i-ter-ee)",
+    "pos": "adjective",
+    "bn": "মুদ্রানীতি সংক্রান্ত",
+    "en": "Relating to money supply, currency, and central bank interest rates.",
+    "synonyms": [
+      "pecuniary",
+      "financial",
+      "currency-based"
+    ],
+    "antonyms": [
+      "non-monetary"
+    ],
+    "bcsRef": "37th–46th BCS Economy",
+    "example": "Contractionary monetary policy raises repo rates to cool demand."
+  },
+  "liquidity": {
+    "word": "liquidity",
+    "uccharon": "লিকুইডিটি (li-KWID-i-tee)",
+    "pos": "noun",
+    "bn": "তারল্য / নগদ অর্থের প্রাপ্যতা",
+    "en": "Availability of liquid cash assets in a bank or market.",
+    "synonyms": [
+      "solvency",
+      "cash flow",
+      "fluidity"
+    ],
+    "antonyms": [
+      "illiquidity",
+      "crunch",
+      "insolvency"
+    ],
+    "bcsRef": "40th–46th BCS Banking",
+    "example": "Commercial banks faced a severe liquidity crunch due to bad loans."
+  },
+  "inequity": {
+    "word": "inequity",
+    "uccharon": "ইনইকুইটি (in-EK-wi-tee)",
+    "pos": "noun",
+    "bn": "বৈষম্য / অবিচার",
+    "en": "Lack of fairness or systemic injustice.",
+    "synonyms": [
+      "disparity",
+      "injustice",
+      "imbalance"
+    ],
+    "antonyms": [
+      "equity",
+      "fairness",
+      "parity"
+    ],
+    "bcsRef": "41st–46th BCS Editorial",
+    "example": "Global vaccine and climate finance inequity drew sharp UN criticism."
+  },
+  "multilateralism": {
+    "word": "multilateralism",
+    "uccharon": "মাল্টিল্যাটারালিজম (mul-ti-LAT-er-uh-liz-uhm)",
+    "pos": "noun",
+    "bn": "বহুপাক্ষিকতাবাদ",
+    "en": "Cooperation among three or more nations on shared rules.",
+    "synonyms": [
+      "internationalism",
+      "global cooperation",
+      "coalition"
+    ],
+    "antonyms": [
+      "unilateralism",
+      "isolationism",
+      "protectionism"
+    ],
+    "bcsRef": "41st–46th BCS Intl Affairs",
+    "example": "Small economies depend on rules-based multilateralism at the WTO."
+  },
+  "protectionism": {
+    "word": "protectionism",
+    "uccharon": "প্রোটেকশনিজম (pruh-TEK-shuh-niz-uhm)",
+    "pos": "noun",
+    "bn": "রক্ষণশীল বাণিজ্যনীতি",
+    "en": "Shielding domestic industries from foreign competition via tariffs.",
+    "synonyms": [
+      "tariff barrier",
+      "mercantilism"
+    ],
+    "antonyms": [
+      "free trade",
+      "liberalization"
+    ],
+    "bcsRef": "40th–46th BCS Intl Trade",
+    "example": "Rising Western protectionism threatens Asian export growth."
+  },
+  "imperative": {
+    "word": "imperative",
+    "uccharon": "ইম্পারেটিভ (im-PER-uh-tiv)",
+    "pos": "noun / adj",
+    "bn": "অপরিহার্য / অত্যাবশ্যক",
+    "en": "Of vital importance; crucial and unavoidable.",
+    "synonyms": [
+      "essential",
+      "crucial",
+      "mandatory",
+      "urgent"
+    ],
+    "antonyms": [
+      "optional",
+      "trivial",
+      "dispensable"
+    ],
+    "bcsRef": "38th–45th BCS Editorial",
+    "example": "Transitioning to renewable energy has become an economic imperative."
+  },
+  "trajectory": {
+    "word": "trajectory",
+    "uccharon": "ট্রাজেক্টরি (truh-JEK-tuh-ree)",
+    "pos": "noun",
+    "bn": "গতিপথ / অগ্রগতির ধারা",
+    "en": "The path followed by an economy or historical process.",
+    "synonyms": [
+      "course",
+      "path",
+      "trend",
+      "direction"
+    ],
+    "antonyms": [
+      "stagnation",
+      "standstill"
+    ],
+    "bcsRef": "41st–46th BCS Editorial",
+    "example": "Skill-driven productivity will shape Bangladesh’s growth trajectory."
   },
   "catalyst": {
+    "word": "catalyst",
+    "uccharon": "ক্যাটালিস্ট (KAT-uh-list)",
     "pos": "noun",
     "bn": "অনুঘটক / পরিবর্তনের চালিকাশক্তি",
-    "en": "A person or thing that precipitates an event or rapid transformation.",
+    "en": "Something that precipitates rapid positive transformation.",
     "synonyms": [
-      "spark",
       "stimulus",
       "impetus",
+      "spark",
       "trigger"
     ],
     "antonyms": [
@@ -475,12 +2271,15 @@
       "hindrance",
       "obstacle"
     ],
-    "example": "Vocational training can act as a catalyst for youth employment."
+    "bcsRef": "36th & 43rd BCS",
+    "example": "Technical education acts as a catalyst for youth employability."
   },
   "bottleneck": {
+    "word": "bottleneck",
+    "uccharon": "বটলনেক (BOT-uhl-nek)",
     "pos": "noun",
     "bn": "প্রতিবন্ধকতা / জট",
-    "en": "A point of congestion or blockage that slows down an entire system.",
+    "en": "A point of congestion that slows down an entire system.",
     "synonyms": [
       "obstruction",
       "impediment",
@@ -489,32 +2288,17 @@
     ],
     "antonyms": [
       "breakthrough",
-      "smooth flow",
       "facilitator"
     ],
-    "example": "Port congestion remains a major logistics bottleneck for exporters."
-  },
-  "disparity": {
-    "pos": "noun",
-    "bn": "অসামঞ্জস্য / বৈষম্য",
-    "en": "A great difference or inequality between two groups or regions.",
-    "synonyms": [
-      "gap",
-      "inequality",
-      "imbalance",
-      "divergence"
-    ],
-    "antonyms": [
-      "parity",
-      "equality",
-      "uniformity"
-    ],
-    "example": "Digital disparity between urban and rural schools must be bridged quickly."
+    "bcsRef": "39th–45th BCS Economy",
+    "example": "Port turnaround delays remain a major export logistics bottleneck."
   },
   "autonomous": {
+    "word": "autonomous",
+    "uccharon": "অটোনোমাস (aw-TON-uh-muhs)",
     "pos": "adjective",
     "bn": "স্বায়ত্তশাসিত / স্বাধীন",
-    "en": "Having the freedom to govern itself or control its own affairs.",
+    "en": "Having the freedom to govern itself independently.",
     "synonyms": [
       "independent",
       "self-governing",
@@ -525,12 +2309,15 @@
       "subordinate",
       "controlled"
     ],
-    "example": "An autonomous central bank can curb inflation more credibly."
+    "bcsRef": "25th & 41st BCS",
+    "example": "An autonomous central bank commands stronger market credibility."
   },
   "consensus": {
+    "word": "consensus",
+    "uccharon": "কনসেনসাস (kuhn-SEN-suhs)",
     "pos": "noun",
     "bn": "সর্বসম্মতি / ঐকমত্য",
-    "en": "A general agreement among a group of stakeholders or nations.",
+    "en": "General agreement among stakeholders or nations.",
     "synonyms": [
       "accord",
       "harmony",
@@ -540,49 +2327,36 @@
     "antonyms": [
       "discord",
       "dissent",
-      "disagreement"
+      "conflict"
     ],
-    "example": "National consensus is vital for sustainable constitutional reform."
+    "bcsRef": "34th & 44th BCS",
+    "example": "National consensus is essential for enduring constitutional reforms."
   },
   "efficacy": {
+    "word": "efficacy",
+    "uccharon": "এফিকেসি (EF-i-kuh-see)",
     "pos": "noun",
     "bn": "কার্যকারিতা / ফলপ্রসূতা",
-    "en": "The ability to produce a desired or intended result.",
+    "en": "Ability to produce a desired or intended result.",
     "synonyms": [
       "effectiveness",
       "potency",
-      "efficiency",
-      "utility"
+      "efficiency"
     ],
     "antonyms": [
       "inefficacy",
       "futility",
       "impotence"
     ],
-    "example": "Policy efficacy depends as much on implementation as on legislation."
-  },
-  "stagnation": {
-    "pos": "noun",
-    "bn": "স্থবিরতা",
-    "en": "Lack of activity, growth, or development in an economy or institution.",
-    "synonyms": [
-      "sluggishness",
-      "inertia",
-      "standstill",
-      "dormancy"
-    ],
-    "antonyms": [
-      "growth",
-      "dynamism",
-      "expansion",
-      "momentum"
-    ],
-    "example": "Prolonged wage stagnation weakens domestic consumption."
+    "bcsRef": "38th & 45th BCS",
+    "example": "Policy efficacy depends on honest field-level implementation."
   },
   "alleviate": {
+    "word": "alleviate",
+    "uccharon": "অ্যালিভিয়েট (uh-LEE-vee-ayt)",
     "pos": "verb",
     "bn": "উপশম করা / লাঘব করা",
-    "en": "To make suffering, deficiency, or a problem less severe.",
+    "en": "To make suffering, poverty, or a problem less severe.",
     "synonyms": [
       "ease",
       "relieve",
@@ -594,60 +2368,15 @@
       "intensify",
       "exacerbate"
     ],
-    "example": "Micro-irrigation schemes can alleviate seasonal drought stress for farmers."
-  },
-  "transparency": {
-    "pos": "noun",
-    "bn": "স্বচ্ছতা",
-    "en": "The condition of operating openly so actions and decisions can be scrutinized.",
-    "synonyms": [
-      "openness",
-      "clarity",
-      "candor",
-      "visibility"
-    ],
-    "antonyms": [
-      "opacity",
-      "secrecy",
-      "obscurity"
-    ],
-    "example": "E-governance enhances transparency in public tender bidding."
-  },
-  "diplomacy": {
-    "pos": "noun",
-    "bn": "কূটনীতি",
-    "en": "The profession or skill of managing international relations and negotiations.",
-    "synonyms": [
-      "statecraft",
-      "negotiation",
-      "foreign relations"
-    ],
-    "antonyms": [
-      "belligerence",
-      "hostility",
-      "confrontation"
-    ],
-    "example": "Water diplomacy is indispensable for shared transboundary rivers in South Asia."
-  },
-  "remittance": {
-    "pos": "noun",
-    "bn": "প্রবাসী আয় / রেমিট্যান্স",
-    "en": "A sum of money sent back home by migrant workers abroad.",
-    "synonyms": [
-      "inward transfer",
-      "expatriate earnings",
-      "forex inflow"
-    ],
-    "antonyms": [
-      "outflow",
-      "capital flight"
-    ],
-    "example": "Formal-channel remittance inflows bolster Bangladesh’s foreign exchange reserves."
+    "bcsRef": "24th & 39th BCS",
+    "example": "Micro-irrigation schemes alleviate seasonal drought stress."
   },
   "demographic": {
-    "pos": "adjective / noun",
+    "word": "demographic",
+    "uccharon": "ডেমোগ্রাফিক (dem-uh-GRAF-ik)",
+    "pos": "adjective",
     "bn": "জনমিতিক / জনসংখ্যা সংক্রান্ত",
-    "en": "Relating to the structure of populations, age groups, and workforce trends.",
+    "en": "Relating to the structure and age profile of populations.",
     "synonyms": [
       "population-based",
       "statistical",
@@ -656,6 +2385,1365 @@
     "antonyms": [
       "individual"
     ],
-    "example": "Reaping the demographic dividend requires investing heavily in technical skills."
+    "bcsRef": "38th–46th BCS Written",
+    "example": "Reaping the demographic dividend requires investing in youth health and ICT."
+  },
+  "rhetoric": {
+    "word": "rhetoric",
+    "uccharon": "রেটোরিক (RET-er-ik)",
+    "pos": "noun",
+    "bn": "বাকচাতুর্য / কাজবিহীন বাগাড়ম্বর",
+    "en": "Persuasive language often lacking concrete action.",
+    "synonyms": [
+      "oratory",
+      "eloquence",
+      "empty talk"
+    ],
+    "antonyms": [
+      "action",
+      "substance",
+      "implementation"
+    ],
+    "bcsRef": "40th & 45th BCS / Guardian",
+    "example": "Climate-vulnerable countries demand grants, not empty summit rhetoric."
+  },
+  "littoral": {
+    "word": "littoral",
+    "uccharon": "লিটোরাল (LIT-er-uhl)",
+    "pos": "adjective",
+    "bn": "উপকূলীয় / তীরবর্তী",
+    "en": "Situated on the shore of the sea or a bay.",
+    "synonyms": [
+      "coastal",
+      "maritime",
+      "shoreline"
+    ],
+    "antonyms": [
+      "inland",
+      "landlocked"
+    ],
+    "bcsRef": "41st–46th BCS Geopolitics",
+    "example": "Bangladesh is a strategic littoral state of the Bay of Bengal."
+  },
+  "altruistic": {
+    "word": "altruistic",
+    "uccharon": "অ্যালট্রুইস্টিক (al-troo-IS-tik)",
+    "pos": "adjective",
+    "bn": "পরার্থপর / নিঃস্বার্থ",
+    "en": "Showing a disinterested and selfless concern for others.",
+    "synonyms": [
+      "selfless",
+      "benevolent",
+      "philanthropic",
+      "charitable"
+    ],
+    "antonyms": [
+      "selfish",
+      "egoistic",
+      "self-centered"
+    ],
+    "bcsRef": "32nd & 41st BCS",
+    "example": "Altruistic community clinics saved lives during the flood crisis."
+  },
+  "belligerent": {
+    "word": "belligerent",
+    "uccharon": "বেলিজারেন্ট (buh-LIJ-er-uhnt)",
+    "pos": "adjective",
+    "bn": "যুদ্ধংদেহী / আক্রমণাত্মক",
+    "en": "Hostile and aggressive; engaged in a war or conflict.",
+    "synonyms": [
+      "hostile",
+      "aggressive",
+      "combative",
+      "pugnacious"
+    ],
+    "antonyms": [
+      "peaceful",
+      "amicable",
+      "conciliatory",
+      "pacific"
+    ],
+    "bcsRef": "35th & 43rd BCS Intl",
+    "example": "Belligerent rhetoric escalated border tensions in the region."
+  },
+  "capricious": {
+    "word": "capricious",
+    "uccharon": "ক্যাপ্রিশাস (kuh-PRISH-uhs)",
+    "pos": "adjective",
+    "bn": "খামখেয়ালি / অস্থিরমতি",
+    "en": "Given to sudden and unaccountable changes of mood or behavior.",
+    "synonyms": [
+      "fickle",
+      "whimsical",
+      "erratic",
+      "unpredictable"
+    ],
+    "antonyms": [
+      "consistent",
+      "steadfast",
+      "reliable",
+      "constant"
+    ],
+    "bcsRef": "36th & 42nd BCS",
+    "example": "Capricious policy reversals erode investor confidence."
+  },
+  "conspicuous": {
+    "word": "conspicuous",
+    "uccharon": "কনস্পিকিউয়াস (kuhn-SPIK-yoo-uhs)",
+    "pos": "adjective",
+    "bn": "স্পষ্টত দৃশ্যমান / লক্ষণীয়",
+    "en": "Standing out so as to be clearly visible; attracting notice.",
+    "synonyms": [
+      "obvious",
+      "prominent",
+      "noticeable",
+      "striking"
+    ],
+    "antonyms": [
+      "inconspicuous",
+      "hidden",
+      "obscure",
+      "subtle"
+    ],
+    "bcsRef": "27th & 38th BCS",
+    "example": "Conspicuous consumption contrasts sharply with rural poverty."
+  },
+  "dearth": {
+    "word": "dearth",
+    "uccharon": "ডার্থ (DURTH)",
+    "pos": "noun",
+    "bn": "অভাব / ঘাটতি / দুষ্প্রাপ্যতা",
+    "en": "A scarcity or lack of something.",
+    "synonyms": [
+      "scarcity",
+      "shortage",
+      "paucity",
+      "deficiency"
+    ],
+    "antonyms": [
+      "abundance",
+      "plenty",
+      "surplus",
+      "plethora"
+    ],
+    "bcsRef": "33rd & 41st BCS",
+    "example": "There is a dearth of skilled data scientists in public institutions."
+  },
+  "plethora": {
+    "word": "plethora",
+    "uccharon": "প্লেথোরা (PLETH-er-uh)",
+    "pos": "noun",
+    "bn": "আধিক্য / প্রাচুর্য",
+    "en": "A large or excessive amount of something.",
+    "synonyms": [
+      "abundance",
+      "surplus",
+      "profusion",
+      "excess"
+    ],
+    "antonyms": [
+      "dearth",
+      "scarcity",
+      "shortage",
+      "paucity"
+    ],
+    "bcsRef": "37th & 44th BCS",
+    "example": "The market is flooded with a plethora of unverified apps."
+  },
+  "paucity": {
+    "word": "paucity",
+    "uccharon": "পসিটি (PAW-si-tee)",
+    "pos": "noun",
+    "bn": "স্বল্পতা / ঘাটতি",
+    "en": "The presence of something in only small or insufficient quantities.",
+    "synonyms": [
+      "scarcity",
+      "dearth",
+      "shortage",
+      "lack"
+    ],
+    "antonyms": [
+      "abundance",
+      "plethora",
+      "surplus"
+    ],
+    "bcsRef": "38th & 45th BCS",
+    "example": "A paucity of reliable agricultural data hampers price forecasting."
+  },
+  "fastidious": {
+    "word": "fastidious",
+    "uccharon": "ফাস্টিডিয়াস (fa-STID-ee-uhs)",
+    "pos": "adjective",
+    "bn": "অত্যন্ত খুঁতখুঁতে / রুচিশীল",
+    "en": "Very attentive to and concerned about accuracy and detail.",
+    "synonyms": [
+      "meticulous",
+      "scrupulous",
+      "fussy",
+      "particular"
+    ],
+    "antonyms": [
+      "careless",
+      "sloppy",
+      "indifferent"
+    ],
+    "bcsRef": "34th & 41st BCS",
+    "example": "Pharmaceutical exports demand fastidious quality control."
+  },
+  "gregarious": {
+    "word": "gregarious",
+    "uccharon": "গ্রেগারিয়াস (gri-GAIR-ee-uhs)",
+    "pos": "adjective",
+    "bn": "মিশুক / সমাজপ্রিয়",
+    "en": "Fond of company; sociable.",
+    "synonyms": [
+      "sociable",
+      "convivial",
+      "outgoing",
+      "affable"
+    ],
+    "antonyms": [
+      "introverted",
+      "reclusive",
+      "solitary",
+      "aloof"
+    ],
+    "bcsRef": "25th & 39th BCS",
+    "example": "Diplomats benefit from a warm and gregarious personality."
+  },
+  "harbinger": {
+    "word": "harbinger",
+    "uccharon": "হার্বিঞ্জার (HAR-bin-jer)",
+    "pos": "noun",
+    "bn": "অগ্রদূত / পূর্বাভাসবাহক",
+    "en": "A person or thing that announces or signals the approach of another.",
+    "synonyms": [
+      "forerunner",
+      "herald",
+      "precursor",
+      "omen"
+    ],
+    "antonyms": [
+      "follower",
+      "aftermath"
+    ],
+    "bcsRef": "37th & 43rd BCS / Editorial",
+    "example": "Record ocean heat is a harbinger of stronger tropical cyclones."
+  },
+  "iconoclast": {
+    "word": "iconoclast",
+    "uccharon": "আইকোনোক্লাস্ট (eye-KON-uh-klast)",
+    "pos": "noun",
+    "bn": "প্রথাবিরোধী / সংস্কারভাঙা ব্যক্তি",
+    "en": "A person who attacks or criticizes cherished beliefs or institutions.",
+    "synonyms": [
+      "rebel",
+      "nonconformist",
+      "critic",
+      "skeptic"
+    ],
+    "antonyms": [
+      "conformist",
+      "traditionalist"
+    ],
+    "bcsRef": "36th & 42nd BCS",
+    "example": "Every great social reformer starts as an iconoclast."
+  },
+  "innocuous": {
+    "word": "innocuous",
+    "uccharon": "ইনোকিউয়াস (i-NOK-yoo-uhs)",
+    "pos": "adjective",
+    "bn": "নির্দোষ / ক্ষতিকর নয় এমন",
+    "en": "Not harmful or offensive.",
+    "synonyms": [
+      "harmless",
+      "benign",
+      "safe",
+      "inoffensive"
+    ],
+    "antonyms": [
+      "harmful",
+      "noxious",
+      "pernicious",
+      "toxic"
+    ],
+    "bcsRef": "35th & 41st BCS",
+    "example": "What looked like an innocuous software bug exposed millions of records."
+  },
+  "pernicious": {
+    "word": "pernicious",
+    "uccharon": "পারনিশাস (per-NISH-uhs)",
+    "pos": "adjective",
+    "bn": "অত্যন্ত ক্ষতিকর / সর্বনাশা",
+    "en": "Having a harmful effect, especially in a gradual or subtle way.",
+    "synonyms": [
+      "harmful",
+      "destructive",
+      "detrimental",
+      "baneful"
+    ],
+    "antonyms": [
+      "beneficial",
+      "benign",
+      "innocuous",
+      "salutary"
+    ],
+    "bcsRef": "38th & 44th BCS",
+    "example": "Disinformation has a pernicious effect on democratic discourse."
+  },
+  "laconic": {
+    "word": "laconic",
+    "uccharon": "ল্যাকোনিক (luh-KON-ik)",
+    "pos": "adjective",
+    "bn": "স্বল্পভাষী / সংক্ষিপ্ত ও তীক্ষ্ণ",
+    "en": "Using very few words.",
+    "synonyms": [
+      "concise",
+      "terse",
+      "succinct",
+      "brief"
+    ],
+    "antonyms": [
+      "verbose",
+      "loquacious",
+      "garrulous",
+      "wordy"
+    ],
+    "bcsRef": "34th & 42nd BCS",
+    "example": "The central bank governor issued a laconic warning to defaulters."
+  },
+  "loquacious": {
+    "word": "loquacious",
+    "uccharon": "লোকোয়েশাস (loh-KWAY-shuhs)",
+    "pos": "adjective",
+    "bn": "বাচাল / অতিভাষী",
+    "en": "Tending to talk a great deal; talkative.",
+    "synonyms": [
+      "talkative",
+      "garrulous",
+      "voluble",
+      "chatty"
+    ],
+    "antonyms": [
+      "taciturn",
+      "laconic",
+      "reticent",
+      "quiet"
+    ],
+    "bcsRef": "30th & 40th BCS",
+    "example": "In a BCS viva, stay balanced—neither overly loquacious nor silent."
+  },
+  "taciturn": {
+    "word": "taciturn",
+    "uccharon": "ট্যাসিটার্ন (TAS-i-turn)",
+    "pos": "adjective",
+    "bn": "স্বল্পভাষী / মিতভাষী / চুপচাপ",
+    "en": "Reserved or uncommunicative in speech; saying little.",
+    "synonyms": [
+      "reticent",
+      "reserved",
+      "quiet",
+      "uncommunicative"
+    ],
+    "antonyms": [
+      "loquacious",
+      "talkative",
+      "garrulous"
+    ],
+    "bcsRef": "35th & 43rd BCS",
+    "example": "The taciturn diplomat spoke only when the treaty terms were finalized."
+  },
+  "munificent": {
+    "word": "munificent",
+    "uccharon": "মিউনিফিসেন্ট (myoo-NIF-i-suhnt)",
+    "pos": "adjective",
+    "bn": "অত্যন্ত দানশীল / মুক্তহস্ত",
+    "en": "More generous than is usual or necessary.",
+    "synonyms": [
+      "generous",
+      "bountiful",
+      "magnanimous",
+      "lavish"
+    ],
+    "antonyms": [
+      "stingy",
+      "miserly",
+      "parsimonious"
+    ],
+    "bcsRef": "36th & 42nd BCS",
+    "example": "Munificent philanthropy funded scholarships for rural students."
+  },
+  "parsimonious": {
+    "word": "parsimonious",
+    "uccharon": "পার্সিমোনিয়াস (par-suh-MOH-nee-uhs)",
+    "pos": "adjective",
+    "bn": "কৃপণ / অতি মিতব্যয়ী",
+    "en": "Unwilling to spend money or use resources; stingy.",
+    "synonyms": [
+      "stingy",
+      "miserly",
+      "frugal",
+      "penurious"
+    ],
+    "antonyms": [
+      "generous",
+      "munificent",
+      "lavish",
+      "extravagant"
+    ],
+    "bcsRef": "37th & 44th BCS",
+    "example": "Parsimonious funding for public libraries hurts research culture."
+  },
+  "nebulous": {
+    "word": "nebulous",
+    "uccharon": "নেবিউলাস (NEB-yuh-luhs)",
+    "pos": "adjective",
+    "bn": "অস্পষ্ট / ধোঁয়াটে",
+    "en": "In the form of a cloud or haze; vague or ill-defined.",
+    "synonyms": [
+      "vague",
+      "hazy",
+      "ambiguous",
+      "indistinct"
+    ],
+    "antonyms": [
+      "clear",
+      "definite",
+      "distinct",
+      "explicit"
+    ],
+    "bcsRef": "38th & 45th BCS",
+    "example": "Voters rejected nebulous promises lacking clear timelines."
+  },
+  "obdurate": {
+    "word": "obdurate",
+    "uccharon": "অবডিউরেট (OB-dyuh-rit)",
+    "pos": "adjective",
+    "bn": "একগুঁয়ে / অনমনীয় / পাষাণহৃদয়",
+    "en": "Stubbornly refusing to change one’s opinion or course of action.",
+    "synonyms": [
+      "stubborn",
+      "obstinate",
+      "inflexible",
+      "adamant"
+    ],
+    "antonyms": [
+      "compliant",
+      "flexible",
+      "yielding",
+      "amenable"
+    ],
+    "bcsRef": "36th & 43rd BCS",
+    "example": "Obdurate refusal to negotiate prolonged the trade dispute."
+  },
+  "ostentatious": {
+    "word": "ostentatious",
+    "uccharon": "অস্টেনটেশাস (os-ten-TAY-shuhs)",
+    "pos": "adjective",
+    "bn": "লোকদেখানো / আড়ম্বরপূর্ণ",
+    "en": "Characterized by vulgar or pretentious display to impress.",
+    "synonyms": [
+      "showy",
+      "flamboyant",
+      "pretentious",
+      "gaudy"
+    ],
+    "antonyms": [
+      "modest",
+      "unassuming",
+      "plain",
+      "restrained"
+    ],
+    "bcsRef": "33rd & 41st BCS",
+    "example": "Public officials should avoid ostentatious displays of wealth."
+  },
+  "pedantic": {
+    "word": "pedantic",
+    "uccharon": "পেডান্টিক (puh-DAN-tik)",
+    "pos": "adjective",
+    "bn": "পাণ্ডিত্যভিমানী / খুঁটিনাটি নিয়মসর্বস্ব",
+    "en": "Excessively concerned with minor details or academic rules.",
+    "synonyms": [
+      "nitpicking",
+      "bookish",
+      "over-scrupulous",
+      "didactic"
+    ],
+    "antonyms": [
+      "pragmatic",
+      "informal",
+      "broad-minded"
+    ],
+    "bcsRef": "35th & 42nd BCS",
+    "example": "Good teachers inspire curiosity instead of being pedantic."
+  },
+  "quell": {
+    "word": "quell",
+    "uccharon": "কোয়েল (KWEL)",
+    "pos": "verb",
+    "bn": "দমন করা / প্রশমিত করা",
+    "en": "To put an end to or suppress disorder or fear.",
+    "synonyms": [
+      "suppress",
+      "subdue",
+      "quash",
+      "pacify"
+    ],
+    "antonyms": [
+      "incite",
+      "provoke",
+      "instigate",
+      "agitate"
+    ],
+    "bcsRef": "34th & 41st BCS",
+    "example": "Transparent communication helped quell market panic quickly."
+  },
+  "recalcitrant": {
+    "word": "recalcitrant",
+    "uccharon": "রিক্যালসিট্রান্ট (ri-KAL-si-truhnt)",
+    "pos": "adjective",
+    "bn": "অবাধ্য / একগুঁয়ে",
+    "en": "Having an obstinately uncooperative attitude toward authority.",
+    "synonyms": [
+      "unruly",
+      "defiant",
+      "obstinate",
+      "uncooperative"
+    ],
+    "antonyms": [
+      "compliant",
+      "obedient",
+      "docile",
+      "amenable"
+    ],
+    "bcsRef": "39th & 45th BCS",
+    "example": "Bangladesh Bank penalized recalcitrant willful loan defaulters."
+  },
+  "salient": {
+    "word": "salient",
+    "uccharon": "সেলিয়েন্ট (SAY-lee-uhnt)",
+    "pos": "adjective",
+    "bn": "প্রধান / লক্ষণীয় / গুরুত্বপূর্ণ",
+    "en": "Most noticeable or important.",
+    "synonyms": [
+      "prominent",
+      "key",
+      "principal",
+      "notable"
+    ],
+    "antonyms": [
+      "minor",
+      "insignificant",
+      "obscure",
+      "trivial"
+    ],
+    "bcsRef": "31st & 40th BCS",
+    "example": "Always highlight the salient features of a treaty in BCS Written."
+  },
+  "sycophant": {
+    "word": "sycophant",
+    "uccharon": "সিকোফ্যান্ট (SIK-uh-fuhnt)",
+    "pos": "noun",
+    "bn": "চাটুকার / তোষামোদকারী",
+    "en": "A person who acts obsequiously toward someone important for advantage.",
+    "synonyms": [
+      "flatterer",
+      "toady",
+      "yes-man",
+      "fawner"
+    ],
+    "antonyms": [
+      "critic",
+      "detractor",
+      "independent thinker"
+    ],
+    "bcsRef": "33rd & 41st BCS",
+    "example": "Leaders surrounded by sycophants lose touch with ground reality."
+  },
+  "tenacious": {
+    "word": "tenacious",
+    "uccharon": "টেনেশাস (tuh-NAY-shuhs)",
+    "pos": "adjective",
+    "bn": "নাছোড়বান্দা / দৃঢ়সংকল্প",
+    "en": "Tending to keep a firm hold; persistent and determined.",
+    "synonyms": [
+      "persistent",
+      "determined",
+      "resolute",
+      "dogged"
+    ],
+    "antonyms": [
+      "weak",
+      "yielding",
+      "irresolute",
+      "timid"
+    ],
+    "bcsRef": "32nd & 40th BCS",
+    "example": "Tenacious daily revision is the secret to cracking BCS Preliminary."
+  },
+  "venerable": {
+    "word": "venerable",
+    "uccharon": "ভেনারেবল (VEN-er-uh-buhl)",
+    "pos": "adjective",
+    "bn": "শ্রদ্ধেয় / পূজনীয় / প্রাচীন ও সম্মানিত",
+    "en": "Accorded a great deal of respect due to age, wisdom, or character.",
+    "synonyms": [
+      "respected",
+      "revered",
+      "esteemed",
+      "honored"
+    ],
+    "antonyms": [
+      "disreputable",
+      "despised",
+      "contemptible"
+    ],
+    "bcsRef": "26th & 38th BCS",
+    "example": "Dhaka University is a venerable institution in Bangladesh’s history."
+  },
+  "voracious": {
+    "word": "voracious",
+    "uccharon": "ভোরেশাস (vor-AY-shuhs)",
+    "pos": "adjective",
+    "bn": "অতি লোভী / উদগ্র / ব্যাপক আগ্রহী",
+    "en": "Wanting or devouring great quantities of food or knowledge.",
+    "synonyms": [
+      "insatiable",
+      "ravenous",
+      "avid",
+      "greedy"
+    ],
+    "antonyms": [
+      "satisfied",
+      "apathetic",
+      "indifferent"
+    ],
+    "bcsRef": "29th & 39th BCS",
+    "example": "A voracious reader of newspapers rarely struggles in BCS Written."
+  },
+  "acrimonious": {
+    "word": "acrimonious",
+    "uccharon": "অ্যাক্রিমোনিয়াস (ak-ri-MOH-nee-uhs)",
+    "pos": "adjective",
+    "bn": "তিক্ত / বিদ্বেষপূর্ণ",
+    "en": "Angry and bitter (typically of speech or debate).",
+    "synonyms": [
+      "bitter",
+      "hostile",
+      "rancorous",
+      "caustic"
+    ],
+    "antonyms": [
+      "amicable",
+      "cordial",
+      "friendly",
+      "harmonious"
+    ],
+    "bcsRef": "38th & 44th BCS",
+    "example": "Acrimonious debates stalled the international trade summit."
+  },
+  "amicable": {
+    "word": "amicable",
+    "uccharon": "অ্যামিক্যাবল (AM-i-kuh-buhl)",
+    "pos": "adjective",
+    "bn": "বন্ধুত্বপূর্ণ / সৌহার্দ্যপূর্ণ",
+    "en": "Having a spirit of friendliness; without serious disagreement.",
+    "synonyms": [
+      "friendly",
+      "cordial",
+      "harmonious",
+      "civil"
+    ],
+    "antonyms": [
+      "hostile",
+      "acrimonious",
+      "antagonistic"
+    ],
+    "bcsRef": "21st & 35th BCS",
+    "example": "Neighbors should pursue amicable water-sharing diplomacy."
+  },
+  "buoyant": {
+    "word": "buoyant",
+    "uccharon": "বয়েন্ট (BOY-uhnt)",
+    "pos": "adjective",
+    "bn": "উৎফুল্ল / চাঙ্গা / ঊর্ধ্বমুখী",
+    "en": "Cheerful and optimistic; tending to rise or stay high (economy).",
+    "synonyms": [
+      "upbeat",
+      "resilient",
+      "booming",
+      "optimistic"
+    ],
+    "antonyms": [
+      "depressed",
+      "sluggish",
+      "gloomy",
+      "stagnant"
+    ],
+    "bcsRef": "37th & 45th BCS / Financial Express",
+    "example": "Buoyant remittance inflows lifted foreign currency reserves."
+  },
+  "catastrophic": {
+    "word": "catastrophic",
+    "uccharon": "ক্যাটাস্ট্রফিক (kat-uh-STROF-ik)",
+    "pos": "adjective",
+    "bn": "বিপর্যয়কর / ধ্বংসাত্মক",
+    "en": "Involving or causing sudden great damage or suffering.",
+    "synonyms": [
+      "disastrous",
+      "calamitous",
+      "devastating",
+      "ruinous"
+    ],
+    "antonyms": [
+      "beneficial",
+      "fortunate",
+      "favorable"
+    ],
+    "bcsRef": "30th & 41st BCS",
+    "example": "Unchecked global warming poses catastrophic risks to coastal deltas."
+  },
+  "conundrum": {
+    "word": "conundrum",
+    "uccharon": "কোনানড্রাম (kuh-NUN-druhm)",
+    "pos": "noun",
+    "bn": "জটিল সমস্যা / ধাঁধা",
+    "en": "A confusing and difficult problem or question.",
+    "synonyms": [
+      "dilemma",
+      "puzzle",
+      "enigma",
+      "quandary"
+    ],
+    "antonyms": [
+      "solution",
+      "answer",
+      "certainty"
+    ],
+    "bcsRef": "39th & 45th BCS / Economist",
+    "example": "Balancing inflation control with growth is every central bank’s conundrum."
+  },
+  "culminate": {
+    "word": "culminate",
+    "uccharon": "কালমিনেট (KUL-muh-nayt)",
+    "pos": "verb",
+    "bn": "চূড়ান্ত পর্যায়ে বা শিখরে পৌঁছানো",
+    "en": "To reach a climax or point of highest development.",
+    "synonyms": [
+      "climax",
+      "peak",
+      "conclude",
+      "crown"
+    ],
+    "antonyms": [
+      "commence",
+      "begin",
+      "initiate"
+    ],
+    "bcsRef": "34th & 42nd BCS",
+    "example": "Months of diplomacy culminated in a historic regional transit deal."
+  },
+  "detrimental": {
+    "word": "detrimental",
+    "uccharon": "ডেট্রিমেন্টাল (det-ri-MEN-tuhl)",
+    "pos": "adjective",
+    "bn": "ক্ষতিকর / অহিতকর",
+    "en": "Tending to cause harm.",
+    "synonyms": [
+      "harmful",
+      "damaging",
+      "injurious",
+      "pernicious"
+    ],
+    "antonyms": [
+      "beneficial",
+      "helpful",
+      "advantageous"
+    ],
+    "bcsRef": "28th & 39th BCS",
+    "example": "Excessive plastic waste is detrimental to river ecosystems."
+  },
+  "disseminate": {
+    "word": "disseminate",
+    "uccharon": "ডিসেমিনেট (di-SEM-uh-nayt)",
+    "pos": "verb",
+    "bn": "প্রচার করা / ছড়িয়ে দেওয়া",
+    "en": "To spread information or knowledge widely.",
+    "synonyms": [
+      "spread",
+      "circulate",
+      "broadcast",
+      "distribute"
+    ],
+    "antonyms": [
+      "suppress",
+      "conceal",
+      "withhold"
+    ],
+    "bcsRef": "35th & 43rd BCS",
+    "example": "Public health campaigns disseminate dengue prevention guidelines."
+  },
+  "draconian": {
+    "word": "draconian",
+    "uccharon": "ড্রাকোনিয়ান (dray-KOH-nee-uhn)",
+    "pos": "adjective",
+    "bn": "অত্যন্ত কঠোর / নিষ্ঠুর (আইন বা নীতি)",
+    "en": "Excessively harsh and severe (of laws or measures).",
+    "synonyms": [
+      "harsh",
+      "severe",
+      "stringent",
+      "oppressive"
+    ],
+    "antonyms": [
+      "lenient",
+      "mild",
+      "gentle",
+      "humane"
+    ],
+    "bcsRef": "38th & 45th BCS / Guardian",
+    "example": "Press freedom advocates criticized draconian censorship clauses."
+  },
+  "encroach": {
+    "word": "encroach",
+    "uccharon": "এনক্রোচ (en-KROHCH)",
+    "pos": "verb",
+    "bn": "অবৈধভাবে দখল করা / সীমা লঙ্ঘন করা",
+    "en": "To intrude on a person’s territory, rights, or public land.",
+    "synonyms": [
+      "intrude",
+      "trespass",
+      "infringe",
+      "usurp"
+    ],
+    "antonyms": [
+      "respect",
+      "retreat",
+      "withdraw"
+    ],
+    "bcsRef": "36th & 44th BCS / Daily Star",
+    "example": "Illegal brick kilns continue to encroach upon fertile farmland."
+  },
+  "equivocal": {
+    "word": "equivocal",
+    "uccharon": "ইকুইভোকাল (i-KWIV-uh-kuhl)",
+    "pos": "adjective",
+    "bn": "দ্ব্যর্থবোধক / অস্পষ্ট / গোলমেলে",
+    "en": "Open to more than one interpretation; deliberately ambiguous.",
+    "synonyms": [
+      "ambiguous",
+      "vague",
+      "evasive",
+      "unclear"
+    ],
+    "antonyms": [
+      "unequivocal",
+      "explicit",
+      "clear",
+      "definite"
+    ],
+    "bcsRef": "37th & 43rd BCS",
+    "example": "Diplomats avoided equivocal wording in the final joint communique."
+  },
+  "exorbitant": {
+    "word": "exorbitant",
+    "uccharon": "এগজর্বিট্যান্ট (ig-ZOR-bi-tuhnt)",
+    "pos": "adjective",
+    "bn": "অত্যধিক / আকাশছোঁয়া (দাম বা খরচ)",
+    "en": "Unreasonably high (of a price or amount charged).",
+    "synonyms": [
+      "excessive",
+      "extortionate",
+      "sky-high",
+      "outrageous"
+    ],
+    "antonyms": [
+      "reasonable",
+      "moderate",
+      "affordable"
+    ],
+    "bcsRef": "33rd & 41st BCS",
+    "example": "Middlemen charge exorbitant margins on essential vegetables."
+  },
+  "expedite": {
+    "word": "expedite",
+    "uccharon": "এক্সপেডাইট (EK-spi-dyte)",
+    "pos": "verb",
+    "bn": "ত্বরান্বিত করা / দ্রুত সম্পন্ন করা",
+    "en": "To make an action or process happen sooner or more quickly.",
+    "synonyms": [
+      "accelerate",
+      "hasten",
+      "speed up",
+      "facilitate"
+    ],
+    "antonyms": [
+      "delay",
+      "impede",
+      "hinder",
+      "stall"
+    ],
+    "bcsRef": "36th & 44th BCS",
+    "example": "Digital customs clearance will expedite export shipments."
+  },
+  "impervious": {
+    "word": "impervious",
+    "uccharon": "ইম্পারভিয়াস (im-PUR-vee-uhs)",
+    "pos": "adjective",
+    "bn": "অভেদ্য / প্রভাবমুক্ত / উদাসীন",
+    "en": "Unable to be affected by; not allowing fluid to pass through.",
+    "synonyms": [
+      "immune",
+      "resistant",
+      "impermeable",
+      "unaffected"
+    ],
+    "antonyms": [
+      "vulnerable",
+      "susceptible",
+      "sensitive"
+    ],
+    "bcsRef": "37th & 43rd BCS",
+    "example": "No modern economy is impervious to global supply-chain shocks."
+  },
+  "incumbent": {
+    "word": "incumbent",
+    "uccharon": "ইনকাম্বেন্ট (in-KUM-buhnt)",
+    "pos": "noun / adj",
+    "bn": "বর্তমান পদাধিকারী / অবশ্যকর্তব্য",
+    "en": "Necessary as a duty; currently holding an office.",
+    "synonyms": [
+      "current holder",
+      "mandatory",
+      "obligatory"
+    ],
+    "antonyms": [
+      "challenger",
+      "optional",
+      "predecessor"
+    ],
+    "bcsRef": "35th & 42nd BCS",
+    "example": "It is incumbent upon regulators to protect small bank depositors."
+  },
+  "intransigent": {
+    "word": "intransigent",
+    "uccharon": "ইনট্রানসিজেন্ট (in-TRAN-si-juhnt)",
+    "pos": "adjective",
+    "bn": "অনমনীয় / আপসহীন / একগুঁয়ে",
+    "en": "Unwilling or refusing to change one’s views or agree.",
+    "synonyms": [
+      "uncompromising",
+      "inflexible",
+      "obdurate",
+      "stubborn"
+    ],
+    "antonyms": [
+      "flexible",
+      "compliant",
+      "conciliatory"
+    ],
+    "bcsRef": "40th & 46th BCS Intl",
+    "example": "Intransigent positions blocked a ceasefire agreement at the UN."
+  },
+  "lucrative": {
+    "word": "lucrative",
+    "uccharon": "লুক্রেটিভ (LOO-kruh-tiv)",
+    "pos": "adjective",
+    "bn": "লাভজনক / অর্থকরী",
+    "en": "Producing a great deal of profit.",
+    "synonyms": [
+      "profitable",
+      "remunerative",
+      "gainful",
+      "rewarding"
+    ],
+    "antonyms": [
+      "unprofitable",
+      "loss-making",
+      "unrewarding"
+    ],
+    "bcsRef": "29th & 38th BCS",
+    "example": "Software freelancing has become a lucrative career for Bangladeshi youth."
+  },
+  "myopic": {
+    "word": "myopic",
+    "uccharon": "মায়োপিক (my-OP-ik)",
+    "pos": "adjective",
+    "bn": "অদূরদর্শী / সংকীর্ণদৃষ্টিসম্পন্ন",
+    "en": "Lacking foresight or intellectual insight; nearsighted.",
+    "synonyms": [
+      "short-sighted",
+      "narrow-minded",
+      "imprudent"
+    ],
+    "antonyms": [
+      "far-sighted",
+      "visionary",
+      "prudent"
+    ],
+    "bcsRef": "39th & 45th BCS / Editorial",
+    "example": "Cutting education budgets is a myopic fiscal policy."
+  },
+  "nascent": {
+    "word": "nascent",
+    "uccharon": "ন্যাসেন্ট (NAY-suhnt)",
+    "pos": "adjective",
+    "bn": "উদীয়মান / নবজাত / প্রাথমিক পর্যায়ের",
+    "en": "Just coming into existence and beginning to display future potential.",
+    "synonyms": [
+      "emerging",
+      "budding",
+      "incipient",
+      "developing"
+    ],
+    "antonyms": [
+      "mature",
+      "established",
+      "declining"
+    ],
+    "bcsRef": "38th & 45th BCS / TBS",
+    "example": "Bangladesh’s nascent electric-vehicle industry needs policy incentives."
+  },
+  "obfuscate": {
+    "word": "obfuscate",
+    "uccharon": "অবফাস্কেট (OB-fuh-skayt)",
+    "pos": "verb",
+    "bn": "অস্পষ্ট বা বিভ্রান্তিকর করা",
+    "en": "To render obscure, unclear, or unintelligible.",
+    "synonyms": [
+      "obscure",
+      "confuse",
+      "muddy",
+      "cloud"
+    ],
+    "antonyms": [
+      "clarify",
+      "elucidate",
+      "illuminate",
+      "explain"
+    ],
+    "bcsRef": "39th & 44th BCS",
+    "example": "Complex jargon should not be used to obfuscate public budget figures."
+  },
+  "ostensible": {
+    "word": "ostensible",
+    "uccharon": "অস্টেন্সিবল (o-STEN-suh-buhl)",
+    "pos": "adjective",
+    "bn": "আপাত / বাহ্যিক / লোকদেখানো",
+    "en": "Stated or appearing to be true, but not necessarily so.",
+    "synonyms": [
+      "apparent",
+      "seeming",
+      "alleged",
+      "professed"
+    ],
+    "antonyms": [
+      "genuine",
+      "real",
+      "actual",
+      "true"
+    ],
+    "bcsRef": "37th & 43rd BCS",
+    "example": "The ostensible aim of the tariff was safety, though politics played a role."
+  },
+  "palliate": {
+    "word": "palliate",
+    "uccharon": "প্যালিয়েট (PAL-ee-ayt)",
+    "pos": "verb",
+    "bn": "তীব্রতা কমানো / সাময়িক উপশম করা",
+    "en": "To make a disease or problem less severe without removing the cause.",
+    "synonyms": [
+      "alleviate",
+      "soothe",
+      "mitigate",
+      "ease"
+    ],
+    "antonyms": [
+      "aggravate",
+      "intensify",
+      "exacerbate"
+    ],
+    "bcsRef": "36th & 42nd BCS",
+    "example": "Emergency cash aid can palliate hunger but cannot replace steady jobs."
+  },
+  "penury": {
+    "word": "penury",
+    "uccharon": "পেনিউরি (PEN-yuh-ree)",
+    "pos": "noun",
+    "bn": "চরম দারিদ্র্য / নিঃস্বতা",
+    "en": "Extreme poverty; destitution.",
+    "synonyms": [
+      "poverty",
+      "destitution",
+      "indigence",
+      "privation"
+    ],
+    "antonyms": [
+      "affluence",
+      "wealth",
+      "prosperity",
+      "opulence"
+    ],
+    "bcsRef": "32nd & 40th BCS",
+    "example": "Micro-insurance shields climate-hit farmers from sudden penury."
+  },
+  "pervasive": {
+    "word": "pervasive",
+    "uccharon": "পারভেসিভ (per-VAY-siv)",
+    "pos": "adjective",
+    "bn": "ব্যাপক / সর্বত্র বিরাজমান",
+    "en": "Spreading widely throughout an area or a group of people.",
+    "synonyms": [
+      "widespread",
+      "ubiquitous",
+      "prevalent",
+      "omnipresent"
+    ],
+    "antonyms": [
+      "rare",
+      "isolated",
+      "scarce",
+      "limited"
+    ],
+    "bcsRef": "37th & 44th BCS",
+    "example": "Pervasive air pollution cuts life expectancy in South Asian megacities."
+  },
+  "protracted": {
+    "word": "protracted",
+    "uccharon": "প্রোট্র্যাক্টেড (proh-TRAK-tid)",
+    "pos": "adjective",
+    "bn": "দীর্ঘায়িত / সুদীর্ঘ",
+    "en": "Lasting for a long time or longer than expected.",
+    "synonyms": [
+      "prolonged",
+      "extended",
+      "lengthy",
+      "drawn-out"
+    ],
+    "antonyms": [
+      "brief",
+      "short",
+      "curtailed",
+      "fleeting"
+    ],
+    "bcsRef": "38th & 45th BCS",
+    "example": "Protracted court litigation delays recovery of defaulted bank loans."
+  },
+  "ramification": {
+    "word": "ramification",
+    "uccharon": "র‍্যামিফিকেশন (ram-uh-fi-KAY-shuhn)",
+    "pos": "noun",
+    "bn": "সুদূরপ্রসারী ফলাফল / পরিণতি",
+    "en": "A complex or unwelcome consequence of an action or event.",
+    "synonyms": [
+      "consequence",
+      "repercussion",
+      "aftermath",
+      "fallout"
+    ],
+    "antonyms": [
+      "cause",
+      "origin",
+      "source"
+    ],
+    "bcsRef": "39th & 45th BCS / Economist",
+    "example": "Maritime shipping disruptions carry global inflationary ramifications."
+  },
+  "redress": {
+    "word": "redress",
+    "uccharon": "রিড্রেস (ri-DRES)",
+    "pos": "verb / noun",
+    "bn": "প্রতিকার করা / ক্ষতিপূরণ দেওয়া",
+    "en": "To remedy or set right an undesirable or unfair situation.",
+    "synonyms": [
+      "remedy",
+      "rectify",
+      "correct",
+      "compensate"
+    ],
+    "antonyms": [
+      "aggravate",
+      "ignore",
+      "worsen"
+    ],
+    "bcsRef": "35th & 43rd BCS",
+    "example": "Consumer courts provide legal redress against food adulteration."
+  },
+  "remuneration": {
+    "word": "remuneration",
+    "uccharon": "রিমুনেরেশন (ri-myoo-nuh-RAY-shuhn)",
+    "pos": "noun",
+    "bn": "পারিশ্রমিক / বেতন-ভাতা",
+    "en": "Money paid for work or a service.",
+    "synonyms": [
+      "compensation",
+      "salary",
+      "stipend",
+      "payment"
+    ],
+    "antonyms": [
+      "unpaid work",
+      "forfeiture"
+    ],
+    "bcsRef": "31st & 40th BCS",
+    "example": "Fair remuneration helps retain skilled physicians in rural health centers."
+  },
+  "repercussion": {
+    "word": "repercussion",
+    "uccharon": "রিপারকাশন (ree-per-KUSH-uhn)",
+    "pos": "noun",
+    "bn": "প্রতিক্রিয়া / সুদূরপ্রসারী পরিণাম",
+    "en": "An unintended consequence occurring sometime after an event.",
+    "synonyms": [
+      "consequence",
+      "ramification",
+      "fallout",
+      "backlash"
+    ],
+    "antonyms": [
+      "cause",
+      "antecedent"
+    ],
+    "bcsRef": "37th & 44th BCS",
+    "example": "Cutting forest cover has severe ecological repercussions."
+  },
+  "resurgent": {
+    "word": "resurgent",
+    "uccharon": "রিসার্জেন্ট (ri-SUR-juhnt)",
+    "pos": "adjective",
+    "bn": "পুনরুত্থিত / নতুন উদ্যমে জেগে ওঠা",
+    "en": "Increasing or reviving after a period of little activity.",
+    "synonyms": [
+      "reviving",
+      "rebounding",
+      "re-emerging",
+      "rising"
+    ],
+    "antonyms": [
+      "declining",
+      "dwindling",
+      "waning"
+    ],
+    "bcsRef": "38th & 45th BCS",
+    "example": "Resurgent manufacturing exports boosted fourth-quarter GDP."
+  },
+  "sanction": {
+    "word": "sanction",
+    "uccharon": "স্যাংশন (SANGK-shuhn)",
+    "pos": "noun / verb",
+    "bn": "নিষেধাজ্ঞা / আবার অনুমোদনও (Contronym!)",
+    "en": "A threatened penalty for disobeying a law; OR official permission/approval.",
+    "synonyms": [
+      "penalty",
+      "embargo",
+      "approval (verb)"
+    ],
+    "antonyms": [
+      "reward",
+      "prohibition (ant of approve)"
+    ],
+    "bcsRef": "35th–46th BCS Tricky Word",
+    "example": "Note: \"Sanction\" is a famous contronym meaning both economic penalty AND official approval!"
+  },
+  "ubiquity": {
+    "word": "ubiquity",
+    "uccharon": "ইউবিকুইটি (yoo-BIK-wi-tee)",
+    "pos": "noun",
+    "bn": "সর্বব্যাপিতা",
+    "en": "The fact of appearing everywhere or of being very common.",
+    "synonyms": [
+      "omnipresence",
+      "pervasiveness",
+      "universality"
+    ],
+    "antonyms": [
+      "rarity",
+      "scarcity"
+    ],
+    "bcsRef": "40th & 45th BCS",
+    "example": "The ubiquity of smartphones revolutionized rural e-governance."
+  },
+  "unequivocal": {
+    "word": "unequivocal",
+    "uccharon": "আনইকুইভোকাল (un-i-KWIV-uh-kuhl)",
+    "pos": "adjective",
+    "bn": "দ্ব্যর্থহীন / সুস্পষ্ট / নিশ্চিত",
+    "en": "Leaving no doubt; unambiguous.",
+    "synonyms": [
+      "clear",
+      "explicit",
+      "unambiguous",
+      "categorical"
+    ],
+    "antonyms": [
+      "equivocal",
+      "ambiguous",
+      "vague"
+    ],
+    "bcsRef": "38th & 45th BCS",
+    "example": "The court issued an unequivocal order to protect urban wetlands."
+  },
+  "usurp": {
+    "word": "usurp",
+    "uccharon": "ইউজার্প (yoo-ZURP)",
+    "pos": "verb",
+    "bn": "অন্যায়ভাবে ক্ষমতা বা অধিকার দখল করা",
+    "en": "To take a position of power or importance illegally or by force.",
+    "synonyms": [
+      "seize",
+      "appropriate",
+      "wrest",
+      "arrogate"
+    ],
+    "antonyms": [
+      "relinquish",
+      "surrender",
+      "cede",
+      "abdicate"
+    ],
+    "bcsRef": "34th & 41st BCS",
+    "example": "Constitutional checks ensure no branch can usurp judicial independence."
+  },
+  "vacillate": {
+    "word": "vacillate",
+    "uccharon": "ভ্যাসিলেট (VAS-uh-layt)",
+    "pos": "verb",
+    "bn": "দোদুল্যমান থাকা / সিদ্ধান্তহীনতায় ভোগা",
+    "en": "To waver between different opinions or actions; be indecisive.",
+    "synonyms": [
+      "waver",
+      "hesitate",
+      "fluctuate",
+      "oscillate"
+    ],
+    "antonyms": [
+      "decide",
+      "resolve",
+      "persist",
+      "persevere"
+    ],
+    "bcsRef": "36th & 43rd BCS",
+    "example": "Investors lose confidence when regulators vacillate on exchange-rate rules."
+  },
+  "veracity": {
+    "word": "veracity",
+    "uccharon": "ভেরাসিটি (vuh-RAS-i-tee)",
+    "pos": "noun",
+    "bn": "সত্যবাদিতা / যথার্থতা",
+    "en": "Conformity to facts; accuracy and truthfulness.",
+    "synonyms": [
+      "truthfulness",
+      "accuracy",
+      "honesty",
+      "authenticity"
+    ],
+    "antonyms": [
+      "falsehood",
+      "deceit",
+      "mendacity",
+      "fallacy"
+    ],
+    "bcsRef": "35th & 42nd BCS",
+    "example": "Journalists must verify the veracity of viral social-media claims."
   }
 }

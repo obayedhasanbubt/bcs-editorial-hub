@@ -1,5 +1,66 @@
 [
   {
+    "id": "tbs-thoughts-c3630cb4e3",
+    "date": "2026-12-12",
+    "newspaperId": "tbs-thoughts",
+    "newspaper": "The Business Standard",
+    "shortName": "TBS",
+    "region": "BD English",
+    "language": "en",
+    "section": "Thoughts & Economy",
+    "accent": "#0f766e",
+    "paywall": false,
+    "title": "Making renewable energy accessible beyond large projects",
+    "author": "Editorial Desk",
+    "publishedAt": "Fri, 11 Dec 2026 19:52:03 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdDdUR2xiQWxIbUZ0MWpLRVB6Wll0aUtyTGRiUnlweUJnWGFrVlpfTFZpYnhKR2E2c016amtHaU0zekI4WFczcUxnalM2VnhianljVEFYcVJGY3NRN2hueDExaGZoWnNSY3R5TXRjY25hOGhHUVFVNDJmUXc2SkdubVhCNl9JeTFSZVc0d242bzdybGQwM01lYUZqNHF6Zw?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Making renewable energy accessible beyond large projects The Business Standard",
+        "bn": ""
+      }
+    ],
+    "bcsTags": [
+      "Environment & Climate"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "Making renewable energy accessible beyond large projects The Business Standard"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Business Standard): \"Making renewable energy accessible beyond large projects\" — এই সম্পাদকীয়টি বিসিএস-এর Environment & Climate অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Making renewable energy accessible beyond large projects\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Business Standard highlighting urgent reforms related to Environment & Climate."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Making renewable energy accessible beyond large projects\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Making renewable energy accessible beyond large projects The Business Standard",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
     "id": "tbs-thoughts-e8384ad94c",
     "date": "2026-12-12",
     "newspaperId": "tbs-thoughts",

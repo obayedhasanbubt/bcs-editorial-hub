@@ -1,5 +1,184 @@
 [
   {
+    "id": "daily-star-editorial-f6cdb1a192",
+    "date": "2026-12-18",
+    "newspaperId": "daily-star-editorial",
+    "newspaper": "The Daily Star",
+    "shortName": "Daily Star",
+    "region": "BD English",
+    "language": "en",
+    "section": "Editorial & Opinion",
+    "accent": "#1d4ed8",
+    "paywall": false,
+    "title": "Higher health spending will be best served by greater investment in research",
+    "author": "Editorial Desk",
+    "publishedAt": "Fri, 18 Dec 2026 06:01:42 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTHNFb3F6ZW10eDJYODk0THppei1pT3I4ZDljcFV0Y0RhTS1SZnNXYmNtWmc3ZnJXNWNnYTJYVVVtY0xBbHZRWlUzSkRmUmpqdW54eVRNRWxBMFFNU205RmlTMTRNTWxlVlJUenZjS2dmVGxCWV93M2lid3VyVDRobW1keGdaOHdWWHhQZi10SkhJSzhYQjRYWFdNNVFCZ1kxbW9BbnZmbXQ4ZTJfLWNqaUhiN1BoODhnLV9lVmhqOHdJUEta?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Higher health spending will be best served by greater investment in research The Daily Star",
+        "bn": ""
+      }
+    ],
+    "bcsTags": [
+      "Society & Education"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "Higher health spending will be best served by greater investment in research The Daily Star"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Daily Star): \"Higher health spending will be best served by greater investment in research\" — এই সম্পাদকীয়টি বিসিএস-এর Society & Education অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Higher health spending will be best served by greater investment in research\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Daily Star highlighting urgent reforms related to Society & Education."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Higher health spending will be best served by greater investment in research\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Higher health spending will be best served by greater investment in research The Daily Star",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "kaler-kantho-bn-d9669b11f6",
+    "date": "2026-12-18",
+    "newspaperId": "kaler-kantho-bn",
+    "newspaper": "Kaler Kantho (কালের কণ্ঠ)",
+    "shortName": "কালের কণ্ঠ",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "মতামত ও উপ-সম্পাদকীয়",
+    "accent": "#be123c",
+    "paywall": false,
+    "title": "অনন্য দৃষ্টান্ত",
+    "author": "Editorial Desk",
+    "publishedAt": "Thu, 17 Dec 2026 18:00:00 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9jdklHTFpBOFhhSkxITXJFUDhodXQyS2ZlS0F6TFRReEIwcGl2bFFtZVN3OGl3cmNsNUlRZzRHdC03S3JXeWRvUHU4QkxncVBWMHppZmh0Q1BMdjlEQkt2SVlPdG81RFpyQkFZNnNBS3BKamZxYjVDVTdR?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "অনন্য দৃষ্টান্ত কালের কণ্ঠ",
+        "bn": "অনন্য দৃষ্টান্ত কালের কণ্ঠ"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Kaler Kantho (কালের কণ্ঠ): অনন্য দৃষ্টান্ত",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "অনন্য দৃষ্টান্ত কালের কণ্ঠ"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"অনন্য দৃষ্টান্ত\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Kaler Kantho (কালের কণ্ঠ) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"অনন্য দৃষ্টান্ত\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "kaler-kantho-bn-dff7d3f557",
+    "date": "2026-12-18",
+    "newspaperId": "kaler-kantho-bn",
+    "newspaper": "Kaler Kantho (কালের কণ্ঠ)",
+    "shortName": "কালের কণ্ঠ",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "মতামত ও উপ-সম্পাদকীয়",
+    "accent": "#be123c",
+    "paywall": false,
+    "title": "অসম প্রতিযোগিতা দূর করুন",
+    "author": "Editorial Desk",
+    "publishedAt": "Thu, 17 Dec 2026 18:00:00 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9LcE4zQ014ZEx5NEptWFY1RDM2VnQtY2tCdHppQkMtQjJyc0FvZFBxcl9XYU93XzFqRW5oUXgwNXozLWRQVFNQWnpYeWQ5ellySnlxTndBSGF3MVlCaFRKbEhqVGRfaThwNHFOWnBmaFpOUGVSTk83LVpn?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "অসম প্রতিযোগিতা দূর করুন কালের কণ্ঠ",
+        "bn": "অসম প্রতিযোগিতা দূর করুন কালের কণ্ঠ"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Kaler Kantho (কালের কণ্ঠ): অসম প্রতিযোগিতা দূর করুন",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "অসম প্রতিযোগিতা দূর করুন কালের কণ্ঠ"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"অসম প্রতিযোগিতা দূর করুন\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Kaler Kantho (কালের কণ্ঠ) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"অসম প্রতিযোগিতা দূর করুন\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
     "id": "dhaka-tribune-0f6b0ba9c7",
     "date": "2026-12-18",
     "newspaperId": "dhaka-tribune",

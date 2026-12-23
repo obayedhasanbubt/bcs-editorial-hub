@@ -1,0 +1,64 @@
+[
+  {
+    "id": "daily-sun-bd-3a384598dc",
+    "date": "2026-12-16",
+    "newspaperId": "daily-sun-bd",
+    "newspaper": "Daily Sun",
+    "shortName": "Daily Sun",
+    "region": "BD English",
+    "language": "en",
+    "section": "Editorial & Opinion",
+    "accent": "#d97706",
+    "paywall": false,
+    "title": "Rezaul Karim Lotus: A Record of Professional Leadership",
+    "author": "Editorial Desk",
+    "publishedAt": "Wed, 16 Dec 2026 04:59:22 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVXBuU0JzeWJNRVBqQXROb21DYnUxcU9OUS1GX1VLZHZjX1NtR3J1RFBFSnkwVkJULUxZaTdIOE1hd1BQd05ocUVsZnFkME1VdjU0dEhNSHhXVlV3MDViVUF2cEIzVmZ4MDRUa2lQdGEzajdpdXlNUGg0RWFOMFh3MTBrMGZNVzk0ODVNR2JOSy0tMTQwQ2hBRmJZWQ?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Rezaul Karim Lotus: A Record of Professional Leadership Daily Sun",
+        "bn": ""
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Rezaul Karim Lotus: A Record of Professional Leadership Daily Sun"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (Daily Sun): \"Rezaul Karim Lotus: A Record of Professional Leadership\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "Rezaul Karim Lotus: A Record of Professional Leadership Daily Sun"
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Rezaul Karim Lotus: A Record of Professional Leadership\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Daily Sun highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Rezaul Karim Lotus: A Record of Professional Leadership\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Rezaul Karim Lotus: A Record of Professional Leadership Daily Sun",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  }
+]

@@ -5,6 +5,8 @@ const path = require('node:path');
 const { URL } = require('node:url');
 
 const { NEWSPAPER_SOURCES, BCS_CATEGORIES } = require('./lib/sources');
+const { BUILTIN_DICTIONARY } = require('./lib/dictionary');
+const { BCS_SPELLING_BANK } = require('./lib/spelling-data');
 const {
   ARCHIVE_DIR,
   getTodayDateString,
@@ -159,6 +161,11 @@ async function handleApi(req, res, urlObj) {
     const activeDate = urlObj.searchParams.get('date') || dates[0] || getTodayDateString();
     const articles = loadDayArchive(activeDate);
     const state = loadUserState();
+    let currentAffairs = { updatedAt: null, count: 0, items: [] };
+    const caFile = path.join(__dirname, 'docs', 'data', 'current-affairs.json');
+    if (fs.existsSync(caFile)) {
+      try { currentAffairs = JSON.parse(fs.readFileSync(caFile, 'utf8')); } catch {}
+    }
     return sendJson(res, 200, {
       today: getTodayDateString(),
       activeDate,
@@ -167,6 +174,9 @@ async function handleApi(req, res, urlObj) {
       sources: NEWSPAPER_SOURCES,
       categories: BCS_CATEGORIES,
       blueprint: BCS_NEWSPAPER_BLUEPRINT,
+      dictionary: BUILTIN_DICTIONARY,
+      spellingBank: BCS_SPELLING_BANK,
+      currentAffairs,
       userState: {
         bookmarks: state.bookmarks || [],
         notes: state.notes || {},
