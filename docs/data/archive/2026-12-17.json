@@ -1,5 +1,123 @@
 [
   {
+    "id": "kaler-kantho-bn-d9669b11f6",
+    "date": "2026-12-17",
+    "newspaperId": "kaler-kantho-bn",
+    "newspaper": "Kaler Kantho (কালের কণ্ঠ)",
+    "shortName": "কালের কণ্ঠ",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "মতামত ও উপ-সম্পাদকীয়",
+    "accent": "#be123c",
+    "paywall": false,
+    "title": "অনন্য দৃষ্টান্ত",
+    "author": "Editorial Desk",
+    "publishedAt": "Thu, 17 Dec 2026 18:00:00 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9jdklHTFpBOFhhSkxITXJFUDhodXQyS2ZlS0F6TFRReEIwcGl2bFFtZVN3OGl3cmNsNUlRZzRHdC03S3JXeWRvUHU4QkxncVBWMHppZmh0Q1BMdjlEQkt2SVlPdG81RFpyQkFZNnNBS3BKamZxYjVDVTdR?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "অনন্য দৃষ্টান্ত কালের কণ্ঠ",
+        "bn": "অনন্য দৃষ্টান্ত কালের কণ্ঠ"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Kaler Kantho (কালের কণ্ঠ): অনন্য দৃষ্টান্ত",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "অনন্য দৃষ্টান্ত কালের কণ্ঠ"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"অনন্য দৃষ্টান্ত\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Kaler Kantho (কালের কণ্ঠ) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"অনন্য দৃষ্টান্ত\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "kaler-kantho-bn-dff7d3f557",
+    "date": "2026-12-17",
+    "newspaperId": "kaler-kantho-bn",
+    "newspaper": "Kaler Kantho (কালের কণ্ঠ)",
+    "shortName": "কালের কণ্ঠ",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "মতামত ও উপ-সম্পাদকীয়",
+    "accent": "#be123c",
+    "paywall": false,
+    "title": "অসম প্রতিযোগিতা দূর করুন",
+    "author": "Editorial Desk",
+    "publishedAt": "Thu, 17 Dec 2026 18:00:00 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9LcE4zQ014ZEx5NEptWFY1RDM2VnQtY2tCdHppQkMtQjJyc0FvZFBxcl9XYU93XzFqRW5oUXgwNXozLWRQVFNQWnpYeWQ5ellySnlxTndBSGF3MVlCaFRKbEhqVGRfaThwNHFOWnBmaFpOUGVSTk83LVpn?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "অসম প্রতিযোগিতা দূর করুন কালের কণ্ঠ",
+        "bn": "অসম প্রতিযোগিতা দূর করুন কালের কণ্ঠ"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Kaler Kantho (কালের কণ্ঠ): অসম প্রতিযোগিতা দূর করুন",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "অসম প্রতিযোগিতা দূর করুন কালের কণ্ঠ"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"অসম প্রতিযোগিতা দূর করুন\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Kaler Kantho (কালের কণ্ঠ) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"অসম প্রতিযোগিতা দূর করুন\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
     "id": "inqilab-bn-e1ab5aa28b",
     "date": "2026-12-17",
     "newspaperId": "inqilab-bn",

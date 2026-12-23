@@ -1,5 +1,191 @@
 [
   {
+    "id": "daily-star-editorial-8feff9b86d",
+    "date": "2026-12-21",
+    "newspaperId": "daily-star-editorial",
+    "newspaper": "The Daily Star",
+    "shortName": "Daily Star",
+    "region": "BD English",
+    "language": "en",
+    "section": "Editorial & Opinion",
+    "accent": "#1d4ed8",
+    "paywall": false,
+    "title": "Are banks ready to counter cyberattacks?",
+    "author": "Editorial Desk",
+    "publishedAt": "Mon, 21 Dec 2026 12:14:24 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQi00b0RaQXhyQjBOQjJwemdtQ1NLMnFEanFCOXR0NHhKWWRDUHJ2MUE5dWVBbHVQU2MwRFFfeTFJT2IxQWh2UTlsTVBkejhDNzhleXZzTFNoeUVNT1FxYldCWWc1bnFaWWRnR0F0TDF6RXR1NzdJUmRGQXJiYkE5UXQ0NjdyMDVQekEyT2VEYVA1elV0eUJzRGJaRW4?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Are banks ready to counter cyberattacks? The Daily Star",
+        "bn": ""
+      }
+    ],
+    "bcsTags": [
+      "Economy & Banking",
+      "Science & ICT"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Are banks ready to counter cyberattacks?"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Daily Star): \"Are banks ready to counter cyberattacks?\" — এই সম্পাদকীয়টি বিসিএস-এর Economy & Banking, Science & ICT অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "Are banks ready to counter cyberattacks?."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "Are banks ready to counter cyberattacks?"
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Are banks ready to counter cyberattacks?\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Daily Star highlighting urgent reforms related to Economy & Banking."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Are banks ready to counter cyberattacks?\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Are banks ready to counter cyberattacks? The Daily Star",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "ittefaq-bn-bda6277484",
+    "date": "2026-12-21",
+    "newspaperId": "ittefaq-bn",
+    "newspaper": "The Daily Ittefaq (ইত্তেফাক)",
+    "shortName": "ইত্তেফাক",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও মতামত",
+    "accent": "#15803d",
+    "paywall": false,
+    "title": "দ্বিতীয়-সংস্করণ পৃষ্ঠা: 2 - ই-পেপার | দৈনিক ই-ইত্তেফাক |",
+    "author": "Editorial Desk",
+    "publishedAt": "Mon, 21 Dec 2026 20:19:59 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE94YmtuMTMtVGxaOVZSemJCaWp3bG52MUU0Y2w3anhDMi0yem1ycTYxWUtlQnFsU3NtLTU4MjUyY2pzb2loNFo1VldUM2NDY1RBVGtjRnpJb3EyRUJ6cXJUUDEyUDlWa19mSmliaW53?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "দ্বিতীয়-সংস্করণ পৃষ্ঠা: 2 - ই-পেপার | দৈনিক ই-ইত্তেফাক | The Daily Ittefaq",
+        "bn": "দ্বিতীয়-সংস্করণ পৃষ্ঠা: 2 - ই-পেপার | দৈনিক ই-ইত্তেফাক | The Daily Ittefaq"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from The Daily Ittefaq (ইত্তেফাক): দ্বিতীয়-সংস্করণ পৃষ্ঠা: 2 - ই-পেপার | দৈনিক ই-ইত্তেফাক |",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "দ্বিতীয়-সংস্করণ পৃষ্ঠা: 2 - ই-পেপার | দৈনিক ই-ইত্তেফাক | The Daily Ittefaq"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"দ্বিতীয়-সংস্করণ পৃষ্ঠা: 2 - ই-পেপার | দৈনিক ই-ইত্তেফাক |\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Daily Ittefaq (ইত্তেফাক) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"দ্বিতীয়-সংস্করণ পৃষ্ঠা: 2 - ই-পেপার | দৈনিক ই-ইত্তেফাক |\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "daily-sun-bd-ea9cb0c962",
+    "date": "2026-12-21",
+    "newspaperId": "daily-sun-bd",
+    "newspaper": "Daily Sun",
+    "shortName": "Daily Sun",
+    "region": "BD English",
+    "language": "en",
+    "section": "Editorial & Opinion",
+    "accent": "#d97706",
+    "paywall": false,
+    "title": "Who is responsible for banking disruptions? - www.daily-sun.com",
+    "author": "Editorial Desk",
+    "publishedAt": "Mon, 21 Dec 2026 18:00:00 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9QQWowSHI5akpHTW53REVrNldZZzVwbDM1REEtbjJULThZWFpReXNTWGhnY3VVak1QSTRWaURqeENqb0pka0VmNXhpNWdFaWJaMWNHRTFZN2JSbXNjSk1UdEN3?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Who is responsible for banking disruptions? www.daily-sun.com",
+        "bn": ""
+      }
+    ],
+    "bcsTags": [
+      "Economy & Banking"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "Who is responsible for banking disruptions?"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (Daily Sun): \"Who is responsible for banking disruptions? - www.daily-sun.com\" — এই সম্পাদকীয়টি বিসিএস-এর Economy & Banking অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Who is responsible for banking disruptions? - www.daily-sun.com\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Daily Sun highlighting urgent reforms related to Economy & Banking."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Who is responsible for banking disruptions? - www.daily-sun.com\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Who is responsible for banking disruptions? www.daily-sun.com",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
     "id": "new-age-bd-05c9e3bd90",
     "date": "2026-12-21",
     "newspaperId": "new-age-bd",

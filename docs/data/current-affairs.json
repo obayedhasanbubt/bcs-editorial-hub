@@ -1,47 +1,33 @@
 {
-  "updatedAt": "2026-12-23T07:47:30.346Z",
-  "count": 32,
+  "updatedAt": "2026-12-23T21:10:33.292Z",
+  "count": 31,
   "items": [
     {
-      "id": "ca-bd-bn-31651bbe7b",
-      "scope": "Bangladesh",
-      "feedName": "বাংলাদেশ সাম্প্রতিক (Current Affairs BD)",
-      "language": "bn",
-      "date": "2026-12-21",
-      "title": "সাইবার ঝুঁকি কেটে গেলে অনলাইন ব্যাংকিং চালু হবে: বাংলাদেশ ব্যাংক",
-      "summary": "সাইবার ঝুঁকি কেটে গেলে অনলাইন ব্যাংকিং চালু হবে: বাংলাদেশ ব্যাংক দ্য ডেইলি স্টার বাংলা",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE41RWhhU0xoVnpIZWoxWExhYkJEWE1aS0hmZk5qVWx5cWhpQm9rQUFkWkxyOWdVTjJmOFNkWi13dEZpV0x6Z3diQ1Fab0hpclZ5X05QUGtHc213OGFrbi1hUG82cWpoeGdp?oc=5",
-      "bcsTags": [
-        "Economy & Banking",
-        "Science & ICT",
-        "Bangladesh Affairs"
-      ]
-    },
-    {
-      "id": "ca-bd-bn-9bd9df6169",
+      "id": "ca-bd-bn-11da254f4a",
       "scope": "Bangladesh",
       "feedName": "বাংলাদেশ সাম্প্রতিক (Current Affairs BD)",
       "language": "bn",
       "date": "2026-12-23",
-      "title": "যেসব অ্যাকাউন্টে লেনদেন বন্ধের নির্দেশ দিলো বাংলাদেশ ব্যাংক",
-      "summary": "যেসব অ্যাকাউন্টে লেনদেন বন্ধের নির্দেশ দিলো বাংলাদেশ ব্যাংক bvnews24",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9DTEpXRzFyd3RfbnB5c1dJNmxYMkYySE1fakwwWjFlSnhCVWUzX1Qyd0xfYy14RExvMVV4NDFweFF1SmVJMEQyb0pmX01ja0pZSGZ0c1lzVQ?oc=5",
+      "title": "নীতি সুদহার কমিয়ে ৯ শতাংশ করল বাংলাদেশ ব্যাংক",
+      "summary": "নীতি সুদহার কমিয়ে ৯ শতাংশ করল বাংলাদেশ ব্যাংক Ntvbd",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBhcWxMS2syclhXOVBfZC1oWkQtRU5CcUFueG1MMmo0SXNNRVV1RjlMTFJJMEx5WVBfUUxpZ1A1UnlEUVF0NUNlVmg3cUt6NVNCajhkeQ?oc=5",
       "bcsTags": [
         "Economy & Banking",
         "Bangladesh Affairs"
       ]
     },
     {
-      "id": "ca-bd-bn-81bde2b91a",
+      "id": "ca-bd-bn-a2976816d1",
       "scope": "Bangladesh",
       "feedName": "বাংলাদেশ সাম্প্রতিক (Current Affairs BD)",
       "language": "bn",
-      "date": "2026-12-22",
-      "title": "১৪ প্রতিষ্ঠান নিশ্চিতভাবে ক্ষতিগ্রস্ত হয়েছে বিষয়টি এমন নয়, বাংলাদেশ ব্যাংকের নতুন বিবৃতি",
-      "summary": "১৪ প্রতিষ্ঠান নিশ্চিতভাবে ক্ষতিগ্রস্ত হয়েছে বিষয়টি এমন নয়, বাংলাদেশ ব্যাংকের নতুন বিবৃতি প্রথম আলো",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0OWhJZWE2cGhiQ1gyLVZkbF9uMkVzMmhnODhvWktyQmh5ZDZ0Qm0wblRVX3RqaFRWQXZMQ1E2S3JtTlBZeUhHd0xnaEwxT2ppWUtjRlBraDdsRVV2aVh4ZtIBbkFVX3lxTE5IT1dCVlBDaFVpZC1EZXNBRmlpd3ZYN3haWHEwRTNsWGhsdS1VOXhFZDBnLVZIUVc5TmpyMHAyckNSZkpTSHRDMFFhcVI3TjhuMjNfTjh4OEpXajVWNkNtcFhsWnBxVFItc3YwdVdn?oc=5",
+      "date": "2026-12-21",
+      "title": "সাইবার হামলায় গ্রাহকের অর্থ খোয়া যাওয়ার তথ্য নেই: বাংলাদেশ ব্যাংক",
+      "summary": "সাইবার হামলায় গ্রাহকের অর্থ খোয়া যাওয়ার তথ্য নেই: বাংলাদেশ ব্যাংক প্রথম আলো",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5DaTZQb1h2OVV0RDZaRjBuaElJSndqMWszdHcxaDFGZDk3THBWeGJxZXZHRmwwRlF2S2xrYVYybnBNSnZxOGJyZk5sZUIwT3lGT3lmRmZhOVBYVTI5NE9VStIBbkFVX3lxTE96eWlEWmN2dS1ZQlgxay1qcmVsUEVERHZ3enFQSHMyWFFiS3VfQkpCbW1CRC1rOU9Ra042dkNncS1lQmV6dF9HUjhPQkYxcFBSZ2NpVHp4aDRNZnVUNW9YbXAybVlheXVQRGxrTEFn?oc=5",
       "bcsTags": [
         "Economy & Banking",
+        "Science & ICT",
         "Bangladesh Affairs"
       ]
     },
@@ -90,31 +76,30 @@
       ]
     },
     {
-      "id": "ca-bd-bn-0709619265",
+      "id": "ca-bd-bn-72a3056b75",
       "scope": "Bangladesh",
       "feedName": "বাংলাদেশ সাম্প্রতিক (Current Affairs BD)",
       "language": "bn",
-      "date": "2026-12-22",
-      "title": "সব ব্যাংকের সম্পদের মান যাচাই করবে বাংলাদেশ ব্যাংক",
-      "summary": "সব ব্যাংকের সম্পদের মান যাচাই করবে বাংলাদেশ ব্যাংক Bangla Tribune",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi7gRBVV95cUxPTFc1VVpXMDlFc2lCUGVTMGlxZGFhM0Y0VnFEMDZtcFRRYl8xamdNRFlIUnJOSHFaNGlqYXJSU09xcDZPTFBranBib21ZNnE1cngyOWZ1MVFuQlRWS082V3dLaEhidVpZTFFITkl0aFNiZTI5ZU1nZkNNa1ZRTUd2SGFZUXJXTU9FZ0tXcE9ROWNDcHNUMjdxQ1NJc1B5cENuRTdvOGd1WnItSVAzbkRXcGEydl8tSmt6alRaQTNZQ2tRMjBhQVc4cWJWQm9yZE1KV1BOR1M1VmxNTVl1cldFbEJueHFBOGJZOWhWRk94MmJxdV9FR1NKSndEWGV6ZjhHd3dSdEk3T2tYaE1ZQW5MMnJXU3R4TDA4UEFwc1RCTnJkd3ZpSzZwVDJCN2tKRkNYOWFHVVpmRkRLNFlKbF9TNjVwY2tjN2J6cUhsbVh4b05jZGpkNlkweGhqX0Z2akxSNndIdHhILVJHSFVOVlg4M0RvN1ZQYktieHZqRmw3Sjk4Q1JDMWZMYzNWTkRpc0RhbWdnWFNjQWU5RXp1eDVSeDZHekttbHI4WElBUXEtUmNMd2g2U282WngtT1hSdFdXVjhRdWpPYUdYT1BTRWFvS0hzemNIQ2FrVzNqZmhXc0xRVHhaOXByS0VkMmVXenJHbko3bnpQV184eDdYTzZWMnhuWnpyb05ZTy1NNUpBbmRQb0xiNkE2eDZGbFkwV2JmOUkzRjhTaGdSeE5ENFJpZFFFU3Q4Q3pPdWlNQmFGV2g1ekxGbkR2TFI2QkhxQnR5RV9Ud1Q1UWc3S0VLTFJnVzJOVGMtTnhybnhpS0h30gHzBEFVX3lxTE03N29iaUd5UmxKVVNBcV9jRkdRNnhDd2dGM1NNVUwtYUVVYTAtclE5ZlVLMWxWTGVYSnlJbi1aejlvTmhTZ1BHRUlDUUJMX0dOYjVzZXFDS21GWndzRVVnSlhLeVVDZkpxR1NoSUU3NzVoV2kySGloRGJFRl9Cck5IX2lxM29NTXZBcTNsNmctblZKSkYwZGJpM2pubTBvbk9oT0lOMklNclVtTnFsd0h3S2FfYlZmdU5XeFh1bTNjVVJCVk1adzA3UTFJalJOVEoyMHhNcnFlaUt1eUMtSWY3UGRqWmRhb3VHcnhOVnBadGFlSDRVbUtxdGlXd01KdzdHR0s1Y05ES3cxWWpLNE5WUXVyUi00bXN4WUxmdjlfRWI5M0k3QlYwQjFqMHdsNWZIbUExVG1OY3pzUEdmc2kwdEZFSXJNdUdUd3pkNVNKZmRyWGNwOE83ejF1TjRLVjc2aGUtTFk0T2tDTVpMTkh0eXBVZVI1RG5QRkoyWVR3Tm1Vb1pRQ3RVT0hGSVVKNmlJczU2Mmtvdk9xckJUYWpEY25VdEhRcHA2bjNhTERlMGtkb3ZLVWk0X21qWWxERm5UUEt2U1lvUFBxRFRPemJPTmh1YlBldTVXSW1kaXkzZkFiNHZncDBYMnJES2VPWTQySldLLUNDOGNEdXpXUFQteWxJR0lsRlhXR0p5OVZ0ZEpoT0tfYTNScnpEdUNHZnBORXc2cV9RendTOGhYa3NraHJBMWtMcjF0NVFOOHhMZ05TdzhDa2JyV244MWlPdkdZLWtxS08yQmdldG1UTlBzeWlBOEVGYzdtQ1VnR0taR2JhNA?oc=5",
+      "date": "2026-12-23",
+      "title": "নীতি সুদহার কমিয়ে ৯ শতাংশ নির্ধারণ করলো বাংলাদেশ ব্যাংক",
+      "summary": "নীতি সুদহার কমিয়ে ৯ শতাংশ নির্ধারণ করলো বাংলাদেশ ব্যাংক Bangla Tribune",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizwRBVV95cUxQQlEwYVdrX01qWXhaZTNnem1rM2JaVnJfYUQzV1BoOUpfVlpFdlcwR1BVZHNBRHY0VDV1d0M3SlRMR01sbDZoQWZ5cDN2TlRpb1JMQ1Nmb0MySFFOYk5fMEVOVnpraXhockhqVDVuMTRUOXFTeHpIVzliNUJXUmtLRGd1LWExR19raVg2Rzd3bFFuRGFrM3VhTG9ocDBSMVc2WGEyaG1QVkdiWVVUOUhXMVBqV3pfeU5oZE5CSXBtd0lRR041S2hlQzJSamFCSVRUdGk1cGJNZzFHdi1RdlhrUDFGMnM1NGhpeHZSR1p4LUw4Q1daSmF3SkZEM3VZVE9KLW9oMU12SXRmcDdLOF8tRTdsWXJIODlfbGxfTGkyVlRKV3dVaTM2NFJOUHRZQk02WkV1MC1idGdOUE0xTnpjVDBoZHlBZldVUmJDRXZCWWlBN29jLWl1NDgzcGR1RGxWS3hwQUhCbTZnSF9iQjlxTUJXcDhMZGY3aXZCMnBWLXBPRVZmSHFvS0xUVW1yVllZV0FibWQyMHVHeEhNS1gzS211NXY5MURuTFA3WEdfU3pFNWdCU0JiamxhWGQteEx5YjNYUjVrLTdmNVB3UmhxT1c4T2dkcUgxdWxsX2x0U0JRMG5ESDNLaU0xcHBFTHQ0dGNhdXItMzl1LVhLcG1XZU9fYjZPQ0M2aVZqLUtZY01wRjBCcDFFMjVNdVkxaUFYeHlVMXoxTWJKT0N5RFVTeDdhREQ2Nm9nM3R3VFlNNWxRWE4zdWdEVlRBZnZLdkHSAdQEQVVfeXFMUDRaOXBpUF9lNUpfV002VFpjR292azhNRk1YLUlGc1pSLVRfU0ZtZXJpaEo2N3BEbmN6U01OTGFHWkJRNjZsM1ZhNV9zLXQxTU1FbGI5VWtCQmIzUWx3M1ZqcGdDQnN3R2l1REJHSmhIeENHWHJicjgyblZfcGotb2Q3YllVbTZLRXVTN3VFaXJfWWgyNHBhdGw4RGZIbVRxamZCTzRMQXlzMGtmbHgtM05kVVpBVUhSUDR0d1Vfa290dVZZbU9aMUNpTHJPVkFVUVpkb3p2VWRNUlRXQVRQaWRxczF1bjR1OUY2a21RY3RXZTI0Vm9rODEzb2gwQzAtdjdkeE5YRi1xamlId1dfdksza1FwYTlPRjBMOFhFNjlhTzJhUTAxX1pSWmN5NmhwSWJmRF9zaXhvQTFEdW5CY3Z3OHFCNFZDZmVfMU5pTFk3QXZ4aVZrV3BVTVYxcUtkblVQOUVUcWxzdTl2aTNDZGJYWmxYYkc4TFZfeDBGUHBCNXRuSWpJWWpkMWV3Zzd4ay02OVFxT1ZrTzA2MFBKdWg1a3RxY2NJdDJzOTJlcDctc0F6SkdSbWFobWVVa2d6ZmxSSnRheDctRVdXeXpjYVBZNnJkZmJ3OEh4WUVzb09XMTlWMEx5eEhSSlNaUGZnOHJtaE52REwzWC05S2p4eERCNFBEYXA2UXBmMFA4SjVvQXVQRkQ3Z3dYOW4tcjFpRTdTeXphRWZvUnZjRGJEbjZaNG5fSThZMHZwMHdaMXhXaHJ0bE81WGpSY2NIMW9zdzNXcE0?oc=5",
       "bcsTags": [
         "Economy & Banking",
         "Bangladesh Affairs"
       ]
     },
     {
-      "id": "ca-bd-bn-a2976816d1",
+      "id": "ca-bd-bn-81bde2b91a",
       "scope": "Bangladesh",
       "feedName": "বাংলাদেশ সাম্প্রতিক (Current Affairs BD)",
       "language": "bn",
-      "date": "2026-12-21",
-      "title": "সাইবার হামলায় গ্রাহকের অর্থ খোয়া যাওয়ার তথ্য নেই: বাংলাদেশ ব্যাংক",
-      "summary": "সাইবার হামলায় গ্রাহকের অর্থ খোয়া যাওয়ার তথ্য নেই: বাংলাদেশ ব্যাংক প্রথম আলো",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5DaTZQb1h2OVV0RDZaRjBuaElJSndqMWszdHcxaDFGZDk3THBWeGJxZXZHRmwwRlF2S2xrYVYybnBNSnZxOGJyZk5sZUIwT3lGT3lmRmZhOVBYVTI5NE9VStIBbkFVX3lxTE96eWlEWmN2dS1ZQlgxay1qcmVsUEVERHZ3enFQSHMyWFFiS3VfQkpCbW1CRC1rOU9Ra042dkNncS1lQmV6dF9HUjhPQkYxcFBSZ2NpVHp4aDRNZnVUNW9YbXAybVlheXVQRGxrTEFn?oc=5",
+      "date": "2026-12-22",
+      "title": "১৪ প্রতিষ্ঠান নিশ্চিতভাবে ক্ষতিগ্রস্ত হয়েছে বিষয়টি এমন নয়, বাংলাদেশ ব্যাংকের নতুন বিবৃতি",
+      "summary": "১৪ প্রতিষ্ঠান নিশ্চিতভাবে ক্ষতিগ্রস্ত হয়েছে বিষয়টি এমন নয়, বাংলাদেশ ব্যাংকের নতুন বিবৃতি প্রথম আলো",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0OWhJZWE2cGhiQ1gyLVZkbF9uMkVzMmhnODhvWktyQmh5ZDZ0Qm0wblRVX3RqaFRWQXZMQ1E2S3JtTlBZeUhHd0xnaEwxT2ppWUtjRlBraDdsRVV2aVh4ZtIBbkFVX3lxTE5IT1dCVlBDaFVpZC1EZXNBRmlpd3ZYN3haWHEwRTNsWGhsdS1VOXhFZDBnLVZIUVc5TmpyMHAyckNSZkpTSHRDMFFhcVI3TjhuMjNfTjh4OEpXajVWNkNtcFhsWnBxVFItc3YwdVdn?oc=5",
       "bcsTags": [
         "Economy & Banking",
-        "Science & ICT",
         "Bangladesh Affairs"
       ]
     },
@@ -129,6 +114,21 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9uS0IycnVFTUhVSHVyMGl5b3BaU0hlRWNDTHVVNmxWTzNNYmMtLWN0WGNqbVg4cVoyMV9ENkZiZnBRRjRvbURJejlEcw?oc=5",
       "bcsTags": [
         "International Affairs",
+        "Bangladesh Affairs"
+      ]
+    },
+    {
+      "id": "ca-bd-en-db3016bdcc",
+      "scope": "Bangladesh",
+      "feedName": "Bangladesh Economy & Policy Wire",
+      "language": "en",
+      "date": "2026-12-23",
+      "title": "AI-driven cyberattacks pound digital banking in Bangladesh",
+      "summary": "AI-driven cyberattacks pound digital banking in Bangladesh Asia News Network",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNLWI2UE9pNkhjLVViM211SnBqNnpCNWxlUDN0NmV2ZV9IdzV1bTJhN0VncGFma09wVVFqM2ZMYXlWVkh6YlBVWnZKYjRnSnlxdDZkUzRqa1E0WUdxWXRSek05d00wT1hwQUZBMFB1QmtBcTltR1k3ck9xT2c4d0FyOW1XcVdkNnFwV0ZrXw?oc=5",
+      "bcsTags": [
+        "Science & ICT",
+        "Economy & Banking",
         "Bangladesh Affairs"
       ]
     },
@@ -163,11 +163,26 @@
       ]
     },
     {
-      "id": "ca-bd-en-f51e534b56",
+      "id": "ca-bd-en-4fdb10fe2d",
       "scope": "Bangladesh",
       "feedName": "Bangladesh Economy & Policy Wire",
       "language": "en",
       "date": "2026-12-23",
+      "title": "Cyberattacks disrupt Bangladesh banks amid digital finance boom",
+      "summary": "Cyberattacks disrupt Bangladesh banks amid digital finance boom Nikkei Asia",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWHVTVzcwSEx4aGltQ1ByaEZISFlLQ3JaWXZDOFJLdldiZkNaLVYzNnJURjFydjM3ZjZxSmMwa1hvVjByTzcwWEhXQzZkNVFONi03UGtMWE40aTVnTUFaVjdQV1BWTWlWWWlCNTdmdTg2aE9HdUVNMWVFOW82ZVNzNFdqZnp4ZUVRNnRrbXpZSWF2Wk5xRk81MFk0cy1PMEU2WGZpcGVQQktNVkt6WXNmSQ?oc=5",
+      "bcsTags": [
+        "Science & ICT",
+        "Bangladesh Affairs",
+        "Economy & Banking"
+      ]
+    },
+    {
+      "id": "ca-bd-en-f51e534b56",
+      "scope": "Bangladesh",
+      "feedName": "Bangladesh Economy & Policy Wire",
+      "language": "en",
+      "date": "2026-12-22",
       "title": "Bangladesh Bank probes 12 banks over cyberattacks amid fears of financial losses",
       "summary": "Bangladesh Bank probes 12 banks over cyberattacks amid fears of financial losses New Age BD",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTDJja0QwNW5DT05CT19zY0pxM1N1Rk1mcHVtXzIwVlJOTDF4TV9lNFE3YUY2akFhLTVISlVtMG5ZYjVoRE9qLUhnZV9YYWJ3bWpXbGFOcVNVdE9yNzZBN24xWnVLem5lQWtVOTVhVTVzbFE2VlpsbHBTamtCRm5VTFRRQkM5d2d1Q2diZkNGZC1Fb2FlWXpzSGVpNDB4OUtvUWMzU1g2eThSZmJJTDF4ZjNubnJRV0dzQlFnRjdxbmt2Ulk?oc=5",
@@ -182,7 +197,7 @@
       "scope": "Bangladesh",
       "feedName": "Bangladesh Economy & Policy Wire",
       "language": "en",
-      "date": "2026-12-22",
+      "date": "2026-12-21",
       "title": "Bangladesh banks suspend digital services amid cyberattacks, theft of customer funds",
       "summary": "Bangladesh banks suspend digital services amid cyberattacks, theft of customer funds TRT World",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1GbVZYM243dFJYRTBDWkpuT3JsSjhlQkd0WXFYdzd0aUhzdTk2UHJVNHRWeWdTWXZCZXZjdlNtQk04M0tEMWd1X0hfMmpsMUxjLXJyeFMzU3c?oc=5",
@@ -208,36 +223,6 @@
       ]
     },
     {
-      "id": "ca-bd-en-db3016bdcc",
-      "scope": "Bangladesh",
-      "feedName": "Bangladesh Economy & Policy Wire",
-      "language": "en",
-      "date": "2026-12-23",
-      "title": "AI-driven cyberattacks pound digital banking in Bangladesh",
-      "summary": "AI-driven cyberattacks pound digital banking in Bangladesh Asia News Network",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNLWI2UE9pNkhjLVViM211SnBqNnpCNWxlUDN0NmV2ZV9IdzV1bTJhN0VncGFma09wVVFqM2ZMYXlWVkh6YlBVWnZKYjRnSnlxdDZkUzRqa1E0WUdxWXRSek05d00wT1hwQUZBMFB1QmtBcTltR1k3ck9xT2c4d0FyOW1XcVdkNnFwV0ZrXw?oc=5",
-      "bcsTags": [
-        "Science & ICT",
-        "Economy & Banking",
-        "Bangladesh Affairs"
-      ]
-    },
-    {
-      "id": "ca-bd-en-1feac8ac57",
-      "scope": "Bangladesh",
-      "feedName": "Bangladesh Economy & Policy Wire",
-      "language": "en",
-      "date": "2026-12-22",
-      "title": "Bangladesh bank cyberattacks: steps customers should take to stay safe",
-      "summary": "Bangladesh bank cyberattacks: steps customers should take to stay safe bdglobaltimes.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORGs3c21RSlcyblhqbm1YV1UtMUxmRDNhdnVfbWx1ZExtQmVTRmRXalVPQVk2MHpXaVhOZ1lwTGNYOWFXUEZsV1ZZR2FmUUo4SGZrWEhkcGFaQ2Z6MUNZMEY3MGFYOVVkU2h1YVZlemZzN25ldEJBSnZSZWZ6NDc5REx0Ujdsd0JBUF9helNCeXBXMHFMSXZkY1BSYlppck5V?oc=5",
-      "bcsTags": [
-        "Bangladesh Affairs",
-        "Economy & Banking",
-        "Science & ICT"
-      ]
-    },
-    {
       "id": "ca-world-un-0cef2e1d60",
       "scope": "International",
       "feedName": "Global Diplomacy, UN & Summits",
@@ -250,34 +235,6 @@
         "International Affairs",
         "Economy & Banking",
         "Science & ICT"
-      ]
-    },
-    {
-      "id": "ca-world-un-9032be3eeb",
-      "scope": "International",
-      "feedName": "Global Diplomacy, UN & Summits",
-      "language": "en",
-      "date": "2026-12-16",
-      "title": "Sharpen your skills during lockdown with UN e-learning courses | United Nations Western Europe",
-      "summary": "Sharpen your skills during lockdown with UN e-learning courses | United Nations Western Europe Unric",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdGtiTWo5bEt6X3V1Q1FvZUg1OGZSZm5jTk5CV2ZsVFdYVHdGMmZSR3I1VDczczZaclk2bU5ORklUTDJuYTRzUll1LXd3WTdVaHRNRjR2c3RsUmVFQ3k0UW0wTjIwWWRzTENXV19XNzNyWWs3NkdZZDZFOWhXSkcwLW9ZOFY2VTZnWURGcE05N25xVzhRNmRaeGM0V2I?oc=5",
-      "bcsTags": [
-        "International Affairs",
-        "Society & Education"
-      ]
-    },
-    {
-      "id": "ca-world-un-e140bab85b",
-      "scope": "International",
-      "feedName": "Global Diplomacy, UN & Summits",
-      "language": "en",
-      "date": "2026-12-17",
-      "title": "Takeaways from the G20 Summit in Miami - CSIS | Center for Strategic and International Studies",
-      "summary": "Takeaways from the G20 Summit in Miami CSIS | Center for Strategic and International Studies",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5YMWtMRksyQXRyTmJoR2d6akU0NEhKek5Wc3p1LTZJYWpEZnp1UDFTc0dqcUVrdlJZazM2X2szWkRCR2FQQVBhMkt2anJiamNJcjB0Ym1ta0lvZ3prOVV4Rzd6cElWc0U?oc=5",
-      "bcsTags": [
-        "Bangladesh Affairs",
-        "International Affairs"
       ]
     },
     {
@@ -308,33 +265,6 @@
       ]
     },
     {
-      "id": "ca-world-un-6464d0c478",
-      "scope": "International",
-      "feedName": "Global Diplomacy, UN & Summits",
-      "language": "en",
-      "date": "2026-12-17",
-      "title": "They’re No Longer Bowing Before Trump at Home or Abroad",
-      "summary": "They’re No Longer Bowing Before Trump at Home or Abroad The New York Times",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNU0hXMGtUX3R2RF85dTRSSEo2WjUtdkpJNVNSYWVBU2xGNVRWU3NKSV9jZW0xQTUwR2JWZTh5QjFOZlhqcGx5NjltdlNWcGdfbmpic3hqUEgtbnd0SzU4bm1CX2llNk1HRmFJZEd1SHNKR1d5R2xuMzAxenZxdUo4b0NrMU5JSFJx?oc=5",
-      "bcsTags": [
-        "Bangladesh Affairs",
-        "International Affairs"
-      ]
-    },
-    {
-      "id": "ca-world-un-4d5679f2ee",
-      "scope": "International",
-      "feedName": "Global Diplomacy, UN & Summits",
-      "language": "en",
-      "date": "2026-12-18",
-      "title": "United Nations - Arms Control, Disarmament, Peace",
-      "summary": "United Nations - Arms Control, Disarmament, Peace Britannica",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNb0JMVTJXUUxyM3cxd3B6VEVOU0M0VnBuamVYdkh1eEFoMGxIdU1fbGVLeGI5M1VKRXg2NDZDWVVGMFRiOERTekd1SVBXclVLWlZlYmRnVDYxOWQxRmFrbzlUcjdjOEh0RllrdE9UZGFYUGdUWUFmX3NIRzI0WHRaVmN3?oc=5",
-      "bcsTags": [
-        "International Affairs"
-      ]
-    },
-    {
       "id": "ca-world-un-27419755fe",
       "scope": "International",
       "feedName": "Global Diplomacy, UN & Summits",
@@ -349,16 +279,56 @@
       ]
     },
     {
-      "id": "ca-sci-sports-1a64837733",
-      "scope": "Science & Sports",
-      "feedName": "Science, Tech, Awards & Sports Digest",
+      "id": "ca-world-un-335e597b03",
+      "scope": "International",
+      "feedName": "Global Diplomacy, UN & Summits",
+      "language": "en",
+      "date": "2026-12-21",
+      "title": "Secretary-General Meets with Permanent Representative of Viet Nam to United Nations",
+      "summary": "Secretary-General Meets with Permanent Representative of Viet Nam to United Nations UN Media",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1NUmpqaGF3ZVFNUnRBOFZ1cTVoUkVpMmEzQjBfM2FSaUc5YlBqTVNYMDN4SFQ5eWdmeXQxcndMdGdGelN5cmI0VmJWbHJqd0pkcHpiUG5vaDItNmdBa2JpbDFn?oc=5",
+      "bcsTags": [
+        "International Affairs"
+      ]
+    },
+    {
+      "id": "ca-world-un-fb74bb40cf",
+      "scope": "International",
+      "feedName": "Global Diplomacy, UN & Summits",
       "language": "en",
       "date": "2026-12-19",
-      "title": "UW Nobel laureate apologizes after AI review flags papers",
-      "summary": "UW Nobel laureate apologizes after AI review flags papers The Seattle Times",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSUM2SXdpVmJvRzItUDJTZ0VSWEt1OWUzZ0tmRVdfVXlFd0JYUlltTU5TUC11WDJMaXlKejlVZE10NE82UDZOWWFvdkZpSHVsemVqTDdvS1o2UzVBZTFWN1NFSm52a21xdEtwZ0UwR3dDa3lSZ3dxNGNwRlJXQ1NZVElzaTExaTY1ZlZ6NUwyMFkwQnl5b1lTSzgwNWlxY1hiaE53eEhIN3V4ZjhRX3c?oc=5",
+      "title": "30 years of action: Clearing the past, securing the future",
+      "summary": "30 years of action: Clearing the past, securing the future Welcome to the United Nations",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQd1ZwRmt2ZElpWUJLd1VVTHMtampBNHFrd1FuMkVKRUJJQXJscU92WElsTElWQ1hGaFJZSFpoSUN5cmxJN2dWc0NoVHdtcENPdXdaUC1vbkJPNTlhWTRyZndER21aVHhOdm5uTHFqMGdGOVBfUHRNZklSNjdBTXRGTTVn?oc=5",
       "bcsTags": [
-        "Science & ICT"
+        "International Affairs"
+      ]
+    },
+    {
+      "id": "ca-world-un-5f5f439d22",
+      "scope": "International",
+      "feedName": "Global Diplomacy, UN & Summits",
+      "language": "en",
+      "date": "2026-12-22",
+      "title": "Tytti Erästö: “Nobody Can Take Nuclear Threats Lightly”",
+      "summary": "Tytti Erästö: “Nobody Can Take Nuclear Threats Lightly” Welcome to the United Nations",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBscEdfTWJiOHBMeVRTRHNDRjRKNExYRmx6TXhmZWlyc0RRY2xmRXY1N2RSMGNyekhXWVVZbTV3dndhNUMyVzNyRWxMU1BqQlZKVTFuVThrbWFNQk1Lai1rbTR2ZG0tbHc?oc=5",
+      "bcsTags": [
+        "International Affairs"
+      ]
+    },
+    {
+      "id": "ca-world-un-05278831a4",
+      "scope": "International",
+      "feedName": "Global Diplomacy, UN & Summits",
+      "language": "en",
+      "date": "2026-12-18",
+      "title": "UN Inquiry Chair on Gaza and the West Bank: “State-Sanctioned Settler Crimes”",
+      "summary": "UN Inquiry Chair on Gaza and the West Bank: “State-Sanctioned Settler Crimes” Welcome to the United Nations",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBaNXlaaUdGOVotUlRFaGlrX0xmQjNacm1CWGxYdHlybXhwSE1qLWdxUXFVcjNrMGEtdHF0bDh0ZGh6c1JTZDFkSnd6a0NjUGphZmtZ?oc=5",
+      "bcsTags": [
+        "International Affairs",
+        "Economy & Banking"
       ]
     },
     {
@@ -376,30 +346,16 @@
       ]
     },
     {
-      "id": "ca-sci-sports-dd461c2633",
+      "id": "ca-sci-sports-1a64837733",
       "scope": "Science & Sports",
       "feedName": "Science, Tech, Awards & Sports Digest",
       "language": "en",
-      "date": "2026-12-16",
-      "title": "Dr David Baker won the Nobel Prize in Chemistry in 2024; now, AI might have found an error in his research paper | Hindustan Times",
-      "summary": "Dr David Baker won the Nobel Prize in Chemistry in 2024; now, AI might have found an error in his research paper | Hindustan Times Hindustan Times",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQY1NFcG9lN3pVN0FIdWxpbjFBdWFib3FTU291bTRDeWRrdDJMVGU5emdIZjZsV2xYUXdiQmJCVGlZQXNyejkzeGFJem5uTS1JczNnb3NJTTRqdzVVY1I2WWN1ZldTYUV1d2hLZkxsZ2xBSGxtUUwyaUlia1dqc2FScnBkaXhlYlFHaEd1ZjMxV2lseU9wWDFBejhJQ3BFMmtEUmlHVXR6MklBM3JhRGJFU1h6dWRCN1l2a2NkSXN5TUlobnZEb1I1Q2JYRnJFZExJS2VMU0w5N0YxQnlPUDN2NnNnSHJpc1F1YUpGSWRMYXJzZ1RLQnFmZk42VEhRS0Yyb0trMnh2RTk1N1cxbndVMWh4SHFqa1HSAZwCQVVfeXFMTUUwR2ZsMlEzSlpkWTNCUzQ1a1JYcXRLVF91TnByU2JQSnM2QmRacUdSMElHeU5xQUpGVGZuZW1FcHZvLXZzRXJ3V1pRVE5qZFpTaDZsTFlINnZMb2txSkRtc0dJMjZPZnFndmdsbEoxQVd1N3dNVFUzMUFvXy1HbVZjRUFVVGE5UFJHOGVVVlFia2RpYk5OUW5zeEFjWGhlMUR3SjBFWThJcFlpNHcxdU40MC1JR2h3WFpod3hTMUMxcG5RRzJhRzZKMGRuelFBOGJtV3R6anhMbkZvUjVQeXlxMVRsUEJvZWhVMHdfX2dCNDV4RmNCc1pIZHNUcGNvMHZkcTI1bnRvM29ieHdSMHV4dmlmRExoeEdwZi0?oc=5",
+      "date": "2026-12-19",
+      "title": "UW Nobel laureate apologizes after AI review flags papers",
+      "summary": "UW Nobel laureate apologizes after AI review flags papers The Seattle Times",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSUM2SXdpVmJvRzItUDJTZ0VSWEt1OWUzZ0tmRVdfVXlFd0JYUlltTU5TUC11WDJMaXlKejlVZE10NE82UDZOWWFvdkZpSHVsemVqTDdvS1o2UzVBZTFWN1NFSm52a21xdEtwZ0UwR3dDa3lSZ3dxNGNwRlJXQ1NZVElzaTExaTY1ZlZ6NUwyMFkwQnl5b1lTSzgwNWlxY1hiaE53eEhIN3V4ZjhRX3c?oc=5",
       "bcsTags": [
         "Science & ICT"
-      ]
-    },
-    {
-      "id": "ca-sci-sports-0c810dfb2d",
-      "scope": "Science & Sports",
-      "feedName": "Science, Tech, Awards & Sports Digest",
-      "language": "en",
-      "date": "2026-12-16",
-      "title": "FIFA confirms Peace Prize will be revamped",
-      "summary": "FIFA confirms Peace Prize will be revamped France 24",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNd1ExQTUyV0g1STRIS1NEczY5WTBCcDRpQ0lhcUozY1p4MXl6VGs5YjlQVFJQeW8tNHV5Mi1PbS1uTlNJSXlKdnhrcHVmUElELUR0QzVIUGQ5LU5lLXJhTk55NC1nNjhOb250MC01enlzR0ZYY29MTUtVWEdzb0E2MDc2MkgwUHNnY0lFVU82NE5jR0k?oc=5",
-      "bcsTags": [
-        "Bangladesh Affairs",
-        "International Affairs"
       ]
     },
     {
@@ -416,24 +372,11 @@
       ]
     },
     {
-      "id": "ca-sci-sports-14c1877d85",
-      "scope": "Science & Sports",
-      "feedName": "Science, Tech, Awards & Sports Digest",
-      "language": "en",
-      "date": "2026-12-16",
-      "title": "Claudia Sheinbaum | Education, Policies, & Biography",
-      "summary": "Claudia Sheinbaum | Education, Policies, & Biography Britannica",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5NWTJnTjdBajhlODR0bC1mMWd5dTAyUDVkSGVIRTI4T01SaVNmdVFreFJyY19oUGR0UWJTT3g1N0ZSM1IzWWgydW1aR2dHdzU1SDRnX2N3blNlNldNSFQ2SUdVS2Y?oc=5",
-      "bcsTags": [
-        "Society & Education"
-      ]
-    },
-    {
       "id": "ca-sci-sports-60446388f0",
       "scope": "Science & Sports",
       "feedName": "Science, Tech, Awards & Sports Digest",
       "language": "en",
-      "date": "2026-12-18",
+      "date": "2026-12-17",
       "title": "UAF researchers receive federal award to develop wheat that grows in Alaska climate",
       "summary": "UAF researchers receive federal award to develop wheat that grows in Alaska climate Alaska's News Source",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQTBXRVZJbEZWZk5vOTBMRVAwVFp1N1RrMERwenpLODFCekJvYlFQMzhBOVc3SHpULWtNRUdZaVMxMmd5aXpPR2lnMkVEbGdncng4VDBXRTI4MXhnTVpMTkxfUkZmaUtmQklkYUhRX2JneTRCTFVSaVFJaEtSZUZUYkE5cEFLRXgxbG9aaXpjaWlRTTE1SDhsR3pkNS1mbDN4dVJpWnVjZmQ2QzZvVlJESWJKZFppMElrZDRmYTFhTUvSAdQBQVVfeXFMUG9IR1Q4VjJEUHhlVHVhNGhLbjMteXkwQm9Eb19sOHl3SUVrU0N2azJiRUdYek4wWnIwdjRKXzNHdEx3UGNrWFhUZnAzbVhEbFZmeGMxZ09UT1IzY0Vtdi13NzE0UFdFdkVSZC12Q1RQck5pRkNxMUVYZ05POHI0cWhCOWlHdURDNWVCckRVbHJTODQwdk4tdkw2S1NEcTRXLWlnSmxWTjVaSXFqR2RWUDd0NnIzNHR2aENzdERpdWtwT3ZFcFBjN0lHMVhGajE1ekhVQVQ?oc=5",
@@ -442,14 +385,56 @@
       ]
     },
     {
-      "id": "ca-sci-sports-47e3d58604",
+      "id": "ca-sci-sports-f3ef1f3c6b",
+      "scope": "Science & Sports",
+      "feedName": "Science, Tech, Awards & Sports Digest",
+      "language": "en",
+      "date": "2026-12-20",
+      "title": "'Alone in the world': Peruvians bury landslide victims as search goes on",
+      "summary": "'Alone in the world': Peruvians bury landslide victims as search goes on Reuters",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1hUjgtbXk5djdydUhkeV9oSnVVa0NhVWZXT2xRYTRIN1VacFYydW9jRHBfY1ZKVm5zTkFtQTFJaHdTbWp5YURVSS01MElXelFPM2VGd3hZcVNjYTF1SnlRdQ?oc=5",
+      "bcsTags": [
+        "Bangladesh Affairs",
+        "International Affairs"
+      ]
+    },
+    {
+      "id": "ca-sci-sports-7e995b2585",
+      "scope": "Science & Sports",
+      "feedName": "Science, Tech, Awards & Sports Digest",
+      "language": "en",
+      "date": "2026-12-18",
+      "title": "Opinion | We’re About to Find Out Just How Much Scientific Research Is Fraudulent",
+      "summary": "Opinion | We’re About to Find Out Just How Much Scientific Research Is Fraudulent The New York Times",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE43S21pd2Vma0dTUTNUVGVtamN2OEtfWG5Nem1BVUcwQmxPUlBGY3owWU1Jamg5TnFxTkdJNnprQzNpTkRrcVpEQjR1QmV0MVhBSUVTdm9uaGtHSXhEZTZsTDhkdzhaN3I0d3FwVVBURHVGMy05ZzJPVg?oc=5",
+      "bcsTags": [
+        "Bangladesh Affairs",
+        "International Affairs"
+      ]
+    },
+    {
+      "id": "ca-sci-sports-6d688902d3",
       "scope": "Science & Sports",
       "feedName": "Science, Tech, Awards & Sports Digest",
       "language": "en",
       "date": "2026-12-16",
-      "title": "Nobel laureate David Baker's research paper comes under scrutiny after AI audit flags 'computer-generated' data",
-      "summary": "Nobel laureate David Baker's research paper comes under scrutiny after AI audit flags 'computer-generated' data Deccan Herald",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPb0dGdEhEWTdJLWVpR05vVXM1SVRpTXhJa2N0ZW4xQ2lGYk94TkRWVFdTNWdYRko5eVdwbEN6Sm5MdHVNcmg5eDFjWl9fMmJoR2FJSHFhZXdCbE9QRlotaG5OeExPYWNqWmV5Z3JXdmt4X3g0TWc0WWRsRWJIZFhYdDVYZjJHeUdYZndxVUdSOHJVVUNUZG1VY1c1ZXViZXB0MGRQbUktWjhUeHdoYlFqNGNPRHhZbzdaN1ZqMktyMmpTOXp6Q2JJMV8wUDVYaXBVa18xUWxqZjlRMlhUSTI0TVpoaVcySEhTb1N3?oc=5",
+      "title": "FIFA Overhauls 'Trump Peace Prize' to Establish Criteria for 'Football Contributions'",
+      "summary": "FIFA Overhauls 'Trump Peace Prize' to Establish Criteria for 'Football Contributions' news.sbs.co.kr",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1JemExVXFOZm9yYW1lWk1HZ3J0ZTUwbXV6VnlOV1NsMFl1dzY4TlczakZ3eEFlTDZzSGRYMWoxZWJQcTlOWDQ2emNRb01xZURDdE5mY0lfd0ZlRzd4c2VYUkFaOEJBbDlUeDNXcE9B?oc=5",
+      "bcsTags": [
+        "Bangladesh Affairs",
+        "International Affairs"
+      ]
+    },
+    {
+      "id": "ca-sci-sports-840918b97b",
+      "scope": "Science & Sports",
+      "feedName": "Science, Tech, Awards & Sports Digest",
+      "language": "en",
+      "date": "2026-12-22",
+      "title": "OpenAI agents staged a virtual wedding and created a 'daughter' model",
+      "summary": "OpenAI agents staged a virtual wedding and created a 'daughter' model Reuters",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE15ZUZYVUFENUFjd3YwbzhNc2lhaUVkNkhsV3FEUmQtUnM1TERYN1dKbi05VW9qWnl4Vk9uSXpObEFhYVdjMm1tOE1IdVZ0aEpKRVpMYjVHQ2FDQzN1SVhzblJuZG9sSFU?oc=5",
       "bcsTags": [
         "Science & ICT"
       ]

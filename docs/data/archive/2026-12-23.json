@@ -1,5 +1,1316 @@
 [
   {
+    "id": "new-age-bd-db5bbeddde",
+    "date": "2026-12-23",
+    "newspaperId": "new-age-bd",
+    "newspaper": "New Age Bangladesh",
+    "shortName": "New Age",
+    "region": "BD English",
+    "language": "en",
+    "section": "Editorial & Opinion",
+    "accent": "#334155",
+    "paywall": false,
+    "title": "New Age | The Outspoken Daily",
+    "author": "Editorial Desk",
+    "publishedAt": "Wed, 23 Dec 2026 06:17:39 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE50cG5JRFdSbFFYQ1ZiME5PM2JfRmNEbkI1cDdGbWY0TG9FYkJEeDE5a2dTT2o3aEhkTkF5LUxsSFBsSjJ4ZUtETE9ZTzBZSzU0dHFN?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "New Age | The Outspoken Daily New Age BD",
+        "bn": "নতুন যুগ | স্পষ্টভাষী দৈনিক নিউ এইজ বিডি"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "New Age | The Outspoken Daily New Age BD"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (New Age Bangladesh): \"New Age | The Outspoken Daily\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"New Age | The Outspoken Daily\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of New Age Bangladesh highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"New Age | The Outspoken Daily\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "New Age | The Outspoken Daily New Age BD",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "manabzamin-bn-eeaee8d3b0",
+    "date": "2026-12-23",
+    "newspaperId": "manabzamin-bn",
+    "newspaper": "Manab Zamin (মানবজমিন)",
+    "shortName": "মানবজমিন",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "মতামত ও সম্পাদকীয়",
+    "accent": "#b91c1c",
+    "paywall": false,
+    "title": "টেন্ডার নিয়ে কী হচ্ছে",
+    "author": "Editorial Desk",
+    "publishedAt": "Wed, 23 Dec 2026 19:21:43 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQWk5vc2E0MGJOYjhONmhPTDNraHBxRlE2REtqQWFGSjhhYmhQaHRpRmlGTHIyLUZiM1dndzZ4SlF0R0xTLW5QV3hEZmtIYUVuUC1mT3J1MTE4YkhmYnpBVkhFTlo4SG5Qc1pRd2h0M1JDOThMOGJjOGtFMF9jU1ZiLXU4WlpPM3FjSjl2bHB3cmwxV19vWU92U3I5aGk0WlpiQzRqNGU4dXJlTm9ucE5pdzNlTlQ3aVkzTl9abUNnWkxFOVhveGhfYTV4Wldib2NZRjBLV2VSOG1vOXY5eklfR3RZb2IxazdiSUV6eXNIWG1PYUlBN2Fuc3UtNS1Odm5JUTBpNkVldkVoZk1ZdUh0WDYxcEc0S1VJdFlVMmRJWmxsajZZTzRTYkp3?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "টেন্ডার নিয়ে কী হচ্ছে Manab Zamin",
+        "bn": "টেন্ডার নিয়ে কী হচ্ছে Manab Zamin"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Manab Zamin (মানবজমিন): টেন্ডার নিয়ে কী হচ্ছে",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "টেন্ডার নিয়ে কী হচ্ছে Manab Zamin"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"টেন্ডার নিয়ে কী হচ্ছে\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Manab Zamin (মানবজমিন) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"টেন্ডার নিয়ে কী হচ্ছে\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "manabzamin-bn-60b7fc9b1d",
+    "date": "2026-12-23",
+    "newspaperId": "manabzamin-bn",
+    "newspaper": "Manab Zamin (মানবজমিন)",
+    "shortName": "মানবজমিন",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "মতামত ও সম্পাদকীয়",
+    "accent": "#b91c1c",
+    "paywall": false,
+    "title": "ধানক্ষেতের আইলে রঙমিস্ত্রির মরদেহ",
+    "author": "Editorial Desk",
+    "publishedAt": "Wed, 23 Dec 2026 19:21:46 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiugNBVV95cUxNRFlYb0lMSGl0TUk0YVNoNG5qb2w1NVFqa3NfS3FjVnlLeHJHRXFVdXNKUU9Hd1k0YmVPS0gtOFlaNlNCbEJ6STlZNjRfbFJudGwyc1FOR0RMaE5Dc0lKOGhLYjllQ2NvVm9pUldoUS1DVW5QNXp1Ui1pR0FwNnVacFd4eUFGOUgxR0U5UFp5Z2xRdVBRU2RCSDIwYlIzRzlPYllaalc0OGdYblVGTGpzSVlfSnB4TWdScjVYLXc4ODVvems2SEQxWkp5SnVaZVpaclFJR1ZFckd0NjBma1lEN0pBUVhfbXZqenM1SkxNSS0xa0JXN2JpWHk3T3E5VFB3d3Fsc2lHQ1F4S2gzYVZPVDNpLVVDeHY5aUNWVVYzVXhfN3Y2N19hVW9iSkNPX2pSNy1XWEg4a3NiX1hGazAtTUF4aDUxdnUwVVkweGdQWmVSUnRMT24tTUtLYmFGLTBhenhQWDdUbXZ1R3pQODllZkNMandMTk9KdE91T1dEWDNhRE4wS2UtbkRoMkpUSF8tcVhyRll6VDRONFQ2TlhsTFZrb3RJMkdtbkozQXNaX2VsZC1fd005R1V3?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "ধানক্ষেতের আইলে রঙমিস্ত্রির মরদেহ Manab Zamin",
+        "bn": "ধানক্ষেতের আইলে রঙমিস্ত্রির মরদেহ Manab Zamin"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Manab Zamin (মানবজমিন): ধানক্ষেতের আইলে রঙমিস্ত্রির মরদেহ",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "ধানক্ষেতের আইলে রঙমিস্ত্রির মরদেহ Manab Zamin"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"ধানক্ষেতের আইলে রঙমিস্ত্রির মরদেহ\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Manab Zamin (মানবজমিন) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"ধানক্ষেতের আইলে রঙমিস্ত্রির মরদেহ\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "dhaka-tribune-1d6927f041",
+    "date": "2026-12-23",
+    "newspaperId": "dhaka-tribune",
+    "newspaper": "Dhaka Tribune",
+    "shortName": "Dhaka Tribune",
+    "region": "BD English",
+    "language": "en",
+    "section": "Editorial & Op-Ed",
+    "accent": "#b91c1c",
+    "paywall": false,
+    "title": "A failure to respect our heritage",
+    "author": "Editorial Desk",
+    "publishedAt": "Wed, 23 Dec 2026 07:34:31 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdjRWQlNmNGFROXFZUHVUekFoci1Ebk82QVF1WnpvdUtsMXpZY2lpT2hlbzlkMDlNVjZDWGkzVGJyQzM2bVJRVU5yT1BqQ0NPR2N3WVZZMzNOdUtJcWY4cWdWUU1rX25BeGRDU2tScXJGdzlrRnpaVGI3QUdNZF8wclNRTG9WaGNZTm9nOGFmckI?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "A failure to respect our heritage Dhaka Tribune",
+        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "A failure to respect our heritage Dhaka Tribune"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (Dhaka Tribune): \"A failure to respect our heritage\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "A failure to respect our heritage Dhaka Tribune"
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"A failure to respect our heritage\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Dhaka Tribune highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"A failure to respect our heritage\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "A failure to respect our heritage Dhaka Tribune",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "prothom-alo-bn-c5cff858bd",
+    "date": "2026-12-23",
+    "newspaperId": "prothom-alo-bn",
+    "newspaper": "Prothom Alo (প্রথম আলো)",
+    "shortName": "প্রথম আলো",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "মতামত ও সম্পাদকীয়",
+    "accent": "#dc2626",
+    "paywall": false,
+    "title": "এইভাবে উসকানি দিয়ে কি ফিরতে পারবেন নেতানিয়াহু",
+    "author": "Editorial Desk",
+    "publishedAt": "Wed, 23 Dec 2026 02:00:00 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9oRGp5djFnOVFXSllieUVmQTFHTGlveGcxR1JqT1puQkNET0VycTlXS3hNd0lCc0RPUGtqSmllU0tweTJkMlpxUS14SE1RWDVtQ3Ntd3prT0FLVTV0TkdVZFBB0gFvQVVfeXFMUFNlZDRfUmRCZ0tSYXZWUEQzS2dHcWhURW03WUR4blNkQmJza19sbnVnRDFib1lza0RfeGY4X1lHb1c4eGxnR1ktcDBZUWtheWJiN3V4VkV3RGI0ZVYtZnhSckxzSE5jdXRtUVRsbENZ?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "এইভাবে উসকানি দিয়ে কি ফিরতে পারবেন নেতানিয়াহু প্রথম আলো",
+        "bn": "এইভাবে উসকানি দিয়ে কি ফিরতে পারবেন নেতানিয়াহু প্রথম আলো"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Prothom Alo (প্রথম আলো): এইভাবে উসকানি দিয়ে কি ফিরতে পারবেন নেতানিয়াহু",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "এইভাবে উসকানি দিয়ে কি ফিরতে পারবেন নেতানিয়াহু প্রথম আলো"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"এইভাবে উসকানি দিয়ে কি ফিরতে পারবেন নেতানিয়াহু\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Prothom Alo (প্রথম আলো) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"এইভাবে উসকানি দিয়ে কি ফিরতে পারবেন নেতানিয়াহু\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "samakal-bn-9aa67a0e1d",
+    "date": "2026-12-23",
+    "newspaperId": "samakal-bn",
+    "newspaper": "Samakal (সমকাল)",
+    "shortName": "সমকাল",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও মতামত",
+    "accent": "#7c3aed",
+    "paywall": false,
+    "title": "এক বস্তা চালে এক শিশুর ভবিষ্যৎ",
+    "author": "Editorial Desk",
+    "publishedAt": "Wed, 23 Dec 2026 01:19:00 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiiANBVV95cUxONEtLWnZVYmxJUkxnLW91N0REVXV5UTRIenJoaGtNaHh2MFVhRVdhS19NaEdnSi1mM05rVWZ6dGpwclN6N2tlcXhYZFF3Y2NvVkhvRWRkUTEtWEVIMWhzNFVzaHZEN204ZmtWT2x4WjBqZzY4V25MR2d4VE9PbGFFNXYxejlSc05IYThlQkhMR1EwQmNublRRakhyWUN6R0NFUXFacFpDZ29Vdk5BTWpmX2stWDVfVXpzSkxtZ3Q4c2wzNi1qdTlTV3lCczVETnRUZVd1dWxiZGZDdlp0NjV4dWNmTHl5NGdBTDVnWEtkb0xKbjVUTTJuQVNmc1UxN2E4YXlQTXNodGw1Um1EUDl1YWdQVGlscTJtbTBqdThKSjF4eGVoZmlGZ2NNZjdtQnFFOXV5anRINS0zNmp4WGlycU4td3BYTGJUczJWUXh6cFdvOC1OM18yRnRsd0JOYjA3Z0VHQV9rSHJnZE5waW9UV2NhTFR1R1lfaG5BcWRtd1VRSWpsdUFHXw?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "এক বস্তা চালে এক শিশুর ভবিষ্যৎ SAMAKAL",
+        "bn": "এক বস্তা চালে এক শিশুর ভবিষ্যৎ SAMAKAL"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Samakal (সমকাল): এক বস্তা চালে এক শিশুর ভবিষ্যৎ",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "এক বস্তা চালে এক শিশুর ভবিষ্যৎ SAMAKAL"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"এক বস্তা চালে এক শিশুর ভবিষ্যৎ\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Samakal (সমকাল) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"এক বস্তা চালে এক শিশুর ভবিষ্যৎ\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "bangla-tribune-bn-ec99cfefd2",
+    "date": "2026-12-23",
+    "newspaperId": "bangla-tribune-bn",
+    "newspaper": "Bangla Tribune (বাংলা ট্রিবিউন)",
+    "shortName": "বাংলা ট্রিবিউন",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "কলাম ও মতামত",
+    "accent": "#c2410c",
+    "paywall": false,
+    "title": "নারীর পথচলা ও ধর্ষকামী সমাজ",
+    "author": "Editorial Desk",
+    "publishedAt": "Wed, 23 Dec 2026 08:00:00 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxQb056M04wby1zdjhOMVZzZ3NuYUY1aXlESFVZZjI1bzZ3T2JtcVh3S1ZaLUNlenFDQWd3R0JPRDVhdkFmX2ZmSHpvbHQybTJxWDZtaS1hMVNmelVMYVQtZWJ2YXNaUTFBMzRucEdZeTlDTTJ0b0J2N3dqS2hSWUJPU0tEUXFucnRyeEFPN3JtSDRvVVUwQ1I3MllFZzNZNHFBLWFNU0ozZzAwZFJIc1FWclRLSmtVWUVFSGJ3b3QtNjU2RDNGbVBoQkRkWmdaWnlGb0RVTTVYUHlsNF9oOENSU2I4Z09TOFVwQnhBYVJaRi1DaFM2M2IwUGk0R04xdGg1bUpsT2Nkekx6VE1sVmZ2Rll4NHV3WmlPVlNHbzNqYVFmYmg0U2ptVjBRRlVublJ6R1haOHBpRHMxUFBzU2w2RWItbE14TUN2cVlpRHpDMkpfeFljZXY3cHBab05MaHFuR3BFZk9mbHR2VjUtQ1ROXzFB0gH3AkFVX3lxTE9nY3BWc01LS2ZNWUlxbkUxRXYyRU9ZcG4xcVBtb3lKcEhWVUlaRG5aM0VoT0VtMlpGYTlLRUhqc25WZFFrSHdQQ0NfUXcyM1lJdm1DX2V5NmY3S1hwMjZ6ajdSMWhHQzlyeC0xYlNEcEJlbGNLQVR5ODdEV2lmUnE5NXZWUnJxOTVQQ0x4YjNtd0cweHRjaHYzLXBKcjhyYU9QTVBkdWV0NVpGYnZPWU5zRGVwUUpDV0hUUzlNUzlncktfa0FhR0c2S2E0NEd5bkV1aVhhWnZ2bzI5eHEtQ3VpeDJkeHFldkFQX2JLUHBkNjBtVGFhbk5QTGRVOXRzU1FOcnIyMU5aVFZNWHc0SVd2Sm5DM2piSzI3SHNOWmkyZ184WC11TVEwTkJtZFlrUDJUMEoyb1N0N01OTUpLYTV3U0l0eUVmS21DTDlJOURNNmt6eXkyYlRXSkFaNEJ2bWs5R2E3dDZWb0hjUVM3SU9vTUZETlVCSQ?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "নারীর পথচলা ও ধর্ষকামী সমাজ Bangla Tribune",
+        "bn": "নারীর পথচলা ও ধর্ষকামী সমাজ Bangla Tribune"
+      }
+    ],
+    "bcsTags": [
+      "Society & Education"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "Core theme from Bangla Tribune (বাংলা ট্রিবিউন): নারীর পথচলা ও ধর্ষকামী সমাজ",
+      "Relevant for BCS Society & Education preparation."
+    ],
+    "summaryBn": [
+      "নারীর পথচলা ও ধর্ষকামী সমাজ Bangla Tribune"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "নারীর পথচলা ও ধর্ষকামী সমাজ Bangla Tribune"
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"নারীর পথচলা ও ধর্ষকামী সমাজ\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Bangla Tribune (বাংলা ট্রিবিউন) highlighting urgent reforms related to Society & Education."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"নারীর পথচলা ও ধর্ষকামী সমাজ\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "guardian-opinion-c639e0727a",
+    "date": "2026-12-23",
+    "newspaperId": "guardian-opinion",
+    "newspaper": "The Guardian (UK)",
+    "shortName": "The Guardian",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinion & Editorial",
+    "accent": "#052962",
+    "paywall": false,
+    "title": "As a single working parent, my dilemma is heat, eat or drive to work – it’s impossible to afford all three | Caroline",
+    "author": "Caroline",
+    "publishedAt": "Wed, 23 Dec 2026 17:00:37 GMT",
+    "sourceUrl": "https://www.theguardian.com/commentisfree/2026/dec/23/single-working-mum-northern-ireland-costs-pip-payments-caring",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "My autistic daughter and I are struggling in Northern Ireland. Losing her Pip payments will soon trap me between caring and earning, too",
+        "bn": "আমার অটিস্টিক মেয়ে এবং আমি উত্তর আয়ারল্যান্ডে সংগ্রাম করছি। তার পিপ পেমেন্ট হারানো খুব শীঘ্রই আমাকে যত্ন নেওয়া এবং উপার্জনের মধ্যে ফাঁদে ফেলবে"
+      },
+      {
+        "original": "Caroline is part of Changing Realities , a collaboration of more than 200 parents and carers on a low income, researchers at the University of Glasgow and Child Poverty Action Group",
+        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+      },
+      {
+        "original": "Every school morning starts with the same question: will she go in today? My daughter is 15, autistic and lives with emotionally-based school avoidance. Some mornings she makes it in. Others, she can’t get through the door. Either way, by 8am I’ve already started doing the sums: is there enough diesel in the car to get us there, enough oil in the tank to heat the house tonight, enough money for food? In order to purchase oil, I put the diesel on credit card – it’s kicking one bill down the road to pay another.",
+        "bn": "প্রতিটি স্কুলের সকাল একই প্রশ্ন দিয়ে শুরু হয়: সে কি আজ প্রবেশ করবে? আমার মেয়ের বয়স 15, অটিস্টিক এবং আবেগ-ভিত্তিক স্কুল পরিহারের সাথে জীবনযাপন করে। কিছু সকালে সে প্রবেশ করে। অন্যরা, সে দরজা দিয়ে যেতে পারে না। যেভাবেই হোক, সকাল 8টা নাগাদ আমি ইতিমধ্যেই অঙ্কগুলি করা শুরু করেছি: গাড়িতে কি যথেষ্ট ডিজেল আছে আমাদের সেখানে পৌঁছানোর জন্য, আজ রাতে বাড়ি গরম করার জন্য ট্যাঙ্কে পর্যাপ্ত তেল, খাবারের জন্য পর্যাপ্ত টাকা আছে? তেল কেনার জন্য, আমি ক্রেডিট কার্ডে ডিজেল রেখেছি - এটি একটি বিলকে অন্যটি পরিশোধ করতে রাস্তার নিচে লাথি দিচ্ছে।"
+      },
+      {
+        "original": "We used to talk about families having to choose between heating and eating. In rural Northern Ireland (NI), that simply doesn’t cut it any more: it’s now heat, eat or get to work. Doing all three feels impossible. Getting to work has become one of the biggest bills I face.",
+        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+      }
+    ],
+    "bcsTags": [
+      "Society & Education"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "My autistic daughter and I are struggling in Northern Ireland.",
+      "Losing her Pip payments will soon trap me between caring and earning, too Caroline is part of Changing Realities , a collaboration of more than 200 parents and carers on a low income, researchers at the University of Glasgow and Child Poverty Action Group Every school morning starts with the same question: will she go in today?",
+      "My daughter is 15, autistic and lives with emotionally-based school avoidance."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Guardian (UK)): \"As a single working parent, my dilemma is heat, eat or drive to work – it’s impossible to afford all three | Caroline\" — এই সম্পাদকীয়টি বিসিএস-এর Society & Education অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "She is part of Changing Realities , a collaboration of more than 200 parents and carers on a low income, researchers at the University of Glasgow and Child Poverty Action Group"
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"As a single working parent, my dilemma is heat, eat or drive to work – it’s impossible to afford all three | Caroline\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Guardian (UK) highlighting urgent reforms related to Society & Education."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"As a single working parent, my dilemma is heat, eat or drive to work – it’s impossible to afford all three | Caroline\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "My autistic daughter and I are struggling in Northern Ireland. Losing her Pip payments will soon trap me between caring and earning, too",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "guardian-opinion-f8cc39b479",
+    "date": "2026-12-23",
+    "newspaperId": "guardian-opinion",
+    "newspaper": "The Guardian (UK)",
+    "shortName": "The Guardian",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinion & Editorial",
+    "accent": "#052962",
+    "paywall": false,
+    "title": "Step away from the vol-au-vent! Why I say you should rethink smoked salmon this Christmas | Cody Dahler",
+    "author": "Cody Dahler",
+    "publishedAt": "Wed, 23 Dec 2026 15:31:30 GMT",
+    "sourceUrl": "https://www.theguardian.com/commentisfree/2026/dec/23/smoked-salmon-fish-christmas-factory-farm-chemicals",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "That nice bit of fish inside your puff pastry? It’s actually factory-farmed, dyed pink and bathed in chemicals. Time to take a stand",
+        "bn": "আপনার পাফ প্যাস্ট্রির ভিতরে মাছের সেই সুন্দর বিট? এটি আসলে কারখানা-চাষিত, গোলাপী রঙে রঙ করা এবং রাসায়নিকগুলিতে স্নান করা। অবস্থান নেওয়ার সময়"
+      },
+      {
+        "original": "Right, we need to talk about your mum’s festive vol-au-vent because they’ve been sullied. These puffed-pastry pockets of deceit have been a staple of Christmas buffets for decades, not least because they make us feel “posh”. But most of us aren’t aware that the filling of choice depends on pigments to turn it pink, tonnes of antibiotics , and enough formaldehyde to qualify as a Damien Hirst exhibit.",
+        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+      },
+      {
+        "original": "I’m talking about smoked salmon – the UK’s top food export last year, generating sales of £828m.",
+        "bn": "আমি স্মোকড স্যামনের কথা বলছি - গত বছর যুক্তরাজ্যের শীর্ষ খাদ্য রপ্তানি, যা £828m বিক্রি করেছে।"
+      }
+    ],
+    "bcsTags": [
+      "Economy & Banking"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "That nice bit of fish inside your puff pastry?",
+      "It’s actually factory-farmed, dyed pink and bathed in chemicals.",
+      "Time to take a stand Right, we need to talk about your mum’s festive vol-au-vent because they’ve been sullied."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Guardian (UK)): \"Step away from the vol-au-vent! Why I say you should rethink smoked salmon this Christmas | Cody Dahler\" — এই সম্পাদকীয়টি বিসিএস-এর Economy & Banking অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Step away from the vol-au-vent! Why I say you should rethink smoked salmon this Christmas | Cody Dahler\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Guardian (UK) highlighting urgent reforms related to Economy & Banking."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Step away from the vol-au-vent! Why I say you should rethink smoked salmon this Christmas | Cody Dahler\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "That nice bit of fish inside your puff pastry? It’s actually factory-farmed, dyed pink and bathed in chemicals. Time to take a stand",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "guardian-opinion-cb946cde25",
+    "date": "2026-12-23",
+    "newspaperId": "guardian-opinion",
+    "newspaper": "The Guardian (UK)",
+    "shortName": "The Guardian",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinion & Editorial",
+    "accent": "#052962",
+    "paywall": false,
+    "title": "I lost an election and ended up in parliament for life. This is why the Lords needs reform | Jason Stockwood",
+    "author": "Jason Stockwood",
+    "publishedAt": "Wed, 23 Dec 2026 12:00:32 GMT",
+    "sourceUrl": "https://www.theguardian.com/commentisfree/2026/dec/23/lords-reform-parliament-peers-expertise",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "While peers like me may bring expertise, the question isn’t whether reform is needed, but whether plans are ambitious enough",
+        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+      },
+      {
+        "original": "Jason Stockwood is a Labour peer in the House of Lords",
+        "bn": "জেসন স্টকউড হাউস অফ লর্ডসের একজন শ্রম সমকক্ষ"
+      },
+      {
+        "original": "I came to politics relatively late in life. After a decent career in business, I was concerned about the shift to the right in our national politics, which I considered symptomatic of decades of failure in our economic and political systems. I felt a personal obligation to do something about it, and that motivation remains undiminished.",
+        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+      },
+      {
+        "original": "In May 2025 I asked the people of Greater Lincolnshire to elect me as their mayor for a four-year term. They comprehensively declined my offer, but five months later, I was appointed to the House of Lords to serve as minister for investment. Having failed to secure a democratic mandate but proven both my ability and party loyalty, I had acquired an unelected role for life. The irony hasn’t entirely escaped me.",
+        "bn": "2025 সালের মে মাসে আমি গ্রেটার লিংকনশায়ারের জনগণকে তাদের চার বছরের মেয়াদের জন্য তাদের মেয়র নির্বাচিত করতে বলেছিলাম। তারা ব্যাপকভাবে আমার প্রস্তাব প্রত্যাখ্যান করেছিল, কিন্তু পাঁচ মাস পরে, আমি বিনিয়োগের মন্ত্রী হিসাবে কাজ করার জন্য হাউস অফ লর্ডসে নিযুক্ত হই। একটি গণতান্ত্রিক ম্যান্ডেট নিশ্চিত করতে ব্যর্থ হয়েও আমার যোগ্যতা এবং দলীয় আনুগত্য উভয়ই প্রমাণ করে, আমি জীবনের জন্য একটি অনির্বাচিত ভূমিকা অর্জন করেছি। বিড়ম্বনা আমাকে পুরোপুরি এড়ায়নি।"
+      }
+    ],
+    "bcsTags": [
+      "Governance & Law",
+      "Science & ICT",
+      "Society & Education"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "While peers like me may bring expertise, the question isn’t whether reform is needed, but whether plans are ambitious enough Jason Stockwood is a Labour peer in the House of Lords I came to politics relatively late in life.",
+      "After a decent career in business, I was concerned about the shift to the right in our national politics, which I considered symptomatic of decades of failure in our economic and political systems.",
+      "I felt a personal obligation to do something about it, and that motivation remains undiminished."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Guardian (UK)): \"I lost an election and ended up in parliament for life. This is why the Lords needs reform | Jason Stockwood\" — এই সম্পাদকীয়টি বিসিএস-এর Governance & Law, Science & ICT, Society & Education অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "I felt a personal obligation to do something about it, and that motivation remains undiminished."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "In May 2025 I asked the people of Greater Lincolnshire to elect me as their mayor for a four-year term."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "Having failed to secure a democratic mandate but proven both my ability and party loyalty, I had acquired an unelected role for life."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "Jason Stockwood , Baron Stockwood, of Great Grimsby and Cleethorpes in the County of Lincolnshire, is a technology entrepreneur, fellow at Oxford University and former chair of Grimsby Town FC"
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"I lost an election and ended up in parliament for life. This is why the Lords needs reform | Jason Stockwood\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Guardian (UK) highlighting urgent reforms related to Governance & Law."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"I lost an election and ended up in parliament for life. This is why the Lords needs reform | Jason Stockwood\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "While peers like me may bring expertise, the question isn’t whether reform is needed, but whether plans are ambitious enough",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "bbc-world-7f78413c09",
+    "date": "2026-12-23",
+    "newspaperId": "bbc-world",
+    "newspaper": "BBC News World",
+    "shortName": "BBC World",
+    "region": "World English",
+    "language": "en",
+    "section": "World & Analysis",
+    "accent": "#991b1b",
+    "paywall": false,
+    "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+    "author": "Editorial Desk",
+    "publishedAt": "Wed, 23 Dec 2026 16:56:28 GMT",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
+        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (BBC News World): \"Hezbollah supporters disrupt Beirut airport access as protests intensify\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Hezbollah supporters disrupt Beirut airport access as protests intensify\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of BBC News World highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Hezbollah supporters disrupt Beirut airport access as protests intensify\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "bbc-world-82ecd80653",
+    "date": "2026-12-23",
+    "newspaperId": "bbc-world",
+    "newspaper": "BBC News World",
+    "shortName": "BBC World",
+    "region": "World English",
+    "language": "en",
+    "section": "World & Analysis",
+    "accent": "#991b1b",
+    "paywall": false,
+    "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+    "author": "Editorial Desk",
+    "publishedAt": "Wed, 23 Dec 2026 16:02:19 GMT",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
+        "bn": "আর্নল্ড শোয়ার্জনেগার প্রশংসিত অভিনেতা এবং পরিচালকের প্রতি শ্রদ্ধা নিবেদনকারী তারকাদের মধ্যে একজন।"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (BBC News World): \"Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of BBC News World highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "nyt-opinion-87599b1b79",
+    "date": "2026-12-23",
+    "newspaperId": "nyt-opinion",
+    "newspaper": "The New York Times",
+    "shortName": "NYT Opinion",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinion & Editorials",
+    "accent": "#111827",
+    "paywall": true,
+    "title": "We’re Shaming Celebrities for the Wrong Things",
+    "author": "Jessica Grose",
+    "publishedAt": "Wed, 23 Dec 2026 20:54:03 +0000",
+    "sourceUrl": "https://www.nytimes.com/2026/12/23/opinion/shaming-celebrities-kaling-glp1-ro.html",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Look at the companies and executives behind the curtain.",
+        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Look at the companies and executives behind the curtain."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The New York Times): \"We’re Shaming Celebrities for the Wrong Things\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"We’re Shaming Celebrities for the Wrong Things\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The New York Times highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"We’re Shaming Celebrities for the Wrong Things\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Look at the companies and executives behind the curtain.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "nyt-opinion-1b2ab5f9ee",
+    "date": "2026-12-23",
+    "newspaperId": "nyt-opinion",
+    "newspaper": "The New York Times",
+    "shortName": "NYT Opinion",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinion & Editorials",
+    "accent": "#111827",
+    "paywall": true,
+    "title": "This Is the Part of Jacky Liang’s Story I Can’t Stop Thinking About",
+    "author": "Claudine Ko",
+    "publishedAt": "Wed, 23 Dec 2026 14:29:26 +0000",
+    "sourceUrl": "https://www.nytimes.com/2026/12/23/opinion/liang-jiecai-jacky-language.html",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Language helps decide who is believed, who is respected and who gets to tell the story.",
+        "bn": "ভাষা সিদ্ধান্ত নিতে সাহায্য করে কাকে বিশ্বাস করা হয়, কাকে সম্মান করা হয় এবং কে গল্প বলতে পারে।"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Language helps decide who is believed, who is respected and who gets to tell the story."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The New York Times): \"This Is the Part of Jacky Liang’s Story I Can’t Stop Thinking About\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"This Is the Part of Jacky Liang’s Story I Can’t Stop Thinking About\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The New York Times highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"This Is the Part of Jacky Liang’s Story I Can’t Stop Thinking About\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Language helps decide who is believed, who is respected and who gets to tell the story.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "nyt-opinion-d93126a388",
+    "date": "2026-12-23",
+    "newspaperId": "nyt-opinion",
+    "newspaper": "The New York Times",
+    "shortName": "NYT Opinion",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinion & Editorials",
+    "accent": "#111827",
+    "paywall": true,
+    "title": "Trump’s Move to Buy Red Cross Headquarters",
+    "author": "Editorial Desk",
+    "publishedAt": "Wed, 23 Dec 2026 19:14:57 +0000",
+    "sourceUrl": "https://www.nytimes.com/2026/12/23/opinion/trump-library-red-cross.html",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Readers react to the Trump library foundation’s bid to acquire the historic property. Also: Why some Democratic governors are embracing the Federal Scholarship Tax Credit program.",
+        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Readers react to the Trump library foundation’s bid to acquire the historic property.",
+      "Also: Why some Democratic governors are embracing the Federal Scholarship Tax Credit program."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The New York Times): \"Trump’s Move to Buy Red Cross Headquarters\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "Readers react to the Trump library foundation’s bid to acquire the historic property."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Trump’s Move to Buy Red Cross Headquarters\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The New York Times highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Trump’s Move to Buy Red Cross Headquarters\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Readers react to the Trump library foundation’s bid to acquire the historic property. Also: Why some Democratic governors are embracing the Federal Scholarship Tax Credit program.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "the-hindu-editorial-be6e6762a6",
+    "date": "2026-12-23",
+    "newspaperId": "the-hindu-editorial",
+    "newspaper": "The Hindu (Editorial)",
+    "shortName": "The Hindu",
+    "region": "World English",
+    "language": "en",
+    "section": "Editorial",
+    "accent": "#1e3a8a",
+    "paywall": true,
+    "title": "Competent care: on the High Court and the Maharashtra homoeopathic (Amendment) Act",
+    "author": "Editorial Desk",
+    "publishedAt": "Wed, 23 Dec 2026 23:11:56 +0530",
+    "sourceUrl": "https://www.thehindu.com/opinion/editorial/competent-care-on-the-striking-down-of-the-maharashtra-homoeopathic-amendment-act/article71849141.ece",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Qualifications to practise evidence-based medicine must not be diluted",
+        "bn": "প্রমাণ-ভিত্তিক ঔষধ অনুশীলন করার যোগ্যতা অবশ্যই পাতলা করা উচিত নয়"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Qualifications to practise evidence-based medicine must not be diluted"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Hindu (Editorial)): \"Competent care: on the High Court and the Maharashtra homoeopathic (Amendment) Act\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Competent care: on the High Court and the Maharashtra homoeopathic (Amendment) Act\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Hindu (Editorial) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Competent care: on the High Court and the Maharashtra homoeopathic (Amendment) Act\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Qualifications to practise evidence-based medicine must not be diluted",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "the-hindu-editorial-ad6b29892e",
+    "date": "2026-12-23",
+    "newspaperId": "the-hindu-editorial",
+    "newspaper": "The Hindu (Editorial)",
+    "shortName": "The Hindu",
+    "region": "World English",
+    "language": "en",
+    "section": "Editorial",
+    "accent": "#1e3a8a",
+    "paywall": true,
+    "title": "Address supplies: On November data from the core sectors",
+    "author": "Editorial Desk",
+    "publishedAt": "Thu, 24 Dec 2026 00:40:37 +0530",
+    "sourceUrl": "https://www.thehindu.com/opinion/editorial/address-supplies-on-november-data-from-the-core-sectors/article71849121.ece",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "India’s growth and inflation issues are likely a result of supply-side bottlenecks",
+        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+      }
+    ],
+    "bcsTags": [
+      "Economy & Banking",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "India’s growth and inflation issues are likely a result of supply-side bottlenecks"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Hindu (Editorial)): \"Address supplies: On November data from the core sectors\" — এই সম্পাদকীয়টি বিসিএস-এর Economy & Banking, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [
+      {
+        "word": "inflation",
+        "uccharon": "ইনফ্লেশন (in-FLAY-shuhn)",
+        "pos": "noun",
+        "bn": "মুদ্রাস্ফীতি / দ্রব্যমূল্যের ক্রমাগত ঊর্ধ্বগতি",
+        "en": "General increase in prices and fall in purchasing value of money.",
+        "synonyms": [
+          "price hike",
+          "escalation",
+          "price spiral"
+        ],
+        "antonyms": [
+          "deflation",
+          "price stability"
+        ],
+        "bcsRef": "38th–46th BCS Economy",
+        "example": "Persistent food inflation erodes the real income of fixed-wage households."
+      }
+    ],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Address supplies: On November data from the core sectors\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Hindu (Editorial) highlighting urgent reforms related to Economy & Banking."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Address supplies: On November data from the core sectors\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "India’s growth and inflation issues are likely a result of supply-side bottlenecks",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "al-jazeera-f52904f504",
+    "date": "2026-12-23",
+    "newspaperId": "al-jazeera",
+    "newspaper": "Al Jazeera English",
+    "shortName": "Al Jazeera",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinions & Global Affairs",
+    "accent": "#d97706",
+    "paywall": false,
+    "title": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
+    "author": "Editorial Desk",
+    "publishedAt": "Wed, 23 Dec 2026 19:50:40 +0000",
+    "sourceUrl": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports?traffic_source=rss",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "A security official tells Al Jazeera Iraq is unable to export oil as drone attacks escalate near the port of Basra.",
+        "bn": "একজন নিরাপত্তা কর্মকর্তা আল জাজিরাকে বলেছেন, বসরা বন্দরের কাছে ড্রোন হামলার কারণে ইরাক তেল রপ্তানি করতে পারছে না।"
+      }
+    ],
+    "bcsTags": [
+      "Economy & Banking"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "A security official tells Al Jazeera Iraq is unable to export oil as drone attacks escalate near the port of Basra."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (Al Jazeera English): \"Drone attacks target three oil tankers near Basra, Iraq halts oil exports\" — এই সম্পাদকীয়টি বিসিএস-এর Economy & Banking অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [
+      {
+        "word": "escalate",
+        "uccharon": "এস্কেলেট (ES-kuh-layt)",
+        "pos": "verb",
+        "bn": "ক্রমশ বৃদ্ধি পাওয়া বা তীব্রতর হওয়া",
+        "en": "To increase rapidly or become more intense.",
+        "synonyms": [
+          "intensify",
+          "surge",
+          "soar",
+          "heighten"
+        ],
+        "antonyms": [
+          "de-escalate",
+          "diminish",
+          "subside",
+          "decline"
+        ],
+        "bcsRef": "35th & 44th BCS",
+        "example": "Geopolitical tensions could escalate global oil prices."
+      }
+    ],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "A security official tells Al Jazeera Iraq is unable to export oil as drone attacks escalate near the port of Basra."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Drone attacks target three oil tankers near Basra, Iraq halts oil exports\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Al Jazeera English highlighting urgent reforms related to Economy & Banking."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Drone attacks target three oil tankers near Basra, Iraq halts oil exports\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "A security official tells Al Jazeera Iraq is unable to export oil as drone attacks escalate near the port of Basra.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "al-jazeera-ec1589c039",
+    "date": "2026-12-23",
+    "newspaperId": "al-jazeera",
+    "newspaper": "Al Jazeera English",
+    "shortName": "Al Jazeera",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinions & Global Affairs",
+    "accent": "#d97706",
+    "paywall": false,
+    "title": "Is Iran’s influence in the Middle East waning?",
+    "author": "Editorial Desk",
+    "publishedAt": "Wed, 23 Dec 2026 20:29:35 +0000",
+    "sourceUrl": "https://www.aljazeera.com/video/inside-story/2026/12/23/is-irans-influence-in-the-middle-east-waning?traffic_source=rss",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Drone strike near Baghdad kills commander of an Iran-aligned Iraqi armed group.",
+        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+      }
+    ],
+    "bcsTags": [
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "Drone strike near Baghdad kills commander of an Iran-aligned Iraqi armed group."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (Al Jazeera English): \"Is Iran’s influence in the Middle East waning?\" — এই সম্পাদকীয়টি বিসিএস-এর International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Is Iran’s influence in the Middle East waning?\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Al Jazeera English highlighting urgent reforms related to International Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Is Iran’s influence in the Middle East waning?\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Drone strike near Baghdad kills commander of an Iran-aligned Iraqi armed group.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "al-jazeera-6ae13005dc",
+    "date": "2026-12-23",
+    "newspaperId": "al-jazeera",
+    "newspaper": "Al Jazeera English",
+    "shortName": "Al Jazeera",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinions & Global Affairs",
+    "accent": "#d97706",
+    "paywall": false,
+    "title": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
+    "author": "Editorial Desk",
+    "publishedAt": "Wed, 23 Dec 2026 20:45:07 +0000",
+    "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Russia launched a series of ballistic missiles into Ukraine ahead of the 48-hour Christmas ceasefire",
+        "bn": "48 ঘন্টার ক্রিসমাসের যুদ্ধবিরতির আগে রাশিয়া ইউক্রেনে ব্যালিস্টিক ক্ষেপণাস্ত্রের একটি সিরিজ চালু করেছে"
+      }
+    ],
+    "bcsTags": [
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "Russia launched a series of ballistic missiles into Ukraine ahead of the 48-hour Christmas ceasefire"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (Al Jazeera English): \"Russia refuses to compromise ahead of Ukraine Christmas ceasefire\" — এই সম্পাদকীয়টি বিসিএস-এর International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "Russia launched a series of ballistic missiles into Ukraine ahead of the 48-hour Christmas ceasefire"
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Russia refuses to compromise ahead of Ukraine Christmas ceasefire\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Al Jazeera English highlighting urgent reforms related to International Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Russia refuses to compromise ahead of Ukraine Christmas ceasefire\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Russia launched a series of ballistic missiles into Ukraine ahead of the 48-hour Christmas ceasefire",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
     "id": "daily-star-editorial-8416d8faec",
     "date": "2026-12-23",
     "newspaperId": "daily-star-editorial",
@@ -345,7 +1656,7 @@
       },
       {
         "original": "There is, of course, no one best year in history, but historians are drawn to inflection points in the timeline, moments where counterfactuals gather and it seems the world could have been set on a different course. How might Britain’s political trajectory have been altered, had Thatcher not prevailed in 1975? The decade’s ideological faultlines were already well exposed by its midpoint. The postwar era of consensus between left and right was well and truly over. Oil shocks, currency crises and capital moving overseas were ripping up the rulebook for managing Britain’s mixed economy. What Thatcher’s success at the roulette wheel determined was how the choices lying ahead would be framed for the public. Was it to be the dead hand of the state, or the liberating power of the market? The permissive society run amok, or family values and self-help?",
-        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+        "bn": "ইতিহাসে অবশ্যই কোনো সেরা বছর নেই, কিন্তু ইতিহাসবিদরা টাইমলাইনে ইনফ্লেকশন পয়েন্টের দিকে আকৃষ্ট হন, এমন মুহূর্ত যেখানে পাল্টা বাস্তববাদীরা জড়ো হয় এবং মনে হয় পৃথিবী ভিন্ন পথে চলতে পারত। 1975 সালে থ্যাচার বিজয়ী না হলে কীভাবে ব্রিটেনের রাজনৈতিক গতিপথ পরিবর্তন করা যেতে পারে? দশকের মতাদর্শগত ত্রুটিগুলি ইতিমধ্যেই এর মধ্যবিন্দু দ্বারা ভালভাবে প্রকাশিত হয়েছিল। বাম এবং ডানের মধ্যে ঐকমত্যের যুদ্ধোত্তর যুগ ভাল এবং সত্যই শেষ হয়েছিল। তেলের ধাক্কা, মুদ্রার সঙ্কট এবং পুঁজি বিদেশে চলে যাওয়া ব্রিটেনের মিশ্র অর্থনীতি পরিচালনার নিয়ম-বইকে ছিঁড়ে ফেলছিল। রুলেট হুইলে থ্যাচারের সাফল্য যা নির্ধারণ করেছিল তা হল কীভাবে সামনে থাকা পছন্দগুলি জনসাধারণের জন্য তৈরি করা হবে। এটা কি রাষ্ট্রের মৃত হাত ছিল, নাকি বাজারের মুক্তি শক্তি? অনুমিত সমাজে চালনা, নাকি পারিবারিক মূল্যবোধ ও স্বাবলম্বী?"
       },
       {
         "original": "Helen McCarthy is a historian and the author of Double Lives: A History of Working Motherhood",
@@ -589,7 +1900,7 @@
     "paragraphs": [
       {
         "original": "Rights groups say US's continued campaign of striking alleged drug trafficking boats amounts to extrajudicial killing.",
-        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+        "bn": "অধিকার গোষ্ঠীগুলি বলছে যে মার্কিন যুক্তরাষ্ট্রের কথিত মাদক পাচারকারী নৌকাগুলিতে হামলার অব্যাহত অভিযান বিচারবহির্ভূত হত্যাকাণ্ডের সমান।"
       }
     ],
     "bcsTags": [

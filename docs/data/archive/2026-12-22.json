@@ -1,5 +1,422 @@
 [
   {
+    "id": "new-age-bd-c589aa6539",
+    "date": "2026-12-22",
+    "newspaperId": "new-age-bd",
+    "newspaper": "New Age Bangladesh",
+    "shortName": "New Age",
+    "region": "BD English",
+    "language": "en",
+    "section": "Editorial & Opinion",
+    "accent": "#334155",
+    "paywall": false,
+    "title": "Documenting gendered labour is not enough",
+    "author": "Editorial Desk",
+    "publishedAt": "Tue, 22 Dec 2026 18:00:00 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVDhwSGl2RHNsa0pRLVVNRmlCWTJSRTlHOHVNVWxMWEVIemM4cGFFQV8tNmJyS0FFWk5KamI3LTI3YkNMQUN4aUU3c0dZRzBnaXJhVDBqa2MtbnhXa2IxbFZBbmlRZFQyS2tHRlVYUjB0M21uWHg1R0ljWkZiREJhZ25McWVQTThuMXJIVldlVXNCUQ?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Documenting gendered labour is not enough New Age BD",
+        "bn": ""
+      }
+    ],
+    "bcsTags": [
+      "Society & Education"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "Documenting gendered labour is not enough New Age BD"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (New Age Bangladesh): \"Documenting gendered labour is not enough\" — এই সম্পাদকীয়টি বিসিএস-এর Society & Education অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Documenting gendered labour is not enough\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of New Age Bangladesh highlighting urgent reforms related to Society & Education."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Documenting gendered labour is not enough\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Documenting gendered labour is not enough New Age BD",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "new-age-bd-8d77b330fc",
+    "date": "2026-12-22",
+    "newspaperId": "new-age-bd",
+    "newspaper": "New Age Bangladesh",
+    "shortName": "New Age",
+    "region": "BD English",
+    "language": "en",
+    "section": "Editorial & Opinion",
+    "accent": "#334155",
+    "paywall": false,
+    "title": "Cyberattacks hit 14 financial firms, Tk 30cr stolen",
+    "author": "Editorial Desk",
+    "publishedAt": "Tue, 22 Dec 2026 18:42:00 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOT0xsdXM0bGJCNHNnRVg1djhBQlBFeGY0ZVVMaHpndEhwM1ZpTUJUbTF0dFpZb3VacnNkVW5fTWVVSmV5ZU0wVkVoSlY5NmhwYVZGWWMtTDdLby1uR2JKbVRHTW9aa0FnclZZd3Z0RTdXd1RtS3dDTnBUa2IteGdEei1qQlJXMlloRmNCV1JVNjdrVlZiZnBOWTFQWQ?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Cyberattacks hit 14 financial firms, Tk 30cr stolen New Age BD",
+        "bn": ""
+      }
+    ],
+    "bcsTags": [
+      "Science & ICT"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "Cyberattacks hit 14 financial firms, Tk 30cr stolen New Age BD"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (New Age Bangladesh): \"Cyberattacks hit 14 financial firms, Tk 30cr stolen\" — এই সম্পাদকীয়টি বিসিএস-এর Science & ICT অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Cyberattacks hit 14 financial firms, Tk 30cr stolen\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of New Age Bangladesh highlighting urgent reforms related to Science & ICT."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Cyberattacks hit 14 financial firms, Tk 30cr stolen\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Cyberattacks hit 14 financial firms, Tk 30cr stolen New Age BD",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "jugantor-bn-5e0f96f6f3",
+    "date": "2026-12-22",
+    "newspaperId": "jugantor-bn",
+    "newspaper": "Jugantor (যুগান্তর)",
+    "shortName": "যুগান্তর",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও উপ-সম্পাদকীয়",
+    "accent": "#0284c7",
+    "paywall": false,
+    "title": "মগবাজার ফ্লাইওভার থেকে প্রাইভেটকারের ওপর ককটেল নিক্ষেপ",
+    "author": "Editorial Desk",
+    "publishedAt": "Tue, 22 Dec 2026 08:01:55 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5HdnlpTWE2X3d1QkM3dFBXWUNlTElfMUNZcVlJRlpRTVJVaExmRmR1SmVDOWZQdVJwaU9BNW1PUnU3WC1NZkZyTHFYYXdqbkxiTGc?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "মগবাজার ফ্লাইওভার থেকে প্রাইভেটকারের ওপর ককটেল নিক্ষেপ Jugantor",
+        "bn": "মগবাজার ফ্লাইওভার থেকে প্রাইভেটকারের ওপর ককটেল নিক্ষেপ Jugantor"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Jugantor (যুগান্তর): মগবাজার ফ্লাইওভার থেকে প্রাইভেটকারের ওপর ককটেল নিক্ষেপ",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "মগবাজার ফ্লাইওভার থেকে প্রাইভেটকারের ওপর ককটেল নিক্ষেপ Jugantor"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"মগবাজার ফ্লাইওভার থেকে প্রাইভেটকারের ওপর ককটেল নিক্ষেপ\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Jugantor (যুগান্তর) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"মগবাজার ফ্লাইওভার থেকে প্রাইভেটকারের ওপর ককটেল নিক্ষেপ\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "jugantor-bn-b37f8eefd0",
+    "date": "2026-12-22",
+    "newspaperId": "jugantor-bn",
+    "newspaper": "Jugantor (যুগান্তর)",
+    "shortName": "যুগান্তর",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও উপ-সম্পাদকীয়",
+    "accent": "#0284c7",
+    "paywall": false,
+    "title": "সৌদি আরবে রাজশাহীর দুই ভাইয়ের মৃত্যু, দিশেহারা পরিবার",
+    "author": "Editorial Desk",
+    "publishedAt": "Tue, 22 Dec 2026 16:55:31 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1vNGp2a0t3TWxaQm5NVENsMjlGRERjT1hwTHJsOFZYZC1faWJiVHdTdWQweXV3VmhzM3RZUXF2ZV9wV2pNa3ZYVjhIQ3hJelhraUZJT1VySTc?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "সৌদি আরবে রাজশাহীর দুই ভাইয়ের মৃত্যু, দিশেহারা পরিবার Jugantor",
+        "bn": "সৌদি আরবে রাজশাহীর দুই ভাইয়ের মৃত্যু, দিশেহারা পরিবার Jugantor"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Jugantor (যুগান্তর): সৌদি আরবে রাজশাহীর দুই ভাইয়ের মৃত্যু, দিশেহারা পরিবার",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "সৌদি আরবে রাজশাহীর দুই ভাইয়ের মৃত্যু, দিশেহারা পরিবার Jugantor"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"সৌদি আরবে রাজশাহীর দুই ভাইয়ের মৃত্যু, দিশেহারা পরিবার\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Jugantor (যুগান্তর) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"সৌদি আরবে রাজশাহীর দুই ভাইয়ের মৃত্যু, দিশেহারা পরিবার\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "manabzamin-bn-beace0c9e1",
+    "date": "2026-12-22",
+    "newspaperId": "manabzamin-bn",
+    "newspaper": "Manab Zamin (মানবজমিন)",
+    "shortName": "মানবজমিন",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "মতামত ও সম্পাদকীয়",
+    "accent": "#b91c1c",
+    "paywall": false,
+    "title": "হাসিনা কী ২৬শে ডিসেম্বর ফিরছেন?",
+    "author": "Editorial Desk",
+    "publishedAt": "Tue, 22 Dec 2026 18:08:49 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9wQVlvRnpfWkc4QnFCUnh2VUY5U1VPTHp3MzRhTUVvM0ZnTWpvNVhLc1VOZlFYMjg0cGl2c3AxeVowb3R0TEUwWkxjQWE?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "হাসিনা কী ২৬শে ডিসেম্বর ফিরছেন? Manab Zamin",
+        "bn": "হাসিনা কী ২৬শে ডিসেম্বর ফিরছেন? Manab Zamin"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Manab Zamin (মানবজমিন): হাসিনা কী ২৬শে ডিসেম্বর ফিরছেন?",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "হাসিনা কী ২৬শে ডিসেম্বর ফিরছেন?"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"হাসিনা কী ২৬শে ডিসেম্বর ফিরছেন?\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Manab Zamin (মানবজমিন) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"হাসিনা কী ২৬শে ডিসেম্বর ফিরছেন?\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "prothom-alo-bn-4724b33fa1",
+    "date": "2026-12-22",
+    "newspaperId": "prothom-alo-bn",
+    "newspaper": "Prothom Alo (প্রথম আলো)",
+    "shortName": "প্রথম আলো",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "মতামত ও সম্পাদকীয়",
+    "accent": "#dc2626",
+    "paywall": false,
+    "title": "মাসের অর্ধেক যেতেই বেতন শেষ, ধার দেবেন কেউ?",
+    "author": "Editorial Desk",
+    "publishedAt": "Tue, 22 Dec 2026 12:42:57 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5PaXA1dnR2VTloWWdybUt2OGVTcjlDR0p3Y3dhWjZRMGF4YXpndjNmZWVZb1ZidDZWS1V5dU9EUzM1TzUtano3MUZ1c2VJV2hQanV2aWlTd2ZBSlN5QWphV3ZR0gFvQVVfeXFMT3UxVFhVM1dsbC1BS0Rxdmc2d0RZU216RnY1YVJpcVQtWGFFbGZManB0V1pGS18xNVV6X0w4VHVMY2xnOUQxdk5nTEkyR1pIdWxoOEpRNFR3Si1zUTdWbTJZQWhzSk5MeEFxZ0t0bXM0?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "মাসের অর্ধেক যেতেই বেতন শেষ, ধার দেবেন কেউ? প্রথম আলো",
+        "bn": "মাসের অর্ধেক যেতেই বেতন শেষ, ধার দেবেন কেউ? প্রথম আলো"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Prothom Alo (প্রথম আলো): মাসের অর্ধেক যেতেই বেতন শেষ, ধার দেবেন কেউ?",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "মাসের অর্ধেক যেতেই বেতন শেষ, ধার দেবেন কেউ?"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"মাসের অর্ধেক যেতেই বেতন শেষ, ধার দেবেন কেউ?\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Prothom Alo (প্রথম আলো) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"মাসের অর্ধেক যেতেই বেতন শেষ, ধার দেবেন কেউ?\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "inqilab-bn-339bb3521b",
+    "date": "2026-12-22",
+    "newspaperId": "inqilab-bn",
+    "newspaper": "Daily Inqilab (দৈনিক ইনকিলাব)",
+    "shortName": "ইনকিলাব",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও মতামত",
+    "accent": "#0f766e",
+    "paywall": false,
+    "title": "সামাজিক যোগাযোগের মাধ্যমে ছবি আপলোডে সতর্কতা",
+    "author": "Editorial Desk",
+    "publishedAt": "Tue, 22 Dec 2026 18:04:02 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5GMmlLajdmVWdlcDc4WXE3dDdSRDdmQXJybWxfcElVaHFLYnVpSndIanRCcDFPSF9tVFV6SzBzVWx3WDRYU3JtQVJjTWVNVWEzTmZZQ19wTzFWRkZISWc?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "সামাজিক যোগাযোগের মাধ্যমে ছবি আপলোডে সতর্কতা দৈনিক ইনকিলাব",
+        "bn": "সামাজিক যোগাযোগের মাধ্যমে ছবি আপলোডে সতর্কতা দৈনিক ইনকিলাব"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Daily Inqilab (দৈনিক ইনকিলাব): সামাজিক যোগাযোগের মাধ্যমে ছবি আপলোডে সতর্কতা",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "সামাজিক যোগাযোগের মাধ্যমে ছবি আপলোডে সতর্কতা দৈনিক ইনকিলাব"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"সামাজিক যোগাযোগের মাধ্যমে ছবি আপলোডে সতর্কতা\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Daily Inqilab (দৈনিক ইনকিলাব) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"সামাজিক যোগাযোগের মাধ্যমে ছবি আপলোডে সতর্কতা\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
     "id": "ittefaq-bn-32761c14f6",
     "date": "2026-12-22",
     "newspaperId": "ittefaq-bn",

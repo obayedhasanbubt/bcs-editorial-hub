@@ -1,5 +1,305 @@
 [
   {
+    "id": "tbs-thoughts-93d542e1d9",
+    "date": "2026-12-20",
+    "newspaperId": "tbs-thoughts",
+    "newspaper": "The Business Standard",
+    "shortName": "TBS",
+    "region": "BD English",
+    "language": "en",
+    "section": "Thoughts & Economy",
+    "accent": "#0f766e",
+    "paywall": false,
+    "title": "World Meditation Day: From inner peace to social harmony",
+    "author": "Editorial Desk",
+    "publishedAt": "Sun, 20 Dec 2026 18:33:30 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORzItdG0yTVZFMG1raWppVHBoVWZBRWc0X0c2RW1UdVRtcE5NUVFmSHlPY05rOFBXYUdnaXZsV0Jfd3N1SUo1Vl9iaTJMUFRWbVhmbUh6SGdvMUEzU19tTFZhVFJhOXRpcnRjN3N6Ylk1WEJ0WEtxYmVGaDA3R0hSQWVBZTZFc2hvMzVfbzFPalcydw?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "World Meditation Day: From inner peace to social harmony The Business Standard",
+        "bn": ""
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "World Meditation Day: From inner peace to social harmony The Business Standard"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Business Standard): \"World Meditation Day: From inner peace to social harmony\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"World Meditation Day: From inner peace to social harmony\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Business Standard highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"World Meditation Day: From inner peace to social harmony\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "World Meditation Day: From inner peace to social harmony The Business Standard",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "financial-express-f479ed148c",
+    "date": "2026-12-20",
+    "newspaperId": "financial-express",
+    "newspaper": "The Financial Express",
+    "shortName": "Financial Express",
+    "region": "BD English",
+    "language": "en",
+    "section": "Views & Editorial",
+    "accent": "#0369a1",
+    "paywall": false,
+    "title": "Elimination of child labour",
+    "author": "Editorial Desk",
+    "publishedAt": "Sun, 20 Dec 2026 18:01:35 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMFNYSXJCdmJNNlpySlFvWk0zbl82bjktRXdQbGtiM25PUUVadVhmOEYyUWJQdkpSOWJHcGNUVHpuYnRMY0Rsd003eW5IMVFtc25BaHRfZVI4WVIySFpRLWRJRXB0NkpPdHhLOXVtTjAzenVuTHRkNDlQZmNBbFlOQUJsaDhRanJyc3Nsd0JTQm5JRE3SAZ8BQVVfeXFMTVJIbDVORzE0UV9KMkJxZ3kxVjNodzcyTFpfTzRsQ1NDNnBERXBDREhxTG50Y3A1WjVOZDc0cWoxcHZlb043NGRWR09qWVdGREFKeWVCcnVocTdGeXQtZnl1U1dOTTUxU29WN0Q1YU1RQnl1UzdBRnpVelFOZ2tNMS1PMjhMc2ZfanFaUzZvOGpLZ25SaUw2bS1iaDdfRTRR?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Elimination of child labour The Financial Express",
+        "bn": ""
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Elimination of child labour The Financial Express"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Financial Express): \"Elimination of child labour\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Elimination of child labour\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Financial Express highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Elimination of child labour\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Elimination of child labour The Financial Express",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "bonik-barta-8d882ab900",
+    "date": "2026-12-20",
+    "newspaperId": "bonik-barta",
+    "newspaper": "Bonik Barta (বণিক বার্তা)",
+    "shortName": "বণিক বার্তা",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও অভিমত",
+    "accent": "#9a3412",
+    "paywall": false,
+    "title": "কৃষিজমি সুরক্ষায় সামাজিক আন্দোলন কেন প্রয়োজন",
+    "author": "Editorial Desk",
+    "publishedAt": "Sun, 20 Dec 2026 07:00:00 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE80TzhoeHNqS1U5YUZxdWUxSm9XcTVNb1BaWUViTlVXM2Jna3RqWGIxc1hESUxZVnhQOHhmbGxXY1N5MlliQ29DYVJwaExUWDhzR1gxY2x1YkJ5Zmw0SXc?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "কৃষিজমি সুরক্ষায় সামাজিক আন্দোলন কেন প্রয়োজন Daily Bonik Barta",
+        "bn": "কৃষিজমি সুরক্ষায় সামাজিক আন্দোলন কেন প্রয়োজন Daily Bonik Barta"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Bonik Barta (বণিক বার্তা): কৃষিজমি সুরক্ষায় সামাজিক আন্দোলন কেন প্রয়োজন",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "কৃষিজমি সুরক্ষায় সামাজিক আন্দোলন কেন প্রয়োজন Daily Bonik Barta"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"কৃষিজমি সুরক্ষায় সামাজিক আন্দোলন কেন প্রয়োজন\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Bonik Barta (বণিক বার্তা) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"কৃষিজমি সুরক্ষায় সামাজিক আন্দোলন কেন প্রয়োজন\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "bonik-barta-6d63246b6a",
+    "date": "2026-12-20",
+    "newspaperId": "bonik-barta",
+    "newspaper": "Bonik Barta (বণিক বার্তা)",
+    "shortName": "বণিক বার্তা",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও অভিমত",
+    "accent": "#9a3412",
+    "paywall": false,
+    "title": "দেশে প্রযুক্তিগত অব্যবস্থাপনা সাইবার নিরাপত্তার বড় চ্যালেঞ্জ",
+    "author": "Editorial Desk",
+    "publishedAt": "Sun, 20 Dec 2026 22:16:09 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE40ejdxSENJOTFJUklpY1NObldpUG9oWExiTEkzNURHVEo2cTJXMlVuN2Y1MUVTTVJLbzZrNFBBc1VKOXRmQmZjRmc0RlpGUEtpWm8td0JjdXRWZ2NhRmc?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "দেশে প্রযুক্তিগত অব্যবস্থাপনা সাইবার নিরাপত্তার বড় চ্যালেঞ্জ Daily Bonik Barta",
+        "bn": "দেশে প্রযুক্তিগত অব্যবস্থাপনা সাইবার নিরাপত্তার বড় চ্যালেঞ্জ Daily Bonik Barta"
+      }
+    ],
+    "bcsTags": [
+      "Science & ICT"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "Core theme from Bonik Barta (বণিক বার্তা): দেশে প্রযুক্তিগত অব্যবস্থাপনা সাইবার নিরাপত্তার বড় চ্যালেঞ্জ",
+      "Relevant for BCS Science & ICT preparation."
+    ],
+    "summaryBn": [
+      "দেশে প্রযুক্তিগত অব্যবস্থাপনা সাইবার নিরাপত্তার বড় চ্যালেঞ্জ Daily Bonik Barta"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"দেশে প্রযুক্তিগত অব্যবস্থাপনা সাইবার নিরাপত্তার বড় চ্যালেঞ্জ\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Bonik Barta (বণিক বার্তা) highlighting urgent reforms related to Science & ICT."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"দেশে প্রযুক্তিগত অব্যবস্থাপনা সাইবার নিরাপত্তার বড় চ্যালেঞ্জ\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "kaler-kantho-bn-1bda835428",
+    "date": "2026-12-20",
+    "newspaperId": "kaler-kantho-bn",
+    "newspaper": "Kaler Kantho (কালের কণ্ঠ)",
+    "shortName": "কালের কণ্ঠ",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "মতামত ও উপ-সম্পাদকীয়",
+    "accent": "#be123c",
+    "paywall": false,
+    "title": "কার্যকর নিয়ন্ত্রণ প্রয়োজন",
+    "author": "Editorial Desk",
+    "publishedAt": "Sun, 20 Dec 2026 18:00:00 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBsUWJlaWc3YzIyX3dnNlUxUmVwWTNBVjE4bHhJX2pHb29SNFozMzNUNmlLT0tCN3BpZDRhbXFEeFduMzhnVEtfQlJHRGhYbVNHQ2xNTGtQbjQ5WG85Uy1SR181VjNFVXdNaXQyNjVMUFNfaExmTWtKY0FR?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "কার্যকর নিয়ন্ত্রণ প্রয়োজন কালের কণ্ঠ",
+        "bn": "কার্যকর নিয়ন্ত্রণ প্রয়োজন কালের কণ্ঠ"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Kaler Kantho (কালের কণ্ঠ): কার্যকর নিয়ন্ত্রণ প্রয়োজন",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "কার্যকর নিয়ন্ত্রণ প্রয়োজন কালের কণ্ঠ"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"কার্যকর নিয়ন্ত্রণ প্রয়োজন\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Kaler Kantho (কালের কণ্ঠ) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"কার্যকর নিয়ন্ত্রণ প্রয়োজন\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
     "id": "new-age-bd-fc1963cd16",
     "date": "2026-12-20",
     "newspaperId": "new-age-bd",
