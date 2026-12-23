@@ -79,7 +79,7 @@
 
   async function ensureCatalogLoaded() {
     if (hub.catalog) return hub.catalog;
-    const res = await fetch('./data/study/catalog.json');
+    const res = await fetch('./data/study/catalog.json?v=20261223v3', { cache: 'no-cache' });
     hub.catalog = await res.json();
     updateBadges();
     return hub.catalog;
@@ -87,7 +87,7 @@
 
   async function ensureBanksLoaded() {
     if (hub.banksData) return hub.banksData;
-    const res = await fetch('./data/study/job-solution-banks.json');
+    const res = await fetch('./data/study/job-solution-banks.json?v=20261223v3', { cache: 'no-cache' });
     hub.banksData = await res.json();
     updateBadges();
     return hub.banksData;
@@ -95,7 +95,7 @@
 
   async function loadSubjectData(subjectObj) {
     if (hub.loadedSubjects[subjectObj.id]) return hub.loadedSubjects[subjectObj.id];
-    const res = await fetch(`./data/study/${subjectObj.file}`);
+    const res = await fetch(`./data/study/${subjectObj.file}?v=20261223v3`, { cache: 'no-cache' });
     const data = await res.json();
     hub.loadedSubjects[subjectObj.id] = data;
     return data;

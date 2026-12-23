@@ -1290,6 +1290,9 @@ body {
 }
 
 @media (max-width: 1040px) {
+  .topbar { height: auto; flex-wrap: wrap; padding: 10px 14px; gap: 10px; }
+  .brand { min-width: 0; }
+  .topbar-search { order: 3; flex: 1 1 100%; max-width: 100%; }
   .app-shell { grid-template-columns: 1fr; }
   .sidebar { position: static; height: auto; border-right: none; border-bottom: 1px solid var(--border); }
   .editorial-grid { grid-template-columns: 1fr; }

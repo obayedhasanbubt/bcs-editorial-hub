@@ -365,11 +365,11 @@ async function init() {
     if (!loadedViaApi) {
       state.isStaticMode = true;
       const [manifestRes, bpRes, dictRes, spellRes, caRes] = await Promise.all([
-        fetch('./data/manifest.json'),
-        fetch('./data/blueprint.json'),
-        fetch('./data/dictionary.json'),
-        fetch('./data/spelling.json'),
-        fetch('./data/current-affairs.json')
+        fetch('./data/manifest.json?v=20261223v3', { cache: 'no-cache' }),
+        fetch('./data/blueprint.json?v=20261223v3', { cache: 'no-cache' }),
+        fetch('./data/dictionary.json?v=20261223v3', { cache: 'no-cache' }),
+        fetch('./data/spelling.json?v=20261223v3', { cache: 'no-cache' }),
+        fetch('./data/current-affairs.json?v=20261223v3', { cache: 'no-cache' })
       ]);
       const manifest = await manifestRes.json();
       state.blueprint = await bpRes.json();
@@ -1324,7 +1324,8 @@ function openSettingsModal() {
 function switchView(viewName) {
   state.activeView = viewName;
   $$('.view-section').forEach(s => s.classList.remove('active'));
-  $(`#view-${viewName}`).classList.add('active');
+  const targetSec = $(`#view-${viewName}`);
+  if (targetSec) targetSec.classList.add('active');
   $$('.nav-item').forEach(n => n.classList.toggle('active', n.dataset.view === viewName));
 
   const showSidebarFilters = viewName === 'editorials';
@@ -1332,6 +1333,11 @@ function switchView(viewName) {
   $('#sidebarFilterSection').classList.toggle('hidden', !showSidebarFilters);
 
   if (viewName === 'bookmarks') renderBookmarksView();
+
+  // On narrow/mobile/split viewports where sidebar stacks above main, scroll directly to the opened view!
+  if (window.innerWidth <= 1040 && targetSec) {
+    targetSec.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
 }
 
 // Wire Global Events
