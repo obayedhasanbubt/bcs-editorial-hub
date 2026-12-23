@@ -3,7 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>BCS Editorial Hub — 24/7 Free Daily Newspaper, Current Affairs, Vocab &amp; Spelling Studio</title>
+  <meta name="referrer" content="no-referrer" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://api.dictionaryapi.dev https://translate.googleapis.com https://generativelanguage.googleapis.com; object-src 'none'; base-uri 'self'; form-action 'self';" />
+  <title>BCS Editorial Hub — Daily Newspaper, Current Affairs, Vocab &amp; Spelling Studio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,700;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -25,11 +27,11 @@
     </div>
 
     <div class="topbar-actions">
-      <button class="btn btn-primary" id="btnSyncLive" title="Sync latest live editorials &amp; current affairs">
-        <span id="syncIcon">↻</span> <span id="syncLabel">Sync Live RSS</span>
+      <button class="btn btn-primary" id="btnSyncLive" title="Refresh latest daily editorials &amp; current affairs">
+        <span id="syncIcon">↻</span> <span id="syncLabel">Refresh</span>
       </button>
-      <button class="btn btn-outline" id="btnOpenSettings" title="Free Gemini AI Setup &amp; Backup">
-        ⚙ Free AI &amp; Backup
+      <button class="btn btn-outline" id="btnOpenSettings" title="Settings, Study Backup &amp; Sources">
+        ⚙ Settings &amp; Backup
       </button>
       <button class="btn btn-icon" id="btnThemeToggle" title="Toggle Dark/Light Reading Mode">🌙</button>
     </div>
@@ -87,12 +89,6 @@
         <select id="categoryFilter" class="select-input">
           <option value="all">All BCS Categories</option>
         </select>
-      </div>
-
-      <!-- Free Cost & Auto Sync Indicator -->
-      <div class="free-badge-box">
-        <div class="free-badge-title">💸 ৳0 24/7 Auto-Sync Mode</div>
-        <div class="free-badge-desc" id="syncStatusBox">Auto-updated twice daily (7 AM &amp; 10 PM BD) via GitHub Actions.</div>
       </div>
     </aside>
 

@@ -91,7 +91,24 @@ function escapeHtml(str = '') {
     .replace(/&/g, '&amp;')
     .replace(/</g, '&lt;')
     .replace(/>/g, '&gt;')
-    .replace(/"/g, '&quot;');
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
+// Strict URL sanitizer — blocks javascript:, data:, vbscript: XSS vectors
+function safeUrl(rawUrl) {
+  try {
+    const parsed = new URL(String(rawUrl || ''), window.location.origin);
+    if (parsed.protocol === 'https:' || parsed.protocol === 'http:') {
+      return parsed.href;
+    }
+  } catch {}
+  return '#';
+}
+
+// Strict hex color sanitizer — blocks CSS injection via accent color
+function safeColor(color) {
+  return /^#[0-9a-fA-F]{3,8}$/.test(String(color || '')) ? color : '#0f766e';
 }
 
 function speakWord(word) {
@@ -372,12 +389,7 @@ async function init() {
         lastSync: manifest.lastSyncReport?.syncedAt || manifest.generatedAt
       };
       state.articles = await loadArticlesForDate(state.activeDate);
-
-      $('#syncLabel').textContent = '24/7 Live Sync';
-      if (state.userState.lastSync) {
-        const dt = new Date(state.userState.lastSync).toLocaleString();
-        $('#syncStatusBox').textContent = `24/7 GitHub Live • Last auto-sync: ${dt}`;
-      }
+      $('#syncLabel').textContent = 'Refresh';
     }
 
     populateFilters();
@@ -477,7 +489,7 @@ function renderFeed() {
   container.innerHTML = filtered.map(a => {
     const isBookmarked = state.userState.bookmarks.includes(a.id);
     return `
-      <div class="article-card ${a.id === state.selectedArticleId ? 'active' : ''}" data-id="${a.id}" style="border-left-color:${a.accent || '#0f766e'}">
+      <div class="article-card ${a.id === state.selectedArticleId ? 'active' : ''}" data-id="${escapeHtml(a.id)}" style="border-left-color:${safeColor(a.accent)}">
         <div class="card-meta-top">
           <span class="paper-name">${escapeHtml(a.shortName || a.newspaper)}</span>
           <div style="display:flex;gap:4px;align-items:center;">
@@ -516,7 +528,7 @@ function renderReader() {
 
   reader.innerHTML = `
     <div class="reader-top-meta">
-      <span class="reader-paper-badge" style="background:${article.accent || '#0f766e'}">${escapeHtml(article.newspaper)}</span>
+      <span class="reader-paper-badge" style="background:${safeColor(article.accent)}">${escapeHtml(article.newspaper)}</span>
       <span>• ${escapeHtml(article.section || 'Editorial')}</span>
       <span>• 📅 ${escapeHtml(article.date)}</span>
       <span>• ⏱ ${article.readingMinutes || 3} min study</span>
@@ -544,7 +556,7 @@ function renderReader() {
       <button class="btn btn-sm btn-outline ${isBookmarked ? 'active' : ''}" id="btnToggleBookmark">
         ${isBookmarked ? '🔖 Saved' : '🔖 Bookmark'}
       </button>
-      <a class="btn btn-sm btn-outline" href="${escapeHtml(article.sourceUrl)}" target="_blank" rel="noopener noreferrer">
+      <a class="btn btn-sm btn-outline" href="${escapeHtml(safeUrl(article.sourceUrl))}" target="_blank" rel="noopener noreferrer">
         ↗ Read Original Source
       </a>
     </div>
@@ -873,7 +885,7 @@ function renderCurrentAffairs() {
           ? `<button class="btn btn-sm btn-outline btn-ca-trans" data-caidx="${idx}">🔁 বাংলা অর্থ</button>`
           : `<span class="small muted">${escapeHtml(it.feedName)}</span>`
         }
-        <a class="btn btn-sm btn-primary" href="${escapeHtml(it.sourceUrl)}" target="_blank" rel="noopener noreferrer">↗ Read Details</a>
+        <a class="btn btn-sm btn-primary" href="${escapeHtml(safeUrl(it.sourceUrl))}" target="_blank" rel="noopener noreferrer">↗ Read Details</a>
       </div>
     </div>
   `).join('');
@@ -1250,7 +1262,7 @@ async function renderBookmarksView() {
   }
 
   grid.innerHTML = items.map(a => `
-    <div class="article-card" style="border-left-color:${a.accent || '#0f766e'}" data-open-id="${a.id}" data-open-date="${a.date}">
+    <div class="article-card" style="border-left-color:${safeColor(a.accent)}" data-open-id="${escapeHtml(a.id)}" data-open-date="${escapeHtml(a.date)}">
       <div class="card-meta-top">
         <span class="paper-name">${escapeHtml(a.newspaper)}</span>
         <span class="region-pill">${escapeHtml(a.date)}</span>
@@ -1458,17 +1470,47 @@ $('#btnExportBackup').addEventListener('click', () => {
 $('#importBackupInput').addEventListener('change', async (e) => {
   const file = e.target.files?.[0];
   if (!file) return;
+  if (file.size > 2 * 1024 * 1024) {
+    showToast('Backup file too large (max 2 MB allowed).');
+    return;
+  }
   try {
     const imported = JSON.parse(await file.text());
-    if (Array.isArray(imported.bookmarks)) state.userState.bookmarks = imported.bookmarks;
-    if (imported.notes && typeof imported.notes === 'object') state.userState.notes = imported.notes;
-    if (Array.isArray(imported.vocabBank)) state.userState.vocabBank = imported.vocabBank;
+    if (Array.isArray(imported.bookmarks)) {
+      state.userState.bookmarks = imported.bookmarks
+        .filter(id => typeof id === 'string' && id.length <= 120)
+        .slice(0, 500);
+    }
+    if (imported.notes && typeof imported.notes === 'object' && !Array.isArray(imported.notes)) {
+      const cleanNotes = {};
+      for (const [k, v] of Object.entries(imported.notes).slice(0, 500)) {
+        if (typeof k === 'string' && typeof v === 'string') cleanNotes[k.slice(0, 120)] = v.slice(0, 5000);
+      }
+      state.userState.notes = cleanNotes;
+    }
+    if (Array.isArray(imported.vocabBank)) {
+      state.userState.vocabBank = imported.vocabBank
+        .filter(v => v && typeof v.word === 'string' && v.word.length <= 80)
+        .slice(0, 1000)
+        .map(v => ({
+          word: String(v.word).slice(0, 80),
+          uccharon: String(v.uccharon || '').slice(0, 140),
+          pos: String(v.pos || 'word').slice(0, 40),
+          bn: String(v.bn || '').slice(0, 300),
+          en: String(v.en || '').slice(0, 500),
+          synonyms: Array.isArray(v.synonyms) ? v.synonyms.slice(0, 8).map(s => String(s).slice(0, 60)) : [],
+          antonyms: Array.isArray(v.antonyms) ? v.antonyms.slice(0, 8).map(a => String(a).slice(0, 60)) : [],
+          bcsRef: String(v.bcsRef || '').slice(0, 100),
+          example: String(v.example || '').slice(0, 400),
+          savedAt: String(v.savedAt || new Date().toISOString()).slice(0, 40)
+        }));
+    }
     saveBrowserState();
     renderNavCounts();
     renderVocabBank();
     renderFeed();
     renderReader();
-    showToast('Backup restored successfully!');
+    showToast('Backup safely validated & restored!');
   } catch {
     showToast('Invalid backup JSON file.');
   }
