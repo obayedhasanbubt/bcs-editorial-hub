@@ -42,6 +42,21 @@
     <!-- Left Sidebar -->
     <aside class="sidebar">
       <nav class="nav-menu">
+        <div class="sidebar-group-label">🎓 Master Job Prep Hub</div>
+        <button class="nav-item" data-view="exam-tracks">
+          <span>🏛</span> Exam Tracks &amp; Patterns <span class="badge">7</span>
+        </button>
+        <button class="nav-item" data-view="subject-care">
+          <span>📖</span> Subject Care (EEE/BCS/IT) <span class="badge" id="navSubjectCount">5</span>
+        </button>
+        <button class="nav-item" data-view="job-solution">
+          <span>💼</span> Job Solution Banks <span class="badge" id="navBankCount">6</span>
+        </button>
+        <button class="nav-item" data-view="mistake-bank">
+          <span>❌</span> Mistake Bank <span class="badge" id="navMistakeCount">0</span>
+        </button>
+
+        <div class="sidebar-group-label" style="margin-top:10px;">📰 Daily Editorial &amp; English</div>
         <button class="nav-item active" data-view="editorials">
           <span>📰</span> Daily Editorials
         </button>
@@ -55,7 +70,7 @@
           <span>✅</span> Spelling (Right/Wrong) <span class="badge" id="navSpellCount">0</span>
         </button>
         <button class="nav-item" data-view="blueprint">
-          <span>🎯</span> BCS Blueprint (10th–Recent)
+          <span>🎯</span> BCS Newspaper Guide
         </button>
         <button class="nav-item" data-view="bookmarks">
           <span>🔖</span> Saved for Revision <span class="badge" id="navBookmarkCount">0</span>
@@ -202,6 +217,34 @@
           <div class="bookmark-grid" id="bookmarksGrid"></div>
         </div>
       </section>
+
+      <!-- VIEW 7: EXAM TRACKS & QUESTION SETTER PATTERNS -->
+      <section class="view-section" id="view-exam-tracks">
+        <div class="page-container" id="examTracksContainer">
+          <div class="empty-state">Loading Exam Tracks &amp; Pattern Decoders...</div>
+        </div>
+      </section>
+
+      <!-- VIEW 8: SUBJECT CARE (PER-SUBJECT, PER-TOPIC 4-IN-1 STUDY CAPSULE) -->
+      <section class="view-section" id="view-subject-care">
+        <div class="page-container" id="subjectCareContainer">
+          <div class="empty-state">Loading Subject Care Hub...</div>
+        </div>
+      </section>
+
+      <!-- VIEW 9: MULTI-EXAM JOB SOLUTION BANKS (READ MODE + OMR TIMED EXAM) -->
+      <section class="view-section" id="view-job-solution">
+        <div class="page-container" id="jobSolutionContainer">
+          <div class="empty-state">Loading Job Solution Question Banks...</div>
+        </div>
+      </section>
+
+      <!-- VIEW 10: MISTAKE BANK (AUTO-SAVED WRONG QUESTIONS RE-TEST) -->
+      <section class="view-section" id="view-mistake-bank">
+        <div class="page-container" id="mistakeBankContainer">
+          <div class="empty-state">Loading Mistake Bank...</div>
+        </div>
+      </section>
     </main>
   </div>
 
@@ -263,5 +306,6 @@
   <div class="toast hidden" id="toast"></div>
 
   <script src="./app.js"></script>
+  <script src="./study-hub.js"></script>
 </body>
 </html>

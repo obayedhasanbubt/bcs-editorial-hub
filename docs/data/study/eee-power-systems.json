@@ -1,0 +1,128 @@
+{
+  "id": "eee-power-systems",
+  "name": "Power Systems & Protection",
+  "group": "EEE Core",
+  "textbookRef": "Power System Analysis — Hadi Saadat • Elements of Power System Analysis — W.D. Stevenson • V.K. Mehta",
+  "examWeight": "PGCB / BPDB / DESCO / DPDC: 25–30% • BCS Technical EEE Written: 35–40 Marks",
+  "topics": [
+    {
+      "id": "per-unit-faults",
+      "title": "1. Per-Unit (pu) System & Symmetrical / Unsymmetrical Fault Analysis",
+      "textbook": "Hadi Saadat Ch. 3, 9, 10 • Stevenson Ch. 10–12",
+      "basicsBn": "বৃহৎ পাওয়ার সিস্টেমে বিভিন্ন ভোল্টেজ লেভেলের (11 kV, 132 kV, 230 kV, 400 kV) ট্রান্সফরমার ও লাইনকে একই স্কেলে এনে হিসাব সহজ করাই Per-Unit (pu) সিস্টেমের কাজ। ফল্ট অ্যানালাইসিসে সবচেয়ে বেশি ঘটে Single Line-to-Ground (SLG — প্রায় ৭০%) ফল্ট, আর সবচেয়ে ভয়াবহ (Most Severe) হলো ৩-ফেজ Symmetrical (L-L-L) ফল্ট।",
+      "formulas": [
+        { "name": "Base Impedance & Base Current (3-Phase)", "eq": "Z_base = (kV_base)² / MVA_base (Ω)  |  I_base = MVA_base / (√3 × kV_base) (kA)" },
+        { "name": "Change of Base Formula (BUET Favorite!)", "eq": "Z_pu(new) = Z_pu(old) × (kV_old / kV_new)² × (MVA_new / MVA_old)" },
+        { "name": "3-Phase Short-Circuit Fault MVA", "eq": "Fault MVA = MVA_base / X_th(pu)  |  I_fault(pu) = V_prefault(pu) / X_th(pu)" },
+        { "name": "Symmetrical Components (a = 1∠120°)", "eq": "SLG Fault: Z_1 + Z_2 + Z_0 in SERIES  |  LL Fault: Z_1 & Z_2 in PARALLEL (No Z_0!)" },
+        { "name": "Fault Occurrence Frequency", "eq": "SLG (~70%) > LL (~15%) > DLG (~10%) > 3-Phase LLL (~5%, Most Severe!)" }
+      ],
+      "setterTraps": [
+        "BUET Trap #1 (Change of Base Squares): Change of Base ফর্মুলায় Voltage অনুপাতের ওপর Square (kV_old / kV_new)² থাকে, কিন্তু MVA অনুপাতে Square থাকে না — তাড়াহুড়োয় অনেকেই MVA-তেও square দিয়ে ভুল করে!",
+        "PGCB Trap #2 (Zero Sequence in LL Fault): Line-to-Line (L-L) ফল্টে গ্রাউন্ড সংযুক্ত না থাকায় Zero-sequence current (I_a0) সর্বদা শূন্য (0)!",
+        "Power Trap #3 (Transformer pu Impedance): কোনো ট্রান্সফরমারের Per-Unit ইম্পিড্যান্স HV সাইড এবং LV সাইড — উভয় দিক থেকেই হুবহু সমান!"
+      ],
+      "uncommonFramework": "যেকোনো Per-Unit Fault অঙ্ক সমাধানের ৪ ধাপ: (১) পুরো সিস্টেমের জন্য একটি কমন MVA_base ও প্রতিটি সেকশনের kV_base ঠিক করুন; (২) Change-of-Base সূত্র দিয়ে সব জেনারেটর, ট্রান্সফরমার ও লাইনের X_pu(new) বের করুন; (৩) ফল্ট পয়েন্ট থেকে সমতুল্য X_th(pu) নির্ণয় করুন; (৪) Fault MVA = MVA_base / X_th(pu) এবং I_fault = Fault MVA / (√3 × kV_base)।",
+      "mcqs": [
+        {
+          "q": "A 50 MVA, 11 kV generator has a subtransient reactance of 0.2 pu. What is its reactance on a new base of 100 MVA and 11 kV?",
+          "options": ["0.1 pu", "0.2 pu", "0.4 pu", "0.8 pu"],
+          "ans": 2,
+          "examTag": "PGCB / BUET AE",
+          "exp": "X_new = X_old × (kV_old/kV_new)² × (MVA_new/MVA_old) = 0.2 × (11/11)² × (100/50) = 0.2 × 2 = 0.4 pu."
+        },
+        {
+          "q": "Which type of fault occurs MOST frequently in overhead power transmission systems?",
+          "options": ["Three-phase symmetrical fault", "Single line-to-ground (SLG) fault", "Line-to-line (LL) fault", "Double line-to-ground (DLG) fault"],
+          "ans": 1,
+          "examTag": "BPDB / DESCO / BCS Tech",
+          "exp": "Single Line-to-Ground (SLG) faults account for ~70% of all overhead line faults, while 3-phase faults (~5%) are the most severe."
+        },
+        {
+          "q": "For a Line-to-Line (L-L) fault without ground involvement, the zero-sequence current I_a0 is:",
+          "options": ["Equal to positive sequence current", "Zero", "Three times fault current", "Infinite"],
+          "ans": 1,
+          "examTag": "BUET / PGCB",
+          "exp": "Zero-sequence current only flows when there is a path to ground/neutral. In an ungrounded L-L fault, I_a0 = 0."
+        },
+        {
+          "q": "If the equivalent Thevenin reactance at a 132 kV bus on a 100 MVA base is j0.25 pu, what is the 3-phase Fault MVA?",
+          "options": ["25 MVA", "100 MVA", "250 MVA", "400 MVA"],
+          "ans": 3,
+          "examTag": "PGCB / DPDC",
+          "exp": "Fault MVA = MVA_base / X_th(pu) = 100 / 0.25 = 400 MVA."
+        }
+      ],
+      "written": [
+        {
+          "title": "BUET / PGCB Classic Written — Per-Unit Base Conversion & 3-Phase Fault Current",
+          "question": "A 20 MVA, 11 kV generator (X = 0.15 pu) feeds a 132 kV bus through a 25 MVA, 11/132 kV transformer (X = 0.10 pu). Using a common base of 100 MVA and 11 kV on the generator side, calculate the 3-phase fault MVA and fault current (in kA) for a bolted 3-phase fault on the 132 kV bus.",
+          "solution": "Common Base: MVA_base = 100 MVA, kV_base(gen) = 11 kV, kV_base(HV) = 132 kV.\n\nStep 1 (Convert Reactances to New Base):\nX_gen(new) = 0.15 × (11/11)² × (100/20) = 0.15 × 5 = 0.75 pu.\nX_tx(new) = 0.10 × (132/132)² × (100/25) = 0.10 × 4 = 0.40 pu.\n\nStep 2 (Total Thevenin Reactance at 132 kV Bus):\nX_th = X_gen(new) + X_tx(new) = 0.75 + 0.40 = 1.15 pu.\n\nStep 3 (3-Phase Fault MVA & Fault Current):\nFault MVA = MVA_base / X_th = 100 / 1.15 = 86.96 MVA.\nI_fault = Fault MVA / (√3 × kV_base) = 86.96 / (1.732 × 132) = 86.96 / 228.63 ≈ 0.380 kA = 380.4 A."
+        }
+      ]
+    },
+    {
+      "id": "transmission-protection-plants",
+      "title": "2. Transmission Lines, Ferranti Effect, Protection Relays & Load Factor",
+      "textbook": "Hadi Saadat Ch. 5 • V.K. Mehta Principles of Power System",
+      "basicsBn": "দীর্ঘ ট্রান্সমিশন লাইন যখন No-Load বা হালকা লোডে চলে, তখন লাইনের শান্ট ক্যাপাসিট্যান্সের চার্জিং কারেন্টের কারণে Receiving-End ভোল্টেজ Sending-End ভোল্টেজের চেয়ে বেশি হয়ে যায় — একেই Ferranti Effect বলে। পাওয়ার সিস্টেমে গ্রিড সুরক্ষার জন্য Distance/Mho Relay (ট্রান্সমিশন লাইন), Differential Relay (জেনারেটর ও ট্রান্সফরমার), ও Buchholz Relay (অয়েল-ইমার্সড ট্রান্সফরমারের অভ্যন্তরীণ ফল্ট)-এর ব্যবহার পরীক্ষায় বারবার আসে।",
+      "formulas": [
+        { "name": "Transmission Line ABCD Constants", "eq": "Symmetrical: A = D  |  Reciprocal: AD - BC = 1  |  Short Line: A=1, B=Z, C=0, D=1" },
+        { "name": "Surge Impedance & SIL", "eq": "Z_c = √(L/C) (≈ 400 Ω Overhead, ≈ 40 Ω Cable)  |  SIL = V_L² / Z_c (MW)" },
+        { "name": "Skin Effect & Corona", "eq": "Skin Depth δ ∝ 1/√f (Zero in DC!)  |  Bundled Conductors reduce GMR/Inductance & Corona" },
+        { "name": "Load Factor, Demand & Diversity Factor", "eq": "LF = Avg Load / Max Demand (≤ 1)  |  DF = Max Demand / Connected Load (≤ 1)  |  Diversity Factor > 1" },
+        { "name": "Economic Dispatch (No Loss)", "eq": "Equal Incremental Cost: dC_1/dP_1 = dC_2/dP_2 = λ" }
+      ],
+      "setterTraps": [
+        "BUET Trap #1 (Diversity Factor > 1): Load Factor ও Demand Factor সর্বদা ≤ 1 হয়, কিন্তু Diversity Factor সর্বদা > 1 হয় (Higher Diversity Factor → Lower generation cost)!",
+        "PGCB Trap #2 (Buchholz Relay): Buchholz Relay হলো গ্যাস-চালিত (Gas-actuated) রিলে যা কেবল Oil-immersed Transformer-এর ট্যাংক ও কনজারভেটরের মাঝে বসানো হয় — Dry-type ট্রান্সফরমারে কাজ করে না!",
+        "Power Trap #3 (CT Secondary Open): Current Transformer (CT)-এর সেকেন্ডারি কখনো Open রাখা যাবে না! Open রাখলে পুরো কারেন্ট magnetizing current হয়ে কোরে মারাত্মক হাই ভোল্টেজ তৈরি করে ইনসুলেশন পুড়িয়ে দেবে।"
+      ],
+      "uncommonFramework": "Protection বা Transmission থিওরি প্রশ্ন কমন না পড়লে সর্বদা ৩টি বাস্তব ইঞ্জিনিয়ারিং পয়েন্ট দিয়ে উত্তর সাজান: (১) Physical Cause (যেমন: Shunt Capacitance / Ionization / Flux Saturation), (২) Mathematical Relation (যেমন: V_R > V_S, δ ∝ 1/√f, AD-BC=1), এবং (৩) Practical Grid Remedy (Shunt Reactor, Bundled Conductor, SF6 Circuit Breaker)।",
+      "mcqs": [
+        {
+          "q": "The Ferranti effect occurs on long transmission lines under no-load or light-load conditions mainly due to:",
+          "options": ["Series resistance", "Line charging current through shunt capacitance", "Corona discharge", "Skin effect"],
+          "ans": 1,
+          "examTag": "PGCB / BPDB / BUET",
+          "exp": "Under light/no-load, capacitive charging current leads voltage and produces a voltage drop across line inductance that makes |V_R| > |V_S|. Compensated using shunt reactors."
+        },
+        {
+          "q": "Which protective relay is gas-actuated and installed between the main tank and conservator of an oil-immersed transformer?",
+          "options": ["Mho relay", "Buchholz relay", "Overcurrent relay", "Reverse power relay"],
+          "ans": 1,
+          "examTag": "DESCO / DPDC / BCS Tech",
+          "exp": "Buchholz relay detects gas bubbles produced by decomposition of transformer oil during incipient internal faults."
+        },
+        {
+          "q": "Why must the secondary winding of an energized Current Transformer (CT) NEVER be left open-circuited?",
+          "options": ["It causes zero flux", "Dangerously high voltage is induced across the open secondary", "Primary current becomes zero", "Frequency drops to zero"],
+          "ans": 1,
+          "examTag": "PGCB / BREB / BUET",
+          "exp": "With secondary open, there is no demagnetizing secondary MMF, so all primary current magnetizes the core into heavy saturation, inducing dangerously high peak voltages."
+        },
+        {
+          "q": "Which power-plant factor is ALWAYS greater than unity (> 1) in a multi-consumer system?",
+          "options": ["Load Factor", "Demand Factor", "Plant Capacity Factor", "Diversity Factor"],
+          "ans": 3,
+          "examTag": "BPDB / NESCO / BPSC",
+          "exp": "Diversity Factor = (Sum of individual maximum demands) / (Simultaneous maximum demand of the station) > 1."
+        },
+        {
+          "q": "A 230 kV lossless overhead transmission line has surge impedance Z_c = 400 Ω. Its Surge Impedance Loading (SIL) is:",
+          "options": ["57.5 MW", "132.25 MW", "230 MW", "529 MW"],
+          "ans": 1,
+          "examTag": "PGCB / BUET AE",
+          "exp": "SIL = V_L² / Z_c = (230)² / 400 = 52,900 / 400 = 132.25 MW."
+        }
+      ],
+      "written": [
+        {
+          "title": "BUET / BPDB Written Numerical — Load Factor & Annual Energy Generation",
+          "question": "A power station has a maximum demand of 50 MW, an annual load factor of 60%, and a plant capacity factor of 48%. Calculate: (a) Total energy generated per year (in MWh), (b) Installed plant capacity (in MW), and (c) Reserve capacity.",
+          "solution": "Step 1 (Average Load):\nAvg Load = Max Demand × Load Factor = 50 MW × 0.60 = 30 MW.\n\nStep 2 (Annual Energy Generated — 1 year = 8,760 hours):\nEnergy = Avg Load × 8,760 = 30 × 8,760 = 262,800 MWh.\n\nStep 3 (Installed Plant Capacity):\nPlant Capacity Factor = Avg Load / Plant Capacity\nPlant Capacity = 30 / 0.48 = 62.5 MW.\n\nStep 4 (Reserve Capacity):\nReserve Capacity = Installed Capacity - Max Demand = 62.5 - 50 = 12.5 MW."
+        }
+      ]
+    }
+  ]
+}

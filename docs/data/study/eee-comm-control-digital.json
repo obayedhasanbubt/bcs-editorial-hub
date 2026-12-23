@@ -1,0 +1,127 @@
+{
+  "id": "eee-comm-control-digital",
+  "name": "Communication, Control Systems & Digital / 8085",
+  "group": "EEE Core",
+  "textbookRef": "B.P. Lathi (Communication) • Norman Nise / Ogata (Control) • Morris Mano (Digital) • Ramesh Gaonkar (8085)",
+  "examWeight": "BTCL / CAAB / BUET AE: 20–25% • BCS Technical EEE Written: 45–50 Marks",
+  "topics": [
+    {
+      "id": "comm-am-fm-pcm",
+      "title": "1. Communication Systems — AM, FM, Nyquist Sampling & PCM",
+      "textbook": "B.P. Lathi Ch. 4–6 • George Kennedy",
+      "basicsBn": "মডুলেশন হলো কম ফ্রিকোয়েন্সির মেসেজ সিগন্যালকে (f_m) উচ্চ ফ্রিকোয়েন্সির ক্যারিয়ার ওয়েভের (f_c) সাথে যুক্ত করে বহুদূরে পাঠানোর প্রক্রিয়া — এতে অ্যান্টেনার আকার বাস্তবসম্মত হয় (λ/4) এবং মাল্টিপ্লেক্সিং সম্ভব হয়। ডিজিটাল কমিউনিকেশনে কোনো অ্যানালগ সিগন্যালকে বিকৃতি ছাড়া পুনরুদ্ধার করতে হলে Sampling Frequency অবশ্যই সর্বোচ্চ মেসেজ ফ্রিকোয়েন্সির দ্বিগুণ বা বেশি হতে হবে (f_s ≥ 2 f_m — Nyquist Theorem)।",
+      "formulas": [
+        { "name": "AM Total Power & Bandwidth", "eq": "P_t = P_c (1 + μ² / 2)  |  BW_AM = 2 f_m  |  Max Efficiency (μ=1): η = 33.3%" },
+        { "name": "FM Modulation Index & Carson's Rule", "eq": "β = Δf / f_m  |  BW_FM = 2(Δf + f_m) = 2(β + 1) f_m" },
+        { "name": "Nyquist Sampling & PCM Bit Rate", "eq": "f_s(min) = 2 f_m  |  Levels L = 2^n  |  Bit Rate R_b = n · f_s  |  Min PCM BW = R_b / 2" },
+        { "name": "Shannon-Hartley Channel Capacity", "eq": "C = B × log_2(1 + S/N)  bits/sec" }
+      ],
+      "setterTraps": [
+        "BUET / BTCL Trap #1 (Over-Modulation in AM): μ > 1 হলে Envelope Distortion হয়, তাই Standard AM-এ 0 ≤ μ ≤ 1 রাখতে হয় এবং সর্বোচ্চ পাওয়ার দক্ষতা মাত্র ৩৩.৩% (বাকি ৬৬.৭% ক্যারিয়ারে নষ্ট হয় — তাই SSB-SC ব্যবহার হয়)!",
+        "BUET Trap #2 (FM Power): FM সিগন্যালের মোট পাওয়ার মডুলেশন ইনডেক্স β-এর ওপর নির্ভর করে না — তা সর্বদা ধ্রুবক (P_t = P_c = A_c²/2)!",
+        "Comm Trap #3 (Shannon S/N Ratio): C = B log₂(1 + S/N) সূত্রে S/N অবশ্যই Linear অনুপাতে বসাতে হবে — dB দেওয়া থাকলে আগে Linear-এ (10^(dB/10)) কনভার্ট করতে হবে!"
+      ],
+      "uncommonFramework": "কমিউনিকেশন অঙ্কে সবসময় একক চেক করুন: f_m (kHz/Hz), Δf (kHz), S/N (dB → Linear conversion: 30 dB = 1000, 10 dB = 10, 3 dB ≈ 2)। এই কনভার্সন ঠিক রাখলে Shannon ও Carson-এর অঙ্ক কখনো ভুল হবে না!",
+      "mcqs": [
+        {
+          "q": "An AM wave has carrier power P_c = 100 W and modulation index μ = 0.8. What is the total transmitted power P_t?",
+          "options": ["132 W", "164 W", "180 W", "150 W"],
+          "ans": 0,
+          "examTag": "BTCL / BUET AE / BCS Tech",
+          "exp": "P_t = P_c (1 + μ²/2) = 100 × (1 + 0.64/2) = 100 × (1 + 0.32) = 132 W."
+        },
+        {
+          "q": "Using Carson's rule, what is the approximate bandwidth of an FM signal with Δf = 75 kHz and f_m = 15 kHz?",
+          "options": ["90 kHz", "150 kHz", "180 kHz", "300 kHz"],
+          "ans": 2,
+          "examTag": "BTCL / CAAB / BUET",
+          "exp": "BW = 2(Δf + f_m) = 2(75 + 15) = 2 × 90 = 180 kHz (standard commercial FM broadcast bandwidth!)."
+        },
+        {
+          "q": "A voice signal limited to 4 kHz is sampled at the Nyquist rate and quantized into 256 levels in a PCM system. What is the bit rate?",
+          "options": ["32 kbps", "64 kbps", "128 kbps", "16 kbps"],
+          "ans": 1,
+          "examTag": "BTCL / Bank IT / BUET",
+          "exp": "Nyquist rate f_s = 2 × 4 kHz = 8 kHz. Levels L = 256 = 2^8 → n = 8 bits/sample. Bit rate R_b = 8 × 8 kHz = 64 kbps (standard telephone PCM!)."
+        },
+        {
+          "q": "What is the maximum possible transmission efficiency of a standard DSB-FC AM signal (at μ = 1)?",
+          "options": ["25%", "33.3%", "50%", "100%"],
+          "ans": 1,
+          "examTag": "BCS Tech / MIST",
+          "exp": "η = (μ²/2) / (1 + μ²/2). At μ = 1: η = 0.5 / 1.5 = 1/3 = 33.33%."
+        }
+      ],
+      "written": [
+        {
+          "title": "BTCL / BUET Written — Shannon Channel Capacity Calculation (dB to Linear)",
+          "question": "A telephone channel has a bandwidth of 3 kHz and a Signal-to-Noise Ratio (SNR) of 30 dB. Calculate the maximum theoretical data rate (Channel Capacity) in kbps.",
+          "solution": "Step 1 (Convert SNR from dB to Linear Ratio):\nSNR(dB) = 10 log_10(S/N) = 30 dB  →  S/N = 10^(30/10) = 10³ = 1000.\n\nStep 2 (Apply Shannon-Hartley Theorem):\nC = B × log_2(1 + S/N) = 3,000 × log_2(1 + 1000) = 3,000 × log_2(1001).\nSince 2¹⁰ = 1024, log_2(1001) ≈ 9.967.\nC = 3,000 × 9.967 ≈ 29,901 bps ≈ 29.9 kbps."
+        }
+      ]
+    },
+    {
+      "id": "control-digital-8085",
+      "title": "2. Control Systems (Routh-Hurwitz & Steady-State Error) + Digital Logic & 8085",
+      "textbook": "Norman Nise Ch. 6–7 • Morris Mano Ch. 2–5 • Ramesh Gaonkar (8085)",
+      "basicsBn": "কন্ট্রোল সিস্টেমে একটি ক্লোজড-লুপ সিস্টেম স্থিতিশীল (Stable) হওয়ার মৌলিক শর্ত হলো এর সকল পোল (Characteristic Equation-এর মূল) s-plane-এর বাম অর্ধাংশে (Left Half Plane, Re(s) < 0) থাকতে হবে। Routh-Hurwitz টেবিলের প্রথম কলামে কোনো সাইন চেঞ্জ না থাকলে সিস্টেম Stable, আর যতটি সাইন চেঞ্জ হবে ঠিক ততটি পোল Right Half Plane-এ (Unstable) থাকবে! ডিজিটাল লজিকে NAND এবং NOR গেটকে Universal Gate বলা হয় এবং 8085 মাইক্রোপ্রসেসর হলো ৮-বিট ডেটা বাস ও ১৬-বিট অ্যাড্রেস বাসবিশিষ্ট (সর্বোচ্চ 2¹⁶ = 64 KB মেমোরি)।",
+      "formulas": [
+        { "name": "Closed-Loop Transfer Function", "eq": "T(s) = G(s) / [1 + G(s)H(s)]   (Negative Feedback)  |  Char. Eq: 1 + G(s)H(s) = 0" },
+        { "name": "Standard 2nd-Order System", "eq": "T(s) = ω_n² / (s² + 2ζω_n s + ω_n²)  |  0 < ζ < 1 Underdamped, ζ = 1 Critically, ζ > 1 Overdamped" },
+        { "name": "Static Error Constants & e_ss", "eq": "Step: e_ss = 1/(1 + K_p)  |  Ramp: e_ss = 1/K_v  |  Parabolic: e_ss = 1/K_a" },
+        { "name": "De Morgan's Theorems & Universal Gates", "eq": "(A + B)' = A' · B'  |  (A · B)' = A' + B'  |  Universal Gates: NAND & NOR" },
+        { "name": "8085 Microprocessor Specs", "eq": "8-bit Data Bus, 16-bit Address Bus (64 KB Memory), 5 Flags (S, Z, AC, P, CY), 5 Hardware Interrupts (TRAP highest!)" }
+      ],
+      "setterTraps": [
+        "BUET Trap #1 (8085 TRAP Interrupt): 8085-এ একমাত্র Non-Maskable ও Highest Priority ইন্টারাপ্ট হলো TRAP (RST 4.5, Vector Address 0024H)!",
+        "Control Trap #2 (Routh Necessary Condition): Characteristic Equation-এ কোনো সহগ (coefficient) শূন্য বা নেগেটিভ হলেই টেবিল না বানিয়েই বলে দেওয়া যায় সিস্টেমটি Stable নয়!",
+        "Digital Trap #3 (Race-Around Condition): JK Flip-Flop-এ J=1, K=1 অবস্থায় Clock Pulse বেশি সময় High থাকলে আউটপুট বারবার টগল করে (Race-Around) — সমাধান হলো Master-Slave JK বা Edge-Triggered Flip-Flop!"
+      ],
+      "uncommonFramework": "Routh-Hurwitz অঙ্ক এলে প্রথমেই চেক করুন সব s-এর ঘাতের সহগ পজিটিভ আছে কি না। এরপর ২টি সারি সাজিয়ে ক্রস-মাল্টিপ্লাই করে প্রথম কলামের সব মান > 0 বসিয়ে K-এর রেঞ্জ বের করুন — BUET-এ এই প্রশ্নটি সবচেয়ে বেশি আসে!",
+      "mcqs": [
+        {
+          "q": "For a closed-loop control system to be BIBO stable, all roots of its characteristic equation 1 + G(s)H(s) = 0 must lie in:",
+          "options": ["Right half of s-plane", "Left half of s-plane", "Imaginary axis", "Origin"],
+          "ans": 1,
+          "examTag": "BUET AE / BCS Tech",
+          "exp": "Poles with strictly negative real parts (Left Half s-Plane) decay exponentially (e^(-σt) → 0), ensuring BIBO stability."
+        },
+        {
+          "q": "Which of the following is the ONLY non-maskable hardware interrupt with highest priority in the Intel 8085 microprocessor?",
+          "options": ["INTR", "RST 7.5", "RST 6.5", "TRAP"],
+          "ans": 3,
+          "examTag": "BUET / Bank IT / BCS Tech",
+          "exp": "TRAP is non-maskable, edge + level triggered, has highest priority, and vectors to 0024H."
+        },
+        {
+          "q": "How much maximum physical memory can an Intel 8085 microprocessor directly address with its 16-bit address bus?",
+          "options": ["16 KB", "32 KB", "64 KB", "1 MB"],
+          "ans": 2,
+          "examTag": "BCS ICT / Bank IT / DESCO",
+          "exp": "With 16 address lines, total unique memory locations = 2¹⁶ = 65,536 bytes = 64 KB. (Intel 8086 has 20-bit address bus = 2²⁰ = 1 MB)."
+        },
+        {
+          "q": "Which logic gates are known as Universal Gates because any Boolean function can be built using only one type of them?",
+          "options": ["AND and OR", "XOR and XNOR", "NAND and NOR", "NOT and AND"],
+          "ans": 2,
+          "examTag": "BCS Preli / BUET / 11th–17th",
+          "exp": "Both NAND and NOR gates are functionally complete (Universal Gates)."
+        },
+        {
+          "q": "A unity-feedback system has damping ratio ζ = 0.707. This system is classified as:",
+          "options": ["Undamped", "Underdamped", "Critically damped", "Overdamped"],
+          "ans": 1,
+          "examTag": "BUET AE / PGCB",
+          "exp": "ζ = 0 (Undamped), 0 < ζ < 1 (Underdamped), ζ = 1 (Critically damped), ζ > 1 (Overdamped)."
+        }
+      ],
+      "written": [
+        {
+          "title": "BUET Classic Written — Routh-Hurwitz Stability Range of K",
+          "question": "The characteristic equation of a unity feedback control system is s³ + 3s² + 2s + K = 0. Using the Routh-Hurwitz criterion, determine the range of K for which the system is stable.",
+          "solution": "Construct the Routh Array:\ns³ |  1    2\ns² |  3    K\ns¹ | (6 - K)/3    0\ns⁰ |  K\n\nFor stability, all elements in the FIRST column must be strictly positive (> 0):\n1. 1 > 0 (OK)\n2. 3 > 0 (OK)\n3. (6 - K)/3 > 0  →  6 - K > 0  →  K < 6\n4. K > 0\n\nCombining both conditions: 0 < K < 6.\n(Bonus: At K = 6, the system oscillates marginally with auxiliary equation 3s² + 6 = 0 → ω = √2 rad/s.)"
+        }
+      ]
+    }
+  ]
+}

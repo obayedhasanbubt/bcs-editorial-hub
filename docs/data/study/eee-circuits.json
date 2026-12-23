@@ -1,0 +1,212 @@
+{
+  "id": "eee-circuits",
+  "name": "Electrical Circuits (DC & AC)",
+  "group": "EEE Core",
+  "textbookRef": "Fundamentals of Electric Circuits — C.K. Alexander & M.N.O. Sadiku (Ch. 2–12) • Introductory Circuit Analysis — R.L. Boylestad",
+  "examWeight": "BUET Power Sector AE: 15–20% • BCS Technical EEE Written: 30–35 Marks",
+  "topics": [
+    {
+      "id": "dc-theorems",
+      "title": "1. DC Circuit Laws, Thevenin, Norton & Maximum Power Transfer",
+      "textbook": "Sadiku Ch. 2–4 (Laws, Nodal/Mesh, Thevenin/Norton, Max Power)",
+      "basicsBn": "যেকোনো ইলেকট্রিক্যাল সার্কিটের ভিত্তি হলো Ohm's Law (V = IR), KCL (একটি নোডে প্রবেশকারী কারেন্টের যোগফল = নির্গত কারেন্টের যোগফল — চার্জ সংরক্ষণ নীতি), এবং KVL (একটি বদ্ধ লুপে সকল ভোল্টেজের বীজগাণিতিক যোগফল শূন্য — শক্তি সংরক্ষণ নীতি)। জটিল নেটওয়ার্ককে একটি লোডের সাপেক্ষে মাত্র ১টি ভোল্টেজ সোর্স (Vth) ও ১টি সিরিজ রেজিস্ট্যান্সে (Rth) রূপান্তর করাই Thevenin's Theorem।",
+      "formulas": [
+        { "name": "KCL & KVL Conservation", "eq": "Σ I_in = Σ I_out (Charge)  |  Σ V_loop = 0 (Energy)" },
+        { "name": "Voltage Divider Rule", "eq": "V_x = V_total × (R_x / R_total)  [Series Circuit]" },
+        { "name": "Current Divider Rule (2 Branches)", "eq": "I_1 = I_total × (R_2 / (R_1 + R_2))  [Opposite Resistor on Top!]" },
+        { "name": "Thevenin ↔ Norton Equivalence", "eq": "V_th = I_N × R_th  |  R_N = R_th  |  I_N = I_sc" },
+        { "name": "Maximum Power Transfer (DC)", "eq": "Condition: R_L = R_th  →  P_max = V_th² / (4 × R_th)  [Efficiency = 50%]" },
+        { "name": "Delta (Δ) to Wye (Y) Conversion", "eq": "R_1 = (R_b × R_c) / (R_a + R_b + R_c)  |  Equal values: R_Y = R_Δ / 3" }
+      ],
+      "setterTraps": [
+        "BUET Trap #1 (Dependent Sources): R_th বের করার সময় Independent Voltage source = Short Circuit, Independent Current source = Open Circuit; কিন্তু Dependent Source কখনোই বন্ধ করা যাবে না! Test source (V_test = 1V) লাগিয়ে R_th = V_test / I_test বের করতে হবে।",
+        "BUET Trap #2 (Superposition & Power): Superposition Theorem কেবল Linear circuit-এর Voltage ও Current বের করতে কাজ করে — সরাসরি Power বের করতে কাজ করে না (কারণ P = I²R নন-লিনিয়ার!)।",
+        "BPSC Trap #3 (Efficiency at Max Power): DC Maximum Power Transfer অবস্থায় সার্কিটের দক্ষতা (Efficiency) সর্বদা ৫০% (50%) — ১০০% নয়!"
+      ],
+      "uncommonFramework": "কমন না পড়া সার্কিট ম্যাথ সলভ করার ৫ ধাপ (BUET Partial-Credit Strategy): (১) আগে পরিষ্কার করে সার্কিট এঁকে প্রতিটি Node ও Reference Ground (0V) চিহ্নিত করুন; (২) লোড রিমুভ করে V_th বের করতে Nodal Analysis (কম সমীকরণ লাগে!) ব্যবহার করুন; (৩) R_th-এর জন্য Independent সোর্স deactivate করুন (Dependent থাকলে 1V test source দিন); (৪) Thevenin Equivalent এঁকে লোড পুনরায় যুক্ত করুন; (৫) একক (V, mA, Ω, W) ও পোলারিটি চেক করুন।",
+      "mcqs": [
+        {
+          "q": "Kirchhoff's Current Law (KCL) and Voltage Law (KVL) are respectively based on conservation of:",
+          "options": ["Energy and Charge", "Charge and Energy", "Momentum and Charge", "Power and Flux"],
+          "ans": 1,
+          "examTag": "BUET / BPSC / PGCB",
+          "exp": "KCL states ΣI = 0 at a node (conservation of electric charge: no charge accumulates at a node). KVL states ΣV = 0 around a closed loop (conservation of energy)."
+        },
+        {
+          "q": "In a DC circuit with V_th = 24 V and R_th = 6 Ω, what is the maximum power that can be delivered to a variable load R_L?",
+          "options": ["12 W", "24 W", "48 W", "96 W"],
+          "ans": 1,
+          "examTag": "BUET AE / DESCO",
+          "exp": "For maximum power transfer, R_L = R_th = 6 Ω. P_max = V_th² / (4 × R_th) = 24² / (4 × 6) = 576 / 24 = 24 W."
+        },
+        {
+          "q": "Three identical resistors of 18 Ω each are connected in Delta (Δ). What is the equivalent resistor value in Wye (Y)?",
+          "options": ["54 Ω", "9 Ω", "6 Ω", "3 Ω"],
+          "ans": 2,
+          "examTag": "BPDB / DPDC",
+          "exp": "For balanced identical resistors, R_Y = R_Δ / 3 = 18 / 3 = 6 Ω. (Conversely, R_Δ = 3 × R_Y)."
+        },
+        {
+          "q": "Superposition theorem is NOT applicable directly for calculating:",
+          "options": ["Branch current", "Node voltage", "Power dissipated in a resistor", "Open-circuit voltage"],
+          "ans": 2,
+          "examTag": "BCS Tech / BUET",
+          "exp": "Superposition requires linearity (homogeneity & additivity). Power P = I²R is quadratic (non-linear), so total power ≠ P1 + P2."
+        },
+        {
+          "q": "When finding Thevenin resistance R_th of a circuit containing ONLY independent sources, ideal voltage sources and ideal current sources are replaced by:",
+          "options": ["Open circuit and Short circuit", "Short circuit and Open circuit", "Both Open circuit", "Both Short circuit"],
+          "ans": 1,
+          "examTag": "PGCB / BREB",
+          "exp": "Deactivating an independent voltage source sets V = 0 (Short Circuit); deactivating an independent current source sets I = 0 (Open Circuit)."
+        },
+        {
+          "q": "At maximum power transfer in a DC circuit (R_L = R_th), the efficiency of power transfer is:",
+          "options": ["25%", "50%", "75%", "100%"],
+          "ans": 1,
+          "examTag": "BPSC / MIST",
+          "exp": "Since R_L = R_th in series, equal power is dissipated in R_th and R_L. Thus η = R_L / (R_th + R_L) = 50%."
+        }
+      ],
+      "written": [
+        {
+          "title": "BUET Pattern Solved Numerical — Thevenin Equivalent & Maximum Power",
+          "question": "A 20 V DC source is connected in series with a 4 Ω resistor to Node A. From Node A, a 6 Ω resistor goes to Ground, and a 3 Ω resistor goes to terminal a. Terminal b is Ground. Find V_th, R_th across terminals a-b, and maximum power P_max delivered to a load R_L connected across a-b.",
+          "solution": "Step 1 (Find V_th — Open Circuit Voltage across a-b):\nSince terminals a-b are open, no current flows through the 3 Ω resistor, so V_th = V_A.\nBy Voltage Divider between 4 Ω and 6 Ω:\nV_th = V_A = 20 × [6 / (4 + 6)] = 20 × (6 / 10) = 12 V.\n\nStep 2 (Find R_th across a-b):\nShort-circuit the 20 V independent voltage source.\nNow 4 Ω and 6 Ω are in parallel, and their combination is in series with 3 Ω:\nR_th = (4 || 6) + 3 = (4 × 6) / (4 + 6) + 3 = 2.4 + 3 = 5.4 Ω.\n\nStep 3 (Maximum Power Transfer):\nCondition: R_L = R_th = 5.4 Ω.\nP_max = V_th² / (4 × R_th) = 12² / (4 × 5.4) = 144 / 21.6 = 6.67 W.\n\nAnswer: V_th = 12 V, R_th = 5.4 Ω, P_max = 6.67 W."
+        },
+        {
+          "title": "BCS Technical Written — Why Dependent Sources Require a Test Source for R_th",
+          "question": "Explain with an example why dependent sources cannot be turned off while finding Thevenin resistance R_th.",
+          "solution": "A dependent (controlled) source represents an active device behavior (such as a BJT βI_b or MOSFET g_m V_gs) that remains physically active inside the circuit regardless of external excitations.\n\nMethod:\n1. Turn off all INDEPENDENT sources only (Voltage → Short, Current → Open).\n2. Apply a test voltage source V_test = 1 V (or test current I_test = 1 A) across the load terminals a-b.\n3. Solve for the resulting current I_test (or voltage V_test) using KVL/KCL.\n4. Compute R_th = V_test / I_test.\n(Alternative when V_oc ≠ 0: Compute R_th = V_oc / I_sc directly without deactivating anything!)"
+        }
+      ]
+    },
+    {
+      "id": "ac-phasor-resonance",
+      "title": "2. AC Phasors, Power Triangle, Power Factor & RLC Resonance",
+      "textbook": "Sadiku Ch. 9–11 & Ch. 14 (Sinusoids, AC Power, Resonance)",
+      "basicsBn": "AC সার্কিটে ভোল্টেজ ও কারেন্টের মধ্যবর্তী ফেজ কোণ θ অত্যন্ত গুরুত্বপূর্ণ। বিশুদ্ধ রেজিস্টরে ভোল্টেজ ও কারেন্ট ইন-ফেজ (θ = 0°); ইন্ডাক্টরে কারেন্ট ভোল্টেজের চেয়ে ৯০° পিছিয়ে থাকে (Lagging — ELI); ক্যাপাসিটরে কারেন্ট ৯০° এগিয়ে থাকে (Leading — ICE)। সিরিজ RLC সার্কিটে যখন X_L = X_C হয়, তখন তাকে Resonance বলে — এই অবস্থায় ইম্পিড্যান্স সর্বনিম্ন (Z = R) ও কারেন্ট সর্বোচ্চ হয়।",
+      "formulas": [
+        { "name": "RMS & Average (Pure Sine Wave)", "eq": "V_rms = V_m / √2 ≈ 0.707 V_m  |  V_avg(half) = 2V_m / π ≈ 0.637 V_m  |  Form Factor = 1.11" },
+        { "name": "Inductive & Capacitive Reactance", "eq": "X_L = ωL = 2πfL (Ω)  |  X_C = 1 / (ωC) = 1 / (2πfC) (Ω)" },
+        { "name": "AC Complex Power Triangle", "eq": "S = P + jQ = V_rms I_rms*  |  P = VI cosθ (W), Q = VI sinθ (VAR), |S| = VI (VA)" },
+        { "name": "Power Factor (PF)", "eq": "PF = cosθ = P / S = R / Z  (Lagging for Inductive, Leading for Capacitive)" },
+        { "name": "Series RLC Resonance Frequency", "eq": "f_0 = 1 / (2π √(LC))  |  Q_factor = (ω_0 L)/R = 1/(ω_0 CR)  |  BW = f_0 / Q = R / (2πL)" },
+        { "name": "AC Maximum Power Transfer", "eq": "Condition: Z_L = Z_th* (Complex Conjugate!)  →  P_max = |V_th(rms)|² / (4 R_th)" }
+      ],
+      "setterTraps": [
+        "BUET Trap #1 (RMS vs Peak in Power): Sadiku বইয়ে V_m দেওয়া থাকলে P = (1/2) V_m I_m cosθ; আর V_rms দেওয়া থাকলে P = V_rms I_rms cosθ। ১/২ ফ্যাক্টর ভুল করলে পুরো উত্তর দ্বিগুণ হয়ে যায়!",
+        "BUET Trap #2 (Series vs Parallel Resonance): Series resonance-এ Impedance = MIN (R), Current = MAX; Parallel resonance-এ Impedance = MAX (L/CR), Line Current = MIN (Rejector circuit)।",
+        "Power Sector Trap #3 (PF Correction): Capacitor লাগিয়ে PF improve করলে Real Power P (kW) পরিবর্তন হয় না — শুধু Reactive Power Q (kVAR) ও Apparent Power S (kVA) কমে!"
+      ],
+      "uncommonFramework": "AC Power & PF Correction ম্যাথের নিশ্চিত ফর্মুলা: (১) Real Power P = S·cosθ_1 স্থির রাখুন; (২) পুরাতন Q_1 = P·tanθ_1 এবং কাঙ্ক্ষিত নতুন Q_2 = P·tanθ_2 বের করুন; (৩) প্রয়োজনীয় Capacitor kVAR: Q_c = Q_1 - Q_2 = P(tanθ_1 - tanθ_2); (৪) ক্যাপাসিট্যান্স C = Q_c / (2πf V_rms²) — এই ৪ লাইনেই যেকোনো PF Correction ম্যাথ শেষ!",
+      "mcqs": [
+        {
+          "q": "For a pure sinusoidal waveform, the Form Factor (RMS / Average) and Crest Factor (Peak / RMS) are respectively:",
+          "options": ["1.414 and 1.11", "1.11 and 1.414", "0.707 and 0.637", "1.0 and 1.414"],
+          "ans": 1,
+          "examTag": "PGCB / DESCO / BPSC",
+          "exp": "Form Factor = (V_m/√2) / (2V_m/π) = π/(2√2) ≈ 1.11. Crest (Peak) Factor = V_m / (V_m/√2) = √2 ≈ 1.414."
+        },
+        {
+          "q": "In an AC circuit, if Z_th = (8 + j6) Ω, what load impedance Z_L receives maximum average power?",
+          "options": ["8 + j6 Ω", "8 - j6 Ω", "10 Ω", "6 - j8 Ω"],
+          "ans": 1,
+          "examTag": "BUET AE / BPDB",
+          "exp": "AC Maximum Power Transfer requires Z_L = Z_th* (complex conjugate) = 8 - j6 Ω so that reactances cancel out."
+        },
+        {
+          "q": "At resonance in a series RLC circuit (R = 10 Ω, L = 1 mH, C = 10 μF), the impedance of the circuit is:",
+          "options": ["0 Ω", "10 Ω", "Infinite", "100 Ω"],
+          "ans": 1,
+          "examTag": "DPDC / BCS Tech",
+          "exp": "At series resonance, X_L = X_C, so j(X_L - X_C) = 0, leaving pure resistance Z = R = 10 Ω (minimum impedance)."
+        },
+        {
+          "q": "A 50 Hz AC voltage is given by v(t) = 311 sin(314t + 30°) V. Its RMS value is approximately:",
+          "options": ["311 V", "220 V", "155.5 V", "440 V"],
+          "ans": 1,
+          "examTag": "NESCO / BREB",
+          "exp": "V_rms = V_m / √2 = 311 / 1.414 ≈ 220 V (standard Bangladesh single-phase domestic RMS voltage!)."
+        },
+        {
+          "q": "Adding a shunt capacitor bank to an inductive industrial load improves power factor by reducing:",
+          "options": ["Real power (kW)", "Net reactive power (kVAR) and line current", "Supply frequency", "Load resistance"],
+          "ans": 1,
+          "examTag": "PGCB / DESCO",
+          "exp": "Capacitors supply leading reactive power (-Q_c), cancelling part of inductive (+Q_L), reducing net Q, apparent power S, and line current I while P stays constant."
+        },
+        {
+          "q": "If the resonant frequency of a series RLC circuit is 10 kHz and the Quality factor Q = 50, what is its Bandwidth (BW)?",
+          "options": ["500 Hz", "200 Hz", "100 Hz", "50 Hz"],
+          "ans": 1,
+          "examTag": "BUET / BTCL",
+          "exp": "Bandwidth BW = f_0 / Q = 10,000 Hz / 50 = 200 Hz."
+        }
+      ],
+      "written": [
+        {
+          "title": "BUET Power Sector Classic — Power Factor Correction Capacitor Calculation",
+          "question": "A single-phase 220 V, 50 Hz inductive load draws 10 kW at 0.707 lagging power factor. Find the kVAR rating and capacitance (in μF) of a parallel capacitor needed to raise the power factor to 0.95 lagging.",
+          "solution": "Given: V_rms = 220 V, f = 50 Hz, P = 10 kW = 10,000 W, cosθ_1 = 0.707, cosθ_2 = 0.95.\n\nStep 1 (Angles & Tangents):\nθ_1 = arccos(0.707) = 45°  →  tanθ_1 = 1.000\nθ_2 = arccos(0.95) ≈ 18.195°  →  tanθ_2 ≈ 0.3287\n\nStep 2 (Required Capacitor Reactive Power Q_c):\nQ_c = P × (tanθ_1 - tanθ_2) = 10 × (1.000 - 0.3287) = 6.713 kVAR = 6,713 VAR.\n\nStep 3 (Capacitance C):\nQ_c = V_rms² × ω × C = V_rms² × 2πf × C\nC = Q_c / (2πf V_rms²) = 6,713 / (2 × 3.1416 × 50 × 220²)\nC = 6,713 / (314.16 × 48,400) = 6,713 / 15,205,344 ≈ 441.5 μF.\n\nAnswer: Q_c = 6.71 kVAR, C ≈ 441.5 μF."
+        }
+      ]
+    },
+    {
+      "id": "three-phase-transients",
+      "title": "3. Balanced 3-Phase Circuits & RL/RC First-Order Transients",
+      "textbook": "Sadiku Ch. 7 & Ch. 12 (First-Order Circuits & Three-Phase Circuits)",
+      "basicsBn": "৩-ফেজ সিস্টেমে Star (Y) কানেকশনে Line Voltage = √3 × Phase Voltage এবং Line Current = Phase Current। আর Delta (Δ) কানেকশনে Line Voltage = Phase Voltage এবং Line Current = √3 × Phase Current। ট্রানজিয়েন্ট অ্যানালাইসিসে সবচেয়ে গুরুত্বপূর্ণ বেসিক: Inductor কারেন্টের হঠাৎ পরিবর্তন (di/dt) বাধা দেয় এবং Capacitor ভোল্টেজের হঠাৎ পরিবর্তন (dv/dt) বাধা দেয়!",
+      "formulas": [
+        { "name": "Balanced Wye (Y) System", "eq": "V_L = √3 V_p (leads by 30° in abc seq)  |  I_L = I_p" },
+        { "name": "Balanced Delta (Δ) System", "eq": "V_L = V_p  |  I_L = √3 I_p (lags by 30° in abc seq)" },
+        { "name": "3-Phase Total Power (Both Y & Δ)", "eq": "P = √3 V_L I_L cosθ = 3 V_p I_p cosθ  |  S = √3 V_L I_L" },
+        { "name": "Two-Wattmeter Method", "eq": "P_total = W_1 + W_2  |  tanθ = √3 (W_1 - W_2) / (W_1 + W_2)" },
+        { "name": "Time Constants (RC & RL)", "eq": "τ_RC = R_th × C  |  τ_RL = L / R_th  |  x(t) = x(∞) + [x(0+) - x(∞)] e^(-t/τ)" }
+      ],
+      "setterTraps": [
+        "BUET Trap #1 (Steady State DC): DC স্টেডি স্টেটে (t → ∞) Inductor = Short Circuit (0 Ω) এবং Capacitor = Open Circuit (∞ Ω)।",
+        "BUET Trap #2 (Two-Wattmeter Special Angles): θ = 0° (PF=1) হলে W_1 = W_2; θ = 60° (PF=0.5) হলে একটি Wattmeter শূন্য (0) দেখাবে; PF < 0.5 হলে একটি নেগেটিভ দেখাবে!",
+        "Power Trap #3 (Y vs Δ Power): একই ৩টি ইম্পিড্যান্স Y-এর বদলে Δ-তে কানেক্ট করলে মোট পাওয়ার ঠিক ৩ গুণ (P_Δ = 3 P_Y) বেড়ে যায়!"
+      ],
+      "uncommonFramework": "যেকোনো First-Order RL/RC Transient ম্যাথ ৩টি সংখ্যা বের করলেই সলভ হয়: (১) t = 0- এ স্টেডি স্টেট থেকে i_L(0-) বা v_C(0-) বের করুন (সুইচিংয়ের পর t = 0+ এ মান একই থাকবে); (২) t → ∞ এ নতুন স্টেডি স্টেট x(∞) বের করুন; (৩) t > 0 সার্কিটে R_th বের করে τ নির্ণয় করুন; তারপর ইউনিভার্সাল ফর্মুলা x(t) = x(∞) + [x(0+) - x(∞)]e^(-t/τ) বসিয়ে দিন!",
+      "mcqs": [
+        {
+          "q": "In a balanced 3-phase system, if three identical resistors are reconnected from Wye (Y) to Delta (Δ) across the same supply, total power consumed becomes:",
+          "options": ["One-third", "Same", "3 times", "√3 times"],
+          "ans": 2,
+          "examTag": "BUET / PGCB / BPDB",
+          "exp": "In Y, V_p = V_L/√3 so P_Y = 3(V_L²/3R) = V_L²/R. In Δ, V_p = V_L so P_Δ = 3(V_L²/R) = 3 P_Y."
+        },
+        {
+          "q": "In the two-wattmeter method for balanced 3-phase power measurement, if one wattmeter reads zero while the other reads positive, the power factor is:",
+          "options": ["1.0", "0.866", "0.5", "0.0"],
+          "ans": 2,
+          "examTag": "DESCO / BCS Tech",
+          "exp": "When W_2 = 0, tanθ = √3(W_1 - 0)/(W_1 + 0) = √3 → θ = 60° → cos(60°) = 0.5."
+        },
+        {
+          "q": "In steady-state DC conditions, an ideal inductor and an ideal capacitor behave respectively as:",
+          "options": ["Open circuit and Short circuit", "Short circuit and Open circuit", "Both Open circuit", "Both Short circuit"],
+          "ans": 1,
+          "examTag": "BPSC / BREB",
+          "exp": "At DC (f = 0): X_L = 2πfL = 0 (Short Circuit) and X_C = 1/(2πfC) = ∞ (Open Circuit)."
+        },
+        {
+          "q": "A series RL circuit has R = 5 Ω and L = 20 mH. What is its time constant τ?",
+          "options": ["100 ms", "4 ms", "250 ms", "0.4 ms"],
+          "ans": 1,
+          "examTag": "BUET AE",
+          "exp": "τ = L / R = (20 × 10⁻³ H) / 5 Ω = 4 × 10⁻³ s = 4 ms."
+        }
+      ],
+      "written": [
+        {
+          "title": "BUET Written Problem — RC First-Order Transient Response",
+          "question": "A 12 V DC source is connected via a switch (closed at t = 0) to a series combination of R = 2 kΩ and an initially uncharged capacitor C = 50 μF. Find v_C(t) for t ≥ 0 and the voltage across the capacitor at t = 0.1 s.",
+          "solution": "Step 1 (Initial Value): Capacitor is initially uncharged → v_C(0-) = v_C(0+) = 0 V.\nStep 2 (Final Value at t → ∞): Capacitor acts as open circuit → v_C(∞) = 12 V.\nStep 3 (Time Constant τ): τ = R × C = (2 × 10³) × (50 × 10⁻⁶) = 0.1 s.\nStep 4 (Response Equation):\nv_C(t) = v_C(∞) + [v_C(0+) - v_C(∞)] e^(-t/τ) = 12(1 - e^(-10t)) V.\nStep 5 (At t = 0.1 s = 1τ):\nv_C(0.1) = 12(1 - e⁻¹) = 12 × (1 - 0.3679) = 12 × 0.6321 ≈ 7.59 V.\n(Remember: After 1 time constant, a charging capacitor always reaches 63.2% of its final value!)"
+        }
+      ]
+    }
+  ]
+}

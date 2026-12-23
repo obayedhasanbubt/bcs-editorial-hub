@@ -1,0 +1,136 @@
+{
+  "id": "eee-machines",
+  "name": "Electrical Machines",
+  "group": "EEE Core",
+  "textbookRef": "Electrical Machinery — Fitzgerald, Kingsley & Umans • A Textbook of Electrical Technology (Vol-2) — B.L. Theraja • Chapman",
+  "examWeight": "BUET Power Sector AE: 25–30% (HIGHEST WEIGHT!) • BCS Technical EEE Written: 40 Marks",
+  "topics": [
+    {
+      "id": "transformers",
+      "title": "1. Transformers — EMF Equation, Efficiency, Voltage Regulation & Tests",
+      "textbook": "B.L. Theraja Vol-2 Ch. 32 • Chapman Ch. 2",
+      "basicsBn": "ট্রান্সফরমার একটি স্ট্যাটিক ডিভাইস যা ফ্রিকোয়েন্সি পরিবর্তন না করেই মিউচুয়াল ইন্ডাকশনের মাধ্যমে এক সার্কিট থেকে অন্য সার্কিটে ভোল্টেজ ও কারেন্ট রূপান্তর করে। যেহেতু ঘূর্ণায়মান অংশ নেই, তাই দক্ষতা (৯৫–৯৯%) অত্যন্ত বেশি। Open-Circuit (OC) টেস্ট করা হয় Core Loss (P_i) বের করতে (সাধারণত LV সাইডে) এবং Short-Circuit (SC) টেস্ট করা হয় Full-Load Copper Loss (P_cu) ও Equivalent Impedance বের করতে (HV সাইডে)।",
+      "formulas": [
+        { "name": "EMF Equation (RMS)", "eq": "E = 4.44 × f × N × Φ_m  (where Φ_m = B_m × A)" },
+        { "name": "Turns Ratio & Impedance Reflection", "eq": "V_1/V_2 = N_1/N_2 = I_2/I_1 = a  |  Z_1' = a² × Z_2" },
+        { "name": "Efficiency at Fractional Load x", "eq": "η = [x · S · cosθ] / [x · S · cosθ + P_i + x² · P_cu(fl)]" },
+        { "name": "Condition for Maximum Efficiency", "eq": "Core Loss = Copper Loss  →  P_i = x² P_cu(fl)  →  x = √(P_i / P_cu(fl))" },
+        { "name": "Approximate Voltage Regulation", "eq": "%VR = [(I_2 R_eq cosθ ± I_2 X_eq sinθ) / V_2] × 100%  (+ Lagging, - Leading)" },
+        { "name": "Core Losses (Hysteresis & Eddy)", "eq": "P_h ∝ f · B_m^1.6  |  P_e ∝ f² · B_m² · t²  (Laminations reduce Eddy current loss!)" }
+      ],
+      "setterTraps": [
+        "BUET Trap #1 (DC Supply on Transformer): ট্রান্সফরমারে DC সাপ্লাই দিলে dΦ/dt = 0 হওয়ায় Back EMF তৈরি হয় না → Primary Winding পুড়ে যাবে!",
+        "BUET Trap #2 (Zero / Negative Voltage Regulation): কেবল Capacitive (Leading) Power Factor লোডেই ট্রান্সফরমারের Voltage Regulation শূন্য বা নেগেটিভ হতে পারে!",
+        "Power Sector Trap #3 (kVA Rating): ট্রান্সফরমারের রেটিং kW-এ নয়, kVA-তে হয় — কারণ Copper loss নির্ভর করে কারেন্টের (I²) ওপর আর Core loss ভোল্টেজের (V²) ওপর, লোডের Power Factor-এর ওপর নয়!"
+      ],
+      "uncommonFramework": "ট্রান্সফরমারের যেকোনো অঙ্ক দ্রুত সমাধানের সূত্র: (১) প্রদত্ত রেটিং থেকে I_fl = S / V বের করুন; (২) OC Test ডেটা থেকে সরাসরি P_i এবং SC Test ডেটা থেকে P_cu(fl) ও Z_eq নিন; (৩) x (লোড ফ্র্যাকশন যেমন হাফ লোডে x = 0.5) খেয়াল করে x²·P_cu ব্যবহার করুন; (৪) Regulation-এ Lagging হলে (+) আর Leading হলে (-) চিহ্ন দিন।",
+      "mcqs": [
+        {
+          "q": "A 100 kVA transformer has iron loss P_i = 1 kW and full-load copper loss P_cu = 4 kW. At what kVA load will its efficiency be maximum?",
+          "options": ["25 kVA", "50 kVA", "75 kVA", "100 kVA"],
+          "ans": 1,
+          "examTag": "BUET AE / PGCB / BPDB",
+          "exp": "Load for max efficiency = S_rated × √(P_i / P_cu) = 100 × √(1/4) = 100 × 0.5 = 50 kVA."
+        },
+        {
+          "q": "Open-circuit (OC) test on a transformer is performed primarily to determine:",
+          "options": ["Full-load copper loss", "Core (iron) loss and no-load shunt parameters", "Equivalent leakage reactance", "Voltage regulation"],
+          "ans": 1,
+          "examTag": "DESCO / BCS Tech",
+          "exp": "OC test is performed at rated voltage (usually on LV side) with secondary open. Current is tiny (~2–5%), so copper loss is negligible and wattmeter reads Core Loss (P_i)."
+        },
+        {
+          "q": "Negative voltage regulation in a transformer occurs only when the load power factor is:",
+          "options": ["Unity", "Lagging", "Leading", "Zero lagging"],
+          "ans": 2,
+          "examTag": "DPDC / BUET",
+          "exp": "In %VR = (I R_eq cosθ ± I X_eq sinθ)/V, the minus sign applies to leading (capacitive) PF, allowing VR to become zero or negative."
+        },
+        {
+          "q": "Why is the iron core of a transformer laminated using thin silicon-steel sheets?",
+          "options": ["To reduce copper loss", "To reduce eddy current loss", "To increase flux leakage", "To reduce weight"],
+          "ans": 1,
+          "examTag": "BPSC / BREB",
+          "exp": "Eddy current loss P_e ∝ t² (square of lamination thickness). Thin insulated laminations drastically reduce eddy current paths and losses; silicon reduces hysteresis loss."
+        },
+        {
+          "q": "If the supply frequency of a transformer is doubled while keeping V/f constant, the core flux Φ_m:",
+          "options": ["Doubles", "Halves", "Remains constant", "Becomes four times"],
+          "ans": 2,
+          "examTag": "BUET / NESCO",
+          "exp": "From E = 4.44 f N Φ_m, Φ_m ∝ V/f. If V/f is kept constant, peak core flux Φ_m remains constant (preventing core saturation)."
+        }
+      ],
+      "written": [
+        {
+          "title": "BUET Classic Numerical — Transformer Efficiency at Half Load & Max Efficiency",
+          "question": "A 50 kVA single-phase transformer has core loss of 400 W and full-load copper loss of 900 W. Calculate: (a) Efficiency at half-load and 0.8 lagging PF, (b) kVA load for maximum efficiency, and (c) Maximum efficiency at 0.8 PF.",
+          "solution": "(a) Efficiency at Half-Load (x = 0.5, cosθ = 0.8):\nOutput Power = x · S · cosθ = 0.5 × 50,000 × 0.8 = 20,000 W.\nCopper Loss at half-load = x² · P_cu = (0.5)² × 900 = 225 W.\nTotal Loss = P_i + x² P_cu = 400 + 225 = 625 W.\nη = 20,000 / (20,000 + 625) = 20,000 / 20,625 = 0.9697 = 96.97%.\n\n(b) kVA Load for Maximum Efficiency:\nS_max = S_rated × √(P_i / P_cu) = 50 × √(400 / 900) = 50 × (2/3) = 33.33 kVA.\n\n(c) Maximum Efficiency at 0.8 PF (where P_cu = P_i = 400 W, Total Loss = 2 × 400 = 800 W):\nOutput = 33,333 × 0.8 = 26,667 W.\nη_max = 26,667 / (26,667 + 800) = 26,667 / 27,467 = 97.09%."
+        }
+      ]
+    },
+    {
+      "id": "induction-synchronous-dc",
+      "title": "2. 3-Phase Induction Motor, Synchronous Machine & DC Machines",
+      "textbook": "Chapman Ch. 4, 6, 7 • B.L. Theraja Vol-2 Ch. 26–37",
+      "basicsBn": "ইন্ডাস্ট্রিতে সর্বাধিক ব্যবহৃত মোটর হলো 3-Phase Induction Motor। এর স্ট্যাটরে ঘূর্ণায়মান চৌম্বক ক্ষেত্র Synchronous Speed (N_s = 120f / P)-এ ঘোরে, কিন্তু রোটর সবসময় তার চেয়ে একটু কম স্পিডে (N_r) ঘোরে — এই পার্থক্যই হলো Slip (s)। রোটর কখনো N_s-এ পৌঁছাতে পারে না কারণ তখন s = 0 হয়ে রোটরে কোনো EMF বা টর্ক থাকবে না। অপরদিকে Synchronous Generator (Alternator) বিদ্যুৎকেন্দ্রে ব্যবহৃত হয় এবং এটি ঠিক N_s স্পিডেই ঘোরে।",
+      "formulas": [
+        { "name": "Synchronous Speed & Slip", "eq": "N_s = 120f / P (RPM)  |  s = (N_s - N_r) / N_s  |  Rotor Frequency f_r = s · f" },
+        { "name": "Induction Motor Power Flow Ratio", "eq": "P_ag : P_rcu : P_dev = 1 : s : (1 - s)   [MOST IMPORTANT BUET FORMULA!]" },
+        { "name": "Maximum Torque Condition (IM)", "eq": "s_maxT = R_2 / X_2  |  T_max ∝ V² / X_2 (Independent of Rotor Resistance R_2!)" },
+        { "name": "DC Machine EMF & Torque", "eq": "E = (P Φ Z N) / (60 A)  [Lap: A = P, Wave: A = 2]  |  Motor: V = E_b + I_a R_a" },
+        { "name": "Synchronous Generator Power-Angle", "eq": "P = (E_f V / X_s) sinδ  [Steady-state stability limit at δ = 90°]" }
+      ],
+      "setterTraps": [
+        "BUET Trap #1 (Max Torque vs R_2): রোটর রেজিস্ট্যান্স R_2 বাড়ালে Starting Torque বাড়ে এবং s_maxT শিফট হয়, কিন্তু Maximum Torque (T_max)-এর মান পরিবর্তন হয় না!",
+        "BUET Trap #2 (DC Series Motor at No-Load): DC Series Motor-এ N ∝ 1/Φ ∝ 1/I_a — তাই No-Load অবস্থায় স্পিড বিপজ্জনকভাবে অসীম হয়ে মোটর ধ্বংস হতে পারে! কখনো No-Load এ চালানো যায় না।",
+        "Power Sector Trap #3 (Over-Excited Synchronous Motor): Over-excited Synchronous Motor-কে No-Load-এ চালালে তা Leading Power Factor-এ চলে এবং Synchronous Condenser হিসেবে PF improve করে!"
+      ],
+      "uncommonFramework": "ইন্ডাকশন মোটরের যেকোনো পাওয়ার/স্লিপ ম্যাথের গোল্ডেন চাবি হলো অনুপাত P_ag : P_rcu : P_dev = 1 : s : (1 - s)। প্রদত্ত যেকোনো একটি পাওয়ার ও স্লিপ (s) জানলেই বাকি দুটি পাওয়ার ও টর্ক (T = P_dev / ω_r) ২ মিনিটেই বের করা সম্ভব!",
+      "mcqs": [
+        {
+          "q": "A 4-pole, 50 Hz, 3-phase induction motor runs at 1440 RPM. What are its slip (s) and rotor current frequency (f_r)?",
+          "options": ["4% and 2 Hz", "5% and 2.5 Hz", "4% and 50 Hz", "2% and 1 Hz"],
+          "ans": 0,
+          "examTag": "BUET AE / BPDB / DESCO",
+          "exp": "N_s = 120 × 50 / 4 = 1500 RPM. s = (1500 - 1440)/1500 = 60/1500 = 0.04 (4%). f_r = s × f = 0.04 × 50 = 2 Hz."
+        },
+        {
+          "q": "If the air-gap power P_ag of an induction motor operating at 5% slip is 40 kW, what is the rotor copper loss P_rcu?",
+          "options": ["1 kW", "2 kW", "4 kW", "38 kW"],
+          "ans": 1,
+          "examTag": "PGCB / BUET",
+          "exp": "Using P_rcu = s × P_ag = 0.05 × 40 kW = 2 kW. (Developed mechanical power P_dev = (1 - 0.05) × 40 = 38 kW)."
+        },
+        {
+          "q": "Which DC motor should NEVER be started at no-load due to dangerously high speed?",
+          "options": ["DC Shunt Motor", "DC Series Motor", "Cumulative Compound Motor", "Separately Excited Motor"],
+          "ans": 1,
+          "examTag": "BCS Tech / BREB",
+          "exp": "In a DC series motor, Φ ∝ I_a. At no-load, I_a ≈ 0 → Φ ≈ 0 → Speed N ∝ E_b / Φ becomes dangerously high!"
+        },
+        {
+          "q": "An over-excited synchronous motor running at no-load operates at:",
+          "options": ["Lagging power factor", "Leading power factor (Synchronous Condenser)", "Unity power factor", "Zero torque"],
+          "ans": 1,
+          "examTag": "PGCB / DPDC",
+          "exp": "An over-excited synchronous motor draws leading current and supplies reactive power, acting as a Synchronous Condenser for PF correction."
+        },
+        {
+          "q": "In a 6-pole DC machine with Lap winding and Wave winding, the number of parallel paths (A) are respectively:",
+          "options": ["6 and 2", "2 and 6", "6 and 6", "3 and 2"],
+          "ans": 0,
+          "examTag": "BPSC / DESCO",
+          "exp": "Lap winding: A = P = 6 (High Current, Low Voltage). Wave winding: A = 2 always (High Voltage, Low Current)."
+        }
+      ],
+      "written": [
+        {
+          "title": "BUET Power Sector Written — Induction Motor Complete Power & Torque Analysis",
+          "question": "A 6-pole, 50 Hz, 3-phase induction motor draws 50 kW from the supply. Stator losses are 2 kW and rotational (friction + windage) losses are 1.6 kW. If the motor runs at 960 RPM, find: (a) Slip, (b) Rotor copper loss, (c) Shaft output power, and (d) Overall efficiency.",
+          "solution": "Step 1 (Synchronous Speed & Slip):\nN_s = 120f / P = (120 × 50) / 6 = 1000 RPM.\ns = (N_s - N_r) / N_s = (1000 - 960) / 1000 = 0.04 (4%).\n\nStep 2 (Air-Gap Power P_ag):\nP_ag = P_in - Stator Loss = 50 - 2 = 48 kW.\n\nStep 3 (Rotor Copper Loss P_rcu):\nP_rcu = s × P_ag = 0.04 × 48 = 1.92 kW.\n\nStep 4 (Developed Power & Shaft Output):\nP_dev = (1 - s) × P_ag = 0.96 × 48 = 46.08 kW.\nP_out (Shaft) = P_dev - Rotational Loss = 46.08 - 1.6 = 44.48 kW.\n\nStep 5 (Overall Efficiency):\nη = (P_out / P_in) × 100% = (44.48 / 50) × 100% = 88.96%."
+        }
+      ]
+    }
+  ]
+}

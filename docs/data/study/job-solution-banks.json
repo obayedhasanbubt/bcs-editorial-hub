@@ -1,0 +1,117 @@
+{
+  "updatedAt": "2026-12-23",
+  "banks": [
+    {
+      "id": "eee-power-tech",
+      "name": "⚡ EEE Power Sector & BCS Technical Bank",
+      "language": "English (BUET / BPSC Pattern)",
+      "negMark": 0.25,
+      "desc": "High-yield BUET, PGCB, BPDB, DESCO, DPDC, NESCO, Petrobangla & BCS Technical EEE verified questions with formulas.",
+      "questions": [
+        { "q": "A 100 kVA transformer has core loss 1 kW and full-load copper loss 4 kW. At what load will efficiency be maximum?", "options": ["25 kVA", "50 kVA", "75 kVA", "100 kVA"], "ans": 1, "tag": "BUET / PGCB", "exp": "S_max = S_rated × √(P_i / P_cu) = 100 × √(1/4) = 50 kVA." },
+        { "q": "A 4-pole, 50 Hz, 3-phase induction motor runs at 1425 RPM. What is its percentage slip?", "options": ["3%", "4%", "5%", "6%"], "ans": 2, "tag": "BPDB / DESCO", "exp": "N_s = 120×50/4 = 1500 RPM. Slip s = (1500 - 1425)/1500 = 75/1500 = 0.05 = 5%." },
+        { "q": "If Z_th = (10 + j15) Ω in an AC network, the load impedance Z_L for maximum power transfer is:", "options": ["10 + j15 Ω", "10 - j15 Ω", "15 - j10 Ω", "18.03 Ω"], "ans": 1, "tag": "BUET AE", "exp": "AC Maximum Power Transfer requires complex conjugate matching: Z_L = Z_th* = 10 - j15 Ω." },
+        { "q": "In a 3-phase power system, which fault is the MOST frequent and which is the MOST severe respectively?", "options": ["LLL and SLG", "SLG and LLL", "LL and DLG", "DLG and SLG"], "ans": 1, "tag": "PGCB / DPDC", "exp": "SLG (~70%) occurs most frequently; 3-phase symmetrical fault LLL (~5%) produces the highest fault current (most severe)." },
+        { "q": "The Ferranti effect on a long unloaded transmission line is compensated by connecting:", "options": ["Series capacitors", "Shunt reactors (inductors) at receiving end", "Shunt capacitors", "Series resistors"], "ans": 1, "tag": "PGCB / BUET", "exp": "Shunt reactors absorb excess leading capacitive charging current under light/no-load, keeping receiving-end voltage within limits." },
+        { "q": "For a 132 kV lossless overhead line with Z_c = 400 Ω, the Surge Impedance Loading (SIL) is:", "options": ["33 MW", "43.56 MW", "66 MW", "87.12 MW"], "ans": 1, "tag": "PGCB / BCS Tech", "exp": "SIL = V_L² / Z_c = 132² / 400 = 17,424 / 400 = 43.56 MW." },
+        { "q": "A DC Buck converter has input V_s = 48 V and duty ratio D = 0.25. What is its ideal output voltage V_o?", "options": ["12 V", "16 V", "64 V", "192 V"], "ans": 0, "tag": "BUET / NESCO", "exp": "For a Buck (step-down) chopper, V_o = D × V_s = 0.25 × 48 = 12 V." },
+        { "q": "Which of the following relays is used to protect long high-voltage transmission lines?", "options": ["Buchholz relay", "Distance (Mho / Impedance) relay", "Thermal overload relay", "Differential relay"], "ans": 1, "tag": "PGCB / BPDB", "exp": "Distance / Mho relays measure impedance Z = V/I (proportional to fault distance) and are standard for HV transmission lines." },
+        { "q": "In an ideal inverting op-amp with R_1 = 4 kΩ and R_f = 20 kΩ, an input of +2 V produces V_out equal to:", "options": ["+10 V", "-10 V", "+12 V", "-8 V"], "ans": 1, "tag": "BUET / BTCL", "exp": "V_out = -(R_f / R_1) × V_in = -(20/4) × 2 = -10 V." },
+        { "q": "A series RLC circuit has L = 10 mH and C = 10 μF. Its resonant angular frequency ω_0 is:", "options": ["100 rad/s", "1000 rad/s", "3162 rad/s", "10000 rad/s"], "ans": 2, "tag": "BUET AE", "exp": "ω_0 = 1/√(LC) = 1/√(10×10⁻³ × 10×10⁻⁶) = 1/√(10⁻⁷) = √(10⁷) ≈ 3162.3 rad/s." },
+        { "q": "In Bangladesh's national power grid, the standard AC frequency and highest EHV transmission voltage are:", "options": ["60 Hz and 230 kV", "50 Hz and 400 kV", "50 Hz and 132 kV", "60 Hz and 400 kV"], "ans": 1, "tag": "PGCB / BPDB", "exp": "Bangladesh operates at 50 Hz AC frequency, with 132 kV, 230 kV, and 400 kV transmission grids managed by PGCB." },
+        { "q": "A synchronous generator connected to an infinite bus has its field excitation increased (keeping mechanical input constant). What happens?", "options": ["Real power increases", "Reactive power delivered increases (more lagging PF)", "Speed increases", "Frequency increases"], "ans": 1, "tag": "BUET / BPDB", "exp": "On an infinite bus, frequency & voltage are fixed. Changing field excitation controls Reactive Power (Q); changing prime-mover governor controls Real Power (P)." }
+      ]
+    },
+    {
+      "id": "bcs-constitution",
+      "name": "🏛 BCS & সংবিধান High-Yield Bank (Bangla)",
+      "language": "Bangla (BPSC Standard • -0.50 Neg)",
+      "negMark": 0.50,
+      "desc": "১০ম থেকে সাম্প্রতিক বিসিএস-এর অত্যন্ত গুরুত্বপূর্ণ সংবিধান, মুক্তিযুদ্ধ, বাংলাদেশ ও আন্তর্জাতিক বিষয়াবলি এবং বাংলা ব্যাকরণ।",
+      "questions": [
+        { "q": "গণপ্রজাতন্ত্রী বাংলাদেশের সংবিধানের কোন অনুচ্ছেদে ‘আইনের দৃষ্টিতে সমতা’-এর নিশ্চয়তা দেওয়া হয়েছে?", "options": ["অনুচ্ছেদ ২৬", "অনুচ্ছেদ ২৭", "অনুচ্ছেদ ২৮", "অনুচ্ছেদ ৩২"], "ans": 1, "tag": "35th & 43rd BCS", "exp": "সংবিধানের অনুচ্ছেদ ২৭: সকল নাগরিক আইনের দৃষ্টিতে সমান এবং আইনের সমান আশ্রয় লাভের অধিকারী।" },
+        { "q": "বাংলাদেশের সংবিধানের কোন অনুচ্ছেদে ‘সকলের সহিত বন্ধুত্ব, কাহারো সহিত বৈরিতা নয়’—এই পররাষ্ট্রনীতির উল্লেখ আছে?", "options": ["অনুচ্ছেদ ১১", "অনুচ্ছেদ ২২", "অনুচ্ছেদ ২৫", "অনুচ্ছেদ ৩৯"], "ans": 2, "tag": "38th & 44th BCS", "exp": "অনুচ্ছেদ ২৫-এ আন্তর্জাতিক শান্তি, নিরাপত্তা ও সংহতির উন্নয়ন এবং পররাষ্ট্রনীতির মূলনীতি বর্ণিত আছে।" },
+        { "q": "বাংলাদেশের সংবিধানের কোন অনুচ্ছেদ অনুযায়ী হাইকোর্ট বিভাগ মৌলিক অধিকার বলবৎ করতে ‘রিট (Writ)’ জারি করতে পারেন?", "options": ["অনুচ্ছেদ ৪৪", "অনুচ্ছেদ ৭০", "অনুচ্ছেদ ১০২", "অনুচ্ছেদ ১১৮"], "ans": 2, "tag": "36th & 45th BCS", "exp": "অনুচ্ছেদ ৪৪ হলো রিট করার অধিকার, আর অনুচ্ছেদ ১০২ অনুযায়ী হাইকোর্ট বিভাগ ৫ প্রকার রিট আদেশ জারি করেন।" },
+        { "q": "বাংলাদেশ সরকারি কর্ম কমিশন (BPSC) সংবিধানের কত নম্বর অনুচ্ছেদে প্রতিষ্ঠিত?", "options": ["অনুচ্ছেদ ১১৮", "অনুচ্ছেদ ১২৭", "অনুচ্ছেদ ১৩৭", "অনুচ্ছেদ ১৪২"], "ans": 2, "tag": "37th & 41st BCS", "exp": "অনুচ্ছেদ ১১৮ = নির্বাচন কমিশন, অনুচ্ছেদ ১২৭ = CAG (মহাহিসাব নিরীক্ষক), অনুচ্ছেদ ১৩৭ = সরকারি কর্ম কমিশন (PSC)।" },
+        { "q": "গণপ্রজাতন্ত্রী বাংলাদেশের সংবিধান কবে কার্যকর হয়?", "options": ["৪ নভেম্বর ১৯৭২", "১৬ ডিসেম্বর ১৯৭২", "২৬ মার্চ ১৯৭২", "১০ এপ্রিল ১৯৭১"], "ans": 1, "tag": "10th–45th BCS", "exp": "সংবিধান গণপরিষদে গৃহীত হয় ৪ নভেম্বর ১৯৭২ এবং কার্যকর হয় ১৬ ডিসেম্বর ১৯৭২।" },
+        { "q": "বাংলাদেশের সংবিধানের কোন অনুচ্ছেদে ‘ন্যায়পাল (Ombudsman)’ প্রতিষ্ঠার বিধান রয়েছে?", "options": ["অনুচ্ছেদ ৭০", "অনুচ্ছেদ ৭৭", "অনুচ্ছেদ ৮১", "অনুচ্ছেদ ৯৪"], "ans": 1, "tag": "35th & 40th BCS", "exp": "অনুচ্ছেদ ৭৭ অনুযায়ী সংসদ আইনের দ্বারা ন্যায়পালের পদ প্রতিষ্ঠার বিধান করতে পারবে।" },
+        { "q": "BIMSTEC-এর স্থায়ী সচিবালয় (সদর দপ্তর) কোথায় অবস্থিত?", "options": ["ব্যাংকক", "কাঠমান্ডু", "ঢাকা", "নয়াদিল্লি"], "ans": 2, "tag": "38th & 44th BCS", "exp": "BIMSTEC-এর সদর দপ্তর ঢাকা, বাংলাদেশে (সদস্য ৭টি: বাংলাদেশ, ভুটান, ভারত, মিয়ানমার, নেপাল, শ্রীলঙ্কা, থাইল্যান্ড)।" },
+        { "q": "‘মুক্তিযুদ্ধকালীন মুজিবনগর সরকার’ কবে শপথ গ্রহণ করে?", "options": ["১০ এপ্রিল ১৯৭১", "১৭ এপ্রিল ১৯৭১", "২৬ মার্চ ১৯৭১", "৭ মার্চ ১৯৭১"], "ans": 1, "tag": "15th–46th BCS", "exp": "মুজিবনগর সরকার গঠিত হয় ১০ এপ্রিল ১৯৭১ এবং মেহেরপুরের বৈদ্যনাথতলায় শপথ গ্রহণ করে ১৭ এপ্রিল ১৯৭১।" },
+        { "q": "বাংলাদেশের সংবিধান সংশোধনের জন্য জাতীয় সংসদের মোট সদস্যের কত অংশের ভোটের প্রয়োজন হয় (অনুচ্ছেদ ১৪২)?", "options": ["সাধারণ সংখ্যাগরিষ্ঠতা", "দুই-তৃতীয়াংশ (২/৩)", "তিন-চতুর্থাংশ", "সর্বসম্মতি"], "ans": 1, "tag": "40th & 45th BCS", "exp": "অনুচ্ছেদ ১৪২ অনুযায়ী সংবিধান সংশোধন বিল পাসের জন্য সংসদের মোট সদস্য সংখ্যার অন্যূন দুই-তৃতীয়াংশ ভোট প্রয়োজন।" },
+        { "q": "‘বাংলা ভাষার প্রথম প্রামাণ্য মহাকাব্য’ কোনটি?", "options": ["পদ্মাবতী", "মেঘনাদবধ কাব্য", "বীরাঙ্গনা", "শ্মশান কাব্য"], "ans": 1, "tag": "28th & 43rd BCS", "exp": "মাইকেল মধুসূদন দত্ত রচিত ‘মেঘনাদবধ কাব্য’ (১৮৬১) বাংলা সাহিত্যের প্রথম ও শ্রেষ্ঠ সার্থক মহাকাব্য।" },
+        { "q": "নিচের কোন বানানটি শুদ্ধ?", "options": ["পিপিলিকা", "পিপীলিকা", "পীপিলিকা", "পিপীলকা"], "ans": 1, "tag": "33rd & 42nd BCS", "exp": "শুদ্ধ বানান ‘পিপীলিকা’ (প্রথম প-এ হ্রস্ব-ই, দ্বিতীয় প-এ দীর্ঘ-ঈ, ল-এ হ্রস্ব-ই)।" },
+        { "q": "আন্তর্জাতিক বিচার আদালত (ICJ)-এর সদর দপ্তর কোথায় অবস্থিত?", "options": ["জেনেভা", "নিউইয়র্ক", "দ্য হেগ (নেদারল্যান্ডস)", "ভিয়েনা"], "ans": 2, "tag": "31st & 44th BCS", "exp": "জাতিসংঘের ৬টি প্রধান অঙ্গের মধ্যে একমাত্র ICJ-এর সদর দপ্তর নেদারল্যান্ডসের দ্য হেগ শহরে (পিস প্যালেস)।" }
+      ]
+    },
+    {
+      "id": "bb-combined-bank",
+      "name": "🏦 Bangladesh Bank (AD/AP) & Combined Bank (English Medium)",
+      "language": "Strictly English Medium (BIBM / IBA Pattern • -0.25 Neg)",
+      "negMark": 0.25,
+      "desc": "Authentic English-medium Bank Math, Banking & Financial Knowledge, and Bank English questions matching BB AD & Combined Bank exams.",
+      "questions": [
+        { "q": "A shopkeeper marks an article 25% above cost price and allows a 10% discount on the marked price. What is his net profit percentage?", "options": ["10%", "12.5%", "15%", "17.5%"], "ans": 1, "tag": "BB AD / Combined SO", "exp": "Let CP = 100. MP = 125. SP = 125 × 0.90 = 112.5. Net Profit = 12.5%. (Shortcut: 25 - 10 - (25×10)/100 = 12.5%)." },
+        { "q": "Which monetary policy tool does Bangladesh Bank use to directly control commercial banks' short-term borrowing cost from the central bank?", "options": ["VAT Rate", "Policy (Repo) Rate", "Import Tariff", "Corporate Tax"], "ans": 1, "tag": "BB AD / BIBM", "exp": "The Repo (Repurchase Agreement) Rate is the policy rate at which commercial banks borrow overnight/short-term funds from Bangladesh Bank." },
+        { "q": "What does 'CRR' stand for in central banking regulation?", "options": ["Credit Risk Ratio", "Cash Reserve Ratio", "Capital Recovery Rate", "Currency Reserve Requirement"], "ans": 1, "tag": "Combined Bank SO", "exp": "CRR (Cash Reserve Ratio) is the mandatory percentage of a commercial bank's total demand and time liabilities kept as cash with the Central Bank." },
+        { "q": "Pipe A can fill a tank in 12 hours and Pipe B can fill it in 18 hours. If both pipes are opened together, how long will they take to fill the tank?", "options": ["6.5 hours", "7.2 hours", "7.5 hours", "8 hours"], "ans": 1, "tag": "BB AD / IBA Math", "exp": "Combined rate = 1/12 + 1/18 = (3+2)/36 = 5/36. Time = 36/5 = 7.2 hours (7 hrs 12 min)." },
+        { "q": "Under international trade finance, a 'Letter of Credit (LC)' is an undertaking issued primarily by:", "options": ["The Exporter", "The Importer's Bank (Issuing Bank)", "Customs Authority", "The Shipping Company"], "ans": 1, "tag": "Bank Officer / BIBM", "exp": "An LC is issued by the buyer's (importer's) bank guaranteeing payment to the seller (exporter) upon submission of compliant shipping documents." },
+        { "q": "Choose the correct sentence (Bank English Error Detection):", "options": ["Neither the manager nor the employees was present.", "Neither the manager nor the employees were present.", "Neither the manager or the employees were present.", "Neither the manager nor the employees is present."], "ans": 1, "tag": "BB AD / Combined Bank", "exp": "With 'Neither...nor', the verb agrees with the nearer subject ('employees' is plural → 'were')." },
+        { "q": "If the ratio of two numbers is 3:5 and their LCM is 75, what is the sum of the two numbers?", "options": ["32", "40", "48", "60"], "ans": 1, "tag": "Combined Bank Math", "exp": "Let numbers be 3x and 5x. LCM = 15x = 75 → x = 5. Numbers are 15 and 25. Sum = 15 + 25 = 40." },
+        { "q": "Which international framework sets global standards for bank capital adequacy (Tier-1, Tier-2) and liquidity risk management?", "options": ["Kyoto Protocol", "Basel III Accord", "Bretton Woods", "Marrakesh Agreement"], "ans": 1, "tag": "BB AD / Private Bank", "exp": "Basel III (by the Basel Committee on Banking Supervision, BIS) governs Capital Adequacy Ratio (CRAR), Leverage Ratio, and Liquidity Coverage Ratio (LCR)." },
+        { "q": "Find the synonym of 'PRAGMATIC' (frequently tested in BB & Combined Bank):", "options": ["Idealistic", "Practical and realistic", "Dogmatic", "Ambiguous"], "ans": 1, "tag": "BB AD / BIBM", "exp": "Pragmatic means sensible, realistic, and practical rather than purely theoretical." },
+        { "q": "At what annual simple interest rate will a sum of money double itself in 8 years?", "options": ["10%", "12%", "12.5%", "15%"], "ans": 2, "tag": "Combined Bank Cash/Gen", "exp": "To double, Interest I = P. From I = P×r×t/100 → r = 100 / 8 = 12.5%." }
+      ]
+    },
+    {
+      "id": "nsi-iba-petrobangla",
+      "name": "🕵️ NSI (AD/FO) & IBA Faculty Question Bank",
+      "language": "Mixed English + Bangla (IBA / DU Pattern)",
+      "negMark": 0.25,
+      "desc": "NSI Assistant Director, Field Officer, Petrobangla & IBA-style Analytical Reasoning, Security GK, English & Quantitative questions.",
+      "questions": [
+        { "q": "The headquarters of the National Security Intelligence (NSI) of Bangladesh operates directly under the:", "options": ["Ministry of Defence", "Ministry of Home Affairs", "Prime Minister's / Chief Adviser's Office", "Ministry of Foreign Affairs"], "ans": 2, "tag": "NSI AD / FO", "exp": "NSI is Bangladesh's principal civilian intelligence agency operating directly under the head of government's office (PMO/CAO)." },
+        { "q": "Analytical Puzzle (IBA Style): All engineers are analytical. Some managers are engineers. Which conclusion MUST follow?", "options": ["All managers are analytical", "Some managers are analytical", "No manager is analytical", "All analytical people are managers"], "ans": 1, "tag": "IBA / NSI AD", "exp": "Since some managers belong to the set of engineers, and all engineers are analytical, those managers MUST be analytical." },
+        { "q": "Which of the following is the official intelligence agency of the United Kingdom (Foreign Intelligence)?", "options": ["CIA", "MI6 (SIS)", "Mossad", "FSB"], "ans": 1, "tag": "NSI AD / FO GK", "exp": "UK Foreign Intelligence = MI6 (Secret Intelligence Service); UK Domestic Security = MI5; USA = CIA; Israel = Mossad." },
+        { "q": "If 5 workers build a wall in 12 days, how many days will 15 workers take working at the same rate?", "options": ["3 days", "4 days", "6 days", "36 days"], "ans": 1, "tag": "NSI FO / Petrobangla", "exp": "Inverse proportion: M1 × D1 = M2 × D2 → 5 × 12 = 15 × D2 → D2 = 60 / 15 = 4 days." },
+        { "q": "Choose the word that is OPPOSITE in meaning to 'CLANDESTINE':", "options": ["Covert", "Furtive", "Overt", "Stealthy"], "ans": 2, "tag": "IBA / NSI AD English", "exp": "Clandestine means secret/covert. Its exact antonym is 'Overt' (open, public)." },
+        { "q": "Petrobangla (Bangladesh Oil, Gas and Mineral Corporation) operates under which ministry?", "options": ["Ministry of Industries", "Ministry of Power, Energy and Mineral Resources", "Ministry of Commerce", "Ministry of Science and Technology"], "ans": 1, "tag": "Petrobangla Combined", "exp": "Petrobangla operates under the Energy and Mineral Resources Division of the Ministry of Power, Energy and Mineral Resources." },
+        { "q": "Find the next number in the IBA/NSI Mental Ability series: 2, 6, 12, 20, 30, ?", "options": ["40", "42", "44", "46"], "ans": 1, "tag": "NSI AD / IBA", "exp": "Differences are +4, +6, +8, +10, +12 → 30 + 12 = 42. (Also pattern n(n+1): 6×7 = 42)." },
+        { "q": "The Strait of Hormuz — a critical global oil chokepoint — connects the Persian Gulf with the:", "options": ["Red Sea", "Gulf of Oman (Arabian Sea)", "Mediterranean Sea", "Black Sea"], "ans": 1, "tag": "NSI / BCS Intl", "exp": "The Strait of Hormuz links the Persian Gulf to the Gulf of Oman and Arabian Sea (~20% of global petroleum passes through it)." }
+      ]
+    },
+    {
+      "id": "it-bank-govt-bank",
+      "name": "💻 Bank IT (BB AP / Officer IT) & Govt IT Bank",
+      "language": "English (BUET CSE / BIBM Pattern • -0.25 Neg)",
+      "negMark": 0.25,
+      "desc": "Core CSE/IT MCQs for Bangladesh Bank AP, Combined Bank Officer (IT), BCC, BTCL & Power Sector IT exams.",
+      "questions": [
+        { "q": "What is the worst-case time complexity of Binary Search on a sorted array of n elements?", "options": ["O(1)", "O(log n)", "O(n)", "O(n log n)"], "ans": 1, "tag": "BB AP / BUET CSE", "exp": "Binary search halves the search space each step, giving O(log₂ n) worst-case time complexity." },
+        { "q": "In SQL, which clause is used to filter groups AFTER aggregation (GROUP BY)?", "options": ["WHERE", "HAVING", "ORDER BY", "DISTINCT"], "ans": 1, "tag": "Bank Officer IT / BIBM", "exp": "WHERE filters individual rows before grouping; HAVING filters grouped aggregate results (e.g., HAVING COUNT(*) > 5)." },
+        { "q": "How many usable host IP addresses are available in a /26 IPv4 subnet?", "options": ["64", "62", "30", "126"], "ans": 1, "tag": "BB AP / BTCL IT", "exp": "Host bits = 32 - 26 = 6. Total IPs = 2⁶ = 64. Usable hosts = 64 - 2 (network + broadcast) = 62." },
+        { "q": "Which layer of the OSI model is responsible for logical addressing (IP) and routing?", "options": ["Data Link Layer (L2)", "Network Layer (L3)", "Transport Layer (L4)", "Session Layer (L5)"], "ans": 1, "tag": "Bank IT / BCS ICT", "exp": "Layer 3 (Network Layer) handles IP addressing and packet routing; Layer 2 handles MAC addresses; Layer 4 handles TCP/UDP ports." },
+        { "q": "In DBMS normalization, eliminating transitive dependency (non-key attribute depending on another non-key attribute) brings a relation into:", "options": ["1NF", "2NF", "3NF", "BCNF"], "ans": 2, "tag": "BUET CSE / BB AP", "exp": "1NF = atomic values; 2NF = no partial dependency; 3NF = no transitive dependency." },
+        { "q": "Which data structure works on the LIFO (Last-In, First-Out) principle and is used for function call recursion?", "options": ["Queue", "Stack", "Linked List", "Heap"], "ans": 1, "tag": "Bank IT / Govt IT", "exp": "A Stack operates on LIFO and stores activation records during recursive function calls." },
+        { "q": "What are the four necessary conditions for a Deadlock in an Operating System?", "options": ["Mutual Exclusion, Hold & Wait, No Preemption, Circular Wait", "Paging, Thrashing, Swapping, Spooling", "Atomicity, Consistency, Isolation, Durability", "Encapsulation, Inheritance, Polymorphism, Abstraction"], "ans": 0, "tag": "BUET CSE / BB AP", "exp": "Coffman's 4 necessary deadlock conditions: Mutual Exclusion, Hold and Wait, No Preemption, and Circular Wait. (ACID is DBMS transactions!)." },
+        { "q": "Which HTTP status code indicates 'Unauthorized' (authentication required)?", "options": ["200", "301", "401", "404"], "ans": 2, "tag": "Bank IT / Web", "exp": "200 = OK, 301 = Moved Permanently, 401 = Unauthorized, 403 = Forbidden, 404 = Not Found, 500 = Internal Server Error." }
+      ]
+    },
+    {
+      "id": "grade-9-20-noncadre",
+      "name": "📋 ৯ম–১৩তম ও ১৪তম–২০তম গ্রেড (Non-Cadre & Ministry) Bank",
+      "language": "Bangla & English (NCTB + BPSC Standard)",
+      "negMark": 0.25,
+      "desc": "মন্ত্রণালয়, অধিদপ্তর, কম্পিউটার অপারেটর, অফিস সহকারী, অডিটর ও নন-ক্যাডার পরীক্ষার জন্য NCTB ভিত্তিক হাই-ইল্ড প্রশ্নব্যাংক।",
+      "questions": [
+        { "q": "MS Word-এ নির্বাচিত লেখাকে ‘Justify Align’ করার কীবোর্ড শর্টকাট কোনটি?", "options": ["Ctrl + L", "Ctrl + E", "Ctrl + R", "Ctrl + J"], "ans": 3, "tag": "Computer Operator / 13th–16th", "exp": "Ctrl+L = Left, Ctrl+E = Center, Ctrl+R = Right, Ctrl+J = Justify." },
+        { "q": "‘যা সহজে অতিক্রম করা যায় না’—এক কথায় কী হবে?", "options": ["অনতিক্রম্য", "দুরতিক্রম্য", "অলঙ্ঘনীয়", "দুর্গম"], "ans": 1, "tag": "11th–17th Ministry", "exp": "যা সহজে অতিক্রম করা যায় না = দুরতিক্রম্য; আর যা অতিক্রম করা যায় না = অনতিক্রম্য।" },
+        { "q": "‘বিদ্যালয়’ শব্দের সঠিক সন্ধি বিচ্ছেদ কোনটি?", "options": ["বিদ্য + আলয়", "বিদ্যা + আলয়", "বিদ্যা + লয়", "বিদ + আলয়"], "ans": 1, "tag": "14th–20th Grade", "exp": "স্বরসন্ধির নিয়ম (আ + আ = আ): বিদ্যা + আলয় = বিদ্যালয়।" },
+        { "q": "‘চৌরাস্তা’ কোন সমাসের উদাহরণ?", "options": ["দ্বন্দ্ব সমাস", "দ্বিগু সমাস", "বহুব্রীহি সমাস", "অব্যয়ীভাব সমাস"], "ans": 1, "tag": "9th–16th Non-Cadre", "exp": "চার রাস্তার সমাহার = চৌরাস্তা। সমাহার অর্থে সংখ্যাবাচক শব্দ পূর্বে বসলে দ্বিগু সমাস হয়।" },
+        { "q": "MS Excel-এ A1 থেকে A10 পর্যন্ত ঘরের যোগফল বের করার সঠিক ফর্মুলা কোনটি?", "options": ["=ADD(A1:A10)", "=SUM(A1:A10)", "=TOTAL(A1:A10)", "=SUM(A1-A10)"], "ans": 1, "tag": "Computer Operator / Auditor", "exp": "MS Excel-এ রেঞ্জ যোগ করার স্ট্যান্ডার্ড ফর্মুলা হলো =SUM(A1:A10)।" },
+        { "q": "Fill in the blank: He has been living in Dhaka ___ 2018.", "options": ["for", "since", "from", "by"], "ans": 1, "tag": "11th–17th Ministry", "exp": "নির্দিষ্ট শুরুর সময় (Point of time: 2018) বোঝাতে 'since' এবং মোট সময়কাল (Period of time: 5 years) বোঝাতে 'for' বসে।" },
+        { "q": "একটি ত্রিভুজের তিনটি কোণের সমষ্টি কত ডিগ্রি?", "options": ["৯০°", "১৮০°", "২৭০°", "৩৬০°"], "ans": 1, "tag": "14th–20th NCTB Math", "exp": "যেকোনো ত্রিভুজের অন্তঃস্থ তিনটি কোণের সমষ্টি সর্বদা ১৮০° (দুই সমকোণ)।" },
+        { "q": "বাংলাদেশের দীর্ঘতম নদী কোনটি?", "options": ["পদ্মা", "যমুনা", "মেঘনা", "সুরমা"], "ans": 2, "tag": "Non-Cadre / 11th–20th", "exp": "উৎপত্তিস্থলসহ বাংলাদেশের ওপর দিয়ে প্রবাহিত দীর্ঘতম নদী হলো মেঘনা (সুরমা-মেঘনা সিস্টেম), আর প্রশস্ততম নদী যমুনা।" }
+      ]
+    }
+  ]
+}
