@@ -79,7 +79,7 @@
 
   async function ensureCatalogLoaded() {
     if (hub.catalog) return hub.catalog;
-    const res = await fetch('./data/study/catalog.json?v=20261223v3', { cache: 'no-cache' });
+    const res = await fetch('./data/study/catalog.json?v=20261223v4', { cache: 'no-cache' });
     hub.catalog = await res.json();
     updateBadges();
     return hub.catalog;
@@ -87,7 +87,7 @@
 
   async function ensureBanksLoaded() {
     if (hub.banksData) return hub.banksData;
-    const res = await fetch('./data/study/job-solution-banks.json?v=20261223v3', { cache: 'no-cache' });
+    const res = await fetch('./data/study/job-solution-banks.json?v=20261223v4', { cache: 'no-cache' });
     hub.banksData = await res.json();
     updateBadges();
     return hub.banksData;
@@ -95,7 +95,7 @@
 
   async function loadSubjectData(subjectObj) {
     if (hub.loadedSubjects[subjectObj.id]) return hub.loadedSubjects[subjectObj.id];
-    const res = await fetch(`./data/study/${subjectObj.file}?v=20261223v3`, { cache: 'no-cache' });
+    const res = await fetch(`./data/study/${subjectObj.file}?v=20261223v4`, { cache: 'no-cache' });
     const data = await res.json();
     hub.loadedSubjects[subjectObj.id] = data;
     return data;
@@ -294,14 +294,60 @@
 
   function renderTopicTabBody(topic) {
     if (hub.activeTopicTab === 'guide') {
+      const sectionsHtml = Array.isArray(topic.sections) && topic.sections.length > 0
+        ? topic.sections.map((sec, si) => `
+            <div class="textbook-section">
+              <h4 class="tb-sec-heading">📘 ${si + 1}. ${esc(sec.heading)}</h4>
+              ${sec.body ? `<p class="tb-sec-body bn-text">${esc(sec.body)}</p>` : ''}
+              ${Array.isArray(sec.bullets) && sec.bullets.length > 0 ? `
+                <ul class="tb-bullets bn-text">
+                  ${sec.bullets.map(b => `<li>${esc(b)}</li>`).join('')}
+                </ul>
+              ` : ''}
+            </div>
+          `).join('')
+        : '';
+
+      const tablesHtml = Array.isArray(topic.tables) && topic.tables.length > 0
+        ? topic.tables.map(tbl => `
+            <div class="tb-table-block">
+              <h4 class="tb-sub-title">📊 ${esc(tbl.title)}</h4>
+              <div style="overflow-x:auto;">
+                <table class="formula-table bn-text">
+                  <thead><tr>${(tbl.headers || []).map(h => `<th>${esc(h)}</th>`).join('')}</tr></thead>
+                  <tbody>
+                    ${(tbl.rows || []).map(row => `<tr>${row.map(cell => `<td style="white-space:pre-line;">${esc(cell)}</td>`).join('')}</tr>`).join('')}
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          `).join('')
+        : '';
+
+      const workedHtml = Array.isArray(topic.workedExamples) && topic.workedExamples.length > 0
+        ? `
+            <h4 class="tb-sub-title">🧪 Worked Textbook Examples (ধাপে ধাপে উদাহরণ)</h4>
+            ${topic.workedExamples.map((ex, ei) => `
+              <div class="worked-example-card">
+                <div class="written-type">Example ${ei + 1}: ${esc(ex.title)}</div>
+                <div class="written-prompt bn-text" style="margin-bottom:6px;">${esc(ex.problem)}</div>
+                <pre class="written-solution-pre">${esc(ex.steps)}</pre>
+              </div>
+            `).join('')}
+          `
+        : '';
+
       return `
-        <div class="small muted" style="margin-bottom:10px;">📚 Reference: <strong>${esc(topic.textbook)}</strong></div>
+        <div class="small muted" style="margin-bottom:10px;">📚 Reference Textbook: <strong>${esc(topic.textbook)}</strong></div>
         <div class="para-bn" style="margin:0 0 16px;font-size:15.5px;">
-          <span class="para-bn-label">💡 Core Basic Concept (সহজ বাংলায় ভিত্তি পরিষ্কার করুন)</span>
+          <span class="para-bn-label">💡 Chapter Overview (মূল সারসংক্ষেপ)</span>
           ${esc(topic.basicsBn)}
         </div>
 
-        <h4 style="color:var(--navy);margin-bottom:8px;">📐 Must-Know Textbook Formulas &amp; Laws</h4>
+        ${sectionsHtml}
+        ${tablesHtml}
+
+        <h4 class="tb-sub-title">📐 Must-Know Textbook Formulas &amp; Key Rules</h4>
         <table class="formula-table">
           <thead><tr><th>Concept / Law</th><th>Formula / Key Condition</th></tr></thead>
           <tbody>
@@ -314,7 +360,9 @@
           </tbody>
         </table>
 
-        <h4 style="color:var(--red);margin:16px 0 8px;">🔥 BUET / BPSC Question Setter's Favorite Traps</h4>
+        ${workedHtml}
+
+        <h4 style="color:var(--red);margin:18px 0 8px;">🔥 BUET / BIBM / BPSC Question Setter's Favorite Traps</h4>
         ${(topic.setterTraps || []).map(tr => `<div class="trap-card">${esc(tr)}</div>`).join('')}
 
         <div class="framework-card">

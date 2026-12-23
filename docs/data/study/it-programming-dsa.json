@@ -2,83 +2,424 @@
   "id": "it-programming-dsa",
   "name": "Programming (C/C++/Java), OOP & Data Structures / Algorithms",
   "group": "IT & CSE Core",
-  "textbookRef": "The C Programming Language (K&R) • Introduction to Algorithms (CLRS) • Data Structures (Seymour Lipschutz)",
+  "textbookRef": "The C Programming Language (K&R) • Herbert Schildt Java • Introduction to Algorithms (CLRS) • Data Structures (Seymour Lipschutz)",
   "examWeight": "BB Assistant Programmer / Combined Bank Officer (IT) / BUET CSE Govt IT: 35–40% of Technical Paper",
   "topics": [
     {
       "id": "c-oop-pointers",
-      "title": "1. C/C++/Java Basics, Pointers, Recursion & 4 Pillars of OOP",
-      "textbook": "K&R Ch. 1–5 • Herbert Schildt Java Complete Reference",
-      "basicsBn": "Bank IT ও BUET CSE পরীক্ষায় প্রোগ্রামিং থেকে দুই ধরনের প্রশ্ন সবচেয়ে বেশি আসে: (১) হাতে-কলমে কোডের Output Tracing (লুপ, প্রি/পোস্ট ইনক্রিমেন্ট ++i vs i++, পয়েন্টার ও রিকার্সন) এবং (২) Object-Oriented Programming (OOP)-এর ৪টি মূল স্তম্ভ — Encapsulation (ডেটা ও মেথডকে ক্লাসের ভেতরে সুরক্ষিত রাখা), Inheritance (প্যারেন্ট ক্লাসের বৈশিষ্ট্য চাইল্ডে নেওয়া), Polymorphism (একই মেথডের ভিন্ন রূপ — Overloading হলো Compile-time আর Overriding হলো Run-time!), এবং Abstraction (জটিলতা লুকিয়ে কেবল প্রয়োজনীয় ইন্টারফেস দেখানো)।",
+      "title": "1. C/C++/Java Basics, Memory Layout, Pointers, Recursion & 4 Pillars of OOP",
+      "textbook": "K&R Ch. 1–6 • Herbert Schildt Java Complete Reference",
+      "basicsBn": "Bank IT (BB AP, Combined Bank Officer IT) ও BUET CSE Govt IT (BCC, BTCL, BPDB/PGCB) পরীক্ষায় প্রোগ্রামিং অংশ থেকে দুটি বিষয়ে সবচেয়ে বেশি প্রশ্ন আসে: (১) হাতে-কলমে C/C++/Java কোডের Output Tracing — যেখানে মেমোরি লেআউট (Stack vs Heap), `static` ভেরিয়েবল, প্রি/পোস্ট ইনক্রিমেন্ট (`++i` vs `i++`), পয়েন্টার অ্যারিথমেটিক (`*(p+i)`) এবং রিকার্সন কল-স্ট্যাক পরীক্ষা করা হয়; এবং (২) Object-Oriented Programming (OOP)-এর ৪টি মূল স্তম্ভ — Encapsulation (ডেটা ও মেথডকে ক্লাসের ভেতরে সুরক্ষিত রাখা), Inheritance (প্যারেন্ট ক্লাসের বৈশিষ্ট্য চাইল্ডে পুনর্ব্যবহার), Polymorphism (Compile-time Overloading বনাম Run-time Overriding), এবং Abstraction (জটিল ইমপ্লিমেন্টেশন লুকিয়ে কেবল প্রয়োজনীয় ইন্টারফেস দেখানো)। কোডের প্রতিটি লাইন মেমোরি ও স্ট্যাক ফ্রেম অনুযায়ী কল্পনা করতে পারলেই এই অধ্যায়ের ৯৫%+ প্রশ্ন নিখুঁতভাবে সমাধান করা যায়।",
+      "sections": [
+        {
+          "heading": "Program Memory Layout (Stack vs Heap) & C Storage Classes",
+          "body": "যেকোনো C/C++ প্রোগ্রাম RAM-এ লোড হলে অপারেটিং সিস্টেম তার মেমোরিকে মূলত ৪টি সেগমেন্টে ভাগ করে — Code/Text, Data/BSS, Heap এবং Stack। মেমোরি কীভাবে কাজ করে তা না বুঝলে পয়েন্টার, রিকার্সন কিংবা `static` ভেরিয়েবলের আউটপুট ট্রেসিংয়ে সহজেই ভুল হয়।",
+          "bullets": [
+            "Text / Code Segment: কম্পাইল করা মেশিন কোড (Read-Only) এখানে থাকে।",
+            "Data & BSS Segment: Global এবং `static` ভেরিয়েবল এখানে থাকে। Initialized ভেরিয়েবল Data-তে আর Uninitialized (স্বয়ংক্রিয়ভাবে 0) ভেরিয়েবল BSS-এ থাকে। পুরো প্রোগ্রাম চলাকালে এদের মান অক্ষুণ্ণ থাকে।",
+            "Stack (LIFO): ফাংশনের লোকাল ভেরিয়েবল (`auto`), প্যারামিটার এবং রিটার্ন অ্যাড্রেস Activation Frame হিসেবে এখানে জমা হয়। ফাংশন শেষ হলে স্বয়ংক্রিয়ভাবে মুছে যায়; তবে সীমিত আকারের কারণে অতিরিক্ত রিকার্সনে Stack Overflow হয়।",
+            "Heap (Dynamic Memory): C-তে `malloc()`/`calloc()`/`realloc()` এবং C++/Java-তে `new` দিয়ে রানটাইমে মেমোরি এখানে বরাদ্দ হয়। C/C++-এ `free()`/`delete` না করলে Memory Leak হয়; Java-তে Garbage Collector স্বয়ংক্রিয়ভাবে অব্যবহৃত অবজেক্ট মুছে দেয়।"
+          ]
+        },
+        {
+          "heading": "Operators, Short-Circuit Logic & Pointer Arithmetic in C",
+          "body": "K&R C বইয়ের সবচেয়ে শক্তিশালী ও পরীক্ষায় সবচেয়ে বেশি ফাঁদযুক্ত অংশ হলো ইনক্রিমেন্ট অপারেটর ও পয়েন্টার। পয়েন্টার হলো এমন একটি ভেরিয়েবল যা অন্য ভেরিয়েবলের মেমোরি ঠিকানা (Address) ধারণ করে।",
+          "bullets": [
+            "Pre vs Post Increment: `++x` আগে মান ১ বাড়ায় তারপর এক্সপ্রেশনে ব্যবহার হয়; `x++` আগে বর্তমান মান দেয়, তারপর ১ বাড়ায়। একই স্টেটমেন্টে একটি ভেরিয়েবল একাধিকবার মডিফাই করা (যেমন `x++ + ++x`) C স্ট্যান্ডার্ডে Undefined Behavior — তাই ধাপে ধাপে আলাদা স্টেটমেন্টেই পরীক্ষায় ট্রেস করতে হয়।",
+            "Short-Circuit Evaluation: `A && B`-এ যদি `A` মিথ্যা (0) হয়, তবে `B` কখনোই ইভ্যালুয়েট হয় না! একইভাবে `A || B`-এ `A` সত্য হলে `B` স্কিপ হয় — `B`-এর ভেতরে `++x` থাকলে মান বাড়ে না!",
+            "Pointer Arithmetic: `int *p = arr;` হলে `p + k` কেবল `k` বাইট নয়, বরং `k × sizeof(int)` বাইট এগিয়ে যায়। তাই `*(arr + i)` এবং `arr[i]` হুবহু সমান।",
+            "Special Pointers: `NULL` Pointer (কোনো বৈধ ঠিকানা নির্দেশ করে না), `void *` Generic Pointer (ডিরেফারেন্স করার আগে টাইপকাস্ট লাগে), Wild Pointer (অনির্ধারিত/আবর্জনা ঠিকানা), এবং Dangling Pointer (`free(p)` করার পরও `p` পুরনো ঠিকানা ধরে রাখলে)।"
+          ]
+        },
+        {
+          "heading": "Recursion & Call Stack Activation Frames",
+          "body": "যখন কোনো ফাংশন নিজেই নিজেকে কল করে, তাকে Recursion বলে। প্রতিটি রিকার্সিভ কলের জন্য Call Stack-এ আলাদা একটি Activation Frame তৈরি হয় যেখানে সেই কলের লোকাল ভেরিয়েবল ও রিটার্ন অ্যাড্রেস সংরক্ষিত থাকে।",
+          "bullets": [
+            "দুটি অপরিহার্য অংশ: (১) Base Case — যে শর্তে রিকার্সন থেমে যায়, এবং (২) Recursive Step — যা সমস্যাকে ছোট করে Base Case-এর দিকে নিয়ে যায়। Base Case না থাকলে অসীম কল হয়ে Stack Overflow ঘটে।",
+            "Stack Unwinding: Base Case রিটার্ন করার পর শেষ থেকে প্রথমের দিকে (LIFO ক্রমে) প্রতিটি ফ্রেম সমাধান হয়ে মান ফেরত দেয়।",
+            "Tail Recursion: রিকার্সিভ কল যদি ফাংশনের একদম শেষ কাজ হয় (ফিরে এসে আর কোনো গুণ/যোগ বাকি না থাকে), আধুনিক কম্পাইলার তাকে লুপে অপটিমাইজ (Tail Call Optimization) করতে পারে।",
+            "Recursion vs Iteration: রিকার্সন কোড সংক্ষিপ্ত করে (Tree/DFS/Divide & Conquer), তবে অতিরিক্ত কল-স্ট্যাক মেমোরি `O(depth)` খরচ করে; লুপ সাধারণত দ্রুত ও `O(1)` অতিরিক্ত স্পেস নেয়।"
+          ]
+        },
+        {
+          "heading": "The 4 Pillars of Object-Oriented Programming (OOP)",
+          "body": "Herbert Schildt-এর Java ও C++ পাঠ্যবই অনুযায়ী বড় সফটওয়্যারকে মডুলার, নিরাপদ ও পুনর্ব্যবহারযোগ্য করার জন্য OOP-এর ৪টি স্তম্ভ একসাথে কাজ করে।",
+          "bullets": [
+            "Encapsulation (ডেটা হাইডিং): ডেটা (fields) এবং মেথডকে একটি ক্লাসের ভেতরে বেঁধে রাখা হয় এবং `private` অ্যাক্সেস মডিফায়ার দিয়ে বাইরের সরাসরি এক্সেস বন্ধ করে `public` getter/setter-এর মাধ্যমে নিয়ন্ত্রিত এক্সেস দেওয়া হয়।",
+            "Inheritance (`extends` / `: public`): চাইল্ড (Subclass) ক্লাস প্যারেন্ট (Superclass)-এর বৈশিষ্ট্য ও মেথড উত্তরাধিকারসূত্রে পায় (IS-A সম্পর্ক, যেমন `SavingsAccount extends Account`)। এতে কোডের পুনর্ব্যবহারযোগ্যতা (Reusability) বাড়ে।",
+            "Polymorphism (বহুরূপতা): একই নামের মেথড ভিন্ন ভিন্ন আচরণ করে। (a) Compile-time / Static Polymorphism = Method Overloading (একই ক্লাসে ভিন্ন প্যারামিটার), (b) Run-time / Dynamic Polymorphism = Method Overriding (সাবক্লাসে প্যারেন্টের মেথড পুনর্লিখন, C++-এ `virtual` ও Java-তে `@Override`)।",
+            "Abstraction (বিমূর্ততা): অভ্যন্তরীণ জটিলতা লুকিয়ে ব্যবহারকারীকে শুধু কী কাজ হচ্ছে তা দেখানো (যেমন ATM-এ 'Withdraw' বাটন)। এটি Abstract Class এবং Interface দিয়ে বাস্তবায়ন করা হয়।"
+          ]
+        },
+        {
+          "heading": "Abstract Class vs Interface, Constructors & Java/C++ Keywords",
+          "body": "Bank IT এবং BUET CSE পরীক্ষায় Java-র `final`, `static`, `super`, `this`, Abstract Class vs Interface এবং C++-এর Diamond Problem ও `virtual` ফাংশন থেকে প্রায়ই সূক্ষ্ম প্রশ্ন করা হয়।",
+          "bullets": [
+            "Abstract Class vs Interface: Abstract Class-এ abstract ও concrete উভয় মেথড, ইনস্ট্যান্স ভেরিয়েবল এবং Constructor থাকতে পারে (যদিও সরাসরি `new` দিয়ে ইনস্ট্যান্সিয়েট করা যায় না)। Java Interface মূলত কন্ট্রাক্ট (Java 8+ এ `default`/`static` মেথড আছে), এর Constructor নেই এবং একটি ক্লাস একাধিক Interface `implements` করে Multiple Inheritance অর্জন করে।",
+            "Constructor Rules: ক্লাসের নামের সাথে হুবহু মিল থাকতে হয়, কোনো Return Type (এমনকি `void`-ও নয়!) থাকে না। চাইল্ড অবজেক্ট তৈরি হলে সবার আগে প্যারেন্টের Constructor (`super()`) রান হয়।",
+            "Java `final` Keyword: `final` ভেরিয়েবল = ধ্রুবক (বদলানো যায় না), `final` মেথড = Override করা যায় না, `final` ক্লাস (যেমন `String`) = Inherit করা যায় না।",
+            "Multiple Inheritance & Diamond Problem: C++ একাধিক ক্লাস ইনহেরিট করতে দেয়, যেখানে Diamond Problem এড়াতে `virtual` inheritance লাগে। Java-তে ক্লাসের ক্ষেত্রে Multiple Inheritance নিষিদ্ধ — কেবল Interface দিয়ে এটি করা যায়।"
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "title": "Method Overloading vs Method Overriding (BUET & BIBM Favorite)",
+          "headers": ["Feature", "Method Overloading", "Method Overriding"],
+          "rows": [
+            ["Polymorphism Type", "Compile-time (Static / Early Binding)", "Run-time (Dynamic / Late Binding)"],
+            ["Where Defined", "Within the SAME class (or subclass)", "Always between Superclass & Subclass (Inheritance)"],
+            ["Method Signature", "Same name, MUST have different parameter list (count/type/order)", "EXACT same name AND exact same parameter list"],
+            ["Return Type", "Can be same or different (changing return type alone causes compile error!)", "Must be same or covariant subtype"],
+            ["Static / Private / Final", "CAN be overloaded", "CANNOT be overridden (`static` is hidden, not overridden)"],
+            ["C++ Requirement", "No special keyword needed", "Base method must be `virtual` for dynamic dispatch"]
+          ]
+        },
+        {
+          "title": "C Storage Classes & Memory Segments Reference",
+          "headers": ["Storage Class", "Memory Location", "Default Value", "Scope", "Lifetime"],
+          "rows": [
+            ["auto (default local)", "Stack", "Garbage (indeterminate)", "Local block", "Till end of block/function"],
+            ["static (local)", "Data / BSS Segment", "0 (Zero)", "Local block", "Entire program execution"],
+            ["static (global)", "Data / BSS Segment", "0 (Zero)", "Current file only (Internal linkage)", "Entire program execution"],
+            ["extern", "Data / BSS Segment", "0 (Zero)", "Global across multiple files", "Entire program execution"],
+            ["register", "CPU Register (hint)", "Garbage", "Local block", "Till end of block (`&` address cannot be taken in C)"]
+          ]
+        }
+      ],
       "formulas": [
         { "name": "Pre vs Post Increment", "eq": "++i → আগে মান ১ বাড়বে, তারপর ব্যবহার হবে\ni++ → আগে বর্তমান মান ব্যবহার হবে, তারপর ১ বাড়বে" },
-        { "name": "C Pointer Operators", "eq": "&x = Address of x\n*p = Value at address stored in p\n*(arr + i) == arr[i]" },
-        { "name": "Polymorphism Types", "eq": "Compile-time (Static): Method Overloading, Operator Overloading\nRun-time (Dynamic): Method Overriding (virtual function)" },
-        { "name": "Access Modifiers", "eq": "private: শুধু নিজের ক্লাস\nprotected: নিজের ক্লাস + সাবক্লাস\npublic: সব জায়গা থেকে অ্যাক্সেসযোগ্য" },
-        { "name": "Abstract Class vs Interface", "eq": "Abstract Class: abstract + concrete উভয় মেথড, constructor থাকে\nInterface: Multiple inheritance সাপোর্ট করে (Java)" }
+        { "name": "C Pointer Operators & Arrays", "eq": "&x = Address of x | *p = Value at address p\n*(arr + i) == arr[i] == i[arr]\nAddress(arr[i]) = Base_Address + i × sizeof(type)" },
+        { "name": "Polymorphism Binding", "eq": "Compile-time (Static): Method Overloading, Operator Overloading\nRun-time (Dynamic): Method Overriding (Java dynamic dispatch / C++ virtual)" },
+        { "name": "OOP Access Modifiers (Java/C++)", "eq": "private: শুধু নিজের ক্লাস\nprotected: নিজের ক্লাস + সাবক্লাস (+ Java-তে একই package)\npublic: সব জায়গা থেকে অ্যাক্সেসযোগ্য" },
+        { "name": "Abstract Class vs Interface", "eq": "Abstract Class: abstract + concrete উভয় মেথড, constructor থাকে, single extends\nInterface: কোনো constructor নেই, Multiple Inheritance (`implements A, B`)" },
+        { "name": "Memory Allocation (C vs C++/Java)", "eq": "C Heap: malloc(n * sizeof(int)) → garbage | calloc(n, sizeof(int)) → zero-initialized | free(p)\nJava Heap: new ClassName() → automatic Garbage Collection" }
+      ],
+      "workedExamples": [
+        {
+          "title": "C Pointer Arithmetic + Static Variable Trace Table",
+          "problem": "Trace the exact output of the following C program:\nint nextVal(int *p) {\n    static int offset = 0;\n    int res = *(p + offset);\n    offset++;\n    return res;\n}\nint main() {\n    int arr[] = {10, 20, 30, 40};\n    int sum = 0;\n    for (int i = 0; i < 3; i++) {\n        sum += nextVal(arr);\n    }\n    printf(\"sum=%d\", sum);\n    return 0;\n}",
+          "steps": "Key Rule: `static int offset = 0;` initializes ONLY ONCE (in BSS/Data segment) and keeps its value across calls.\n\nTrace Table:\nIter | i | offset (in) | *(p + offset) | offset (out) | sum\n-----|---|-------------|---------------|--------------|----\n  1  | 0 |      0      | *(arr+0) = 10 |       1      | 0 + 10 = 10\n  2  | 1 |      1      | *(arr+1) = 20 |       2      | 10 + 20 = 30\n  3  | 2 |      2      | *(arr+2) = 30 |       3      | 30 + 30 = 60\n\nLoop Condition Check: i = 3 → (3 < 3) is FALSE → loop terminates.\n\nFinal Output: sum=60"
+        },
+        {
+          "title": "Java Constructor Chaining & Dynamic Method Dispatch (Runtime Polymorphism)",
+          "problem": "Trace the exact output of this Java snippet:\nclass Account {\n    Account() { System.out.print(\"A \"); }\n    void rate() { System.out.print(\"Base:5%\"); }\n}\nclass SavingsAccount extends Account {\n    SavingsAccount() { System.out.print(\"S \"); }\n    @Override\n    void rate() { System.out.print(\"Savings:8%\"); }\n}\n// Inside main():\nAccount acc = new SavingsAccount();\nacc.rate();",
+          "steps": "Step 1 — Object Creation (`new SavingsAccount()`):\n  - Java compiler inserts an implicit `super();` as the first line of `SavingsAccount()`.\n  - Superclass constructor `Account()` executes FIRST → prints: `A `\n  - Subclass constructor `SavingsAccount()` executes NEXT → prints: `S `\n\nStep 2 — Upcasting (`Account acc = ...`):\n  - Reference type is `Account` (checked at compile time for method existence).\n  - Actual object in Heap is `SavingsAccount` (used at runtime for dispatch).\n\nStep 3 — Method Call (`acc.rate()`):\n  - Since `rate()` is overridden (non-static, non-private, non-final), JVM uses Dynamic Method Dispatch.\n  - Calls `SavingsAccount.rate()` → prints: `Savings:8%`\n\nFinal Output: A S Savings:8%"
+        }
       ],
       "setterTraps": [
-        "BUET / BIBM Trap #1 (Static Variable in C): ফাংশনের ভেতরে 'static int x = 0;' মাত্র একবার ইনিশিয়ালাইজ হয় এবং ফাংশন শেষ হলেও মান মুছে যায় না — পরের কলে আগের মান থেকেই বাড়ে!",
-        "BUET Trap #2 (Overloading vs Overriding): শুধু Return Type বদলালে Method Overloading হয় না (Parameters বদলাতে হবে)! Overriding-এ Method signature হুবহু এক থাকতে হবে।",
-        "Bank IT Trap #3 (Recursion Base Case): Base case ছাড়া recursion চালালে Stack Overflow Error হয় (কারণ প্রতিটি কল Call Stack-এ জমা হয়)!"
+        "BUET / BIBM Trap #1 (Static Variable in C): ফাংশনের ভেতরে `static int x = 0;` মাত্র একবার ইনিশিয়ালাইজ হয় এবং ফাংশন শেষ হলেও মান মুছে যায় না — পরের কলে আগের মান থেকেই বাড়ে!",
+        "BUET Trap #2 (Overloading vs Overriding): শুধু Return Type বদলালে Method Overloading হয় না (Compile Error দেয় — Parameters বদলাতে হবে)! Overriding-এ Method signature হুবহু এক থাকতে হবে।",
+        "Bank IT Trap #3 (Recursion Base Case): Base case ছাড়া recursion চালালে Stack Overflow Error হয় (কারণ প্রতিটি কল Call Stack-এ নতুন ফ্রেম পুশ করে)!",
+        "BUET CSE Trap #4 (Short-Circuit `&&` / `||`): `if (a == 0 && ++b > 5)`-এ প্রথম অংশ মিথ্যা হলে `++b` কখনোই এক্সিকিউট হয় না — `b`-এর মান অপরিবর্তিত থাকে!",
+        "C/C++ Trap #5 (Array Decay & `sizeof`): ফাংশনে অ্যারে পাস করলে (`void f(int a[])`) সেটি পয়েন্টারে পরিণত হয় — তাই ফাংশনের ভেতরে `sizeof(a)` অ্যারের মোট সাইজ নয়, বরং পয়েন্টারের সাইজ (4 বা 8 বাইট) রিটার্ন করে!"
       ],
-      "uncommonFramework": "কোনো কোডের Output Tracing কমন না পড়লে ভেরিয়েবলগুলোর জন্য একটি ছোট Trace Table আঁকুন (Iteration | i | sum | output)। প্রতিটি লাইন ধরে ভেরিয়েবলের নতুন মান লিখুন — এতে ৯৯% ক্ষেত্রে কোনো ভুল হবে না!",
+      "uncommonFramework": "কোনো কোডের Output Tracing বা নতুন OOP/C প্রবলেম কমন না পড়লে এই ৪-ধাপ পদ্ধতি ব্যবহার করুন:\n১) প্রতিটি ভেরিয়েবলের জন্য একটি Trace Table আঁকুন (`Step | i | x | *p | output`)।\n২) `static` ভেরিয়েবলকে টেবিলের বাইরে আলাদা বক্সে রাখুন যাতে প্রতি কলে রিসেট না করে ফেলেন।\n৩) রিকার্সন হলে Call Tree বা Stack Box এঁকে আগে Base Case পর্যন্ত যান, তারপর নিচ থেকে উপরে (Unwinding) মান বসান।\n৪) OOP কোড হলে প্রতিটি রেফারেন্সের পাশে (Compile-Time Type → Runtime Object Type) লিখে রাখুন — কখনো ভুল হবে না!",
       "mcqs": [
-        { "q": "In C, if int x = 5; int y = x++ + ++x; (or step-by-step: int a = 5; int b = a++; int c = ++a;), what are the values of b and c?", "options": ["b = 5, c = 7", "b = 6, c = 7", "b = 5, c = 6", "b = 6, c = 6"], "ans": 0, "examTag": "BB AP / BUET CSE", "exp": "Step 1: a = 5\nStep 2: b = a++ → b gets 5, then a becomes 6\nStep 3: c = ++a → a becomes 7 first, then c gets 7\nAnswer: b = 5, c = 7." },
+        { "q": "In C, given `int a = 5; int b = a++; int c = ++a;`, what are the final values of `b` and `c`?", "options": ["b = 5, c = 7", "b = 6, c = 7", "b = 5, c = 6", "b = 6, c = 6"], "ans": 0, "examTag": "BB AP / BUET CSE", "exp": "Step 1: a = 5\nStep 2: b = a++ → b gets 5, then a becomes 6\nStep 3: c = ++a → a becomes 7 first, then c gets 7\nAnswer: b = 5, c = 7." },
         { "q": "Which OOP concept allows a subclass to provide a specific implementation of a method already defined in its superclass (Runtime Polymorphism)?", "options": ["Method Overloading", "Method Overriding", "Encapsulation", "Constructor Chaining"], "ans": 1, "examTag": "Combined Bank IT / BIBM", "exp": "Method Overriding achieves runtime (dynamic) polymorphism; Method Overloading achieves compile-time (static) polymorphism." },
-        { "q": "What is the output of a C function with `static int count = 0; count++; printf(\"%d \", count);` when called 3 times?", "options": ["1 1 1", "0 1 2", "1 2 3", "3 3 3"], "ans": 2, "examTag": "BUET CSE / BCC", "exp": "A static local variable retains its value between function calls:\nCall 1 → count = 1\nCall 2 → count = 2\nCall 3 → count = 3." },
-        { "q": "Which keyword in Java prevents a class from being inherited (subclassed)?", "options": ["static", "private", "final", "abstract"], "ans": 2, "examTag": "Bank Officer IT", "exp": "In Java, `final` class cannot be extended, `final` method cannot be overridden, and `final` variable is a constant." },
-        { "q": "In C, if `int arr[] = {10, 20, 30, 40}; int *p = arr;`, what is the value of `*(p + 2)`?", "options": ["10", "12", "20", "30"], "ans": 3, "examTag": "BUET / BB AP", "exp": "Pointer arithmetic advances by sizeof(int):\np points to arr[0] = 10\np + 1 points to arr[1] = 20\np + 2 points to arr[2] = 30\nSo *(p + 2) = 30." },
-        { "q": "Which data area in memory stores local variables and function call return addresses?", "options": ["Heap", "Stack", "Data Segment", "Register File"], "ans": 1, "examTag": "BB AP / BTCL IT", "exp": "The Call Stack (LIFO) stores local variables, parameters, and return addresses; dynamically allocated memory (malloc/new) lives in the Heap." },
-        { "q": "In C/C++, what is the size of `char` and typical size of `int` on a 64-bit LP64/LLP64 system?", "options": ["1 byte and 4 bytes", "2 bytes and 2 bytes", "1 byte and 1 byte", "4 bytes and 8 bytes"], "ans": 0, "examTag": "Bank IT / Govt IT", "exp": "In standard modern C/C++, sizeof(char) is always 1 byte, and sizeof(int) is 4 bytes (32 bits)." },
-        { "q": "What happens if a recursive function lacks a terminating base condition?", "options": ["Compilation error", "Returns 0 automatically", "Stack Overflow runtime error", "Heap memory leak"], "ans": 2, "examTag": "BIBM / BUET", "exp": "Infinite recursive calls keep pushing activation frames onto the Call Stack until stack memory is exhausted → Stack Overflow." }
+        { "q": "What is the output of a C function containing `static int count = 0; count++; printf(\"%d \", count);` when called 3 times?", "options": ["1 1 1", "0 1 2", "1 2 3", "3 3 3"], "ans": 2, "examTag": "BUET CSE / BCC", "exp": "A static local variable is initialized once and retains its value between function calls:\nCall 1 → count = 1\nCall 2 → count = 2\nCall 3 → count = 3." },
+        { "q": "Which keyword in Java prevents a class from being inherited (subclassed)?", "options": ["static", "private", "final", "abstract"], "ans": 2, "examTag": "Bank Officer IT", "exp": "In Java, a `final` class cannot be extended, a `final` method cannot be overridden, and a `final` variable is a constant." },
+        { "q": "In C, if `int arr[] = {10, 20, 30, 40}; int *p = arr;`, what is the value of `*(p + 2)`?", "options": ["10", "12", "20", "30"], "ans": 3, "examTag": "BUET / BB AP", "exp": "Pointer arithmetic scales by sizeof(int):\np points to arr[0] = 10\np + 1 points to arr[1] = 20\np + 2 points to arr[2] = 30\nSo *(p + 2) = 30." },
+        { "q": "Which memory segment stores local variables, function parameters, and call return addresses?", "options": ["Heap", "Stack", "Data Segment", "Code Segment"], "ans": 1, "examTag": "BB AP / BTCL IT", "exp": "The Call Stack (LIFO) stores local variables, parameters, and return addresses; dynamically allocated memory (`malloc`/`new`) lives in the Heap." },
+        { "q": "In standard 64-bit C/C++ (LP64/LLP64), what are the typical sizes of `char` and `int` respectively?", "options": ["1 byte and 4 bytes", "2 bytes and 2 bytes", "1 byte and 1 byte", "4 bytes and 8 bytes"], "ans": 0, "examTag": "Bank IT / Govt IT", "exp": "In standard modern C/C++, `sizeof(char)` is guaranteed to be 1 byte, and `sizeof(int)` is 4 bytes (32 bits)." },
+        { "q": "What happens if a recursive function lacks a terminating base condition?", "options": ["Compilation error", "Returns 0 automatically", "Stack Overflow runtime error", "Heap memory leak"], "ans": 2, "examTag": "BIBM / BUET", "exp": "Infinite recursive calls keep pushing activation frames onto the Call Stack until stack memory is exhausted → Stack Overflow." },
+        { "q": "What is the output of the C snippet: `int a = 0, b = 5; if (a != 0 && ++b > 5) { b += 10; } printf(\"%d\", b);`?", "options": ["5", "6", "15", "16"], "ans": 0, "examTag": "BUET CSE / BB AP", "exp": "Due to short-circuit evaluation of `&&`, since `a != 0` is FALSE (0), the right-hand side `++b > 5` is NEVER evaluated.\nTherefore `b` stays 5." },
+        { "q": "In C, after executing `int *p = (int*)malloc(sizeof(int)); free(p);` without setting `p = NULL;`, what does `p` become?", "options": ["NULL pointer", "Void pointer", "Dangling pointer", "Constant pointer"], "ans": 2, "examTag": "BUET CSE / PGCB IT", "exp": "A pointer that still holds the address of freed/deallocated memory is called a Dangling Pointer. Best practice: set `p = NULL;` right after `free(p);`." },
+        { "q": "In C++, which keyword must be placed on a base class member function to enable runtime polymorphism (dynamic binding) through a base class pointer?", "options": ["static", "inline", "virtual", "friend"], "ans": 2, "examTag": "BB AP / Bank IT", "exp": "In C++, methods use static binding by default. Declaring a base class method `virtual` creates a vtable/vptr mechanism for runtime dynamic dispatch." },
+        { "q": "Which of the following is TRUE about a Java `interface` (compared to an `abstract class`)?", "options": ["An interface can have constructors", "A Java class can implement multiple interfaces", "An interface cannot declare method signatures", "A class can extend multiple abstract classes"], "ans": 1, "examTag": "Combined Bank Officer IT", "exp": "Java does not allow multiple class inheritance (`extends A, B` is illegal), but a class can `implements` multiple interfaces, and interfaces cannot have constructors." }
       ],
       "written": [
         {
-          "title": "BUET / BB AP Written — C Output Tracing with Recursion & Loop",
-          "question": "Trace the exact output of the following C code:\nint fun(int n) {\n    if (n <= 1) return 1;\n    return n * fun(n - 2);\n}\nint main() {\n    printf(\"%d\", fun(5));\n}",
-          "solution": "Step-by-Step Recursion Trace:\n\nCall 1: fun(5)\n  n = 5 (not <= 1)\n  returns 5 * fun(3)\n\nCall 2: fun(3)\n  n = 3 (not <= 1)\n  returns 3 * fun(1)\n\nCall 3: fun(1)\n  n = 1 (<= 1, Base Case!)\n  returns 1\n\nUnwinding the Stack:\n  fun(3) = 3 * 1 = 3\n  fun(5) = 5 * 3 = 15\n\nFinal Output: 15"
+          "title": "BUET / BB AP Written — C Output Tracing with Recursion",
+          "question": "Trace the exact output of the following C code:\nint fun(int n) {\n    if (n <= 1) return 1;\n    return n * fun(n - 2);\n}\nint main() {\n    printf(\"%d\", fun(5));\n    return 0;\n}",
+          "solution": "Step-by-Step Recursion Trace:\n\nCall 1: fun(5)\n  n = 5 (not <= 1)\n  returns 5 * fun(3)\n\nCall 2: fun(3)\n  n = 3 (not <= 1)\n  returns 3 * fun(1)\n\nCall 3: fun(1)\n  n = 1 (<= 1, Base Case!)\n  returns 1\n\nUnwinding the Call Stack (LIFO):\n  fun(3) = 3 * 1 = 3\n  fun(5) = 5 * 3 = 15\n\nFinal Output: 15\n(Note: This computes the double factorial 5!! = 5 × 3 × 1 = 15.)"
         },
         {
-          "title": "Bank IT Written — Write a Function to Check Prime Number & Reverse String",
-          "question": "Write a clean C/Java/Python function `isPrime(int n)` with O(√n) complexity.",
-          "solution": "Optimal O(√n) Prime Check (C / Java Style):\n\nbool isPrime(int n) {\n    if (n <= 1) return false;\n    if (n == 2) return true;\n    if (n % 2 == 0) return false;\n    for (int i = 3; i * i <= n; i += 2) {\n        if (n % i == 0) return false;\n    }\n    return true;\n}\n\nWhy O(√n)?\nIf n = a × b, at least one factor must be ≤ √n.\nChecking only odd divisors up to √n makes it super fast and impresses BUET/BIBM examiners!"
+          "title": "Bank IT Written — Optimal O(√n) Prime Number Function",
+          "question": "Write a clean C/Java function `isPrime(int n)` with O(√n) time complexity and explain why checking up to √n is sufficient.",
+          "solution": "Optimal O(√n) Prime Check (C / Java Style):\n\nbool isPrime(int n) {\n    if (n <= 1) return false;\n    if (n == 2) return true;\n    if (n % 2 == 0) return false;\n    for (int i = 3; i * i <= n; i += 2) {\n        if (n % i == 0) return false;\n    }\n    return true;\n}\n\nMathematical Proof (Why O(√n)):\n1. Suppose n is composite, so n = a × b with 1 < a ≤ b < n.\n2. If both a > √n and b > √n, then a × b > √n × √n = n (Contradiction!).\n3. Hence at least one divisor must be ≤ √n.\n4. Skipping even numbers after 2 cuts iterations in half.\nTime Complexity: O(√n) | Space Complexity: O(1)."
+        },
+        {
+          "title": "BUET CSE / BCC Written — In-Place String Reversal Using C Pointers",
+          "question": "Write a C function `void reverseString(char *s)` that reverses a null-terminated string in-place using pointers (without `strrev` or an extra array), and dry-run it on `\"BANK\"`.",
+          "solution": "C Implementation (Two-Pointer Approach):\n\nvoid reverseString(char *s) {\n    if (s == NULL) return;\n    char *left = s;\n    char *right = s;\n    while (*right != '\\0') {\n        right++;\n    }\n    if (right == left) return; // empty string\n    right--; // point to last valid character\n\n    while (left < right) {\n        char temp = *left;\n        *left = *right;\n        *right = temp;\n        left++;\n        right--;\n    }\n}\n\nDry Run on \"BANK\" (indices 0..3, '\\0' at 4):\n- Init:  left → 'B'(0), right → 'K'(3)\n- Iter 1 (0 < 3): swap 'B' & 'K' → \"KANB\"; left=1, right=2\n- Iter 2 (1 < 2): swap 'A' & 'N' → \"KNAB\"; left=2, right=1\n- Check (2 < 1): FALSE → stop.\n\nResult: \"KNAB\"\nTime Complexity: O(n) | Auxiliary Space Complexity: O(1)."
         }
       ]
     },
     {
       "id": "dsa-complexity",
-      "title": "2. Data Structures, Tree Traversals & Sorting Complexity (Big-O)",
-      "textbook": "CLRS Ch. 2, 6, 7, 10, 12, 22 • Seymour Lipschutz",
-      "basicsBn": "ডেটা স্ট্রাকচারে Stack (LIFO) এবং Queue (FIFO) হলো মৌলিক লিনিয়ার স্ট্রাকচার। Binary Search Tree (BST)-এর সবচেয়ে গুরুত্বপূর্ণ বৈশিষ্ট্য: এর Inorder Traversal (Left → Root → Right) করলে ডেটা সর্বদা ছোট থেকে বড় (Sorted Order) সাজানো পাওয়া যায়! অ্যালগরিদমের সময় জটিলতায় (Time Complexity) Merge Sort সব ক্ষেত্রেই O(n log n), Quick Sort গড় ক্ষেত্রে O(n log n) কিন্তু Worst-case-এ O(n²), আর Hash Table-এ গড় সার্চ সময় O(1)।",
+      "title": "2. Data Structures, Trees, Graphs & Sorting Complexity (Big-O)",
+      "textbook": "CLRS Ch. 2, 6, 7, 10, 12, 22, 23, 24 • Seymour Lipschutz",
+      "basicsBn": "কম্পিউটার বিজ্ঞানের মেরুদণ্ড হলো Data Structures ও Algorithms। লিনিয়ার ডেটা স্ট্রাকচারে Array (ধ্রুবক সময়ে র‍্যান্ডম অ্যাক্সেস `O(1)`), Linked List (দ্রুত ইনসার্ট/ডিলিট), Stack (LIFO — রিকার্সন ও এক্সপ্রেশন ইভ্যালুয়েশন), এবং Queue/Circular Queue (FIFO — BFS ও CPU শিডিউলিং) সবচেয়ে গুরুত্বপূর্ণ। নন-লিনিয়ার স্ট্রাকচারে Binary Search Tree (BST)-এর Inorder Traversal সর্বদা ছোট থেকে বড় (Sorted Order) দেয়, আর AVL Tree রোটেশনের মাধ্যমে উচ্চতা `O(log n)` ধরে রাখে। অ্যালগরিদমে Merge Sort ও Heap Sort সব ক্ষেত্রে `O(n log n)`, Quick Sort গড় ক্ষেত্রে `O(n log n)` হলেও Worst-case-এ `O(n²)`, এবং গ্রাফে Dijkstra (অঋণাত্মক ওজন), Bellman-Ford (ঋণাত্মক ওজন), ও Prim/Kruskal (MST) ব্যাংক ও BUET পরীক্ষার হট টপিক।",
+      "sections": [
+        {
+          "heading": "Asymptotic Analysis — Big-O, Big-Ω, Big-Θ & Complexity Hierarchy",
+          "body": "কোনো অ্যালগরিদম হার্ডওয়্যার নিরপেক্ষভাবে কতটা দ্রুত তা মাপতে Asymptotic Notation ব্যবহৃত হয়। ইনপুট সাইজ `n` বড় হলে ধ্রুবক ও নিম্নঘাতের পদগুলো বাদ দিয়ে ডমিন্যান্ট টার্মটি নেওয়া হয়।",
+          "bullets": [
+            "Big-O `O(f(n))`: Upper Bound (Worst-Case গ্যারান্টি — সর্বোচ্চ কত সময় লাগতে পারে)।",
+            "Big-Ω `Ω(f(n))`: Lower Bound (Best-Case গ্যারান্টি — অন্তত কত সময় লাগবে)।",
+            "Big-Θ `Θ(f(n))`: Tight Bound (Upper ও Lower দুই-ই সমান — যেমন Merge Sort `Θ(n log n)`)।",
+            "বৃদ্ধির ক্রম (দ্রুততম থেকে ধীরতম): `O(1) < O(log n) < O(n) < O(n log n) < O(n²) < O(n³) < O(2ⁿ) < O(n!)`।"
+          ]
+        },
+        {
+          "heading": "Linear Structures — Array, Linked List, Stack, Queue & Hash Table",
+          "body": "সঠিক ডেটা স্ট্রাকচার নির্বাচন করলে একটি `O(n²)` সমাধান সহজেই `O(n)`-এ নামিয়ে আনা যায়।",
+          "bullets": [
+            "Array vs Linked List: Array সংলগ্ন (contiguous) মেমোরিতে থাকে তাই `arr[i]` অ্যাক্সেস `O(1)`, কিন্তু মাঝখানে ইনসার্ট/ডিলিট `O(n)`। Linked List-এ নোডগুলো পয়েন্টার দিয়ে যুক্ত — হেডে ইনসার্ট `O(1)`, কিন্তু `i`-তম নোড খুঁজতে `O(n)` লাগে।",
+            "Stack (LIFO): `push`, `pop`, `peek` সবই `O(1)`। ব্যবহার: Function Call Stack, Undo/Redo, Balanced Parentheses চেক, Infix → Postfix রূপান্তর ও Postfix ইভ্যালুয়েশন, DFS।",
+            "Queue (FIFO) & Circular Queue: `enqueue` ও `dequeue` `O(1)`। সাধারণ অ্যারে কিউয়ে False Overflow এড়াতে Circular Queue-তে `(rear + 1) % N` ব্যবহৃত হয়। ব্যবহার: BFS, Printer Spooling, CPU Round-Robin।",
+            "Hash Table: Hash Function কী-কে অ্যারের ইনডেক্সে ম্যাপ করে → গড় সার্চ/ইনসার্ট/ডিলিট `O(1)`। দুটি কী একই ইনডেক্সে পড়লে Collision হয় — সমাধান: Separate Chaining (লিঙ্কড লিস্ট) অথবা Open Addressing (Linear/Quadratic Probing, Double Hashing)।"
+          ]
+        },
+        {
+          "heading": "Trees, BST, AVL Balancing & Binary Heaps",
+          "body": "হায়ারার্কিক্যাল ডেটা ও দ্রুত সার্চিংয়ের জন্য Tree ও Heap অপরিহার্য।",
+          "bullets": [
+            "Binary Tree Properties: উচ্চতা `h` (রুট উচ্চতা 0) হলে সর্বোচ্চ নোড `2^(h+1) - 1` এবং `i`-তম লেভেলে সর্বোচ্চ `2^i` নোড থাকে। যেকোনো বাইনারি ট্রিতে `n`টি নোড থাকলে এজ (Edge) থাকে `n - 1`টি।",
+            "Binary Search Tree (BST): বাম সাবট্রির সব মান `< Root` এবং ডান সাবট্রির সব মান `> Root`। ব্যালেন্সড অবস্থায় সার্চ `O(log n)`, কিন্তু সাজানো (Sorted) ডেটা পরপর ইনসার্ট করলে Skewed Tree হয়ে Worst-case `O(n)` হয়!",
+            "AVL Tree (Self-Balancing BST): প্রতিটি নোডের Balance Factor `BF = Height(Left) - Height(Right) ∈ {-1, 0, +1}`। ব্যালেন্স নষ্ট হলে LL, RR, LR বা RL রোটেশন করে উচ্চতা সর্বদা `O(log n)` রাখা হয়।",
+            "Binary Heap (Complete Binary Tree): Max-Heap-এ প্যারেন্ট ≥ চাইল্ড (রুট সর্বোচ্চ), Min-Heap-এ প্যারেন্ট ≤ চাইল্ড (রুট সর্বনিম্ন)। অ্যারে রিপ্রেজেন্টেশনে (0-indexed): Left = `2i + 1`, Right = `2i + 2`, Parent = `⌊(i-1)/2⌋`। Priority Queue ও Heap Sort-এ ব্যবহৃত হয়।"
+          ]
+        },
+        {
+          "heading": "Sorting Algorithms — Comparison vs Non-Comparison & Stability",
+          "body": "তুলনাভিত্তিক (Comparison-based) যেকোনো সর্টিং অ্যালগরিদমের গাণিতিক Lower Bound হলো `Ω(n log n)`। তবে বিশেষ শর্তে Counting/Radix Sort লিনিয়ার সময়ে কাজ করে।",
+          "bullets": [
+            "Stable Sort: সমান মানের দুটি উপাদানের মূল আপেক্ষিক ক্রম সর্টিংয়ের পরও বজায় থাকলে তাকে Stable বলে। উদাহরণ: Merge Sort, Insertion Sort, Bubble Sort, Counting Sort। (Quick Sort, Heap Sort, Selection Sort সাধারণত Unstable)।",
+            "Merge Sort (Divide & Conquer): সবসময় `O(n log n)` এবং Stable, কিন্তু মার্জ করার জন্য `O(n)` অতিরিক্ত মেমোরি লাগে। Linked List সর্ট করার জন্য সেরা!",
+            "Quick Sort (Divide & Conquer): পিভট বেছে ইন-প্লেস পার্টিশন করে। গড় ক্ষেত্রে `O(n log n)` এবং Cache-friendly হওয়ায় বাস্তবে খুব দ্রুত; তবে আগে থেকেই সর্টেড অ্যারেতে প্রথম/শেষ উপাদান পিভট নিলে Worst-case `O(n²)` হয় (Randomized Pivot দিয়ে এটি এড়ানো যায়)।",
+            "Linear-Time Sorts (Non-Comparison): Counting Sort `O(n + k)` (ছোট পূর্ণসংখ্যার রেঞ্জ `k` হলে) এবং Radix Sort `O(d(n + k))`।"
+          ]
+        },
+        {
+          "heading": "Graphs — Representations, Traversals, Shortest Paths & MST",
+          "body": "নেটওয়ার্ক রাউটিং, গুগল ম্যাপস ও ডিপেন্ডেন্সি রিজলভিংয়ের ভিত্তি হলো Graph (`G = (V, E)`)।",
+          "bullets": [
+            "Adjacency Matrix vs Adjacency List: Matrix-এ এজ চেক `O(1)` কিন্তু স্পেস `O(V²)` (Dense graph-এর জন্য ভালো)। List-এ স্পেস `O(V + E)` (Sparse graph-এর জন্য সেরা — বাস্তবে অধিকাংশ গ্রাফ Sparse)।",
+            "BFS vs DFS: BFS লেভেল ধরে খোঁজে (Queue, `O(V + E)`) এবং Unweighted গ্রাফে Shortest Path দেয়। DFS গভীরে যায় (Stack/Recursion, `O(V + E)`) এবং Cycle Detection, Topological Sort (DAG-এ) ও Strongly Connected Components-এ ব্যবহৃত হয়।",
+            "Shortest Path Algorithms: Dijkstra (Greedy + Min-Heap, `O((V+E) log V)`) কেবল অঋণাত্মক ওজনে কাজ করে; Bellman-Ford (`O(VE)`) ঋণাত্মক ওজন সামলাতে পারে ও Negative Cycle শনাক্ত করে; Floyd-Warshall (`O(V³)`) All-Pairs Shortest Path বের করে।",
+            "Minimum Spanning Tree (MST): সংযুক্ত অনির্দেশিত ওয়েটেড গ্রাফের সব `V`টি ভার্টেক্সকে ন্যূনতম মোট ওজনের `(V - 1)`টি এজ দিয়ে যুক্ত করে। Kruskal (এজ সর্ট + Disjoint Set Union) ও Prim (ভার্টেক্স বাড়িয়ে Min-Heap) উভয়ই Greedy অ্যালগরিদম।"
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "title": "Sorting Algorithms Complete Complexity & Property Matrix (CLRS)",
+          "headers": ["Algorithm", "Best Case", "Average Case", "Worst Case", "Aux Space", "Stable?"],
+          "rows": [
+            ["Bubble Sort (optimized)", "O(n)", "O(n²)", "O(n²)", "O(1)", "Yes"],
+            ["Insertion Sort", "O(n)", "O(n²)", "O(n²)", "O(1)", "Yes"],
+            ["Selection Sort", "O(n²)", "O(n²)", "O(n²)", "O(1)", "No"],
+            ["Merge Sort", "O(n log n)", "O(n log n)", "O(n log n)", "O(n)", "Yes"],
+            ["Quick Sort", "O(n log n)", "O(n log n)", "O(n²)", "O(log n) stack", "No"],
+            ["Heap Sort", "O(n log n)", "O(n log n)", "O(n log n)", "O(1)", "No"],
+            ["Counting Sort", "O(n + k)", "O(n + k)", "O(n + k)", "O(n + k)", "Yes"]
+          ]
+        },
+        {
+          "title": "Core Data Structures Time Complexity Comparison",
+          "headers": ["Data Structure", "Access / Search", "Insertion", "Deletion", "Key Exam Note"],
+          "rows": [
+            ["Array (Unsorted)", "Access O(1) / Search O(n)", "End O(1) / Mid O(n)", "O(n)", "Contiguous memory; Binary Search O(log n) if sorted"],
+            ["Singly Linked List", "O(n)", "Head O(1) / Mid O(n)", "Head O(1)", "No random access; dynamic size"],
+            ["Stack / Queue", "Top/Front O(1)", "O(1)", "O(1)", "Stack = LIFO; Queue = FIFO"],
+            ["BST (Unbalanced)", "Avg O(log n) / Worst O(n)", "Avg O(log n) / Worst O(n)", "Avg O(log n) / Worst O(n)", "Inorder traversal is ALWAYS sorted"],
+            ["AVL / Red-Black Tree", "O(log n) guaranteed", "O(log n)", "O(log n)", "Self-balancing prevents skewed tree"],
+            ["Hash Table", "Avg O(1) / Worst O(n)", "Avg O(1) / Worst O(n)", "Avg O(1) / Worst O(n)", "Worst case when all keys collide"],
+            ["Binary Heap", "Get Min/Max O(1)", "O(log n)", "Extract O(log n)", "Build-Heap takes O(n) time!"]
+          ]
+        }
+      ],
       "formulas": [
         { "name": "Binary Tree Traversals", "eq": "Preorder:  Root → Left → Right\nInorder:   Left → Root → Right  (Sorted in BST!)\nPostorder: Left → Right → Root" },
-        { "name": "Sorting Worst-Case Complexities", "eq": "Bubble / Insertion / Selection: O(n²)\nMerge Sort / Heap Sort: O(n log n)\nQuick Sort: Avg O(n log n), Worst O(n²)" },
+        { "name": "Binary Tree Node & Height Bounds", "eq": "Max nodes at level i = 2^i (root at level 0)\nMax total nodes in height h = 2^(h+1) - 1\nMin height of n-node binary tree = ⌊log₂(n)⌋" },
+        { "name": "Heap Array Index Formulas (0-based)", "eq": "Left Child(i) = 2i + 1 | Right Child(i) = 2i + 2\nParent(i) = ⌊(i - 1) / 2⌋ | Build-Heap = O(n)" },
         { "name": "Searching Complexities", "eq": "Linear Search: O(n)\nBinary Search (Sorted Array): O(log n)\nHash Table Lookup: Avg O(1), Worst O(n)" },
-        { "name": "Graph Traversals & Shortest Path", "eq": "BFS → uses Queue (Shortest path in unweighted graph)\nDFS → uses Stack / Recursion\nDijkstra → Weighted non-negative graph\nBellman-Ford → Handles negative edge weights" },
-        { "name": "Minimum Spanning Tree (MST)", "eq": "Prim's & Kruskal's Algorithm\nFor V vertices, an MST always has exactly (V - 1) edges!" }
+        { "name": "Graph Traversals & Shortest Path", "eq": "BFS → Queue, O(V+E) (Unweighted Shortest Path)\nDFS → Stack/Recursion, O(V+E)\nDijkstra → Non-negative weights, O((V+E) log V)\nBellman-Ford → Negative weights allowed, O(VE)\nFloyd-Warshall → All-Pairs Shortest Path, O(V³)" },
+        { "name": "Minimum Spanning Tree (MST)", "eq": "Prim's & Kruskal's Algorithm (Both Greedy)\nFor V vertices, an MST ALWAYS has exactly (V - 1) edges!" },
+        { "name": "Circular Queue Index Wrap", "eq": "Enqueue: rear = (rear + 1) % N\nDequeue: front = (front + 1) % N\nFull Condition: (rear + 1) % N == front" }
+      ],
+      "workedExamples": [
+        {
+          "title": "BST Construction & All Three Traversals Walkthrough",
+          "problem": "Insert the keys [50, 30, 70, 20, 40, 60, 80] in order into an initially empty Binary Search Tree (BST), then write its Preorder, Inorder, and Postorder traversals.",
+          "steps": "Step 1 — Insert Keys Following BST Rule (Left < Root < Right):\n  - Insert 50 → Root = 50\n  - Insert 30 (< 50) → Left child of 50\n  - Insert 70 (> 50) → Right child of 50\n  - Insert 20 (< 50, < 30) → Left child of 30\n  - Insert 40 (< 50, > 30) → Right child of 30\n  - Insert 60 (> 50, < 70) → Left child of 70\n  - Insert 80 (> 50, > 70) → Right child of 70\n\nResulting BST:\n        50\n      /    \\\n    30      70\n   /  \\    /  \\\n  20  40  60  80\n\nStep 2 — Traversals:\n  - Preorder  (Root → Left → Right): 50, 30, 20, 40, 70, 60, 80\n  - Inorder   (Left → Root → Right): 20, 30, 40, 50, 60, 70, 80  (Strictly Sorted!)\n  - Postorder (Left → Right → Root): 20, 40, 30, 60, 80, 70, 50"
+        },
+        {
+          "title": "Dijkstra's Shortest Path Algorithm — Step-by-Step Relaxation Table",
+          "problem": "Find the shortest path distances from source vertex A to all vertices in the directed weighted graph with edges: A→B(4), A→C(2), C→B(1), B→D(5), C→D(8), C→E(10), D→E(2).",
+          "steps": "Initialization: dist = {A: 0, B: ∞, C: ∞, D: ∞, E: ∞}, Visited = {}\n\nStep 1: Pick unvisited min vertex A (dist = 0).\n  - Relax A→B: 0 + 4 = 4 < ∞  → dist[B] = 4\n  - Relax A→C: 0 + 2 = 2 < ∞  → dist[C] = 2\n  Visited = {A} | dist = {A:0, B:4, C:2, D:∞, E:∞}\n\nStep 2: Pick unvisited min vertex C (dist = 2).\n  - Relax C→B: 2 + 1 = 3 < 4  → dist[B] = 3  (Improved!)\n  - Relax C→D: 2 + 8 = 10 < ∞ → dist[D] = 10\n  - Relax C→E: 2 + 10 = 12 < ∞ → dist[E] = 12\n  Visited = {A, C} | dist = {A:0, B:3, C:2, D:10, E:12}\n\nStep 3: Pick unvisited min vertex B (dist = 3).\n  - Relax B→D: 3 + 5 = 8 < 10 → dist[D] = 8  (Improved!)\n  Visited = {A, C, B} | dist = {A:0, B:3, C:2, D:8, E:12}\n\nStep 4: Pick unvisited min vertex D (dist = 8).\n  - Relax D→E: 8 + 2 = 10 < 12 → dist[E] = 10 (Improved!)\n  Visited = {A, C, B, D} | dist = {A:0, B:3, C:2, D:8, E:10}\n\nStep 5: Pick E (dist = 10) — no outgoing edges.\n\nFinal Shortest Distances from A:\n  A = 0 | C = 2 (A→C) | B = 3 (A→C→B) | D = 8 (A→C→B→D) | E = 10 (A→C→B→D→E)"
+        }
       ],
       "setterTraps": [
         "BUET Trap #1 (BFS vs DFS Data Structure): BFS-এ Queue আর DFS-এ Stack ব্যবহৃত হয় — উল্টাপাল্টা করবেন না!",
         "BIBM Trap #2 (Dijkstra & Negative Weights): Dijkstra অ্যালগরিদম Negative Edge Weight-এ কাজ করে না — তখন Bellman-Ford ব্যবহার করতে হয়!",
-        "Bank IT Trap #3 (BST Inorder): যেকোনো Binary Search Tree-এর Inorder Traversal সর্বদা Ascending Sorted Order দেয়!"
+        "Bank IT Trap #3 (BST Inorder): যেকোনো Binary Search Tree-এর Inorder Traversal সর্বদা Ascending Sorted Order দেয়!",
+        "BUET CSE Trap #4 (Build-Heap Complexity): একটি এলোমেলো অ্যারে থেকে `Build-Heap` তৈরি করতে `O(n log n)` নয়, বরং `O(n)` সময় লাগে (CLRS Ch. 6.3)! তবে Heap Sort-এ `n` বার Extract-Max করা হয় বলে মোট সময় `O(n log n)`।",
+        "Algorithm Trap #5 (Unique Tree Reconstruction): শুধু Preorder ও Postorder দিয়ে একটি সাধারণ Binary Tree ইউনিকভাবে তৈরি করা যায় না — অবশ্যই **Inorder** (+ Preorder অথবা Postorder) থাকতে হবে!"
       ],
-      "uncommonFramework": "কোনো DSA অ্যালগরিদম প্রশ্ন কমন না পড়লে: (১) ইনপুট ও ডেটা স্ট্রাকচার লিখুন, (২) ছোট উদাহরণ (৪–৫টি সংখ্যা) দিয়ে ড্রাই-রান দেখান, (৩) পরিষ্কার Pseudocode লিখুন, এবং (৪) শেষে Time Complexity ও Space Complexity উল্লেখ করুন — BUET-এ পূর্ণ নম্বর নিশ্চিত!",
+      "uncommonFramework": "কোনো DSA অ্যালগরিদম প্রশ্ন কমন না পড়লে BUET পূর্ণ-নম্বর ফর্ম্যাট অনুসরণ করুন:\n(১) ডেটা স্ট্রাকচার ও ইনিশিয়াল স্টেট লিখুন;\n(২) ৪–৫টি উপাদানের ছোট উদাহরণ দিয়ে ধাপে ধাপে Dry-Run/Table দেখান;\n(৩) পরিষ্কার Pseudocode বা C/Java কোড লিখুন;\n(৪) শেষে অবশ্যই Time Complexity (Best/Worst) এবং Auxiliary Space Complexity উল্লেখ করুন!",
       "mcqs": [
         { "q": "Which traversal of a Binary Search Tree (BST) always yields elements in ascending sorted order?", "options": ["Preorder", "Inorder", "Postorder", "Level-order"], "ans": 1, "examTag": "BB AP / BUET CSE", "exp": "In a BST, Left < Root < Right. Visiting Left → Root → Right (Inorder) produces strictly ascending sorted order." },
         { "q": "Which data structure is used internally by Breadth-First Search (BFS) on a graph?", "options": ["Stack", "Queue", "Priority Queue only", "Linked Tree"], "ans": 1, "examTag": "Bank Officer IT / BCC", "exp": "BFS explores level by level using a FIFO Queue; DFS explores depth-first using a LIFO Stack." },
         { "q": "A Minimum Spanning Tree (MST) of a connected undirected graph with 12 vertices must have exactly how many edges?", "options": ["10", "11", "12", "24"], "ans": 1, "examTag": "BUET CSE / BB AP", "exp": "Any spanning tree of a connected graph with V vertices always has exactly (V - 1) edges.\nHere V = 12 → Edges = 12 - 1 = 11." },
-        { "q": "Which sorting algorithm has guaranteed O(n log n) time complexity even in the WORST case?", "options": ["Quick Sort", "Insertion Sort", "Merge Sort", "Bubble Sort"], "ans": 2, "examTag": "Combined Bank IT", "exp": "Merge Sort always divides the array into two halves and merges in linear time → Best = Avg = Worst = O(n log n). Quick Sort degrades to O(n²) on already sorted input with poor pivot." },
+        { "q": "Which sorting algorithm has guaranteed O(n log n) time complexity even in the WORST case?", "options": ["Quick Sort", "Insertion Sort", "Merge Sort", "Bubble Sort"], "ans": 2, "examTag": "Combined Bank IT", "exp": "Merge Sort always divides the array into two equal halves and merges in O(n) → Best = Avg = Worst = O(n log n). Quick Sort degrades to O(n²) on already sorted input with poor pivot." },
         { "q": "Converting the infix expression `A + B * C` into Postfix (Reverse Polish) notation yields:", "options": ["AB+C*", "ABC*+", "+A*BC", "A*BC+"], "ans": 1, "examTag": "BUET / Govt IT", "exp": "Multiplication (*) has higher precedence than addition (+):\nStep 1: B * C → BC*\nStep 2: A + (BC*) → ABC*+." },
-        { "q": "Which shortest-path algorithm works correctly even when a graph contains negative edge weights (without negative cycles)?", "options": ["Dijkstra's Algorithm", "Bellman-Ford Algorithm", "Prim's Algorithm", "BFS"], "ans": 1, "examTag": "BUET CSE / BB AP", "exp": "Dijkstra fails on negative edge weights because greedy relaxation assumes distances never decrease later. Bellman-Ford relaxes all edges (V - 1) times and handles negative weights." },
+        { "q": "Which shortest-path algorithm works correctly even when a graph contains negative edge weights (without negative cycles)?", "options": ["Dijkstra's Algorithm", "Bellman-Ford Algorithm", "Prim's Algorithm", "BFS"], "ans": 1, "examTag": "BUET CSE / BB AP", "exp": "Dijkstra fails on negative edge weights because greedy relaxation assumes settled distances never decrease later. Bellman-Ford relaxes all edges (V - 1) times and handles negative weights." },
         { "q": "What is the maximum number of nodes in a binary tree of height h (where root is at height 0)?", "options": ["2^h", "2^(h+1) - 1", "2^h - 1", "h²"], "ans": 1, "examTag": "BIBM / BUET", "exp": "Level 0 has 1 node, level 1 has 2, ..., level h has 2^h.\nTotal = 1 + 2 + 4 + ... + 2^h = 2^(h+1) - 1.\n(For h = 2: 2³ - 1 = 7 nodes)." },
-        { "q": "A Circular Queue implemented using an array of size N eliminates which problem of a linear array queue?", "options": ["Underflow", "False Overflow (wasted front space after dequeue)", "Sorting delay", "Stack overflow"], "ans": 1, "examTag": "Bank IT", "exp": "In a linear array queue, once rear reaches N-1, new inserts fail even if front slots are empty. Circular Queue wraps around using (rear + 1) % N." }
+        { "q": "A Circular Queue implemented using an array of size N eliminates which problem of a linear array queue?", "options": ["Underflow", "False Overflow (wasted front space after dequeue)", "Sorting delay", "Stack overflow"], "ans": 1, "examTag": "Bank IT", "exp": "In a linear array queue, once rear reaches N-1, new inserts fail even if front slots are empty. Circular Queue wraps around using (rear + 1) % N." },
+        { "q": "In an AVL Tree, the Balance Factor (Height of Left Subtree − Height of Right Subtree) of every node must be:", "options": ["0 only", "-1, 0, or +1", "-2, -1, 0, +1, or +2", "Any positive integer"], "ans": 1, "examTag": "BUET CSE / BB AP", "exp": "An AVL tree enforces |Height(Left) - Height(Right)| ≤ 1 at every node, keeping tree height O(log n) via LL/RR/LR/RL rotations." },
+        { "q": "In Hash Table collision resolution, storing all colliding keys in a linked list at the same bucket index is called:", "options": ["Linear Probing", "Quadratic Probing", "Separate Chaining", "Double Hashing"], "ans": 2, "examTag": "Combined Bank IT / BTCL", "exp": "Separate Chaining attaches a linked list (or balanced tree) at each slot. Linear/Quadratic Probing and Double Hashing are Open Addressing techniques." },
+        { "q": "What is the time complexity of building a Binary Heap from an unsorted array of n elements using the bottom-up `Build-Heap` algorithm?", "options": ["O(log n)", "O(n)", "O(n log n)", "O(n²)"], "ans": 1, "examTag": "BUET CSE / CLRS Classic", "exp": "Because half the nodes are leaves (height 0) and only 1 node is at height log n, the geometric series sum evaluates to Θ(n) — NOT O(n log n)!" },
+        { "q": "Which of the following pairs of traversals is SUFFICIENT to uniquely reconstruct a general Binary Tree?", "options": ["Preorder and Postorder", "Inorder and Preorder", "Preorder only", "Level-order only"], "ans": 1, "examTag": "BB AP / BUET CSE", "exp": "Inorder is mandatory to separate the left and right subtrees once the root is identified from Preorder (first element) or Postorder (last element)." }
       ],
       "written": [
         {
-          "title": "BUET / BB AP Written — Binary Tree Construction & Postfix Evaluation",
-          "question": "Evaluate the Postfix expression: `6 2 3 + - 3 8 2 / + *` using a Stack step-by-step.",
-          "solution": "Scan Left to Right using Stack:\n\n1. Push 6        → Stack: [6]\n2. Push 2        → Stack: [6, 2]\n3. Push 3        → Stack: [6, 2, 3]\n4. Op '+'        → Pop 3, 2 → 2 + 3 = 5  → Stack: [6, 5]\n5. Op '-'        → Pop 5, 6 → 6 - 5 = 1  → Stack: [1]\n6. Push 3        → Stack: [1, 3]\n7. Push 8        → Stack: [1, 3, 8]\n8. Push 2        → Stack: [1, 3, 8, 2]\n9. Op '/'        → Pop 2, 8 → 8 / 2 = 4  → Stack: [1, 3, 4]\n10. Op '+'       → Pop 4, 3 → 3 + 4 = 7  → Stack: [1, 7]\n11. Op '*'       → Pop 7, 1 → 1 * 7 = 7  → Stack: [7]\n\nFinal Result = 7"
+          "title": "BUET / BB AP Written — Postfix Expression Evaluation Using Stack",
+          "question": "Evaluate the Postfix expression `6 2 3 + - 3 8 2 / + *` using a Stack step-by-step.",
+          "solution": "Rule: Scan left to right. Push operands; on operator `op`, pop `y` (top) then `x` (next), compute `x op y`, and push result.\n\n1. Push 6  → Stack: [6]\n2. Push 2  → Stack: [6, 2]\n3. Push 3  → Stack: [6, 2, 3]\n4. Op '+'  → Pop 3, 2 → 2 + 3 = 5  → Stack: [6, 5]\n5. Op '-'  → Pop 5, 6 → 6 - 5 = 1  → Stack: [1]\n6. Push 3  → Stack: [1, 3]\n7. Push 8  → Stack: [1, 3, 8]\n8. Push 2  → Stack: [1, 3, 8, 2]\n9. Op '/'  → Pop 2, 8 → 8 / 2 = 4  → Stack: [1, 3, 4]\n10. Op '+' → Pop 4, 3 → 3 + 4 = 7  → Stack: [1, 7]\n11. Op '*' → Pop 7, 1 → 1 * 7 = 7  → Stack: [7]\n\nFinal Result = 7"
+        },
+        {
+          "title": "BUET CSE Classic Written — Reconstruct Binary Tree from Preorder & Inorder",
+          "question": "Construct the unique Binary Tree from:\n  Preorder: A B D E C F\n  Inorder:  D B E A F C\nAlso write its Postorder traversal.",
+          "solution": "Step 1 (Identify Root):\n  First element of Preorder is `A` → Root = A.\n  Split Inorder around A:\n    Left Subtree Inorder  = {D, B, E}\n    Right Subtree Inorder = {F, C}\n\nStep 2 (Build Left Subtree):\n  Corresponding Preorder = {B, D, E} → Root = B.\n  Split {D, B, E} around B → Left = {D}, Right = {E}.\n\nStep 3 (Build Right Subtree):\n  Corresponding Preorder = {C, F} → Root = C.\n  Split {F, C} around C → Left = {F}, Right = empty.\n\nConstructed Binary Tree:\n        A\n      /   \\\n     B     C\n    / \\   /\n   D   E F\n\nVerification:\n  Preorder = A B D E C F (Matches!)\n  Inorder  = D B E A F C (Matches!)\n\nPostorder Traversal (Left → Right → Root):\n  Left subtree (B): D E B\n  Right subtree (C): F C\n  Root: A\n  Final Postorder = D E B F C A"
+        },
+        {
+          "title": "BB AP / Govt IT Written — Kruskal's Minimum Spanning Tree (MST)",
+          "question": "Find the Minimum Spanning Tree (MST) and total minimum weight using Kruskal's Algorithm for a graph with 5 vertices {A, B, C, D, E} and weighted edges:\n(A,B)=2, (A,C)=3, (B,C)=1, (B,D)=4, (C,D)=5, (C,E)=6, (D,E)=2.",
+          "solution": "Kruskal's Rule: Sort edges in ascending order of weight; add an edge if it does NOT form a cycle; stop once (V - 1) = 4 edges are selected.\n\nSorted Edge List:\n  1. (B, C) = 1 → Add! (No cycle)          | Edges: 1\n  2. (A, B) = 2 → Add! (No cycle)          | Edges: 2\n  3. (D, E) = 2 → Add! (No cycle)          | Edges: 3\n  4. (A, C) = 3 → SKIP (Forms cycle A-B-C-A)\n  5. (B, D) = 4 → Add! Connects {A,B,C} & {D,E} | Edges: 4\n\nStop! Selected V - 1 = 4 edges.\n\nMST Edges: {(B,C), (A,B), (D,E), (B,D)}\nTotal Minimum Weight = 1 + 2 + 2 + 4 = 9\nTime Complexity: O(E log E)"
+        }
+      ]
+    },
+    {
+      "id": "algo-paradigms-dp-python",
+      "title": "3. Algorithm Paradigms (Divide & Conquer, Greedy, Dynamic Programming) & Python/Java Collections",
+      "textbook": "CLRS Ch. 4, 15, 16, 34 • Mark Lutz Learning Python",
+      "basicsBn": "উচ্চতর Bank IT (BB AP) ও BUET CSE লিখিত পরীক্ষায় সরাসরি অ্যালগরিদম ডিজাইন প্যারাডাইম থেকে প্রশ্ন আসে। Divide & Conquer সমস্যাকে স্বাধীন উপ-সমস্যায় ভাগ করে সমাধান করে (যেমন Merge Sort, Binary Search) — যার সময় জটিলতা Master Theorem দিয়ে বের করা হয়। Greedy Algorithm প্রতিটি ধাপে তাৎক্ষণিকভাবে সেরা (locally optimal) সিদ্ধান্ত নেয় (যেমন Fractional Knapsack, Activity Selection, Huffman Coding)। কিন্তু যে সমস্যায় Overlapping Subproblems থাকে এবং Greedy ব্যর্থ হয় (যেমন 0/1 Knapsack, Longest Common Subsequence), সেখানে Dynamic Programming (Memoization বা Tabulation) ব্যবহার করে নিশ্চিত অপটিমাল উত্তর পাওয়া যায়। পাশাপাশি আধুনিক ব্যাংক আইটি পরীক্ষায় Python-এর ডেটা টাইপ (List vs Tuple vs Set vs Dict) এবং Java Collections থেকেও প্রশ্ন আসে।",
+      "sections": [
+        {
+          "heading": "Divide & Conquer and Master Theorem (Recurrence Solving)",
+          "body": "Divide & Conquer অ্যালগরিদম ৩টি ধাপে কাজ করে: (১) Divide — সমস্যাকে `a`টি ছোট অংশে ভাগ করা (প্রতিটির সাইজ `n/b`), (২) Conquer — রিকার্সিভলি সমাধান, (৩) Combine — উপ-সমাধানগুলো `f(n)` সময়ে জোড়া লাগানো। এর রিকারেন্স `T(n) = aT(n/b) + f(n)` Master Theorem দিয়ে সহজেই সমাধান করা যায়।",
+          "bullets": [
+            "প্রথমে ক্রিটিক্যাল এক্সপোনেন্ট `c = log_b(a)` বের করুন এবং `n^c`-এর সাথে `f(n)` তুলনা করুন।",
+            "Case 1 (`f(n)` ছোট, অর্থাৎ `O(n^(c-ε))`): রুট নয়, পাতাগুলো ডমিনেট করে → `T(n) = Θ(n^(log_b a))`। উদাহরণ: `T(n) = 4T(n/2) + n` → `c = 2`, তাই `Θ(n²)`।",
+            "Case 2 (`f(n)` সমান, অর্থাৎ `Θ(n^c)`): প্রতিটি লেভেলে সমান কাজ → `T(n) = Θ(n^c log n)`। উদাহরণ: Merge Sort `T(n) = 2T(n/2) + n` → `Θ(n log n)`; Binary Search `T(n) = T(n/2) + 1` → `Θ(log n)`।",
+            "Case 3 (`f(n)` বড়, অর্থাৎ `Ω(n^(c+ε))`): রুট ডমিনেট করে → `T(n) = Θ(f(n))`। উদাহরণ: `T(n) = 2T(n/2) + n²` → `Θ(n²)`।"
+          ]
+        },
+        {
+          "heading": "Greedy Algorithms — When Local Best Equals Global Best",
+          "body": "Greedy অ্যালগরিদম কখনো পেছনে ফিরে (backtrack) সিদ্ধান্ত বদলায় না। এটি কেবল তখনই সঠিক উত্তর দেয় যখন সমস্যায় দুটি বৈশিষ্ট্য থাকে: Optimal Substructure এবং Greedy Choice Property।",
+          "bullets": [
+            "Fractional Knapsack: প্রতি একক ওজনে সর্বোচ্চ মান (`value / weight` অনুপাত) অনুযায়ী আইটেম সাজিয়ে নেওয়া হয় — প্রয়োজনে শেষ আইটেমটি ভেঙে ভগ্নাংশ নেওয়া যায় (`O(n log n)`)।",
+            "Activity Selection Problem: সর্বোচ্চ সংখ্যক নন-ওভারল্যাপিং কাজ বেছে নিতে কাজগুলোকে Earliest **Finish Time** (শেষ হওয়ার সময় — শুরুর সময় নয়!) অনুযায়ী ছোট থেকে বড় সাজিয়ে নির্বাচন করতে হয়।",
+            "Huffman Coding (Lossless Data Compression): সবচেয়ে কম ফ্রিকোয়েন্সির দুটি অক্ষরকে বারবার মার্জ করে Prefix-Free বাইনারি ট্রি তৈরি করা হয় (Min-Heap ব্যবহার করে `O(n log n)`)। এতে ঘনঘন ব্যবহৃত অক্ষর ছোট কোড পায়।",
+            "যেখানে Greedy ব্যর্থ হয়: 0/1 Knapsack এবং সাধারণ Coin Change (অপ্রচলিত কয়েন যেমন `{1, 3, 4}` দিয়ে `6` বানাতে Greedy দেয় `4+1+1` = ৩টি কয়েন, কিন্তু অপটিমাল `3+3` = ২টি কয়েন!)।"
+          ]
+        },
+        {
+          "heading": "Dynamic Programming (DP) — Memoization vs Tabulation",
+          "body": "রিকার্সনে একই উপ-সমস্যা বারবার গণনা হলে (যেমন সাধারণ Fibonacci `O(2ⁿ)`), সেগুলোর ফলাফল মেমোরিতে সংরক্ষণ করে পুনরায় ব্যবহার করার কৌশলই Dynamic Programming। DP-এর দুটি শর্ত: Optimal Substructure এবং Overlapping Subproblems।",
+          "bullets": [
+            "Top-Down (Memoization): রিকার্সিভ ফাংশন + ক্যাশ অ্যারে/হ্যাশম্যাপ। কেবল প্রয়োজনীয় স্টেটগুলো কম্পিউট হয়, কিন্তু রিকার্সন স্ট্যাক ওভারহেড থাকে।",
+            "Bottom-Up (Tabulation): ছোট বেস কেস থেকে লুপ চালিয়ে DP টেবিল পূর্ণ করা। রিকার্সন ওভারহেড নেই এবং স্পেস অপটিমাইজেশন সহজ।",
+            "0/1 Knapsack Recurrence: `dp[i][w] = max(dp[i-1][w], val[i] + dp[i-1][w - wt[i]])` (যদি `wt[i] ≤ w`), সময় জটিলতা `O(nW)` (Pseudo-Polynomial)।",
+            "Longest Common Subsequence (LCS): দুটি স্ট্রিং `X` ও `Y`-এর সর্বোচ্চ সাধারণ সাবসিকোয়েন্স (পাশাপাশি থাকা বাধ্যতামূলক নয়!) — সময় জটিলতা `O(m × n)`।"
+          ]
+        },
+        {
+          "heading": "P vs NP & Modern Python / Java Collections for Coding Tests",
+          "body": "সাম্প্রতিক ব্যাংক ও সরকারি আইটি পরীক্ষায় কম্পিউটেশনাল কমপ্লেক্সিটি ক্লাস এবং Python/Java ডেটা কালেকশন থেকে সরাসরি প্রশ্ন আসছে।",
+          "bullets": [
+            "P, NP, NP-Complete: `P` = Polynomial সময়ে সমাধানযোগ্য (যেমন Sorting, Shortest Path); `NP` = উত্তর দিলে Polynomial সময়ে যাচাইযোগ্য; `NP-Complete` = NP-এর সবচেয়ে কঠিন সমস্যা (যেমন Traveling Salesperson Decision, SAT, 0/1 Knapsack, Graph Coloring)।",
+            "Python Mutable vs Immutable: `list`, `dict`, `set` হলো **Mutable** (পরিবর্তনযোগ্য); `int`, `float`, `str`, `tuple` হলো **Immutable** (অপরিবর্তনযোগ্য — তাই `tuple` dict-এর key হতে পারে, `list` নয়!)।",
+            "Python `set` ও `dict` অভ্যন্তরীণভাবে Hash Table ব্যবহার করে → `x in my_set` চেক করতে `O(1)` সময় লাগে, যেখানে `x in my_list` নিতে `O(n)` লাগে!",
+            "Java Collections: `ArrayList` (র‍্যান্ডম অ্যাক্সেস `O(1)`), `LinkedList` (হেড/টেইল ইনসার্ট `O(1)`), `HashMap` (গড় `O(1)` কিন্তু ক্রম বজায় রাখে না), `TreeMap` (Red-Black Tree — কী সাজানো থাকে, `O(log n)`)।"
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "title": "Divide & Conquer vs Greedy vs Dynamic Programming",
+          "headers": ["Property", "Divide & Conquer", "Greedy Algorithm", "Dynamic Programming"],
+          "rows": [
+            ["Subproblems", "Independent (Non-overlapping)", "Single local choice reduces problem", "Overlapping subproblems (reused!)"],
+            ["Decision Strategy", "Solve all subproblems & combine", "Make locally optimal choice immediately", "Evaluate all choices & store optimal in table"],
+            ["Backtracking / Revisit", "No", "Never reconsiders past choices", "Combines stored optimal sub-results"],
+            ["Guarantees Optimal?", "Yes (for problem definition)", "Only if Greedy Choice Property holds", "Yes (whenever Optimal Substructure holds)"],
+            ["Classic Examples", "Merge Sort, Quick Sort, Binary Search", "Fractional Knapsack, Prim, Kruskal, Huffman", "0/1 Knapsack, LCS, Edit Distance, Floyd-Warshall"]
+          ]
+        },
+        {
+          "title": "High-Yield Classic Algorithms & Optimal Complexities",
+          "headers": ["Problem", "Optimal Paradigm", "Time Complexity", "Key Exam Fact"],
+          "rows": [
+            ["Binary Search", "Divide & Conquer", "O(log n)", "Requires sorted array"],
+            ["Fractional Knapsack", "Greedy", "O(n log n)", "Sort by value/weight ratio descending"],
+            ["0/1 Knapsack", "Dynamic Programming", "O(nW)", "Pseudo-polynomial; NP-Complete in general"],
+            ["Huffman Coding", "Greedy (Min-Heap)", "O(n log n)", "Produces optimal prefix-free binary code"],
+            ["Longest Common Subsequence", "Dynamic Programming", "O(m × n)", "Subsequence ≠ Substring (gaps allowed)"],
+            ["All-Pairs Shortest Path", "Dynamic Programming (Floyd-Warshall)", "O(V³)", "Handles negative edges (no negative cycle)"],
+            ["N-Queens / Sudoku", "Backtracking", "Exponential", "Prunes invalid branches early via DFS"]
+          ]
+        }
+      ],
+      "formulas": [
+        { "name": "Master Theorem: T(n) = aT(n/b) + f(n)", "eq": "Let c = log_b(a):\n1. f(n) = O(n^(c-ε)) → T(n) = Θ(n^c)\n2. f(n) = Θ(n^c)     → T(n) = Θ(n^c log n)\n3. f(n) = Ω(n^(c+ε)) → T(n) = Θ(f(n))" },
+        { "name": "Common Recurrences (Memorize!)", "eq": "T(n) = T(n/2) + 1       → O(log n)   [Binary Search]\nT(n) = 2T(n/2) + n      → O(n log n) [Merge Sort]\nT(n) = T(n-1) + n       → O(n²)      [Worst Quick Sort]\nT(n) = T(n-1) + T(n-2)  → O(2ⁿ)      [Naive Fibonacci]" },
+        { "name": "0/1 Knapsack DP Transition", "eq": "If wt[i] > w: dp[i][w] = dp[i-1][w]\nElse: dp[i][w] = max(dp[i-1][w], val[i] + dp[i-1][w - wt[i]])" },
+        { "name": "LCS DP Transition", "eq": "If X[i] == Y[j]: dp[i][j] = 1 + dp[i-1][j-1]\nElse: dp[i][j] = max(dp[i-1][j], dp[i][j-1])" },
+        { "name": "Huffman Coding Average Bit Length", "eq": "Avg Bits = Σ (frequency_i × code_length_i) / Total_Frequency" },
+        { "name": "Python Core Lookup Complexities", "eq": "list index: O(1) | list membership (`in`): O(n)\nset / dict lookup (`in`): Avg O(1) | tuple: Immutable!" }
+      ],
+      "workedExamples": [
+        {
+          "title": "0/1 Knapsack vs Fractional Knapsack — Why Greedy Fails 0/1!",
+          "problem": "Knapsack capacity W = 50. Given 3 items:\n  Item 1: weight = 10, value = 60  (ratio = 6.0)\n  Item 2: weight = 20, value = 100 (ratio = 5.0)\n  Item 3: weight = 30, value = 120 (ratio = 4.0)\nCompare the maximum value for (a) Fractional Knapsack and (b) 0/1 Knapsack.",
+          "steps": "(a) Fractional Knapsack (Greedy by highest value/weight ratio):\n  1. Take full Item 1 (w=10, v=60)   → Remaining W = 40\n  2. Take full Item 2 (w=20, v=100)  → Remaining W = 20\n  3. Take 20/30 (= 2/3) of Item 3    → Value = (2/3) × 120 = 80, Remaining W = 0\n  Total Fractional Value = 60 + 100 + 80 = 240.\n\n(b) 0/1 Knapsack (Cannot split items!):\n  - If we mistakenly apply Greedy: Take Item 1 + Item 2 → w = 30, v = 160 (20 kg wasted; Item 3 doesn't fit!).\n  - Optimal DP Choice: Skip Item 1, take Item 2 (w=20, v=100) + Item 3 (w=30, v=120).\n  - Total Weight = 20 + 30 = 50 ≤ W.\n  Total Optimal 0/1 Value = 100 + 120 = 220 (> 160!)."
+        },
+        {
+          "title": "Huffman Coding Tree & Average Code Length (CLRS Ch. 16.3)",
+          "problem": "Construct a Huffman Code for 6 characters with frequencies: A:45, B:13, C:12, D:16, E:9, F:5 (Total = 100). Compute the average bits per character.",
+          "steps": "Rule: Repeatedly extract the TWO smallest frequencies, merge them, and re-insert.\n\nStep 1: Merge F(5) + E(9) = FE(14)        → Pool: {C:12, B:13, FE:14, D:16, A:45}\nStep 2: Merge C(12) + B(13) = CB(25)      → Pool: {FE:14, D:16, CB:25, A:45}\nStep 3: Merge FE(14) + D(16) = FED(30)    → Pool: {CB:25, FED:30, A:45}\nStep 4: Merge CB(25) + FED(30) = CBFED(55)→ Pool: {A:45, CBFED:55}\nStep 5: Merge A(45) + CBFED(55) = Root(100)\n\nAssign 0 = Left branch, 1 = Right branch:\n  A (45): 0     → length 1 → 45 × 1 = 45 bits\n  C (12): 100   → length 3 → 12 × 3 = 36 bits\n  B (13): 101   → length 3 → 13 × 3 = 39 bits\n  D (16): 111   → length 3 → 16 × 3 = 48 bits\n  F (5):  1100  → length 4 →  5 × 4 = 20 bits\n  E (9):  1101  → length 4 →  9 × 4 = 36 bits\n\nTotal Bits = 45 + 36 + 39 + 48 + 20 + 36 = 224 bits (for 100 chars)\nAverage Code Length = 224 / 100 = 2.24 bits/char (Fixed 3-bit code needs 300 bits → 25.3% compression!)"
+        }
+      ],
+      "setterTraps": [
+        "BUET Trap #1 (Activity Selection Sorting Key): Activity Selection-এ Start Time বা Duration নয় — অবশ্যই Earliest **Finish Time** অনুযায়ী সর্ট করতে হয়!",
+        "CLRS Trap #2 (Subsequence vs Substring): Substring-এ অক্ষরগুলো পাশাপাশি (contiguous) হতে হয়; কিন্তু Subsequence (LCS)-এ মাঝখান থেকে অক্ষর বাদ দেওয়া যায়, শুধু ক্রম (relative order) ঠিক থাকতে হয়!",
+        "Bank IT Trap #3 (Python Tuple vs List): Python-এ `(5)` হলো একটি `int`, Tuple নয় — এক উপাদানের Tuple লিখতে কমা লাগবে: `(5,)`! আর Tuple হলো Immutable।",
+        "Algorithm Trap #4 (0/1 Knapsack Time Complexity): 0/1 Knapsack-এর DP সমাধান `O(nW)` হলো **Pseudo-Polynomial** (কারণ `W`-এর বাইনারি বিট দৈর্ঘ্যের সাপেক্ষে এটি এক্সপোনেনশিয়াল)!"
+      ],
+      "uncommonFramework": "কোনো নতুন অপটিমাইজেশন অ্যালগরিদম প্রশ্ন এলে ২ মিনিটে সিদ্ধান্ত নিন:\n১) সমস্যাটি কি ভগ্নাংশে ভাগ করা যায় বা লোকাল বেস্ট চয়েস কখনো পরবর্তী অপশন নষ্ট করে না? → **Greedy**।\n২) একই উপ-সমস্যা বারবার আসছে (Overlapping Subproblems)? → **Dynamic Programming** (আগে State ও Recurrence লিখুন, তারপর ছোট টেবিল ফিল করুন)।\n৩) সব সম্ভাব্য কম্বিনেশন পরীক্ষা করে অবৈধ পথ বাদ দিতে হচ্ছে? → **Backtracking**।\n৪) পেয়ার/ডুপ্লিকেট/ফ্রিকোয়েন্সি খুঁজতে `O(n²)` লাগছে? → **HashMap/Set** দিয়ে `O(n)`-এ নামান!",
+      "mcqs": [
+        { "q": "Using the Master Theorem, what is the solution to the recurrence `T(n) = 2T(n/2) + n`?", "options": ["Θ(n)", "Θ(n log n)", "Θ(n²)", "Θ(log n)"], "ans": 1, "examTag": "BUET CSE / BB AP", "exp": "Here a = 2, b = 2, f(n) = n.\nc = log₂(2) = 1, so n^c = n = Θ(f(n)) → Master Theorem Case 2.\nTherefore T(n) = Θ(n log n) (exact recurrence of Merge Sort)." },
+        { "q": "Which algorithm design paradigm solves the 0/1 Knapsack problem optimally?", "options": ["Greedy Algorithm", "Dynamic Programming", "Binary Search", "Breadth-First Search"], "ans": 1, "examTag": "Bank Officer IT / BUET", "exp": "Greedy fails for 0/1 Knapsack because items cannot be split. Dynamic Programming guarantees the optimal solution in O(nW) time." },
+        { "q": "In the Activity Selection Problem (maximizing non-overlapping activities), activities must be sorted in ascending order of their:", "options": ["Start time", "Finish time", "Duration", "Activity ID"], "ans": 1, "examTag": "BUET CSE / CLRS", "exp": "Sorting by earliest finish time leaves the maximum remaining time for subsequent activities (Greedy Choice Property)." },
+        { "q": "What is the time complexity of the Floyd-Warshall algorithm for finding All-Pairs Shortest Paths in a graph with V vertices?", "options": ["O(V²)", "O(V log V)", "O(V³)", "O(VE)"], "ans": 2, "examTag": "BB AP / Govt IT", "exp": "Floyd-Warshall uses three nested loops (k, i, j from 1 to V) using Dynamic Programming → Θ(V³) time." },
+        { "q": "Huffman Coding constructs an optimal prefix-free binary code using which paradigm and data structure?", "options": ["DP + Stack", "Greedy + Min-Heap (Priority Queue)", "Backtracking + Queue", "Divide & Conquer + Hash Table"], "ans": 1, "examTag": "BUET CSE / BIBM", "exp": "Huffman Coding greedily merges the two lowest-frequency nodes repeatedly using a Min-Heap in O(n log n) time." },
+        { "q": "In Python, which of the following built-in data types is IMMUTABLE (cannot be modified after creation)?", "options": ["list", "dict", "set", "tuple"], "ans": 3, "examTag": "Combined Bank IT / BB AP", "exp": "In Python, `tuple`, `str`, `int`, and `float` are immutable; `list`, `dict`, and `set` are mutable." },
+        { "q": "What is the average time complexity of checking membership (`x in container`) in a Python `set` vs a Python `list` of size n?", "options": ["O(1) for set, O(n) for list", "O(n) for set, O(1) for list", "O(log n) for both", "O(1) for both"], "ans": 0, "examTag": "Bank IT / Coding Test", "exp": "Python `set` uses a Hash Table → O(1) average lookup. Python `list` performs a linear scan → O(n)." },
+        { "q": "The N-Queens problem is classically solved using which algorithmic technique?", "options": ["Greedy", "Backtracking", "Dijkstra's Algorithm", "Radix Sort"], "ans": 1, "examTag": "BUET / BCC IT", "exp": "N-Queens places queens row-by-row and backtracks whenever a placement conflicts with previously placed queens." },
+        { "q": "What are the TWO key properties required for a problem to be solved efficiently by Dynamic Programming?", "options": ["Greedy choice & Sorting", "Optimal Substructure & Overlapping Subproblems", "Divide & Randomization", "Acyclic graph & Positive weights"], "ans": 1, "examTag": "BB AP / BUET CSE", "exp": "DP requires (1) Optimal Substructure (optimal solution built from optimal sub-solutions) and (2) Overlapping Subproblems (same subproblems recomputed repeatedly)." },
+        { "q": "Which Java Collection keeps its keys strictly in sorted ascending order with O(log n) lookup?", "options": ["HashMap", "TreeMap", "ArrayList", "HashSet"], "ans": 1, "examTag": "Combined Bank Officer IT", "exp": "`TreeMap` is implemented using a Red-Black Tree, maintaining keys in sorted order with guaranteed O(log n) get/put/remove." }
+      ],
+      "written": [
+        {
+          "title": "BUET / BB AP Written — 0/1 Knapsack DP Table Walkthrough",
+          "question": "Solve the 0/1 Knapsack problem with capacity W = 5 and 3 items:\n  Item 1: weight = 2, value = 3\n  Item 2: weight = 3, value = 4\n  Item 3: weight = 4, value = 5\nBuild the complete DP table and identify the selected items.",
+          "solution": "Recurrence:\n  dp[i][w] = dp[i-1][w]                                  if wt[i] > w\n  dp[i][w] = max(dp[i-1][w], val[i] + dp[i-1][w - wt[i]]) if wt[i] ≤ w\n\nDP Table (Rows = items 0..3, Cols = capacity w = 0..5):\nItem (wt, val) | w=0 | w=1 | w=2 | w=3 | w=4 | w=5\n---------------|-----|-----|-----|-----|-----|----\n0 (None)       |  0  |  0  |  0  |  0  |  0  |  0\n1 (wt=2, v=3)  |  0  |  0  |  3  |  3  |  3  |  3\n2 (wt=3, v=4)  |  0  |  0  |  3  |  4  |  4  |  7  (3 + 4)\n3 (wt=4, v=5)  |  0  |  0  |  3  |  4  |  5  |  7  (max(7, 5+0)=7)\n\nBacktracking from dp[3][5] = 7:\n- dp[3][5] == dp[2][5] (7 == 7) → Item 3 NOT taken.\n- dp[2][5] != dp[1][5] (7 != 3) → Item 2 TAKEN (remaining w = 5 - 3 = 2).\n- dp[1][2] != dp[0][2] (3 != 0) → Item 1 TAKEN (remaining w = 2 - 2 = 0).\n\nFinal Answer: Maximum Value = 7 | Selected Items = {Item 1, Item 2} (Total weight = 2 + 3 = 5)."
+        },
+        {
+          "title": "BUET CSE Written — Longest Common Subsequence (LCS) DP Table",
+          "question": "Find the length and sequence of the Longest Common Subsequence (LCS) of strings X = \"ABCD\" and Y = \"ACBD\" using Dynamic Programming.",
+          "solution": "DP Recurrence:\n  If X[i] == Y[j]: dp[i][j] = 1 + dp[i-1][j-1]\n  Else:            dp[i][j] = max(dp[i-1][j], dp[i][j-1])\n\nDP Table:\n    | \"\" | A | C | B | D\n----|----|---|---|---|---\n\"\"  |  0 | 0 | 0 | 0 | 0\nA   |  0 | 1 | 1 | 1 | 1\nB   |  0 | 1 | 1 | 2 | 2\nC   |  0 | 1 | 2 | 2 | 2\nD   |  0 | 1 | 2 | 2 | 3\n\nKey Match Cells:\n- (A, A) → 1 + 0 = 1\n- (B, B) → 1 + dp[1][2] = 1 + 1 = 2\n- (C, C) → 1 + dp[2][1] = 1 + 1 = 2\n- (D, D) → 1 + dp[3][3] = 1 + 2 = 3\n\nFinal Answer:\n  LCS Length = 3\n  Valid LCS Strings = \"ABD\" or \"ACD\"\n  Time Complexity: O(m × n) | Space Complexity: O(m × n)"
+        },
+        {
+          "title": "Bank IT Coding Written — O(n) Two-Sum Using Hash Map",
+          "question": "Given an integer array `nums` and an integer `target`, write an O(n) algorithm (Python/Java style) to return the indices of the two numbers that add up to `target`, and trace it on `nums = [2, 7, 11, 15], target = 9`.",
+          "solution": "Optimal O(n) Solution (Single-Pass Hash Map):\n\ndef two_sum(nums, target):\n    seen = {}  # maps value -> index\n    for i, num in enumerate(nums):\n        complement = target - num\n        if complement in seen:\n            return (seen[complement], i)\n        seen[num] = i\n    return None\n\nDry Run on nums = [2, 7, 11, 15], target = 9:\n- i = 0, num = 2: complement = 9 - 2 = 7. Not in `seen`. Store seen[2] = 0.\n- i = 1, num = 7: complement = 9 - 7 = 2. FOUND in `seen` at index 0!\n- Return (0, 1)  [since nums[0] + nums[1] = 2 + 7 = 9].\n\nComplexity Analysis:\n- Brute Force (nested loops): O(n²) time, O(1) space.\n- Hash Map Approach: O(n) average time, O(n) space."
         }
       ]
     }

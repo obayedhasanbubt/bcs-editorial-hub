@@ -2,133 +2,567 @@
   "id": "eee-machines",
   "name": "Electrical Machines",
   "group": "EEE Core",
-  "textbookRef": "Electrical Machinery — Fitzgerald, Kingsley & Umans • A Textbook of Electrical Technology (Vol-2) — B.L. Theraja • Chapman",
+  "textbookRef": "Electrical Machinery — Fitzgerald, Kingsley & Umans • A Textbook of Electrical Technology (Vol-2) — B.L. Theraja • Electric Machinery Fundamentals — S.J. Chapman",
   "examWeight": "BUET Power Sector AE: 25–30% (HIGHEST WEIGHT!) • BCS Technical EEE Written: 40 Marks",
   "topics": [
     {
       "id": "transformers",
-      "title": "1. Transformers — EMF Equation, Efficiency, Voltage Regulation & Tests",
-      "textbook": "B.L. Theraja Vol-2 Ch. 32 • Chapman Ch. 2",
-      "basicsBn": "ট্রান্সফরমার একটি স্ট্যাটিক ডিভাইস যা ফ্রিকোয়েন্সি পরিবর্তন না করেই মিউচুয়াল ইন্ডাকশনের মাধ্যমে এক সার্কিট থেকে অন্য সার্কিটে ভোল্টেজ ও কারেন্ট রূপান্তর করে। যেহেতু ঘূর্ণায়মান অংশ নেই, তাই দক্ষতা (৯৫–৯৯%) অত্যন্ত বেশি। Open-Circuit (OC) টেস্ট করা হয় Core Loss (P_i) বের করতে (সাধারণত LV সাইডে) এবং Short-Circuit (SC) টেস্ট করা হয় Full-Load Copper Loss (P_cu) ও Equivalent Impedance বের করতে (HV সাইডে)।",
+      "title": "1. Transformers — EMF Equation, Equivalent Circuit, Tests, Efficiency & Regulation",
+      "textbook": "B.L. Theraja Vol-2 Ch. 32 • S.J. Chapman Ch. 2",
+      "basicsBn": "ট্রান্সফরমার একটি স্ট্যাটিক ইলেকট্রোম্যাগনেটিক ডিভাইস যা ফ্রিকোয়েন্সি অপরিবর্তিত রেখে মিউচুয়াল ইন্ডাকশনের (Faraday's Law) মাধ্যমে এক AC সার্কিট থেকে অন্য AC সার্কিটে ভোল্টেজ ও কারেন্ট রূপান্তর করে। এতে কোনো ঘূর্ণায়মান অংশ না থাকায় ঘর্ষণজনিত লস (Friction & Windage) শূন্য এবং এর দক্ষতা (৯৫–৯৯%) সকল ইলেকট্রিক্যাল মেশিনের মধ্যে সর্বোচ্চ। বাংলাদেশের PGCB গ্রিডে পাওয়ার জেনারেশন (11–15 kV) থেকে দীর্ঘ দূরত্বে সঞ্চালনের জন্য Step-Up ট্রান্সফরমার (132/230/400 kV) এবং DESCO/DPDC/BREB বিতরণে Step-Down ট্রান্সফরমার (33/11/0.4 kV) অপরিহার্য। Open-Circuit (OC) টেস্টের মাধ্যমে Core Loss (P_i) ও শান্ট প্যারামিটার এবং Short-Circuit (SC) টেস্টের মাধ্যমে Full-Load Copper Loss (P_cu) ও সিরিজ ইম্পিড্যান্স (R_eq, X_eq) নির্ণয় করা হয়।",
+      "sections": [
+        {
+          "heading": "1.1 Working Principle, EMF Equation & Why Transformers Fail on DC",
+          "body": "প্রাইমারি কয়েলে AC ভোল্টেজ V_1 প্রয়োগ করলে কোরে একটি সাইনুসয়ডাল অল্টারনেটিং ফ্লাক্স φ = Φ_m sin(ωt) তৈরি হয়। ফ্যারাডের সূত্র অনুযায়ী e = -N(dφ/dt) = -ω N Φ_m cos(ωt), যার RMS মান E = 4.44 f N Φ_m। এই একই ফ্লাক্স সেকেন্ডারি কয়েলকেও কাট করে বলে প্রাইমারি ও সেকেন্ডারির প্রতি টার্নে ভোল্টেজ সমান থাকে (E_1/N_1 = E_2/N_2)।",
+          "bullets": [
+            "Why DC Destroys a Transformer: DC সাপ্লাই দিলে ফ্লাক্স ধ্রুবক হয় (dφ/dt = 0) → Back EMF (E_1 = 0) তৈরি হয় না! ফলে প্রাইমারির ক্ষুদ্র রেজিস্ট্যান্সের ভেতর দিয়ে বিশাল কারেন্ট (I = V/R_1) প্রবাহিত হয়ে কয়েল পুড়ে যায়।",
+            "Constant Flux Device: লোড বাড়লে সেকেন্ডারি কারেন্টের ডিম্যাগনেটাইজিং MMF বাতিল করতে প্রাইমারি ঠিক ততটুকুই অতিরিক্ত কারেন্ট টেনে নেয় (N_1 I_1' = N_2 I_2), ফলে কোর ফ্লাক্স Φ_m নো-লোড থেকে ফুল-লোড পর্যন্ত প্রায় ধ্রুবক থাকে!",
+            "Impedance Reflection (Impedance Matching): সেকেন্ডারির কোনো ইম্পিড্যান্স Z_2-কে প্রাইমারিতে রেফার করলে তা a² গুণ হয় (Z_2' = a² Z_2, যেখানে a = N_1/N_2)।"
+          ]
+        },
+        {
+          "heading": "1.2 Losses, Laminated Silicon-Steel Core & Condition for Maximum Efficiency",
+          "body": "ট্রান্সফরমারে মূলত দুই ধরনের লস হয়: (১) Constant Core (Iron) Loss P_i = P_h + P_e, যা কেবল সাপ্লাই ভোল্টেজ ও ফ্রিকোয়েন্সির ওপর নির্ভরশীল এবং লোড পরিবর্তনে বদলায় না; এবং (২) Variable Copper Loss P_cu = I² R_eq, যা লোড কারেন্টের বর্গের (x²) সমানুপাতিক। ভগ্নাংশ লোড x-এ দক্ষতা η = (x S cosθ) / (x S cosθ + P_i + x² P_cu(fl)) — একে x-এর সাপেক্ষে ডিফারেনশিয়েট করলে সর্বোচ্চ দক্ষতার শর্ত পাওয়া যায়: P_i = x² P_cu(fl)।",
+          "bullets": [
+            "Hysteresis Loss (P_h = k_h f B_m^1.6): কোরে ৩–৪% সিলিকনযুক্ত CRGO (Cold Rolled Grain Oriented) স্টিল ব্যবহার করে কমানো হয়।",
+            "Eddy Current Loss (P_e = k_e f² B_m² t²): কোরকে পাতলা (0.35–0.5 mm) ইনসুলেটেড ল্যামিনেশন শিট দিয়ে তৈরি করে কমানো হয় (P_e ∝ t²)।",
+            "All-Day Efficiency (Energy Efficiency): DESCO/BREB ডিস্ট্রিবিউশন ট্রান্সফরমার ২৪ ঘণ্টাই গ্রিডে যুক্ত থাকে (Core loss ২৪ ঘণ্টাই চলে), তাই এদের জন্য All-Day Efficiency (24h kWh out / 24h kWh in) মাপা হয় এবং সর্বোচ্চ দক্ষতা ৫০–৬০% লোডে ডিজাইন করা হয়।"
+          ]
+        },
+        {
+          "heading": "1.3 Open-Circuit (OC) vs Short-Circuit (SC) Tests & Voltage Regulation",
+          "body": "বড় পাওয়ার ট্রান্সফরমার (যেমন PGCB-র 50 MVA ইউনিট) সরাসরি ফুল লোড লাগিয়ে টেস্ট করা ব্যয়বহুল ও বিপজ্জনক। তাই দুটি কম-পাওয়ার টেস্ট করা হয়: OC টেস্ট (রেটেড ভোল্টেজে, সাধারণত LV সাইডে নিরাপদ মিটারের জন্য, HV ওপেন রেখে) ও SC টেস্ট (রেটেড কারেন্টে মাত্র ৫–১০% ভোল্টেজে, সাধারণত HV সাইডে কম কারেন্টের জন্য, LV শর্ট রেখে)।",
+          "bullets": [
+            "Voltage Regulation (%VR): নো-লোড থেকে ফুল-লোডে সেকেন্ডারি ভোল্টেজের শতকরা পরিবর্তন: %VR = [(E_2 - V_2)/V_2] × 100% ≈ [(I_2 R_eq cosθ ± I_2 X_eq sinθ)/V_2] × 100%।",
+            "Sign Convention: Lagging (Inductive) লোডে (+) চিহ্ন → VR সবসময় পজিটিভ; Leading (Capacitive) লোডে (-) চিহ্ন → VR শূন্য (যখন tanθ = R_eq/X_eq) বা নেগেটিভ হতে পারে!",
+            "Why kVA Rating?: Copper loss নির্ভর করে কারেন্টের (I²) ওপর আর Iron loss নির্ভর করে ভোল্টেজের (V²) ওপর — কোনোটিই লোডের Power Factor-এর ওপর নির্ভর করে না; তাই রেটিং kVA = V × I।"
+          ]
+        },
+        {
+          "heading": "1.4 Auto-Transformers, 3-Phase Vector Groups & Parallel Operation",
+          "body": "অটো-ট্রান্সফরমারে মাত্র একটি কমন ওয়াইন্ডিং থাকে, ফলে পাওয়ারের একাংশ সরাসরি কনডাকশনের মাধ্যমে (K গুণ) এবং বাকি অংশ ইন্ডাকশনের মাধ্যমে (1 - K গুণ) স্থানান্তরিত হয় — এতে প্রচুর তামা সাশ্রয় হয় (Copper weight = (1 - K) × 2-winding)। সাবস্টেশনে লোড বাড়লে দুটি ট্রান্সফরমার প্যারালালে চালাতে হয়, যেখানে সঠিক পোলারিটি না মানলে মারাত্মক ডেড শর্ট-সার্কিট হয়!",
+          "bullets": [
+            "Mandatory Parallel Conditions: (1) একই Polarity (1-phase) / একই Phase Sequence ও Vector Group যেমন Dyn11 (3-phase), (2) সমান Voltage Ratio।",
+            "Desirable Parallel Conditions: সমান Per-Unit Impedance (Z_pu) ও সমান X/R অনুপাত — যাতে ট্রান্সফরমার দুটি নিজেদের kVA রেটিং অনুযায়ী আনুপাতিক লোড ভাগ করে নেয়!",
+            "Cooling & Breather: বড় অয়েল-ইমার্সড ট্রান্সফরমারে কনজারভেটর ট্যাংকের সাথে Silica Gel Breather থাকে যা বাতাসের আর্দ্রতা শোষণ করে (শুকনো = নীল, ভেজা = গোলাপি)।"
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "title": "Open-Circuit (OC) Test vs Short-Circuit (SC) Test Comparison",
+          "headers": ["Feature", "Open-Circuit (OC) Test", "Short-Circuit (SC) Test"],
+          "rows": [
+            ["Side Where Instruments Connected", "LV Side (for safe voltage & readable I_0)", "HV Side (for small rated current & readable V_sc)"],
+            ["Other Winding Status", "HV Side kept OPEN", "LV Side SHORT-CIRCUITED with thick wire"],
+            ["Applied Voltage & Current", "Rated Voltage (100% V), No-load current (2–5% I)", "Low Voltage (5–10% V), Rated Full-Load Current (100% I)"],
+            ["Main Loss Measured", "Core / Iron Loss (P_i = P_h + P_e)", "Full-Load Copper Loss (P_cu(fl) = I² R_eq)"],
+            ["Equivalent Parameters Found", "Shunt Branch: R_0 (core loss) & X_0 (magnetizing)", "Series Branch: R_eq, X_eq, Z_eq (referred to HV)"]
+          ]
+        },
+        {
+          "title": "Core-Type vs Shell-Type Transformer Construction",
+          "headers": ["Property", "Core-Type Transformer", "Shell-Type Transformer"],
+          "rows": [
+            ["Winding & Core Arrangement", "Windings surround the iron core (2 limbs)", "Iron core surrounds the windings (3 limbs, central limb double area)"],
+            ["Magnetic Paths", "Single magnetic flux path", "Two parallel magnetic flux paths"],
+            ["Insulation & Cooling", "Easier to insulate & cool (windings exposed)", "Harder to cool, better mechanical protection"],
+            ["Typical Application", "High Voltage, High Power (PGCB 132/230 kV)", "Low Voltage, High Current, Compact electronics"]
+          ]
+        }
+      ],
       "formulas": [
-        { "name": "EMF Equation (RMS)", "eq": "E = 4.44 × f × N × Φ_m  (where Φ_m = B_m × A)" },
-        { "name": "Turns Ratio & Impedance Reflection", "eq": "V_1/V_2 = N_1/N_2 = I_2/I_1 = a  |  Z_1' = a² × Z_2" },
-        { "name": "Efficiency at Fractional Load x", "eq": "η = [x · S · cosθ] / [x · S · cosθ + P_i + x² · P_cu(fl)]" },
-        { "name": "Condition for Maximum Efficiency", "eq": "Core Loss = Copper Loss  →  P_i = x² P_cu(fl)  →  x = √(P_i / P_cu(fl))" },
-        { "name": "Approximate Voltage Regulation", "eq": "%VR = [(I_2 R_eq cosθ ± I_2 X_eq sinθ) / V_2] × 100%  (+ Lagging, - Leading)" },
-        { "name": "Core Losses (Hysteresis & Eddy)", "eq": "P_h ∝ f · B_m^1.6  |  P_e ∝ f² · B_m² · t²  (Laminations reduce Eddy current loss!)" }
+        { "name": "EMF Equation (RMS)", "eq": "E = 4.44 × f × N × Φ_m = 4.44 × f × N × (B_m × A_net)  (V)\nTurns Ratio: a = N_1/N_2 = E_1/E_2 = I_2/I_1" },
+        { "name": "Impedance Reflection", "eq": "Z_2' (referred to Primary) = a² × Z_2  (Ω)\nZ_1' (referred to Secondary) = Z_1 / a²  (Ω)" },
+        { "name": "Efficiency & Maximum Efficiency Condition", "eq": "η = [x · S · cosθ] / [x · S · cosθ + P_i + x² · P_cu(fl)]\nMax Efficiency Condition: P_i = x² P_cu(fl)  →  x = √(P_i / P_cu(fl))\nLoad for Max η: S_max = S_rated × √(P_i / P_cu(fl))  (kVA)" },
+        { "name": "All-Day (24-Hour) Efficiency", "eq": "η_all-day = [Total Output Energy in 24h (kWh)] / [Output kWh + 24·P_i + Σ(t_i · x_i² · P_cu(fl))]" },
+        { "name": "Approximate Voltage Regulation", "eq": "%VR = [(I_2 R_eq2 cosθ ± I_2 X_eq2 sinθ) / V_2] × 100%\n(+ Lagging PF, - Leading PF)  |  Zero VR at Leading PF: tanθ = R_eq / X_eq" },
+        { "name": "Core Losses & Auto-Transformer Copper Saving", "eq": "P_h ∝ f · B_m^1.6  |  P_e ∝ f² · B_m² · t²\nAuto-Transformer Copper Saved = K × (2-winding Cu), where K = V_L / V_H < 1" }
+      ],
+      "workedExamples": [
+        {
+          "title": "Worked Example 1: OC & SC Test Parameters and Voltage Regulation (Lagging vs Leading)",
+          "problem": "A 20 kVA, 2000/200 V, 50 Hz single-phase transformer gave the following test results:\nOC Test (LV side): 200 V, 1.0 A, 120 W.\nSC Test (HV side): 100 V, 10 A (full load), 600 W.\nCalculate: (a) Shunt parameters R_0 and X_0 (LV side), (b) Series parameters R_eq1 and X_eq1 (HV side), and (c) Full-load % Voltage Regulation at 0.8 lagging PF and 0.8 leading PF.",
+          "steps": "Given:\nS = 20 kVA, V_1 = 2000 V, V_2 = 200 V; I_1(fl) = 20,000 / 2,000 = 10 A.\n\nStep 1 (OC Test Analysis — LV Side):\ncosφ_0 = P_oc / (V_oc × I_oc) = 120 / (200 × 1.0) = 0.6  →  sinφ_0 = 0.8.\nCore-loss current I_w = I_oc cosφ_0 = 1.0 × 0.6 = 0.6 A.\nMagnetizing current I_m = I_oc sinφ_0 = 1.0 × 0.8 = 0.8 A.\nR_0 = V_oc / I_w = 200 / 0.6 = 333.33 Ω.\nX_0 = V_oc / I_m = 200 / 0.8 = 250 Ω.\n\nStep 2 (SC Test Analysis — HV Side):\nZ_eq1 = V_sc / I_sc = 100 / 10 = 10 Ω.\nR_eq1 = P_sc / I_sc² = 600 / 10² = 6 Ω.\nX_eq1 = √(Z_eq1² - R_eq1²) = √(10² - 6²) = √(100 - 36) = √64 = 8 Ω.\n\nStep 3 (% Voltage Regulation at Full Load, cosθ = 0.8, sinθ = 0.6):\nAt 0.8 Lagging PF (+ sign):\n%VR = [I_1 (R_eq1 cosθ + X_eq1 sinθ) / V_1] × 100%\n%VR = [10 × (6 × 0.8 + 8 × 0.6) / 2000] × 100% = [10 × (4.8 + 4.8) / 2000] × 100% = +4.8%.\nAt 0.8 Leading PF (- sign):\n%VR = [10 × (6 × 0.8 - 8 × 0.6) / 2000] × 100% = [10 × (4.8 - 4.8) / 2000] × 100% = 0.0% (Zero VR!).\n\nAnswer: R_0 = 333.3 Ω, X_0 = 250 Ω; R_eq1 = 6 Ω, X_eq1 = 8 Ω; %VR = +4.8% (lagging), 0.0% (leading)."
+        },
+        {
+          "title": "Worked Example 2: 24-Hour All-Day Efficiency of a DESCO/BREB Distribution Transformer",
+          "problem": "A 100 kVA distribution transformer has a core loss of 1.0 kW and full-load copper loss of 2.0 kW. In a 24-hour day, it operates for 8 hours at full load (0.8 PF), 8 hours at half load (0.8 PF), and 8 hours at no load. Calculate its All-Day Efficiency.",
+          "steps": "Given:\nS = 100 kVA, P_i = 1.0 kW, P_cu(fl) = 2.0 kW.\n\nStep 1 (Total Output Energy over 24 Hours):\n8 hours at Full Load (x = 1.0, PF = 0.8): E_1 = 8 × (1.0 × 100 × 0.8) = 640 kWh.\n8 hours at Half Load (x = 0.5, PF = 0.8): E_2 = 8 × (0.5 × 100 × 0.8) = 320 kWh.\n8 hours at No Load (x = 0): E_3 = 0 kWh.\nTotal Output Energy = 640 + 320 + 0 = 960 kWh.\n\nStep 2 (Total Core Loss Energy — Continuous for All 24 Hours!):\nE_core = 24 × P_i = 24 × 1.0 = 24 kWh.\n\nStep 3 (Total Copper Loss Energy — Proportional to x²):\n8 hours at Full Load: 8 × (1.0)² × 2.0 = 16 kWh.\n8 hours at Half Load: 8 × (0.5)² × 2.0 = 8 × 0.25 × 2.0 = 4 kWh.\n8 hours at No Load: 0 kWh.\nTotal Copper Loss Energy = 16 + 4 = 20 kWh.\n\nStep 4 (All-Day Efficiency):\nTotal Input Energy = 960 + 24 + 20 = 1,004 kWh.\nη_all-day = (960 / 1,004) × 100% = 95.62%.\n\nAnswer: All-Day Efficiency = 95.62%."
+        }
       ],
       "setterTraps": [
         "BUET Trap #1 (DC Supply on Transformer): ট্রান্সফরমারে DC সাপ্লাই দিলে dΦ/dt = 0 হওয়ায় Back EMF তৈরি হয় না → Primary Winding পুড়ে যাবে!",
         "BUET Trap #2 (Zero / Negative Voltage Regulation): কেবল Capacitive (Leading) Power Factor লোডেই ট্রান্সফরমারের Voltage Regulation শূন্য বা নেগেটিভ হতে পারে!",
-        "Power Sector Trap #3 (kVA Rating): ট্রান্সফরমারের রেটিং kW-এ নয়, kVA-তে হয় — কারণ Copper loss নির্ভর করে কারেন্টের (I²) ওপর আর Core loss ভোল্টেজের (V²) ওপর, লোডের Power Factor-এর ওপর নয়!"
+        "Power Sector Trap #3 (kVA Rating): ট্রান্সফরমারের রেটিং kW-এ নয়, kVA-তে হয় — কারণ Copper loss নির্ভর করে কারেন্টের (I²) ওপর আর Core loss ভোল্টেজের (V²) ওপর, লোডের Power Factor-এর ওপর নয়!",
+        "DESCO Trap #4 (All-Day Core Loss): All-Day Efficiency অঙ্কে ট্রান্সফরমার নো-লোডে থাকলেও Core Loss পুরো ২৪ ঘণ্টার (24 × P_i) জন্য হিসাব করতে হবে!"
       ],
-      "uncommonFramework": "ট্রান্সফরমারের যেকোনো অঙ্ক দ্রুত সমাধানের সূত্র: (১) প্রদত্ত রেটিং থেকে I_fl = S / V বের করুন; (২) OC Test ডেটা থেকে সরাসরি P_i এবং SC Test ডেটা থেকে P_cu(fl) ও Z_eq নিন; (৩) x (লোড ফ্র্যাকশন যেমন হাফ লোডে x = 0.5) খেয়াল করে x²·P_cu ব্যবহার করুন; (৪) Regulation-এ Lagging হলে (+) আর Leading হলে (-) চিহ্ন দিন।",
+      "uncommonFramework": "ট্রান্সফরমারের যেকোনো অঙ্ক দ্রুত সমাধানের ৪-ধাপ কৌশল:\nধাপ ১: প্রদত্ত রেটিং (S, V_1, V_2) থেকে রেটেড কারেন্ট I_fl = S / V এবং Turns Ratio a = V_1 / V_2 বের করুন।\nধাপ ২: OC Test ডেটা থেকে সরাসরি P_i (কোর লস) ও শান্ট শাখা এবং SC Test ডেটা থেকে P_cu(fl) ও Z_eq নিন।\nধাপ ৩: ভগ্নাংশ লোডে (x) দক্ষতার অঙ্কে সবসময় কপার লসে x²·P_cu(fl) ব্যবহার করুন এবং Max η শর্ত P_i = x² P_cu(fl) চেক করুন।\nধাপ ৪: Voltage Regulation-এ Lagging হলে (+) আর Leading হলে (-) চিহ্ন বসিয়ে প্যারামিটারগুলো একই সাইডে (সব HV বা সব LV) রেফার করা আছে কি না যাচাই করুন।",
       "mcqs": [
         {
           "q": "A 100 kVA transformer has iron loss P_i = 1 kW and full-load copper loss P_cu = 4 kW. At what kVA load will its efficiency be maximum?",
           "options": ["25 kVA", "50 kVA", "75 kVA", "100 kVA"],
           "ans": 1,
           "examTag": "BUET AE / PGCB / BPDB",
-          "exp": "Load for max efficiency = S_rated × √(P_i / P_cu) = 100 × √(1/4) = 100 × 0.5 = 50 kVA."
+          "exp": "Given: S_rated = 100 kVA, P_i = 1 kW, P_cu(fl) = 4 kW.\nFormula: S_max = S_rated × √(P_i / P_cu(fl)).\nCalculation: S_max = 100 × √(1 / 4) = 100 × 0.5 = 50 kVA."
         },
         {
           "q": "Open-circuit (OC) test on a transformer is performed primarily to determine:",
           "options": ["Full-load copper loss", "Core (iron) loss and no-load shunt parameters", "Equivalent leakage reactance", "Voltage regulation"],
           "ans": 1,
           "examTag": "DESCO / BCS Tech",
-          "exp": "OC test is performed at rated voltage (usually on LV side) with secondary open. Current is tiny (~2–5%), so copper loss is negligible and wattmeter reads Core Loss (P_i)."
+          "exp": "Test Setup: Rated voltage applied to LV side while HV side is open.\nBecause no-load current I_0 is tiny (~2–5% of rated), I_0²R copper loss is negligible.\nThus wattmeter reading directly equals Core (Iron) Loss P_i, and gives R_0, X_0."
         },
         {
           "q": "Negative voltage regulation in a transformer occurs only when the load power factor is:",
           "options": ["Unity", "Lagging", "Leading", "Zero lagging"],
           "ans": 2,
           "examTag": "DPDC / BUET",
-          "exp": "In %VR = (I R_eq cosθ ± I X_eq sinθ)/V, the minus sign applies to leading (capacitive) PF, allowing VR to become zero or negative."
+          "exp": "Formula: %VR = [(I R_eq cosθ ± I X_eq sinθ) / V] × 100%.\nLagging PF uses (+) sign → always positive.\nUnity PF has sinθ = 0 → always positive.\nOnly Leading (capacitive) PF uses (-) sign, allowing %VR to become zero or negative."
         },
         {
           "q": "Why is the iron core of a transformer laminated using thin silicon-steel sheets?",
           "options": ["To reduce copper loss", "To reduce eddy current loss", "To increase flux leakage", "To reduce weight"],
           "ans": 1,
           "examTag": "BPSC / BREB",
-          "exp": "Eddy current loss P_e ∝ t² (square of lamination thickness). Thin insulated laminations drastically reduce eddy current paths and losses; silicon reduces hysteresis loss."
+          "exp": "Eddy Current Loss formula: P_e ∝ f² · B_m² · t² (t = lamination thickness).\nUsing thin insulated laminations breaks circulating eddy current paths, drastically cutting P_e.\n(Note: Adding 3–4% silicon reduces hysteresis loss P_h)."
         },
         {
-          "q": "If the supply frequency of a transformer is doubled while keeping V/f constant, the core flux Φ_m:",
+          "q": "If the supply frequency of a transformer is doubled while keeping V/f constant, the peak core flux Φ_m:",
           "options": ["Doubles", "Halves", "Remains constant", "Becomes four times"],
           "ans": 2,
           "examTag": "BUET / NESCO",
-          "exp": "From E = 4.44 f N Φ_m, Φ_m ∝ V/f. If V/f is kept constant, peak core flux Φ_m remains constant (preventing core saturation)."
+          "exp": "EMF Equation: E = 4.44 × f × N × Φ_m.\nRearranging: Φ_m = E / (4.44 × N × f) ∝ V / f.\nIf V/f ratio is kept constant, Φ_m remains strictly constant (avoiding core saturation)."
+        },
+        {
+          "q": "A 50 Hz transformer has 500 primary turns and a maximum core flux Φ_m = 0.01 Wb. What is the RMS induced primary EMF E_1?",
+          "options": ["555 V", "1110 V", "2220 V", "444 V"],
+          "ans": 1,
+          "examTag": "BUET AE / BPDB",
+          "exp": "Given: f = 50 Hz, N_1 = 500, Φ_m = 0.01 Wb.\nFormula: E_1 = 4.44 × f × N_1 × Φ_m.\nCalculation: E_1 = 4.44 × 50 × 500 × 0.01 = 4.44 × 250 = 1,110 V."
+        },
+        {
+          "q": "A 10:1 ideal step-down transformer supplies a 5 Ω resistive load on its secondary. What is the equivalent load resistance reflected to the primary side?",
+          "options": ["0.05 Ω", "50 Ω", "500 Ω", "5000 Ω"],
+          "ans": 2,
+          "examTag": "PGCB / BTCL",
+          "exp": "Given: Turns ratio a = N_1/N_2 = 10, R_L = 5 Ω.\nImpedance Reflection Formula: R_L' = a² × R_L.\nCalculation: R_L' = 10² × 5 = 100 × 5 = 500 Ω."
+        },
+        {
+          "q": "For a transformer having equivalent resistance R_eq and reactance X_eq, the condition for ZERO voltage regulation at a leading power factor angle θ is:",
+          "options": ["tanθ = X_eq / R_eq", "tanθ = R_eq / X_eq", "cosθ = 1", "sinθ = 0"],
+          "ans": 1,
+          "examTag": "BUET / BCS Tech",
+          "exp": "Set %VR = 0 for leading PF:\nI R_eq cosθ - I X_eq sinθ = 0\nI X_eq sinθ = I R_eq cosθ\nsinθ / cosθ = R_eq / X_eq  →  tanθ = R_eq / X_eq."
+        },
+        {
+          "q": "Compared to a 2-winding transformer of the same kVA rating, an auto-transformer with voltage ratio K = V_L / V_H = 0.8 saves what percentage of copper?",
+          "options": ["20%", "50%", "80%", "40%"],
+          "ans": 2,
+          "examTag": "PGCB / DESCO",
+          "exp": "Formula: Weight of copper in Auto-Transformer = (1 - K) × W_2w.\nCopper Saved = K × 100%.\nGiven K = 0.8 → Copper Saved = 0.8 × 100% = 80% (only 20% copper needed!)."
+        },
+        {
+          "q": "Which condition is STRICTLY mandatory before connecting two single-phase transformers in parallel to prevent a catastrophic short circuit?",
+          "options": ["Equal kVA ratings", "Same polarity", "Equal X/R ratio", "Equal cooling method"],
+          "ans": 1,
+          "examTag": "PGCB / BPDB / DPDC",
+          "exp": "If two transformers are connected in parallel with OPPOSITE polarity, their secondary EMFs add up inside the closed secondary loop (E_1 + E_2 = 2E) across tiny winding impedance.\nThis creates a dead short-circuit! Thus SAME POLARITY is strictly mandatory."
+        },
+        {
+          "q": "Distribution transformers (such as 11 kV/400 V DESCO/BREB units) are normally designed to achieve maximum efficiency around:",
+          "options": ["10% of full load", "50%–60% of full load", "100% of full load", "125% overload"],
+          "ans": 1,
+          "examTag": "DESCO / BREB / NESCO",
+          "exp": "Distribution transformers remain energized 24 hours/day but operate mostly at light/medium loads (50–60% average).\nHence core loss P_i is designed much smaller than full-load copper loss (P_i ≈ 0.25–0.36 P_cu) so η_max occurs near 50–60% load."
+        },
+        {
+          "q": "Fresh dry blue Silica Gel used inside a transformer breather turns which color when it becomes saturated with moisture?",
+          "options": ["Black", "Green", "Pink", "Yellow"],
+          "ans": 2,
+          "examTag": "PGCB / BPDB / BREB",
+          "exp": "Silica gel absorbs moisture from inhaled air before it enters the transformer conservator tank.\nColor indicator: Dry cobalt-chloride silica gel is BLUE; upon absorbing moisture it turns PINK (signaling replacement/reactivation)."
         }
       ],
       "written": [
         {
           "title": "BUET Classic Numerical — Transformer Efficiency at Half Load & Max Efficiency",
           "question": "A 50 kVA single-phase transformer has core loss of 400 W and full-load copper loss of 900 W. Calculate: (a) Efficiency at half-load and 0.8 lagging PF, (b) kVA load for maximum efficiency, and (c) Maximum efficiency at 0.8 PF.",
-          "solution": "(a) Efficiency at Half-Load (x = 0.5, cosθ = 0.8):\nOutput Power = x · S · cosθ = 0.5 × 50,000 × 0.8 = 20,000 W.\nCopper Loss at half-load = x² · P_cu = (0.5)² × 900 = 225 W.\nTotal Loss = P_i + x² P_cu = 400 + 225 = 625 W.\nη = 20,000 / (20,000 + 625) = 20,000 / 20,625 = 0.9697 = 96.97%.\n\n(b) kVA Load for Maximum Efficiency:\nS_max = S_rated × √(P_i / P_cu) = 50 × √(400 / 900) = 50 × (2/3) = 33.33 kVA.\n\n(c) Maximum Efficiency at 0.8 PF (where P_cu = P_i = 400 W, Total Loss = 2 × 400 = 800 W):\nOutput = 33,333 × 0.8 = 26,667 W.\nη_max = 26,667 / (26,667 + 800) = 26,667 / 27,467 = 97.09%."
+          "solution": "Given:\nS_rated = 50 kVA = 50,000 VA, P_i = 400 W, P_cu(fl) = 900 W, cosθ = 0.8.\n\nPart (a) Efficiency at Half-Load (x = 0.5):\nOutput Power = x · S · cosθ = 0.5 × 50,000 × 0.8 = 20,000 W.\nCopper Loss at half-load = x² · P_cu(fl) = (0.5)² × 900 = 225 W.\nTotal Loss = P_i + x² P_cu(fl) = 400 + 225 = 625 W.\nη = 20,000 / (20,000 + 625) = 20,000 / 20,625 = 0.9697 = 96.97%.\n\nPart (b) kVA Load for Maximum Efficiency:\nS_max = S_rated × √(P_i / P_cu(fl)) = 50 × √(400 / 900) = 50 × (2/3) = 33.33 kVA.\n\nPart (c) Maximum Efficiency at 0.8 PF:\nAt max efficiency, Copper Loss = Iron Loss = 400 W → Total Loss = 2 × 400 = 800 W.\nOutput Power = 33,333.3 × 0.8 = 26,666.7 W.\nη_max = 26,666.7 / (26,666.7 + 800) = 26,666.7 / 27,466.7 = 97.09%.\n\nAnswer: (a) 96.97%, (b) 33.33 kVA, (c) 97.09%."
+        },
+        {
+          "title": "BUET Written — Ideal Transformer Impedance Matching for Maximum Power",
+          "question": "An audio amplifier having open-circuit voltage V_s = 20 V (rms) and internal resistance R_s = 1,000 Ω drives a 10 Ω loudspeaker through an ideal matching transformer. Calculate: (a) Required turns ratio a = N_1/N_2 for maximum power transfer, (b) Maximum power delivered to the speaker, and (c) Primary and secondary currents.",
+          "solution": "Given:\nV_s = 20 V, R_s = 1,000 Ω, R_L = 10 Ω.\n\nStep 1 (Turns Ratio for Maximum Power Transfer):\nReflected load resistance at primary: R_L' = a² × R_L.\nFor maximum power transfer: R_L' = R_s.\na² × 10 = 1,000  →  a² = 100  →  a = N_1 / N_2 = 10 (10:1 step-down).\n\nStep 2 (Maximum Power Delivered):\nP_max = V_s² / (4 × R_s) = 20² / (4 × 1,000) = 400 / 4,000 = 0.1 W = 100 mW.\n\nStep 3 (Primary and Secondary Currents):\nI_1 = V_s / (R_s + R_L') = 20 / (1,000 + 1,000) = 0.01 A = 10 mA.\nI_2 = a × I_1 = 10 × 10 mA = 100 mA = 0.1 A.\n(Check: Speaker power = I_2² × R_L = (0.1)² × 10 = 0.1 W = 100 mW — Verified!)\n\nAnswer: a = 10:1, P_max = 100 mW, I_1 = 10 mA, I_2 = 100 mA."
+        },
+        {
+          "title": "PGCB / BCS Technical Written — Parallel Operation Conditions & Load Sharing",
+          "question": "State the essential conditions for parallel operation of two 3-phase transformers. Two 500 kVA single-phase transformers A and B of identical voltage ratio and X/R ratio have per-unit impedances Z_A = 0.05 pu and Z_B = 0.10 pu. If they operate in parallel to supply a total load of 600 kVA, calculate the kVA load shared by each transformer.",
+          "solution": "Part 1 (Conditions for Parallel Operation of 3-Phase Transformers):\nEssential (Mandatory):\n1. Same phase sequence (R-Y-B).\n2. Same vector group / phase displacement (e.g., Dyn11 with Dyn11; 0° phase shift between secondaries).\n3. Same polarity and identical voltage turns ratio (avoids circulating current at no-load).\nDesirable:\n4. Same per-unit impedance (Z_pu) on their own kVA base and same X/R ratio (ensures proportional load sharing).\n\nPart 2 (Load Sharing Calculation):\nGiven: S_A(rated) = S_B(rated) = 500 kVA, Z_A = 0.05 pu, Z_B = 0.10 pu, S_total = 600 kVA.\nSince both have identical kVA ratings and X/R ratios, load divides inversely proportional to their impedances:\nS_A = S_total × [Z_B / (Z_A + Z_B)] = 600 × [0.10 / (0.05 + 0.10)] = 600 × (2/3) = 400 kVA.\nS_B = S_total × [Z_A / (Z_A + Z_B)] = 600 × [0.05 / (0.05 + 0.10)] = 600 × (1/3) = 200 kVA.\n(Notice: Transformer A with half the impedance carries double the load!)\n\nAnswer: Transformer A shares 400 kVA, Transformer B shares 200 kVA."
         }
       ]
     },
     {
-      "id": "induction-synchronous-dc",
-      "title": "2. 3-Phase Induction Motor, Synchronous Machine & DC Machines",
-      "textbook": "Chapman Ch. 4, 6, 7 • B.L. Theraja Vol-2 Ch. 26–37",
-      "basicsBn": "ইন্ডাস্ট্রিতে সর্বাধিক ব্যবহৃত মোটর হলো 3-Phase Induction Motor। এর স্ট্যাটরে ঘূর্ণায়মান চৌম্বক ক্ষেত্র Synchronous Speed (N_s = 120f / P)-এ ঘোরে, কিন্তু রোটর সবসময় তার চেয়ে একটু কম স্পিডে (N_r) ঘোরে — এই পার্থক্যই হলো Slip (s)। রোটর কখনো N_s-এ পৌঁছাতে পারে না কারণ তখন s = 0 হয়ে রোটরে কোনো EMF বা টর্ক থাকবে না। অপরদিকে Synchronous Generator (Alternator) বিদ্যুৎকেন্দ্রে ব্যবহৃত হয় এবং এটি ঠিক N_s স্পিডেই ঘোরে।",
+      "id": "induction-motors",
+      "title": "2. 3-Phase Induction Motors — Slip, Power Flow, Torque-Slip & Starting/Speed Control",
+      "textbook": "S.J. Chapman Ch. 6 • B.L. Theraja Vol-2 Ch. 34–35 • Fitzgerald Ch. 6",
+      "basicsBn": "ইন্ডাস্ট্রি, গার্মেন্টস, পাম্প ও ফ্যাক্টরিতে ব্যবহৃত ৮০%-এর বেশি মোটরই হলো 3-Phase Induction Motor — কারণ এটি অত্যন্ত মজবুত, সস্তা, সেলফ-স্টার্টিং এবং এতে কোনো ব্রাশ বা কমিউটেটর লাগে না। স্ট্যাটর ওয়াইন্ডিংয়ে ৩-ফেজ সাপ্লাই দিলে ভেতরে Synchronous Speed (N_s = 120f / P)-এ একটি ঘূর্ণায়মান চৌম্বক ক্ষেত্র (Rotating Magnetic Field, RMF) তৈরি হয়। এই RMF স্থির রোটর কন্ডাক্টরকে কাট করে EMF ও কারেন্ট ইন্ডুস করে, যা লরেঞ্জ বল তৈরি করে রোটরকে RMF-এর দিকে ঘোরায়। রোটর কখনোই N_s-এ পৌঁছাতে পারে না (কারণ তখন আপেক্ষিক গতি শূন্য হয়ে রোটর কারেন্ট ও টর্ক শূন্য হয়ে যাবে), তাই সর্বদা একটি ছোট গতি-পার্থক্য বা Slip (s = (N_s - N_r)/N_s, সাধারণত ২–৫%) বজায় থাকে।",
+      "sections": [
+        {
+          "heading": "2.1 Rotating Magnetic Field (RMF), Slip & Rotor Frequency",
+          "body": "স্ট্যাটরের ১২০° দূরে স্থাপিত ৩টি কয়েলে ৩-ফেজ ব্যালান্সড কারেন্ট প্রবাহিত হলে তাদের সম্মিলিত ফ্লাক্স ধ্রুবক মান (1.5 Φ_m) নিয়ে N_s = 120f/P স্পিডে ঘুরতে থাকে। বাংলাদেশের 50 Hz সাপ্লাইয়ে ২-পোল মোটরের N_s = 3000 RPM, ৪-পোলের 1500 RPM, এবং ৬-পোলের 1000 RPM। যেকোনো দুটি সাপ্লাই ফেজ অদলবদল করলে RMF এবং মোটরের ঘূর্ণনের দিক উল্টে যায়!",
+          "bullets": [
+            "Slip s = (N_s - N_r) / N_s: স্থির অবস্থায় (N_r = 0) s = 1; সিঙ্ক্রোনাস স্পিডে (N_r = N_s) s = 0।",
+            "Rotor Frequency f_r = s · f: স্টার্টিংয়ের মুহূর্তে (s = 1) রোটর ফ্রিকোয়েন্সি 50 Hz, কিন্তু ফুল লোডে (s = 0.04) তা মাত্র 2 Hz! ফলে নরমাল রানিং অবস্থায় রোটর কোর লস খুবই নগণ্য হয়।",
+            "Rotor Reactance: রানিং অবস্থায় X_2r = s · X_2, এবং রোটর EMF E_2r = s · E_2।"
+          ]
+        },
+        {
+          "heading": "2.2 Power Flow Stages & The Golden 1 : s : (1 - s) Ratio",
+          "body": "স্ট্যাটর ইনপুট পাওয়ার P_in থেকে Stator Copper Loss ও Stator Core Loss বাদ দিলে বাকি পাওয়ার এয়ার-গ্যাপ পেরিয়ে রোটরে পৌঁছায় — একেই Air-Gap Power (P_ag) বলে। এয়ার-গ্যাপ পাওয়ারের ঠিক s ভগ্নাংশ রোটরে তাপ (Rotor Copper Loss P_rcu = s · P_ag) হিসেবে নষ্ট হয়, এবং বাকি (1 - s) ভগ্নাংশ যান্ত্রিক শক্তিতে (P_dev = (1 - s) P_ag) রূপান্তরিত হয়। এই একটি অনুপাত থেকেই BUET-এর অর্ধেক মেশিন অঙ্ক আসে!",
+          "bullets": [
+            "Golden Power Ratio: P_ag : P_rcu : P_dev = 1 : s : (1 - s)।",
+            "Shaft Output Power: P_shaft = P_dev - P_rotational (Friction + Windage + Stray)।",
+            "Rotor Efficiency (Approximate): η_rotor = P_dev / P_ag = (1 - s) — অর্থাৎ স্লিপ যত কম, দক্ষতা তত বেশি!",
+            "Torque Equation: T_dev = P_dev / ω_r = P_ag / ω_s (সিনক্রোনাস ওয়াট = Air-gap power!)।"
+          ]
+        },
+        {
+          "heading": "2.3 Torque-Slip Characteristics & Effect of Rotor Resistance R_2",
+          "body": "ইন্ডাকশন মোটরের টর্ক-স্লিপ কার্ভের দুটি গুরুত্বপূর্ণ অঞ্চল আছে: (১) Low-Slip (Normal Operating) Region যেখানে s খুব ছোট হওয়ায় T ∝ s (সরলরৈখিক, স্থিতিশীল অঞ্চল); এবং (২) High-Slip Region যেখানে T ∝ 1/s। স্লিপ যখন s_m = R_2 / X_2 হয়, তখন টর্ক সর্বোচ্চ (Pull-out / Breakdown Torque T_max) হয়।",
+          "bullets": [
+            "Maximum Torque Formula: T_max ∝ V² / (2 X_2) — লক্ষণীয় যে T_max রোটর রেজিস্ট্যান্স R_2-এর ওপর সম্পূর্ণ স্বাধীন!",
+            "Role of External Rotor Resistance (Slip-Ring IM): R_2 বাড়ালে T_max বদলায় না, কিন্তু যে স্লিপে T_max ঘটে (s_m = R_2/X_2) তা বেড়ে s = 1-এর দিকে সরে আসে → ফলে Starting Torque ব্যাপকভাবে বাড়ে ও স্টার্টিং কারেন্ট কমে!",
+            "Voltage Sensitivity (T ∝ V²): সাপ্লাই ভোল্টেজ ১০% কমলে টর্ক কমে ১৯% [(0.9)² = 0.81] — তাই লো-ভোল্টেজ হলে মোটর স্টল হয়ে পুড়ে যেতে পারে!"
+          ]
+        },
+        {
+          "heading": "2.4 Starting Methods, VFD Speed Control & Crawling/Cogging",
+          "body": "স্টার্টিংয়ের সময় (s = 1) ব্যাক EMF না থাকায় বড় ইন্ডাকশন মোটর রেটেড কারেন্টের ৫–৭ গুণ কারেন্ট টানে, যা লাইনে ভোল্টেজ ডিপ সৃষ্টি করে। তাই ৫ HP-এর বড় মোটরে DOL (Direct-On-Line) স্টার্টারের বদলে Reduced-Voltage স্টার্টার ব্যবহার করা হয়।",
+          "bullets": [
+            "Star-Delta Starter: স্টার্টিংয়ে স্ট্যাটরকে Star-এ (V_p = V_L/√3) এবং রানিংয়ে Delta-তে চালানো হয় → লাইন স্টার্টিং কারেন্ট ও স্টার্টিং টর্ক উভয়ই DOL-এর ঠিক ১/৩ (33.3%) হয়ে যায়!",
+            "Auto-Transformer Starter (Tapping x): লাইন কারেন্ট ও টর্ক উভয়ই x² গুণ কমে (যেমন x = 0.6 হলে 36%)।",
+            "VFD (V/f Constant) Control: আধুনিক ইন্ডাস্ট্রিতে (গার্মেন্টস ও HVAC) ফ্রিকোয়েন্সি কমিয়ে-বাড়িয়ে স্পিড কন্ট্রোল করা হয় এবং কোর স্যাচুরেশন এড়াতে V/f অনুপাত ধ্রুবক রাখা হয়।",
+            "Crawling vs Cogging: ৭ম হারমোনিকের কারণে মোটর N_s/7 স্পিডে আটকে ঘোরাকে Crawling বলে; আর স্ট্যাটর-রোটর স্লট সমান হলে ম্যাগনেটিক লকিং হয়ে একেবারেই স্টার্ট না নেওয়াকে Cogging বলে (সমাধান: রোটর বার বাঁকা বা Skew করা)।"
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "title": "Squirrel-Cage vs Slip-Ring (Wound-Rotor) 3-Phase Induction Motor",
+          "headers": ["Feature", "Squirrel-Cage IM", "Slip-Ring (Wound-Rotor) IM"],
+          "rows": [
+            ["Rotor Construction", "Short-circuited copper/Al bars (no brushes)", "3-phase insulated rotor winding + 3 slip rings & brushes"],
+            ["External Rotor Resistance", "Cannot be added", "Can add external R_ext for high starting torque & speed control"],
+            ["Starting Torque & Current", "Moderate starting torque, High starting current", "Very high starting torque, Lower starting current"],
+            ["Cost & Maintenance", "Low cost, rugged, virtually maintenance-free", "Expensive, regular brush & slip-ring maintenance needed"],
+            ["Typical Application", "Pumps, fans, blowers, compressors, lathes (90% use)", "Cranes, hoists, elevators, heavy mills (high starting load)"]
+          ]
+        },
+        {
+          "title": "Operating Modes of a 3-Phase Induction Machine vs Slip (s)",
+          "headers": ["Mode of Operation", "Rotor Speed Range", "Slip Range (s)", "Energy Flow"],
+          "rows": [
+            ["Motoring Mode", "0 < N_r < N_s", "0 < s < 1", "Electrical Input → Mechanical Output"],
+            ["Generating Mode (Wind Turbine)", "N_r > N_s (Driven faster)", "s < 0 (Negative!)", "Mechanical Input → Electrical Output to Grid"],
+            ["Plugging (Braking Mode)", "N_r < 0 (Opposite to RMF)", "s > 1 (1 < s < 2)", "Both Electrical & Mechanical absorbed as heat (rapid stop)"]
+          ]
+        }
+      ],
       "formulas": [
-        { "name": "Synchronous Speed & Slip", "eq": "N_s = 120f / P (RPM)  |  s = (N_s - N_r) / N_s  |  Rotor Frequency f_r = s · f" },
-        { "name": "Induction Motor Power Flow Ratio", "eq": "P_ag : P_rcu : P_dev = 1 : s : (1 - s)   [MOST IMPORTANT BUET FORMULA!]" },
-        { "name": "Maximum Torque Condition (IM)", "eq": "s_maxT = R_2 / X_2  |  T_max ∝ V² / X_2 (Independent of Rotor Resistance R_2!)" },
-        { "name": "DC Machine EMF & Torque", "eq": "E = (P Φ Z N) / (60 A)  [Lap: A = P, Wave: A = 2]  |  Motor: V = E_b + I_a R_a" },
-        { "name": "Synchronous Generator Power-Angle", "eq": "P = (E_f V / X_s) sinδ  [Steady-state stability limit at δ = 90°]" }
+        { "name": "Synchronous Speed, Slip & Rotor Frequency", "eq": "N_s = 120 f / P  (RPM)  |  ω_s = 2π N_s / 60  (rad/s)\ns = (N_s - N_r) / N_s  |  N_r = N_s (1 - s)  |  f_r = s · f  (Hz)" },
+        { "name": "Power Flow Ratio (BUET Golden Formula!)", "eq": "P_ag : P_rcu : P_dev = 1 : s : (1 - s)\nP_rcu = s · P_ag  |  P_dev = (1 - s) P_ag  |  P_rcu / P_dev = s / (1 - s)" },
+        { "name": "Electromagnetic Torque & Maximum Torque", "eq": "T_dev = P_dev / ω_r = P_ag / ω_s  (N·m)\ns_m (slip at T_max) = R_2 / X_2  |  T_max ∝ V² / (2 X_2)  (Independent of R_2!)" },
+        { "name": "Torque Ratio Formula (At Any Slip s)", "eq": "T / T_max = [2 · s · s_m] / [s² + s_m²]\nT_st / T_max = [2 · s_m] / [1 + s_m²]   (at s = 1)" },
+        { "name": "Reduced-Voltage Starting Formulas", "eq": "Star-Delta Starter: I_st(line) = (1/3) I_sc  |  T_st = (1/3) T_st(DOL)\nAuto-Transformer (tap x): I_st(line) = x² I_sc  |  T_st = x² T_st(DOL)" }
+      ],
+      "workedExamples": [
+        {
+          "title": "Worked Example 1: Slip at Max Torque, Torque Ratios & External Rotor Resistance",
+          "problem": "A 4-pole, 50 Hz, 3-phase slip-ring induction motor has rotor resistance R_2 = 0.2 Ω/phase and standstill reactance X_2 = 1.0 Ω/phase. Its full-load speed is 1440 RPM. Find: (a) Full-load slip s_fl and slip at maximum torque s_m, (b) Speed at maximum torque N_m, (c) Ratios T_max/T_fl and T_st/T_max, and (d) External rotor resistance per phase needed to obtain maximum torque at starting.",
+          "steps": "Given:\nP = 4, f = 50 Hz, R_2 = 0.2 Ω/ph, X_2 = 1.0 Ω/ph, N_fl = 1440 RPM.\n\nStep 1 (Synchronous Speed & Slips):\nN_s = 120 × 50 / 4 = 1500 RPM.\nFull-load slip: s_fl = (1500 - 1440) / 1500 = 60 / 1500 = 0.04 (4%).\nSlip for maximum torque: s_m = R_2 / X_2 = 0.2 / 1.0 = 0.20 (20%).\n\nStep 2 (Speed at Maximum Torque):\nN_m = N_s (1 - s_m) = 1500 × (1 - 0.20) = 1,200 RPM.\n\nStep 3 (Torque Ratios):\nT_fl / T_max = (2 × s_fl × s_m) / (s_fl² + s_m²) = (2 × 0.04 × 0.20) / (0.04² + 0.20²)\nT_fl / T_max = 0.016 / (0.0016 + 0.04) = 0.016 / 0.0416 = 0.3846.\nTherefore, T_max / T_fl = 1 / 0.3846 = 2.60.\nT_st / T_max = (2 × s_m) / (1 + s_m²) = (2 × 0.20) / (1 + 0.04) = 0.40 / 1.04 = 0.3846.\n\nStep 4 (External Rotor Resistance for Max Torque at Starting, s = 1):\nCondition: (R_2 + R_ext) / X_2 = 1  →  R_2 + R_ext = X_2 = 1.0 Ω.\nR_ext = 1.0 - 0.2 = 0.8 Ω/phase.\n\nAnswer: s_fl = 4%, s_m = 20%, N_m = 1200 RPM, T_max/T_fl = 2.60, T_st/T_max = 0.385, R_ext = 0.8 Ω/ph."
+        },
+        {
+          "title": "Worked Example 2: Star-Delta vs 60% Auto-Transformer Starter Comparison",
+          "problem": "A 400 V, 3-phase squirrel-cage induction motor draws a DOL starting current of 6 times full-load current (I_sc = 6 I_fl) and develops a DOL starting torque of 1.5 times full-load torque (T_st = 1.5 T_fl). Calculate the line starting current and starting torque (in terms of I_fl and T_fl) when started using: (a) Star-Delta starter, and (b) 60% tapping Auto-Transformer starter.",
+          "steps": "Given:\nI_sc(DOL) = 6 I_fl, T_st(DOL) = 1.5 T_fl, Auto-transformer tap x = 0.6.\n\nPart (a) Star-Delta Starter:\nLine starting current = (1/3) × I_sc(DOL) = (1/3) × 6 I_fl = 2.0 I_fl.\nStarting torque = (1/3) × T_st(DOL) = (1/3) × 1.5 T_fl = 0.50 T_fl.\n\nPart (b) 60% Auto-Transformer Starter (x = 0.6, x² = 0.36):\nLine starting current = x² × I_sc(DOL) = 0.36 × 6 I_fl = 2.16 I_fl.\nStarting torque = x² × T_st(DOL) = 0.36 × 1.5 T_fl = 0.54 T_fl.\n\nAnswer: (a) Star-Delta: 2.0 I_fl & 0.50 T_fl; (b) Auto-Transformer: 2.16 I_fl & 0.54 T_fl."
+        }
       ],
       "setterTraps": [
-        "BUET Trap #1 (Max Torque vs R_2): রোটর রেজিস্ট্যান্স R_2 বাড়ালে Starting Torque বাড়ে এবং s_maxT শিফট হয়, কিন্তু Maximum Torque (T_max)-এর মান পরিবর্তন হয় না!",
-        "BUET Trap #2 (DC Series Motor at No-Load): DC Series Motor-এ N ∝ 1/Φ ∝ 1/I_a — তাই No-Load অবস্থায় স্পিড বিপজ্জনকভাবে অসীম হয়ে মোটর ধ্বংস হতে পারে! কখনো No-Load এ চালানো যায় না।",
-        "Power Sector Trap #3 (Over-Excited Synchronous Motor): Over-excited Synchronous Motor-কে No-Load-এ চালালে তা Leading Power Factor-এ চলে এবং Synchronous Condenser হিসেবে PF improve করে!"
+        "BUET Trap #1 (Max Torque vs R_2): রোটর রেজিস্ট্যান্স R_2 বাড়ালে Starting Torque বাড়ে এবং s_m শিফট হয়, কিন্তু Maximum Torque (T_max)-এর মান পরিবর্তন হয় না!",
+        "BUET Trap #2 (Torque vs Voltage Drop): ভোল্টেজ ১০% কমলে টর্ক ১০% নয়, বরং ১৯% কমে (কারণ T ∝ V² → 0.9² = 0.81)!",
+        "Power Sector Trap #3 (Star-Delta Ratio): Star-Delta স্টার্টারে ফেজ ভোল্টেজ 1/√3 হয়, কিন্তু লাইন কারেন্ট ও স্টার্টিং টর্ক উভয়ই 1/3 (এক-তৃতীয়াংশ) হয়!",
+        "BUET Trap #4 (P_ag vs P_in): P_rcu = s · P_ag সূত্রে P_ag হলো Air-Gap Power (= P_in - Stator Loss), সরাসরি মোট ইনপুট P_in নয়!"
       ],
-      "uncommonFramework": "ইন্ডাকশন মোটরের যেকোনো পাওয়ার/স্লিপ ম্যাথের গোল্ডেন চাবি হলো অনুপাত P_ag : P_rcu : P_dev = 1 : s : (1 - s)। প্রদত্ত যেকোনো একটি পাওয়ার ও স্লিপ (s) জানলেই বাকি দুটি পাওয়ার ও টর্ক (T = P_dev / ω_r) ২ মিনিটেই বের করা সম্ভব!",
+      "uncommonFramework": "ইন্ডাকশন মোটরের যেকোনো পাওয়ার/স্লিপ/টর্ক অঙ্ক সমাধানের ৪ ধাপ:\nধাপ ১: সবার আগে N_s = 120f/P এবং স্লিপ s = (N_s - N_r)/N_s বের করুন।\nধাপ ২: P_ag = P_in - Stator Losses বের করে গোল্ডেন অনুপাত P_ag : P_rcu : P_dev = 1 : s : (1 - s) প্রয়োগ করুন।\nধাপ ৩: শ্যাফট আউটপুট P_shaft = P_dev - Rotational Losses এবং টর্ক T = P / ω (এখানে ω_r = 2πN_r/60 অথবা T_dev = P_ag / ω_s) নির্ণয় করুন।\nধাপ ৪: টর্ক-স্লিপ বা স্টার্টিং অঙ্কে s_m = R_2/X_2 এবং T ∝ V² সূত্র দুটি যাচাই করুন।",
       "mcqs": [
         {
           "q": "A 4-pole, 50 Hz, 3-phase induction motor runs at 1440 RPM. What are its slip (s) and rotor current frequency (f_r)?",
           "options": ["4% and 2 Hz", "5% and 2.5 Hz", "4% and 50 Hz", "2% and 1 Hz"],
           "ans": 0,
           "examTag": "BUET AE / BPDB / DESCO",
-          "exp": "N_s = 120 × 50 / 4 = 1500 RPM. s = (1500 - 1440)/1500 = 60/1500 = 0.04 (4%). f_r = s × f = 0.04 × 50 = 2 Hz."
+          "exp": "Given: P = 4, f = 50 Hz, N_r = 1440 RPM.\nStep 1: N_s = 120f / P = (120 × 50) / 4 = 1500 RPM.\nStep 2: s = (1500 - 1440) / 1500 = 60 / 1500 = 0.04 = 4%.\nStep 3: f_r = s × f = 0.04 × 50 = 2 Hz."
         },
         {
           "q": "If the air-gap power P_ag of an induction motor operating at 5% slip is 40 kW, what is the rotor copper loss P_rcu?",
           "options": ["1 kW", "2 kW", "4 kW", "38 kW"],
           "ans": 1,
           "examTag": "PGCB / BUET",
-          "exp": "Using P_rcu = s × P_ag = 0.05 × 40 kW = 2 kW. (Developed mechanical power P_dev = (1 - 0.05) × 40 = 38 kW)."
+          "exp": "Given: P_ag = 40 kW, s = 5% = 0.05.\nGolden Ratio: P_rcu = s × P_ag.\nCalculation: P_rcu = 0.05 × 40 kW = 2 kW.\n(Bonus: P_dev = (1 - 0.05) × 40 = 38 kW)."
         },
+        {
+          "q": "In a 3-phase slip-ring induction motor, increasing the rotor circuit resistance R_2 causes the maximum (pull-out) torque T_max to:",
+          "options": ["Increase linearly", "Decrease linearly", "Remain unchanged", "Become zero"],
+          "ans": 2,
+          "examTag": "BUET / BPDB / BCS Tech",
+          "exp": "Formula: T_max ∝ V² / (2 X_2).\nNotice R_2 does NOT appear in T_max!\nIncreasing R_2 only shifts the slip s_m = R_2/X_2 to a higher value (increasing starting torque), while T_max magnitude remains strictly unchanged."
+        },
+        {
+          "q": "If the supply voltage to a 3-phase induction motor drops by 10% (at rated frequency), its starting torque decreases by:",
+          "options": ["10%", "19%", "20%", "30%"],
+          "ans": 1,
+          "examTag": "DESCO / DPDC / BUET",
+          "exp": "Torque is proportional to the square of voltage: T ∝ V².\nNew voltage V' = 0.9 V.\nNew torque T' = (0.9)² T = 0.81 T.\nPercentage decrease = (1 - 0.81) × 100% = 19%."
+        },
+        {
+          "q": "Using a Star-Delta starter on a 3-phase squirrel-cage induction motor reduces both the line starting current and starting torque to what fraction of DOL values?",
+          "options": ["1/√3", "1/2", "1/3", "1/6"],
+          "ans": 2,
+          "examTag": "PGCB / BREB / NESCO",
+          "exp": "In Star connection, phase voltage drops by 1/√3.\nSince T ∝ V_p², starting torque drops to (1/√3)² = 1/3.\nLine current also drops from √3(V_L/Z) in Delta to (V_L/√3)/Z in Star → Ratio = 1/3."
+        },
+        {
+          "q": "What is the slip (s) of an induction motor at standstill (starting) and at synchronous speed respectively?",
+          "options": ["0 and 1", "1 and 0", "1 and ∞", "0.5 and 0"],
+          "ans": 1,
+          "examTag": "BPSC / BREB",
+          "exp": "Formula: s = (N_s - N_r) / N_s.\nAt standstill (N_r = 0): s = N_s / N_s = 1.\nAt synchronous speed (N_r = N_s): s = (N_s - N_s) / N_s = 0."
+        },
+        {
+          "q": "When a 3-phase induction machine connected to an active grid is driven above synchronous speed (N_r > N_s), it operates as an induction generator with slip:",
+          "options": ["s = 0", "0 < s < 1", "s < 0 (Negative)", "s > 1"],
+          "ans": 2,
+          "examTag": "BUET / PGCB",
+          "exp": "Formula: s = (N_s - N_r) / N_s.\nSince N_r > N_s, the numerator (N_s - N_r) is NEGATIVE → s < 0.\nPower flow reverses from mechanical shaft to electrical grid (Induction Generator)."
+        },
+        {
+          "q": "During electrical braking by 'Plugging' of an induction motor, the slip (s) lies in the range:",
+          "options": ["s < 0", "0 < s < 1", "1 < s < 2", "s = 0"],
+          "ans": 2,
+          "examTag": "BUET AE / BCS Tech",
+          "exp": "In plugging, two stator supply lines are swapped so RMF reverses direction while rotor still spins forward (N_r is negative relative to RMF).\nThus s = (N_s - (-N_r)) / N_s = 1 + (N_r / N_s) → 1 < s < 2."
+        },
+        {
+          "q": "Crawling in a 3-phase squirrel-cage induction motor (stable running near N_s / 7) is primarily caused by:",
+          "options": ["Low supply voltage", "7th space harmonic in air-gap MMF", "High rotor resistance", "Broken stator fuse"],
+          "ans": 1,
+          "examTag": "BUET / BPDB",
+          "exp": "Non-sinusoidal winding distribution creates space harmonics.\nThe 7th forward-rotating harmonic has synchronous speed N_s/7 and produces a dip in the torque-speed curve near N_s/7, trapping the motor at slow speed (Crawling)."
+        },
+        {
+          "q": "In Variable Frequency Drive (VFD) speed control of an induction motor below base speed, why is the V/f ratio maintained constant?",
+          "options": ["To reduce slip to zero", "To maintain constant air-gap flux without core saturation", "To double the stator resistance", "To eliminate reactive power"],
+          "ans": 1,
+          "examTag": "DESCO / DPDC / BUET",
+          "exp": "From EMF equation E ≈ 4.44 f N Φ_m, air-gap flux Φ_m ∝ V / f.\nKeeping V/f constant ensures rated flux and constant torque capability across speeds while preventing magnetic core saturation at low frequencies."
+        }
+      ],
+      "written": [
+        {
+          "title": "BUET Power Sector Written — Induction Motor Complete Power & Efficiency Analysis",
+          "question": "A 6-pole, 50 Hz, 3-phase induction motor draws 50 kW from the supply. Stator losses are 2 kW and rotational (friction + windage) losses are 1.6 kW. If the motor runs at 960 RPM, find: (a) Slip, (b) Rotor copper loss, (c) Shaft output power, and (d) Overall efficiency.",
+          "solution": "Given:\nP = 6, f = 50 Hz, P_in = 50 kW, P_stator = 2 kW, P_rot = 1.6 kW, N_r = 960 RPM.\n\nStep 1 (Synchronous Speed & Slip):\nN_s = 120f / P = (120 × 50) / 6 = 1000 RPM.\ns = (N_s - N_r) / N_s = (1000 - 960) / 1000 = 0.04 (4%).\n\nStep 2 (Air-Gap Power P_ag):\nP_ag = P_in - P_stator = 50 - 2 = 48 kW.\n\nStep 3 (Rotor Copper Loss P_rcu):\nP_rcu = s × P_ag = 0.04 × 48 = 1.92 kW.\n\nStep 4 (Developed Mechanical Power & Shaft Output):\nP_dev = (1 - s) × P_ag = 0.96 × 48 = 46.08 kW.\nP_out (Shaft) = P_dev - P_rot = 46.08 - 1.6 = 44.48 kW.\n\nStep 5 (Overall Efficiency):\nη = (P_out / P_in) × 100% = (44.48 / 50) × 100% = 88.96%.\n\nAnswer: s = 4%, P_rcu = 1.92 kW, P_out = 44.48 kW, η = 88.96%."
+        },
+        {
+          "title": "BUET Written — Developed Torque, Rotor Loss & External Starting Resistance",
+          "question": "A 4-pole, 50 Hz, 3-phase slip-ring induction motor develops 14.4 kW of mechanical power at 1440 RPM. Its rotor resistance is 0.3 Ω/phase and standstill reactance is 1.5 Ω/phase. Calculate: (a) Developed torque T_dev, (b) Rotor copper loss P_rcu, (c) Air-gap power P_ag, and (d) External resistance per phase needed to achieve maximum torque at starting.",
+          "solution": "Given:\nP = 4, f = 50 Hz, P_dev = 14.4 kW = 14,400 W, N_r = 1440 RPM, R_2 = 0.3 Ω/ph, X_2 = 1.5 Ω/ph.\n\nStep 1 (Slip & Angular Speed):\nN_s = (120 × 50) / 4 = 1500 RPM.\ns = (1500 - 1440) / 1500 = 0.04.\nω_r = (2π × 1440) / 60 = 48π ≈ 150.80 rad/s.\n\nStep 2 (Developed Torque T_dev):\nT_dev = P_dev / ω_r = 14,400 / 150.80 = 95.49 N·m.\n\nStep 3 (Rotor Copper Loss & Air-Gap Power):\nUsing P_rcu / P_dev = s / (1 - s):\nP_rcu = (0.04 / 0.96) × 14.4 kW = (1 / 24) × 14.4 kW = 0.60 kW = 600 W.\nP_ag = P_dev + P_rcu = 14.4 + 0.6 = 15.0 kW.\n(Check: T_dev = P_ag / ω_s = 15,000 / (50π) = 95.49 N·m — Exact!)\n\nStep 4 (External Resistance for Max Torque at Starting, s_m = 1):\n(R_2 + R_ext) / X_2 = 1  →  R_ext = X_2 - R_2 = 1.5 - 0.3 = 1.2 Ω/phase.\n\nAnswer: T_dev = 95.49 N·m, P_rcu = 600 W, P_ag = 15.0 kW, R_ext = 1.2 Ω/ph."
+        },
+        {
+          "title": "BCS Technical Written — Why Single-Phase Induction Motors Are Not Self-Starting",
+          "question": "Explain using Double Revolving Field Theory why a single-phase induction motor is NOT inherently self-starting, and describe two practical methods used in ceiling fans and water pumps to make it self-starting.",
+          "solution": "Double Revolving Field Theory:\n1. A single-phase AC stator winding produces a purely pulsating (alternating) magnetic field Φ(t) = Φ_m cos(ωt) stationary in space.\n2. Mathematically, this pulsating field resolves into TWO equal-magnitude rotating magnetic fields (each of amplitude Φ_m/2) rotating in OPPOSITE directions at synchronous speed: Forward (+N_s) and Backward (-N_s).\n3. At standstill (N_r = 0), slip with respect to both fields is identical: s_f = 1 and s_b = 2 - s_f = 1.\n4. Consequently, the forward torque (+T_f) and backward torque (-T_b) are equal in magnitude and opposite in direction → Net Starting Torque = T_f - T_b = 0! Hence it cannot start by itself.\n\nPractical Starting Methods (Phase-Splitting to Create an Auxiliary RMF):\n1. Capacitor-Start / Permanent-Split Capacitor (Ceiling Fans & Pumps): An auxiliary (starting) winding displaced 90° electrically from the main winding is connected in series with a capacitor. The capacitor creates ~90° phase shift between main and auxiliary currents, producing a strong rotating magnetic field and high starting torque.\n2. Split-Phase (Resistance-Start): Auxiliary winding has thinner wire (high R/X ratio) vs main winding (low R/X ratio), producing a ~25°–30° phase shift for moderate starting torque; disconnected by a centrifugal switch at ~75% speed."
+        }
+      ]
+    },
+    {
+      "id": "dc-synchronous-machines",
+      "title": "3. DC Machines & Synchronous Machines (Generators, Motors, V-Curves & Stability)",
+      "textbook": "B.L. Theraja Vol-2 Ch. 26–30 & 37–38 • S.J. Chapman Ch. 4, 5, 7",
+      "basicsBn": "DC মেশিনে আর্মেচারে উৎপন্ন ভোল্টেজ মূলত AC হয়, যা যান্ত্রিক রেক্টিফায়ার বা Commutator-এর মাধ্যমে বাইরে DC হিসেবে বের হয়। DC মোটরে Back EMF (E_b = V - I_a R_a) স্বয়ংক্রিয় গভর্নরের মতো কাজ করে লোড অনুযায়ী কারেন্ট নিয়ন্ত্রণ করে — যেখানে DC Shunt Motor প্রায় ধ্রুবক স্পিডে চলে আর DC Series Motor অত্যন্ত উচ্চ স্টার্টিং টর্ক দেয় (ইলেকট্রিক ট্রেন/ক্রেন) কিন্তু কখনো No-Load-এ চালানো যায় না! অপরদিকে বাংলাদেশের বিদ্যুৎকেন্দ্রগুলোতে (পায়রা, আশুগঞ্জ, কাপ্তাই, রূপপুর) শতভাগ এসি বিদ্যুৎ উৎপাদনের জন্য 3-Phase Synchronous Generator (Alternator) ব্যবহৃত হয়, যার স্পিড কঠোরভাবে N_s = 120f/P-এ লকড থাকে এবং যার এক্সাইটেশন (I_f) কমিয়ে-বাড়িয়ে গ্রিডের রিঅ্যাকটিভ পাওয়ার ও পাওয়ার ফ্যাক্টর নিয়ন্ত্রণ করা যায়।",
+      "sections": [
+        {
+          "heading": "3.1 DC Machine Construction: Lap vs Wave Winding & EMF/Torque Equations",
+          "body": "DC মেশিনের আর্মেচার কন্ডাক্টরগুলো দুইভাবে সংযুক্ত করা যায়: Lap Winding (যেখানে প্যারালাল পাথ A = P — বেশি কারেন্ট ও কম ভোল্টেজের জন্য) এবং Wave Winding (যেখানে পোল যতই হোক A = 2 — বেশি ভোল্টেজ ও কম কারেন্টের জন্য)। জেনারেটর মোডে E_g = V + I_a R_a, আর মোটর মোডে V = E_b + I_a R_a (তাই I_a = (V - E_b)/R_a)।",
+          "bullets": [
+            "EMF & Speed Relation: E = (P Φ Z N) / (60 A)  →  Speed N ∝ E_b / Φ = (V - I_a R_a) / Φ।",
+            "Maximum Power Condition in DC Motor: যান্ত্রিক পাওয়ার P_m = E_b I_a = E_b (V - E_b)/R_a সর্বোচ্চ হয় যখন E_b = V / 2 (তখন দক্ষতা ৫০%!)।",
+            "Armature Reaction & Interpoles: আর্মেচার ফ্লাক্সের কারণে মেইন ফ্লাক্স বিকৃত ও দুর্বল হয় (Cross-magnetizing + Demagnetizing), যার ফলে ব্রাশে স্পার্কিং ঘটে — এর প্রতিকারে Interpoles (সিরিজে সংযুক্ত) ও Compensating Winding ব্যবহৃত হয়।"
+          ]
+        },
+        {
+          "heading": "3.2 DC Motor Characteristics & Speed Control (Shunt vs Series)",
+          "body": "DC Shunt Motor-এ ফিল্ড ফ্লাক্স Φ প্রায় ধ্রুবক থাকায় T ∝ I_a এবং লোড বাড়লেও স্পিড খুব কম কমে (প্রায় Constant Speed — লেদ মেশিন ও প্রিন্টিং প্রেস)। বিপরীতে DC Series Motor-এ ফিল্ড ওয়াইন্ডিং আর্মেচারের সাথে সিরিজে থাকায় (স্যচুরেশনের আগে Φ ∝ I_a) টর্ক T ∝ I_a² — অর্থাৎ স্টার্টিং টর্ক বিশাল!",
+          "bullets": [
+            "DC Series Motor Danger at No-Load: নো-লোডে I_a → 0 হলে Φ → 0 হয়ে যায় → N ∝ 1/Φ অসীমের দিকে বেড়ে মোটর বিস্ফোরিত হতে পারে! তাই Series মোটর সবসময় সরাসরি লোডের সাথে গিয়ার/কাপলিং করে চালাতে হয় (বেল্ট ড্রাইভেও নয়!)।",
+            "Speed Control Below Base Speed: Armature Voltage Control (Ward-Leonard / Chopper) — ধ্রুবক টর্ক (Constant Torque) ড্রাইভ।",
+            "Speed Control Above Base Speed: Field Flux Weakening (ফিল্ড রেজিস্ট্যান্স বাড়িয়ে Φ কমানো) — ধ্রুবক পাওয়ার (Constant Power) ড্রাইভ।"
+          ]
+        },
+        {
+          "heading": "3.3 Synchronous Generators (Alternators): Salient vs Cylindrical & Winding Factors",
+          "body": "বিদ্যুৎকেন্দ্রের অল্টারনেটরে আর্মেচার ওয়াইন্ডিং স্ট্যাটরে (স্থির) এবং DC ফিল্ড ওয়াইন্ডিং রোটরে (ঘূর্ণায়মান) রাখা হয় — কারণ হাই-ভোল্টেজ (11–22 kV) স্থির স্ট্যাটরে ইনসুলেশন দেওয়া সহজ এবং রোটরে কেবল লো-ভোল্টেজ DC দিতে মাত্র ২টি স্লিপ রিং লাগে। তাপ ও পারমাণবিক বিদ্যুৎকেন্দ্রের হাই-স্পিড স্টিম টারবাইনে (2-pole, 3000 RPM) লম্বা Cylindrical (Non-Salient) Rotor এবং কাপ্তাইয়ের মতো লো-স্পিড হাইড্রো প্ল্যান্টে বড় ব্যাসের বহু-পোল Salient-Pole Rotor ব্যবহৃত হয়।",
+          "bullets": [
+            "Pitch Factor (k_p = cos(α/2)) & Distribution Factor (k_d = sin(mβ/2)/[m sin(β/2)]): কয়েল শর্ট-পিচ ও ডিস্ট্রিবিউট করলে হারমোনিক দূর হয় ও ওয়েভ বিশুদ্ধ সাইন হয়, যদিও EMF সামান্য কমে (E = 4.44 k_p k_d f Φ T_ph)।",
+            "Armature Reaction vs PF: Unity PF-এ Cross-magnetizing; Zero Lagging PF-এ সম্পূর্ণ Demagnetizing (ভোল্টেজ ড্রপ বেশি → পজিটিভ VR); Zero Leading PF-এ Magnetizing (ভোল্টেজ বেড়ে যায় → নেগেটিভ VR!)।",
+            "Infinite Bus Synchronization (PGCB Grid): অল্টারনেটরকে গ্রিডে যুক্ত করতে ৪টি শর্ত মানতে হয়: সমান ভোল্টেজ, সমান ফ্রিকোয়েন্সি, সমান ফেজ সিকোয়েন্স, ও ০° ফেজ পার্থক্য।"
+          ]
+        },
+        {
+          "heading": "3.4 Power-Angle Curve, Synchronous Motor V-Curves & Hunting",
+          "body": "সিলিন্ড্রিক্যাল-রোটর সিঙ্ক্রোনাস মেশিনের রিয়েল পাওয়ার P = (3 E_f V_p / X_s) sinδ, যেখানে δ হলো Power/Torque Angle (E_f ও V_p-এর মধ্যবর্তী কোণ)। লোড বাড়লে δ বাড়ে; δ = 90°-এ স্টেডি-স্টেট স্ট্যাবিলিটি লিমিট (P_max) পৌঁছায় — এর বেশি লোড দিলে মেশিন সিঙ্ক্রোনিজম হারিয়ে ফেলে (Pulls out of step)।",
+          "bullets": [
+            "Excitation Controls Q, Prime Mover Controls P: ইনফিনিট বাসে যুক্ত অল্টারনেটরের স্টিম/ফুয়েল (Governor) বাড়ালে Active Power (P) বাড়ে; আর ফিল্ড কারেন্ট (AVR) বাড়ালে Reactive Power (Q) বাড়ে!",
+            "Synchronous Condenser: নো-লোডে চলা Over-Excited Synchronous Motor লিডিং কারেন্ট টানে এবং গ্রিডে রিঅ্যাকটিভ পাওয়ার (+Q) সরবরাহ করে ভোল্টেজ ও পাওয়ার ফ্যাক্টর উন্নত করে।",
+            "Synchronous Motor Not Self-Starting & Hunting: ড্যাম্পার ওয়াইন্ডিং (Damper / Amortisseur Winding) পোল ফেসে বসানো থাকে যা মোটরকে সেলফ-স্টার্টিং করে (ইন্ডাকশন মোটরের মতো) এবং হঠাৎ লোড পরিবর্তনে সৃষ্ট রোটর অসিলেশন বা Hunting দমন করে!"
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "title": "Lap Winding vs Wave Winding in DC Machines",
+          "headers": ["Parameter", "Lap Winding", "Wave Winding"],
+          "rows": [
+            ["Number of Parallel Paths (A)", "A = P (Equals number of poles)", "A = 2 (Always 2, regardless of poles!)"],
+            ["Number of Brushes", "Equal to number of poles (P)", "Minimum 2 brushes sufficient"],
+            ["Voltage & Current Rating", "Low Voltage, High Current", "High Voltage, Low Current"],
+            ["Equalizer Rings", "Required (to prevent circulating current)", "Not required"],
+            ["Application", "High-current DC welding / electroplating", "High-voltage, low-current DC machines"]
+          ]
+        },
+        {
+          "title": "Synchronous Motor Behavior vs Field Excitation (V-Curves)",
+          "headers": ["Excitation Level", "Induced EMF vs Supply", "Operating Power Factor", "Reactive Power & Application"],
+          "rows": [
+            ["Under-Excited (Low I_f)", "E_b < V", "Lagging PF (Inductive)", "Absorbs reactive power (+Q)"],
+            ["Normal Excitation", "E_b ≈ V (cosδ)", "Unity PF (Minimum I_a!)", "Zero Q; Bottom vertex of V-curve"],
+            ["Over-Excited (High I_f)", "E_b > V", "Leading PF (Capacitive)", "Supplies Q; Acts as Synchronous Condenser at No-Load"]
+          ]
+        }
+      ],
+      "formulas": [
+        { "name": "DC Machine Generated EMF & Torque", "eq": "E = (P · Φ · Z · N) / (60 · A)  (V)   [Lap: A = P, Wave: A = 2]\nT_dev = (P · Φ · Z · I_a) / (2π · A) = (E_b · I_a) / ω  (N·m)" },
+        { "name": "DC Generator vs DC Motor Voltage Equations", "eq": "DC Generator: E_g = V + I_a R_a  |  I_a = I_L + I_sh (Shunt)\nDC Motor: V = E_b + I_a R_a  |  I_a = I_L - I_sh (Shunt)\nMax Mechanical Power in DC Motor: E_b = V / 2  (η = 50%)" },
+        { "name": "DC Motor Speed Control Relation", "eq": "N ∝ E_b / Φ = (V - I_a R_a) / Φ\nN_2 / N_1 = (E_b2 / E_b1) × (Φ_1 / Φ_2)" },
+        { "name": "Alternator EMF & Winding Factors", "eq": "E_ph = 4.44 × k_p × k_d × f × Φ × T_ph  (V)\nk_p = cos(α / 2)  |  k_d = sin(mβ / 2) / [m · sin(β / 2)]" },
+        { "name": "Synchronous Machine Power-Angle Equation", "eq": "Cylindrical Rotor (3-Phase): P = (3 · E_f · V_p / X_s) · sinδ  (W)\nSteady-State Stability Limit (δ = 90°): P_max = 3 · E_f · V_p / X_s" }
+      ],
+      "workedExamples": [
+        {
+          "title": "Worked Example 1: DC Shunt Motor Back EMF, Developed Power & Speed Change",
+          "problem": "A 220 V DC shunt motor has armature resistance R_a = 0.5 Ω and shunt field resistance R_sh = 110 Ω. At full load it draws a line current of 22 A and runs at 1000 RPM. Find: (a) Full-load armature current I_a1 and back EMF E_b1, (b) Developed mechanical power, and (c) Motor speed if load drops so that armature current falls to 10 A (assume constant flux).",
+          "steps": "Given:\nV = 220 V, R_a = 0.5 Ω, R_sh = 110 Ω, I_L1 = 22 A, N_1 = 1000 RPM, I_a2 = 10 A.\n\nStep 1 (Shunt Field & Full-Load Armature Current):\nI_sh = V / R_sh = 220 / 110 = 2 A.\nIn a DC shunt motor: I_a1 = I_L1 - I_sh = 22 - 2 = 20 A.\n\nStep 2 (Full-Load Back EMF & Developed Power):\nE_b1 = V - I_a1 R_a = 220 - (20 × 0.5) = 220 - 10 = 210 V.\nP_dev = E_b1 × I_a1 = 210 × 20 = 4,200 W = 4.2 kW.\n\nStep 3 (New Back EMF & Speed at I_a2 = 10 A):\nE_b2 = V - I_a2 R_a = 220 - (10 × 0.5) = 220 - 5 = 215 V.\nSince flux Φ is constant (N ∝ E_b):\nN_2 = N_1 × (E_b2 / E_b1) = 1000 × (215 / 210) = 1,023.8 RPM.\n\nAnswer: I_a1 = 20 A, E_b1 = 210 V, P_dev = 4.2 kW, N_2 = 1,023.8 RPM."
+        },
+        {
+          "title": "Worked Example 2: 3-Phase Synchronous Generator Excitation EMF & Stability Limit",
+          "problem": "An 11 kV (line), 50 Hz, 3-phase Y-connected cylindrical-rotor alternator has synchronous reactance X_s = 10 Ω/phase and negligible resistance. It delivers 200 A at 0.8 lagging PF to an infinite bus. Calculate: (a) Excitation EMF E_f per phase and line-to-line, (b) Power angle δ, (c) Real power delivered P, and (d) Steady-state stability limit P_max.",
+          "steps": "Given:\nV_L = 11 kV → V_p = 11,000 / √3 = 6,350.85 V (∠0°).\nI_a = 200 A at cosθ = 0.8 lagging (sinθ = 0.6) → I_a = 200(0.8 - j0.6) = (160 - j120) A.\nX_s = 10 Ω/phase.\n\nStep 1 (Excitation EMF E_f):\nE_f = V_p + j I_a X_s = 6,350.85 + j(160 - j120)(10)\nE_f = 6,350.85 + (1,200 + j1,600) = 7,550.85 + j1,600 V.\n|E_f| = √(7,550.85² + 1,600²) = √(57,015,336 + 2,560,000) = 7,718.5 V/phase.\nLine-to-line E_fL = √3 × 7,718.5 = 13.37 kV.\n\nStep 2 (Power Angle δ):\nδ = arctan(1,600 / 7,550.85) = arctan(0.2119) = 11.96°.\n\nStep 3 (Active Power Delivered & Steady-State Stability Limit):\nP = √3 × V_L × I_a × cosθ = 1.73205 × 11,000 × 200 × 0.8 = 3,048.4 kW ≈ 3.05 MW.\nP_max (at δ = 90°) = 3 × (|E_f| × V_p) / X_s = 3 × (7,718.5 × 6,350.85) / 10 = 14.71 MW.\n(Check: P_max × sin(11.96°) = 14.71 × 0.2072 = 3.05 MW — Verified!)\n\nAnswer: E_f = 7.72 kV/ph (13.37 kV line), δ = 11.96°, P = 3.05 MW, P_max = 14.71 MW."
+        }
+      ],
+      "setterTraps": [
+        "BUET Trap #1 (DC Series Motor at No-Load): DC Series Motor-এ N ∝ 1/Φ ∝ 1/I_a — তাই No-Load অবস্থায় স্পিড বিপজ্জনকভাবে অসীম হয়ে মোটর ধ্বংস হতে পারে! কখনো No-Load এ চালানো যায় না।",
+        "Power Sector Trap #2 (Over-Excited Synchronous Motor): Over-excited Synchronous Motor-কে No-Load-এ চালালে তা Leading Power Factor-এ চলে এবং Synchronous Condenser হিসেবে PF improve করে!",
+        "BUET Trap #3 (Generator vs Motor I_a Formula): Shunt Generator-এ I_a = I_L + I_sh (আর্মেচার লোড ও ফিল্ড দুটোকেই কারেন্ট দেয়); আর Shunt Motor-এ I_a = I_L - I_sh!",
+        "PGCB Trap #4 (Active vs Reactive Power Control in Grid): গ্রিডে যুক্ত অল্টারনেটরের Excitation (I_f) বাড়ালে Active Power (MW) বাড়ে না — শুধু Reactive Power (MVAR) বাড়ে; Active Power বাড়াতে Prime Mover-এর স্টিম/ফুয়েল বাড়াতে হয়!"
+      ],
+      "uncommonFramework": "DC ও Synchronous Machine অঙ্কের দ্রুত কৌশল:\nধাপ ১ (DC Machine): আগে চিহ্নিত করুন Generator (E_g = V + I_a R_a, I_a = I_L + I_sh) নাকি Motor (E_b = V - I_a R_a, I_a = I_L - I_sh) — চিহ্ন ভুল হলেই উত্তর ভুল!\nধাপ ২ (Winding): Lap হলে A = P, Wave হলে A = 2 বসিয়ে E = PΦZN/(60A) ব্যবহার করুন।\nধাপ ৩ (Alternator): ৩-ফেজ ডেটা দেওয়া থাকলে সবসময় আগে Per-Phase ভোল্টেজ (V_p = V_L/√3 for Y) বের করে E_f = V_p + I_a(R_a + jX_s) করুন।\nধাপ ৪ (Power Angle): P = (3 E_f V_p / X_s) sinδ দিয়ে সরাসরি সক্রিয় পাওয়ার ও P_max (δ = 90°) যাচাই করুন।",
+      "mcqs": [
         {
           "q": "Which DC motor should NEVER be started at no-load due to dangerously high speed?",
           "options": ["DC Shunt Motor", "DC Series Motor", "Cumulative Compound Motor", "Separately Excited Motor"],
           "ans": 1,
           "examTag": "BCS Tech / BREB",
-          "exp": "In a DC series motor, Φ ∝ I_a. At no-load, I_a ≈ 0 → Φ ≈ 0 → Speed N ∝ E_b / Φ becomes dangerously high!"
+          "exp": "In a DC series motor, field flux Φ ∝ I_a.\nAt no-load, I_a ≈ 0 → Φ ≈ 0.\nSince speed N ∝ E_b / Φ, speed shoots up dangerously high, potentially destroying the armature by centrifugal force."
         },
         {
           "q": "An over-excited synchronous motor running at no-load operates at:",
           "options": ["Lagging power factor", "Leading power factor (Synchronous Condenser)", "Unity power factor", "Zero torque"],
           "ans": 1,
           "examTag": "PGCB / DPDC",
-          "exp": "An over-excited synchronous motor draws leading current and supplies reactive power, acting as a Synchronous Condenser for PF correction."
+          "exp": "When field excitation is increased above normal (E_b > V), the synchronous motor draws leading current.\nAt no-load it acts like a variable capacitor bank (Synchronous Condenser) supplying reactive power to improve grid PF."
         },
         {
           "q": "In a 6-pole DC machine with Lap winding and Wave winding, the number of parallel paths (A) are respectively:",
           "options": ["6 and 2", "2 and 6", "6 and 6", "3 and 2"],
           "ans": 0,
           "examTag": "BPSC / DESCO",
-          "exp": "Lap winding: A = P = 6 (High Current, Low Voltage). Wave winding: A = 2 always (High Voltage, Low Current)."
+          "exp": "Rule for simplex windings:\nLap winding: A = P = 6 parallel paths (High Current, Low Voltage).\nWave winding: A = 2 parallel paths always (High Voltage, Low Current)."
+        },
+        {
+          "q": "A 4-pole, Lap-wound DC generator has 400 armature conductors, flux per pole of 0.02 Wb, and rotates at 1500 RPM. What is its generated EMF E_g?",
+          "options": ["100 V", "200 V", "400 V", "800 V"],
+          "ans": 1,
+          "examTag": "BUET AE / BPDB",
+          "exp": "Given: P = 4, Lap winding → A = P = 4, Z = 400, Φ = 0.02 Wb, N = 1500 RPM.\nFormula: E_g = (P × Φ × Z × N) / (60 × A).\nCalculation: E_g = (4 × 0.02 × 400 × 1500) / (60 × 4) = 48,000 / 240 = 200 V."
+        },
+        {
+          "q": "In a DC motor supplied at constant voltage V, the condition for developing MAXIMUM mechanical power is:",
+          "options": ["E_b = V", "E_b = V / 2", "E_b = 0", "E_b = 0.8 V"],
+          "ans": 1,
+          "examTag": "BUET / BCS Tech",
+          "exp": "Mechanical power P_m = E_b I_a = E_b (V - E_b) / R_a.\nDifferentiating: dP_m/dE_b = (V - 2 E_b) / R_a = 0 → E_b = V / 2.\n(Note: At this point, motor efficiency is strictly 50%, so practical motors operate near E_b ≈ 0.9 V)."
+        },
+        {
+          "q": "At what synchronous speed does a 2-pole, 50 Hz steam-turbine alternator (such as in a thermal power plant) rotate?",
+          "options": ["1000 RPM", "1500 RPM", "3000 RPM", "3600 RPM"],
+          "ans": 2,
+          "examTag": "BPDB / PGCB / Ashuganj",
+          "exp": "Given: P = 2, f = 50 Hz (Bangladesh grid).\nFormula: N_s = 120 × f / P.\nCalculation: N_s = (120 × 50) / 2 = 3,000 RPM.\n(3600 RPM is for 60 Hz countries like the USA)."
+        },
+        {
+          "q": "Damper (amortisseur) windings in a 3-phase synchronous motor serve the dual purpose of:",
+          "options": ["Reducing core loss and improving efficiency", "Making the motor self-starting and damping out hunting", "Controlling voltage and frequency", "Replacing the DC field winding"],
+          "ans": 1,
+          "examTag": "PGCB / BUET / BCS Tech",
+          "exp": "1. Starting: Damper bars act like a squirrel-cage rotor, producing induction torque to accelerate the motor near N_s.\n2. Running: Whenever load fluctuates (hunting), relative motion induces opposing currents in damper bars that damp out rotor oscillations."
+        },
+        {
+          "q": "The effect of armature reaction in a synchronous generator operating at ZERO LAGGING power factor is purely:",
+          "options": ["Cross-magnetizing", "Demagnetizing", "Magnetizing", "Zero"],
+          "ans": 1,
+          "examTag": "BUET AE / BPDB",
+          "exp": "Alternator Armature Reaction Rules:\n- Unity PF: Purely Cross-magnetizing (distorts flux).\n- Zero Lagging PF: Purely Demagnetizing (weakens main flux → terminal voltage drops).\n- Zero Leading PF: Purely Magnetizing (strengthens flux → voltage rises)."
+        },
+        {
+          "q": "The 'V-curves' of a synchronous motor represent the relationship between:",
+          "options": ["Speed and Torque", "Armature current (I_a) and Field current (I_f) at constant load", "Voltage and Frequency", "Power factor and Slip"],
+          "ans": 1,
+          "examTag": "DESCO / DPDC / BPSC",
+          "exp": "A synchronous motor V-curve plots Armature Current I_a (vertical axis) against Field Current I_f (horizontal axis) for constant mechanical load.\nThe lowest point (minimum I_a) of every V-curve corresponds to Unity Power Factor (cosθ = 1)."
+        },
+        {
+          "q": "To increase the real power (MW) output of an alternator already synchronized to an infinite bus (national grid), an operator must increase:",
+          "options": ["Field excitation current (I_f)", "Prime mover mechanical input (steam/fuel)", "Armature resistance", "Grid voltage"],
+          "ans": 1,
+          "examTag": "PGCB / BPDB / BUET",
+          "exp": "On an infinite bus, frequency and terminal voltage are fixed.\nIncreasing prime mover torque advances power angle δ, increasing Real Power P = (3 E_f V / X_s) sinδ.\nIncreasing field current I_f mainly changes Reactive Power (MVAR) output."
         }
       ],
       "written": [
         {
-          "title": "BUET Power Sector Written — Induction Motor Complete Power & Torque Analysis",
-          "question": "A 6-pole, 50 Hz, 3-phase induction motor draws 50 kW from the supply. Stator losses are 2 kW and rotational (friction + windage) losses are 1.6 kW. If the motor runs at 960 RPM, find: (a) Slip, (b) Rotor copper loss, (c) Shaft output power, and (d) Overall efficiency.",
-          "solution": "Step 1 (Synchronous Speed & Slip):\nN_s = 120f / P = (120 × 50) / 6 = 1000 RPM.\ns = (N_s - N_r) / N_s = (1000 - 960) / 1000 = 0.04 (4%).\n\nStep 2 (Air-Gap Power P_ag):\nP_ag = P_in - Stator Loss = 50 - 2 = 48 kW.\n\nStep 3 (Rotor Copper Loss P_rcu):\nP_rcu = s × P_ag = 0.04 × 48 = 1.92 kW.\n\nStep 4 (Developed Power & Shaft Output):\nP_dev = (1 - s) × P_ag = 0.96 × 48 = 46.08 kW.\nP_out (Shaft) = P_dev - Rotational Loss = 46.08 - 1.6 = 44.48 kW.\n\nStep 5 (Overall Efficiency):\nη = (P_out / P_in) × 100% = (44.48 / 50) × 100% = 88.96%."
+          "title": "BUET Written — DC Shunt Generator EMF, Losses & Overall Efficiency",
+          "question": "A 250 V DC shunt generator supplies a load of 20 kW. Its armature resistance is R_a = 0.2 Ω, shunt field resistance is R_sh = 125 Ω, and iron + friction losses total 900 W. Calculate: (a) Load, shunt field, and armature currents, (b) Generated EMF E_g, and (c) Overall efficiency.",
+          "solution": "Given:\nV = 250 V, P_out = 20 kW = 20,000 W, R_a = 0.2 Ω, R_sh = 125 Ω, P_stray = 900 W.\n\nStep 1 (Currents in Shunt Generator):\nLoad Current: I_L = P_out / V = 20,000 / 250 = 80 A.\nShunt Field Current: I_sh = V / R_sh = 250 / 125 = 2 A.\nArmature Current: I_a = I_L + I_sh = 80 + 2 = 82 A.\n\nStep 2 (Generated EMF E_g):\nE_g = V + I_a R_a = 250 + (82 × 0.2) = 250 + 16.4 = 266.4 V.\n\nStep 3 (Losses & Overall Efficiency):\nArmature Copper Loss = I_a² R_a = 82² × 0.2 = 6,724 × 0.2 = 1,344.8 W.\nShunt Field Loss = V × I_sh = 250 × 2 = 500 W.\nTotal Losses = 1,344.8 + 500 + 900 = 2,744.8 W.\nη = [P_out / (P_out + Total Losses)] × 100%\nη = [20,000 / (20,000 + 2,744.8)] × 100% = (20,000 / 22,744.8) × 100% = 87.93%.\n\nAnswer: I_L = 80 A, I_sh = 2 A, I_a = 82 A; E_g = 266.4 V; η = 87.93%."
+        },
+        {
+          "title": "BUET / BPDB Written — Alternator Distribution Factor & Line-to-Line EMF",
+          "question": "A 3-phase, 4-pole, 50 Hz, Y-connected alternator has 36 stator slots with 10 conductors per slot. The winding is full-pitched (k_p = 1) and the flux per pole is 0.05 Wb. Calculate: (a) Slot angle β and distribution factor k_d, and (b) Line-to-line RMS generated EMF E_L.",
+          "solution": "Given:\nP = 4, f = 50 Hz, Total slots S = 36, Conductors/slot = 10, k_p = 1, Φ = 0.05 Wb.\n\nStep 1 (Slot Angle β & Slots/Pole/Phase m):\nSlots per pole = S / P = 36 / 4 = 9.\nSlot angle β = 180° / (Slots per pole) = 180° / 9 = 20°.\nSlots per pole per phase m = 9 / 3 = 3.\n\nStep 2 (Distribution Factor k_d):\nk_d = sin(mβ / 2) / [m · sin(β / 2)]\nk_d = sin(3 × 20° / 2) / [3 × sin(20° / 2)] = sin(30°) / [3 × sin(10°)]\nk_d = 0.5 / (3 × 0.17365) = 0.5 / 0.52094 = 0.9598.\n\nStep 3 (Turns per Phase T_ph & Induced EMF):\nTotal conductors Z = 36 × 10 = 360.\nConductors per phase Z_ph = 360 / 3 = 120 → Turns per phase T_ph = Z_ph / 2 = 60 turns.\nE_ph = 4.44 × k_p × k_d × f × Φ × T_ph\nE_ph = 4.44 × 1 × 0.9598 × 50 × 0.05 × 60 = 639.23 V.\nFor Star (Y) connection:\nE_L = √3 × E_ph = 1.73205 × 639.23 = 1,107.2 V.\n\nAnswer: β = 20°, k_d = 0.96, E_L = 1,107.2 V."
+        },
+        {
+          "title": "BCS Technical Written — Synchronous Motor V-Curves, Hunting & Damper Windings",
+          "question": "Explain the V-curves of a synchronous motor. What is 'Hunting' in synchronous machines, and how do damper windings prevent it?",
+          "solution": "1. V-Curves of a Synchronous Motor:\n- A V-curve plots Armature Current (I_a) against Field Current (I_f) at constant mechanical shaft load.\n- Under-Excited Region (Left of minimum): E_b < V; motor draws large lagging current.\n- Normal Excitation (Bottom vertex): Motor operates at Unity Power Factor (cosθ = 1) where armature current I_a is MINIMUM.\n- Over-Excited Region (Right of minimum): E_b > V; motor draws leading current (behaves as a capacitor / Synchronous Condenser at no-load).\n\n2. Hunting (Phase Swinging):\n- When load on a synchronous motor changes suddenly, the rotor must shift to a new power angle δ.\n- Due to rotor inertia, it overshoots the new equilibrium angle and oscillates back and forth around synchronous speed N_s. These oscillations are called Hunting, which can cause mechanical stress, power surges, or loss of synchronism.\n\n3. Prevention by Damper Windings:\n- Short-circuited copper bars embedded in the rotor pole faces (like a squirrel cage) remain inactive during steady synchronous operation (zero relative speed).\n- During hunting, whenever rotor speed deviates from N_s, relative motion between RMF and damper bars induces eddy currents in the bars.\n- By Lenz's law, these currents produce a damping torque opposing the oscillation, rapidly restoring steady synchronous speed."
         }
       ]
     }

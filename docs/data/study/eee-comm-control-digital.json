@@ -2,124 +2,561 @@
   "id": "eee-comm-control-digital",
   "name": "Communication, Control Systems & Digital / 8085",
   "group": "EEE Core",
-  "textbookRef": "B.P. Lathi (Communication) • Norman Nise / Ogata (Control) • Morris Mano (Digital) • Ramesh Gaonkar (8085)",
+  "textbookRef": "Modern Digital & Analog Communication Systems — B.P. Lathi • Control Systems Engineering — Norman Nise • Digital Design — M. Morris Mano • Microprocessor Architecture (8085) — Ramesh Gaonkar",
   "examWeight": "BTCL / CAAB / BUET AE: 20–25% • BCS Technical EEE Written: 45–50 Marks",
   "topics": [
     {
       "id": "comm-am-fm-pcm",
-      "title": "1. Communication Systems — AM, FM, Nyquist Sampling & PCM",
-      "textbook": "B.P. Lathi Ch. 4–6 • George Kennedy",
-      "basicsBn": "মডুলেশন হলো কম ফ্রিকোয়েন্সির মেসেজ সিগন্যালকে (f_m) উচ্চ ফ্রিকোয়েন্সির ক্যারিয়ার ওয়েভের (f_c) সাথে যুক্ত করে বহুদূরে পাঠানোর প্রক্রিয়া — এতে অ্যান্টেনার আকার বাস্তবসম্মত হয় (λ/4) এবং মাল্টিপ্লেক্সিং সম্ভব হয়। ডিজিটাল কমিউনিকেশনে কোনো অ্যানালগ সিগন্যালকে বিকৃতি ছাড়া পুনরুদ্ধার করতে হলে Sampling Frequency অবশ্যই সর্বোচ্চ মেসেজ ফ্রিকোয়েন্সির দ্বিগুণ বা বেশি হতে হবে (f_s ≥ 2 f_m — Nyquist Theorem)।",
+      "title": "1. Communication Systems — AM, FM, PM, Nyquist Sampling, PCM & Shannon Capacity",
+      "textbook": "B.P. Lathi Ch. 4–6, 15 • George Kennedy Electronic Communication Systems",
+      "basicsBn": "মডুলেশন হলো কম ফ্রিকোয়েন্সির মেসেজ সিগন্যালকে (f_m, যেমন মানুষের কণ্ঠ 300 Hz–3.4 kHz) উচ্চ ফ্রিকোয়েন্সির ক্যারিয়ার ওয়েভের (f_c, যেমন MHz/GHz) সাথে যুক্ত করে দীর্ঘ দূরত্বে পাঠানোর প্রক্রিয়া — এর ফলে অ্যান্টেনার আকার বাস্তবসম্মত হয় (λ/4), একই চ্যানেলে বহু স্টেশন মাল্টিপ্লেক্স করা যায় এবং নয়েজ প্রতিরোধ ক্ষমতা বাড়ে। অ্যানালগ মডুলেশনের প্রধান দুটি শাখা হলো Amplitude Modulation (AM — ব্যান্ডউইথ কম 2f_m কিন্তু নয়েজ বেশি ও সর্বোচ্চ দক্ষতা মাত্র ৩৩.৩%) এবং Angle Modulation (FM ও PM — ব্যান্ডউইথ বেশি 2(Δf + f_m) কিন্তু চমৎকার নয়েজ ইমিউনিটি ও ধ্রুবক ট্রান্সমিটেড পাওয়ার)। আধুনিক BTCL ফাইবার ও মোবাইল নেটওয়ার্কে ডিজিটাল কমিউনিকেশন (PCM) ব্যবহৃত হয়, যেখানে অ্যালিয়াসিং ছাড়া সিগন্যাল পুনরুদ্ধারে Nyquist Sampling Rate (f_s ≥ 2 f_m) এবং চ্যানেলের সর্বোচ্চ ডেটা হার নির্ধারণে Shannon-Hartley Theorem (C = B log_2(1 + S/N)) অপরিহার্য।",
+      "sections": [
+        {
+          "heading": "1.1 Amplitude Modulation (DSB-FC, DSB-SC, SSB-SC) & Power Efficiency",
+          "body": "স্ট্যান্ডার্ড AM (DSB-FC)-এ ক্যারিয়ার অ্যাম্প্লিচিউড মেসেজ সিগন্যালের সাথে সমানুপাতিকভাবে বদলায়: s(t) = A_c [1 + μ cos(ω_m t)] cos(ω_c t)। এর স্পেকট্রামে ৩টি কম্পোনেন্ট থাকে: ক্যারিয়ার (f_c), Upper Sideband (f_c + f_m) এবং Lower Sideband (f_c - f_m), ফলে মোট ব্যান্ডউইথ BW = 2 f_m। যেহেতু ক্যারিয়ারে কোনো তথ্য থাকে না এবং দুই সাইডব্যান্ডে একই তথ্য থাকে, তাই ১০০% মডুলেশনেও (μ = 1) মোট পাওয়ারের দুই-তৃতীয়াংশ (66.7%) ক্যারিয়ারে নষ্ট হয়!",
+          "bullets": [
+            "Over-Modulation Distortion: μ > 1 হলে এনভেলপ শূন্যরেখা অতিক্রম করে বিকৃত হয়ে যায় এবং সহজ Envelope Detector আর সিগন্যাল উদ্ধার করতে পারে না!",
+            "SSB-SC Superiority: ক্যারিয়ার ও একটি সাইডব্যান্ড বাদ দিলে (SSB-SC) ব্যান্ডউইথ অর্ধেক (BW = f_m) হয় এবং μ = 1 অবস্থায় ৮৩.৩% পাওয়ার সাশ্রয় হয়!",
+            "Multi-Tone AM: একাধিক টোন একসাথে মডুলেট করলে কার্যকর মডুলেশন ইনডেক্স μ_t = √(μ_1² + μ_2² + ...), যা অবশ্যই ≤ 1 হতে হবে।"
+          ]
+        },
+        {
+          "heading": "1.2 Angle Modulation (FM & PM), Carson's Rule & Pre-Emphasis / De-Emphasis",
+          "body": "FM-এ ক্যারিয়ারের ফ্রিকোয়েন্সি মেসেজের অ্যাম্প্লিচিউড অনুযায়ী পরিবর্তিত হয় (f_i = f_c + k_f m(t)), আর PM-এ ক্যারিয়ারের ফেজ পরিবর্তিত হয়। FM-এর অ্যাম্প্লিচিউড সর্বদা ধ্রুবক (A_c) থাকায় এর মোট পাওয়ার মডুলেশন ইনডেক্স β-এর ওপর নির্ভর করে না (P_t = P_c = A_c²/2) এবং নয়েজের অ্যাম্প্লিচিউড স্পাইকগুলো রিসিভারের Limiter দিয়ে সহজেই কেটে ফেলা যায়!",
+          "bullets": [
+            "Carson's Bandwidth Rule: BW_FM = 2(Δf + f_m) = 2(β + 1) f_m। Narrowband FM (β ≪ 1)-এ BW ≈ 2 f_m; বাণিজ্যিক FM রেডিওতে Δf = 75 kHz, f_m = 15 kHz → β = 5, BW = 180 kHz।",
+            "Pre-Emphasis & De-Emphasis: FM ডিমডুলেটরের আউটপুটে নয়েজ পাওয়ার ফ্রিকোয়েন্সির বর্গের (f²) সাথে বাড়ে (Triangular Noise)। তাই ট্রান্সমিটারে হাই-ফ্রিকোয়েন্সি বুস্ট (Pre-Emphasis) ও রিসিভারে সমপরিমাণ কমিয়ে (De-Emphasis) SNR ব্যাপকভাবে উন্নত করা হয়।",
+            "Superheterodyne Receiver: সব ইনকামিং স্টেশনকে একটি নির্দিষ্ট Intermediate Frequency-তে (AM-এ 455 kHz, FM-এ 10.7 MHz) নামিয়ে আনে; এর প্রধান শত্রু হলো Image Frequency f_im = f_s + 2·IF!"
+          ]
+        },
+        {
+          "heading": "1.3 Nyquist Sampling Theorem, Aliasing & Pulse Code Modulation (PCM)",
+          "body": "অ্যানালগ সিগন্যালকে ডিজিটাল বিটস্ট্রিমে (0 ও 1) রূপান্তরের তিনটি ধাপ হলো: Sampling (সময়ে বিচ্ছিন্নকরণ), Quantization (অ্যাম্প্লিচিউডে L = 2^n লেভেলে রাউন্ডিং) এবং Encoding (প্রতি স্যাম্পলকে n-বিট বাইনারি কোডে লেখা)। Nyquist-Shannon Sampling Theorem অনুযায়ী, f_m সর্বোচ্চ ফ্রিকোয়েন্সির সিগন্যালকে অ্যালিয়াসিং (স্পেকট্রাল ওভারল্যাপ) ছাড়া পুনরুদ্ধার করতে হলে অবশ্যই f_s ≥ 2 f_m হতে হবে!",
+          "bullets": [
+            "Standard Telephone PCM (BTCL / ITU-T G.711): ভয়েস ব্যান্ড ~3.4–4 kHz → f_s = 8 kHz, L = 256 (n = 8 bits/sample) → Bit Rate R_b = 8 × 8 kHz = 64 kbps!",
+            "Quantization Noise (SQNR): প্রতি ১টি অতিরিক্ত বিট যোগ করলে কোয়ান্টাইজেশন SNR ঠিক 6.02 dB বাড়ে: SQNR(dB) = 6.02 n + 1.76।",
+            "Companding (μ-law / A-law): ক্ষীণ কণ্ঠস্বরের SNR উন্নত করতে নন-ইউনিফর্ম কোয়ান্টাইজেশন (ট্রান্সমিটারে কম্প্রেশন ও রিসিভারে এক্সপ্যানশন) ব্যবহৃত হয়।"
+          ]
+        },
+        {
+          "heading": "1.4 Information Theory, Shannon Capacity & Optical Fiber (BTCL Backbone)",
+          "body": "Claude Shannon প্রমাণ করেন যে কোনো গসিয়ান নয়েজযুক্ত চ্যানেলে ব্যান্ডউইথ B এবং সিগন্যাল-টু-নয়েজ অনুপাত S/N থাকলে এরর-মুক্ত ডেটা পাঠানোর সর্বোচ্চ তাত্ত্বিক হার হলো C = B log_2(1 + S/N) bps। আধুনিক বাংলাদেশে BTCL ও সাবমেরিন কেবল (SEA-ME-WE 4/5/6)-এ কপার তারের বদলে Single-Mode Optical Fiber ব্যবহৃত হয় যা Total Internal Reflection (n_core > n_clad) নীতিতে আলোর পালস পাঠায়।",
+          "bullets": [
+            "Bandwidth-SNR Trade-off: শ্যাননের সূত্র অনুযায়ী একই চ্যানেল ক্যাপাসিটি C ধরে রাখতে ব্যান্ডউইথ বাড়ালে কম SNR-এও কাজ চলে (Spread Spectrum / CDMA-র ভিত্তি!)।",
+            "Optical Fiber Windows: সিলিকা ফাইবারের প্রধান তিনটি কম-লস উইন্ডো হলো 850 nm (প্রথম প্রজন্ম), 1310 nm (Zero Chromatic Dispersion), এবং 1550 nm (সর্বনিম্ন Attenuation ≈ 0.2 dB/km — লং-হল সাবমেরিন কেবল!)।"
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "title": "Comparison of Analog Modulation Schemes (AM vs SSB-SC vs FM vs PM)",
+          "headers": ["Parameter", "Standard AM (DSB-FC)", "SSB-SC", "FM (Wideband)", "PM"],
+          "rows": [
+            ["Modulated Parameter", "Carrier Amplitude", "Amplitude (1 sideband only)", "Instantaneous Frequency", "Instantaneous Phase"],
+            ["Bandwidth Required", "2 f_m", "f_m (Lowest!)", "2(Δf + f_m) = 2(β+1)f_m", "2(Δθ + 1) f_m"],
+            ["Total Power P_t", "P_c (1 + μ²/2) [Varies]", "P_c μ²/4 (83.3% saved at μ=1)", "Constant = A_c²/2", "Constant = A_c²/2"],
+            ["Max Power Efficiency", "33.3% (at μ = 1)", "100% (No wasted carrier)", "100% (Constant envelope)", "100%"],
+            ["Noise Immunity", "Poor (Amplitude noise)", "Moderate", "Excellent (High capture effect)", "Good"]
+          ]
+        },
+        {
+          "title": "Digital Modulation & Multiplexing Quick Reference",
+          "headers": ["Technique", "Key Principle", "Bandwidth / Spectral Efficiency", "Primary Application"],
+          "rows": [
+            ["ASK / OOK", "Changes carrier amplitude for 0/1", "Low noise immunity", "Optical fiber OOK, RFID"],
+            ["FSK", "Switches between 2 frequencies", "Wider BW, better noise immunity", "Caller ID, telemetry, Bluetooth (GFSK)"],
+            ["BPSK / QPSK", "Phase shifts 180° (1 bit) / 90° (2 bits)", "Best BER vs SNR efficiency!", "Satellite, Wi-Fi, 4G/5G control"],
+            ["QAM (16/64/256-QAM)", "Combines Amplitude + Phase", "Ultra-high spectral efficiency", "4G LTE, 5G NR, Cable broadband, Wi-Fi 6"],
+            ["TDM vs FDM", "TDM shares Time slots; FDM shares Frequency bands", "TDM suits digital PCM; FDM suits analog/OFDM", "E1/T1 Telecom (TDM), Radio/4G OFDM (FDM)"]
+          ]
+        }
+      ],
       "formulas": [
-        { "name": "AM Total Power & Bandwidth", "eq": "P_t = P_c (1 + μ² / 2)  |  BW_AM = 2 f_m  |  Max Efficiency (μ=1): η = 33.3%" },
-        { "name": "FM Modulation Index & Carson's Rule", "eq": "β = Δf / f_m  |  BW_FM = 2(Δf + f_m) = 2(β + 1) f_m" },
-        { "name": "Nyquist Sampling & PCM Bit Rate", "eq": "f_s(min) = 2 f_m  |  Levels L = 2^n  |  Bit Rate R_b = n · f_s  |  Min PCM BW = R_b / 2" },
-        { "name": "Shannon-Hartley Channel Capacity", "eq": "C = B × log_2(1 + S/N)  bits/sec" }
+        { "name": "AM Power, Current, Efficiency & Bandwidth", "eq": "P_t = P_c (1 + μ² / 2)  |  I_t = I_c √(1 + μ² / 2)\nη = (μ² / 2) / (1 + μ² / 2)  [Max η = 33.3% at μ = 1]\nBW_AM = 2 f_m  |  Multi-tone: μ_t = √(μ_1² + μ_2² + ...)" },
+        { "name": "FM Modulation Index & Carson's Bandwidth", "eq": "β = Δf / f_m  |  BW_FM = 2(Δf + f_m) = 2(β + 1) f_m\nFM Total Power: P_t = A_c² / 2 = Constant (Independent of β)" },
+        { "name": "Superheterodyne Image Frequency", "eq": "High-Side Injection: f_LO = f_s + IF  |  f_image = f_s + 2 · IF\n(Standard IF: AM = 455 kHz, FM = 10.7 MHz)" },
+        { "name": "Nyquist Sampling & PCM Parameters", "eq": "Nyquist Rate: f_s(min) = 2 f_m  |  Nyquist Interval: T_s(max) = 1 / (2 f_m)\nLevels L = 2^n  |  Bit Rate R_b = n · f_s  |  Min PCM BW = R_b / 2\nPCM SQNR (Full-Scale Sine) = 6.02 n + 1.76  (dB)" },
+        { "name": "Shannon-Hartley Channel Capacity", "eq": "C = B × log_2(1 + S / N)  (bits/sec)\nLinear S/N = 10^(SNR_dB / 10)   [e.g., 30 dB → S/N = 1000]" }
+      ],
+      "workedExamples": [
+        {
+          "title": "Worked Example 1: AM Transmitter Power, Antenna Current, Sidebands & Efficiency",
+          "problem": "An AM radio transmitter radiates an unmodulated carrier power P_c = 10 kW into a 50 Ω antenna. When modulated by a 5 kHz sinusoidal tone with modulation index μ = 0.6, calculate: (a) Total transmitted power P_t and sideband power P_sb, (b) Transmission efficiency η, (c) Unmodulated and modulated antenna RMS currents I_c and I_t, and (d) Transmission bandwidth.",
+          "steps": "Given:\nP_c = 10 kW = 10,000 W, R = 50 Ω, f_m = 5 kHz, μ = 0.6.\n\nStep 1 (Total Power & Sideband Power):\nP_t = P_c (1 + μ² / 2) = 10 × (1 + 0.6² / 2) = 10 × (1 + 0.18) = 11.8 kW.\nP_sb = P_t - P_c = 11.8 - 10.0 = 1.8 kW (USB = 0.9 kW, LSB = 0.9 kW).\n\nStep 2 (Power Efficiency η):\nη = (P_sb / P_t) × 100% = (1.8 / 11.8) × 100% = 15.25%.\n\nStep 3 (Antenna RMS Currents):\nI_c = √(P_c / R) = √(10,000 / 50) = √200 = 14.14 A.\nI_t = I_c √(1 + μ² / 2) = 14.142 × √(1.18) = 14.142 × 1.0863 = 15.36 A.\n(Check: I_t² R = 15.36² × 50 = 11,800 W = 11.8 kW — Verified!)\n\nStep 4 (AM Bandwidth):\nBW_AM = 2 f_m = 2 × 5 kHz = 10 kHz.\n\nAnswer: P_t = 11.8 kW, P_sb = 1.8 kW, η = 15.25%, I_c = 14.14 A, I_t = 15.36 A, BW = 10 kHz."
+        },
+        {
+          "title": "Worked Example 2: Multi-Channel TDM-PCM Bit Rate, Bandwidth & Quantization SQNR",
+          "problem": "Ten voice signals, each band-limited to 4 kHz, are sampled at 10 kHz (25% above Nyquist rate), quantized into 256 uniform levels, encoded into binary PCM, and time-division multiplexed (ignore framing bits). Calculate: (a) Bits per sample n and single-channel bit rate, (b) Total TDM bit rate R_b, (c) Minimum transmission bandwidth, and (d) Signal-to-Quantization Noise Ratio (SQNR) in dB.",
+          "steps": "Given:\nNumber of channels M = 10, f_m = 4 kHz, f_s = 10 kHz, Quantization levels L = 256.\n\nStep 1 (Bits per Sample & Single-Channel Bit Rate):\nL = 2^n  →  256 = 2^8  →  n = 8 bits/sample.\nR_b(single) = n × f_s = 8 × 10 kHz = 80 kbps.\n\nStep 2 (Total TDM-PCM Bit Rate for 10 Channels):\nR_b(total) = M × R_b(single) = 10 × 80 kbps = 800 kbps.\n\nStep 3 (Minimum PCM Transmission Bandwidth):\nBW_min = R_b(total) / 2 = 800 kbps / 2 = 400 kHz.\n\nStep 4 (Quantization SQNR for Full-Scale Sinusoid):\nSQNR(dB) = 6.02 n + 1.76 = 6.02(8) + 1.76 = 48.16 + 1.76 = 49.92 dB ≈ 50 dB.\n\nAnswer: n = 8 bits, R_b(ch) = 80 kbps, R_b(total) = 800 kbps, BW_min = 400 kHz, SQNR ≈ 49.9 dB."
+        }
       ],
       "setterTraps": [
         "BUET / BTCL Trap #1 (Over-Modulation in AM): μ > 1 হলে Envelope Distortion হয়, তাই Standard AM-এ 0 ≤ μ ≤ 1 রাখতে হয় এবং সর্বোচ্চ পাওয়ার দক্ষতা মাত্র ৩৩.৩% (বাকি ৬৬.৭% ক্যারিয়ারে নষ্ট হয় — তাই SSB-SC ব্যবহার হয়)!",
         "BUET Trap #2 (FM Power): FM সিগন্যালের মোট পাওয়ার মডুলেশন ইনডেক্স β-এর ওপর নির্ভর করে না — তা সর্বদা ধ্রুবক (P_t = P_c = A_c²/2)!",
-        "Comm Trap #3 (Shannon S/N Ratio): C = B log₂(1 + S/N) সূত্রে S/N অবশ্যই Linear অনুপাতে বসাতে হবে — dB দেওয়া থাকলে আগে Linear-এ (10^(dB/10)) কনভার্ট করতে হবে!"
+        "Comm Trap #3 (Shannon S/N Ratio): C = B log_2(1 + S/N) সূত্রে S/N অবশ্যই Linear অনুপাতে বসাতে হবে — dB দেওয়া থাকলে আগে Linear-এ (10^(dB/10)) কনভার্ট করতে হবে!",
+        "BTCL Trap #4 (Image Frequency Formula): Image frequency হলো f_s + 2·IF (শুধু f_s + IF নয় — f_s + IF হলো Local Oscillator ফ্রিকোয়েন্সি f_LO)!"
       ],
-      "uncommonFramework": "কমিউনিকেশন অঙ্কে সবসময় একক চেক করুন: f_m (kHz/Hz), Δf (kHz), S/N (dB → Linear conversion: 30 dB = 1000, 10 dB = 10, 3 dB ≈ 2)। এই কনভার্সন ঠিক রাখলে Shannon ও Carson-এর অঙ্ক কখনো ভুল হবে না!",
+      "uncommonFramework": "কমিউনিকেশন অঙ্কে ১০০% নির্ভুলতার ৪-ধাপ চেকলিস্ট:\nধাপ ১ (Units & dB): আগে সব dB মানকে Linear-এ নিন (3 dB ≈ 2, 10 dB = 10, 20 dB = 100, 30 dB = 1000) এবং Hz/kHz/MHz একক সমান করুন।\nধাপ ২ (Modulation): AM হলে μ ≤ 1 ও P_t = P_c(1 + μ²/2); FM হলে β = Δf/f_m ও Carson's BW = 2(Δf + f_m)।\nধাপ ৩ (Sampling/PCM): প্রথমে সর্বোচ্চ কম্পোনেন্ট f_m খুঁজে f_s ≥ 2f_m যাচাই করুন → L = 2^n → R_b = M · n · f_s → BW_min = R_b/2।\nধাপ ৪ (Shannon): C = B log_2(1 + S/N) সূত্রে log_2(x) = ln(x)/ln(2) ব্যবহার করুন।",
       "mcqs": [
         {
           "q": "An AM wave has carrier power P_c = 100 W and modulation index μ = 0.8. What is the total transmitted power P_t?",
           "options": ["132 W", "164 W", "180 W", "150 W"],
           "ans": 0,
           "examTag": "BTCL / BUET AE / BCS Tech",
-          "exp": "P_t = P_c (1 + μ²/2) = 100 × (1 + 0.64/2) = 100 × (1 + 0.32) = 132 W."
+          "exp": "Given: P_c = 100 W, μ = 0.8.\nFormula: P_t = P_c (1 + μ² / 2).\nCalculation: P_t = 100 × (1 + 0.64 / 2) = 100 × (1 + 0.32) = 132 W."
         },
         {
           "q": "Using Carson's rule, what is the approximate bandwidth of an FM signal with Δf = 75 kHz and f_m = 15 kHz?",
           "options": ["90 kHz", "150 kHz", "180 kHz", "300 kHz"],
           "ans": 2,
           "examTag": "BTCL / CAAB / BUET",
-          "exp": "BW = 2(Δf + f_m) = 2(75 + 15) = 2 × 90 = 180 kHz (standard commercial FM broadcast bandwidth!)."
+          "exp": "Given: Δf = 75 kHz, f_m = 15 kHz.\nCarson's Rule: BW = 2 (Δf + f_m).\nCalculation: BW = 2 × (75 + 15) = 2 × 90 = 180 kHz (standard commercial FM channel!)."
         },
         {
           "q": "A voice signal limited to 4 kHz is sampled at the Nyquist rate and quantized into 256 levels in a PCM system. What is the bit rate?",
           "options": ["32 kbps", "64 kbps", "128 kbps", "16 kbps"],
           "ans": 1,
           "examTag": "BTCL / Bank IT / BUET",
-          "exp": "Nyquist rate f_s = 2 × 4 kHz = 8 kHz. Levels L = 256 = 2^8 → n = 8 bits/sample. Bit rate R_b = 8 × 8 kHz = 64 kbps (standard telephone PCM!)."
+          "exp": "Given: f_m = 4 kHz, L = 256.\nStep 1: Nyquist rate f_s = 2 × 4 kHz = 8 kHz.\nStep 2: Bits/sample n = log_2(256) = 8 bits.\nStep 3: Bit rate R_b = n × f_s = 8 × 8 kHz = 64 kbps (standard ITU telephone PCM!)."
         },
         {
           "q": "What is the maximum possible transmission efficiency of a standard DSB-FC AM signal (at μ = 1)?",
           "options": ["25%", "33.3%", "50%", "100%"],
           "ans": 1,
           "examTag": "BCS Tech / MIST",
-          "exp": "η = (μ²/2) / (1 + μ²/2). At μ = 1: η = 0.5 / 1.5 = 1/3 = 33.33%."
+          "exp": "Formula: η = (μ² / 2) / (1 + μ² / 2).\nAt maximum undistorted modulation μ = 1:\nη = 0.5 / (1 + 0.5) = 0.5 / 1.5 = 1/3 = 33.33%."
+        },
+        {
+          "q": "An AM carrier is simultaneously modulated by two independent sinusoidal tones with modulation indices μ_1 = 0.6 and μ_2 = 0.8. What is the total effective modulation index μ_t?",
+          "options": ["1.4", "1.0", "0.7", "0.48"],
+          "ans": 1,
+          "examTag": "BTCL / BUET AE",
+          "exp": "Given: μ_1 = 0.6, μ_2 = 0.8.\nMulti-Tone Formula: μ_t = √(μ_1² + μ_2²).\nCalculation: μ_t = √(0.36 + 0.64) = √1.00 = 1.0."
+        },
+        {
+          "q": "Compared to standard AM (DSB-FC) at 100% modulation (μ = 1), transmitting the same message via SSB-SC saves what percentage of total power?",
+          "options": ["50%", "66.7%", "83.3%", "33.3%"],
+          "ans": 2,
+          "examTag": "BTCL / BCS Tech / CAAB",
+          "exp": "At μ = 1:\nStandard AM total power P_t = P_c (1 + 0.5) = 1.5 P_c.\nSingle sideband power P_SSB = (1/4) P_c = 0.25 P_c.\nPower saved = [(1.5 - 0.25) / 1.5] × 100% = (1.25 / 1.5) × 100% = 83.33%!"
+        },
+        {
+          "q": "If the modulation index β of a Frequency Modulated (FM) wave is doubled, its total transmitted power P_t:",
+          "options": ["Doubles", "Quadruples", "Remains constant", "Halves"],
+          "ans": 2,
+          "examTag": "BUET / BTCL",
+          "exp": "An FM wave has a strictly constant amplitude envelope A_c.\nTherefore, total average power P_t = A_c² / 2 remains constant regardless of β (changing β only redistributes power from carrier to sidebands)."
+        },
+        {
+          "q": "Pre-emphasis and De-emphasis circuits are used in FM radio systems primarily to:",
+          "options": ["Reduce transmission bandwidth", "Improve signal-to-noise ratio (SNR) at high modulating frequencies", "Convert FM to AM", "Eliminate the need for an antenna"],
+          "ans": 1,
+          "examTag": "BTCL / CAAB / BPSC",
+          "exp": "FM demodulator output noise power spectral density rises parabolically (∝ f²) at higher audio frequencies.\nPre-emphasis boosts high audio frequencies before transmission, and De-emphasis cuts both high-frequency signal and noise back down at the receiver → net SNR gain!"
+        },
+        {
+          "q": "Increasing the number of bits per sample in a uniform PCM system by 1 bit (from n to n + 1) increases the Signal-to-Quantization Noise Ratio (SQNR) by approximately:",
+          "options": ["1 dB", "3 dB", "6 dB", "10 dB"],
+          "ans": 2,
+          "examTag": "BTCL / BUET / Bank IT",
+          "exp": "PCM SQNR Formula: SQNR(dB) = 6.02 n + 1.76.\nReplacing n with (n + 1) adds exactly +6.02 dB (≈ 6 dB, a 4× reduction in quantization noise power)."
+        },
+        {
+          "q": "Modern long-haul single-mode optical fiber communication (such as BTCL submarine cables) achieves its LOWEST attenuation (~0.2 dB/km) at which operating wavelength?",
+          "options": ["850 nm", "1310 nm", "1550 nm", "2500 nm"],
+          "ans": 2,
+          "examTag": "BTCL / BCS ICT / BUET",
+          "exp": "Silica Optical Fiber Windows:\n- 850 nm: ~2.5 dB/km (short-range multimode).\n- 1310 nm: ~0.35 dB/km (zero chromatic dispersion).\n- 1550 nm (C-band): ~0.2 dB/km (ABSOLUTE MINIMUM attenuation — used for long-haul submarine links!)."
         }
       ],
       "written": [
         {
           "title": "BTCL / BUET Written — Shannon Channel Capacity Calculation (dB to Linear)",
           "question": "A telephone channel has a bandwidth of 3 kHz and a Signal-to-Noise Ratio (SNR) of 30 dB. Calculate the maximum theoretical data rate (Channel Capacity) in kbps.",
-          "solution": "Step 1 (Convert SNR from dB to Linear Ratio):\nSNR(dB) = 10 log_10(S/N) = 30 dB  →  S/N = 10^(30/10) = 10³ = 1000.\n\nStep 2 (Apply Shannon-Hartley Theorem):\nC = B × log_2(1 + S/N) = 3,000 × log_2(1 + 1000) = 3,000 × log_2(1001).\nSince 2¹⁰ = 1024, log_2(1001) ≈ 9.967.\nC = 3,000 × 9.967 ≈ 29,901 bps ≈ 29.9 kbps."
+          "solution": "Given:\nB = 3 kHz = 3,000 Hz, SNR = 30 dB.\n\nStep 1 (Convert SNR from dB to Linear Ratio):\nSNR(dB) = 10 log_10(S/N) = 30 dB\nS/N = 10^(30/10) = 10³ = 1,000.\n\nStep 2 (Apply Shannon-Hartley Theorem):\nC = B × log_2(1 + S/N)\nC = 3,000 × log_2(1 + 1,000) = 3,000 × log_2(1,001).\nUsing log_2(1001) = ln(1001) / ln(2) = 6.9088 / 0.6931 ≈ 9.967:\nC = 3,000 × 9.967 ≈ 29,901 bps ≈ 29.9 kbps.\n\nAnswer: Channel Capacity C ≈ 29.9 kbps."
+        },
+        {
+          "title": "BTCL / BUET Written — Superheterodyne AM Receiver Local Oscillator & Image Frequency",
+          "question": "An AM superheterodyne receiver with Intermediate Frequency IF = 455 kHz uses high-side local oscillator injection (f_LO = f_s + IF) and is tuned to receive a Dhaka Betar station at f_s = 693 kHz. Calculate: (a) Local oscillator frequency f_LO, (b) Image frequency f_im, and (c) Explain why an RF pre-selector filter is essential before the mixer.",
+          "solution": "Given:\nf_s = 693 kHz, IF = 455 kHz (high-side injection).\n\nStep 1 (Local Oscillator Frequency f_LO):\nf_LO = f_s + IF = 693 + 455 = 1,148 kHz.\n\nStep 2 (Image Frequency f_im):\nf_im = f_LO + IF = f_s + 2 · IF = 693 + 2(455) = 693 + 910 = 1,603 kHz.\n(Verification: |f_im - f_LO| = 1,603 - 1,148 = 455 kHz = IF!)\n\nStep 3 (Role of RF Pre-Selector Filter):\nBoth the desired station (693 kHz) and any unwanted broadcast at the image frequency (1,603 kHz) mix with f_LO (1,148 kHz) to produce the EXACT same IF of 455 kHz.\nOnce 1,603 kHz enters the mixer, the IF stages CANNOT distinguish it from the desired signal.\nHence, a tuned RF pre-selector bandpass filter MUST reject f_im BEFORE the mixer stage.\n\nAnswer: f_LO = 1,148 kHz, f_im = 1,603 kHz."
+        },
+        {
+          "title": "BCS Technical / BTCL Written — Nyquist Sampling Theorem & Aliasing Analysis",
+          "question": "State the Nyquist Sampling Theorem. A multi-tone analog signal is given by x(t) = 3 cos(2000πt) + 5 sin(6000πt) + 2 cos(10000πt). Find: (a) Highest frequency component f_m, (b) Nyquist sampling rate f_N and Nyquist interval T_N, and (c) Describe what happens if this signal is sampled at f_s = 8 kHz.",
+          "solution": "1. Nyquist Sampling Theorem:\nA continuous-time signal band-limited to maximum frequency f_m Hz can be completely reconstructed without distortion from its discrete samples if and only if the sampling frequency satisfies f_s ≥ 2 f_m.\n\n2. Numerical Analysis:\nCompare each term with cos(2π f t):\n- Term 1: 2π f_1 = 2000π  →  f_1 = 1,000 Hz = 1 kHz.\n- Term 2: 2π f_2 = 6000π  →  f_2 = 3,000 Hz = 3 kHz.\n- Term 3: 2π f_3 = 10000π  →  f_3 = 5,000 Hz = 5 kHz.\n\n(a) Highest frequency component: f_m = 5 kHz.\n(b) Nyquist Rate: f_N = 2 f_m = 2 × 5 kHz = 10 kHz.\n    Nyquist Interval: T_N = 1 / f_N = 1 / 10,000 = 0.0001 s = 100 μs.\n(c) Under-Sampling at f_s = 8 kHz (< 10 kHz):\n    Aliasing occurs! The 5 kHz component folds back to an alias frequency:\n    f_alias = |f_s - f_3| = |8 - 5| = 3 kHz.\n    This fake 3 kHz component overlaps and permanently corrupts the genuine 3 kHz component (prevented by an anti-aliasing low-pass filter and sampling at f_s ≥ 10 kHz).\n\nAnswer: f_m = 5 kHz, f_N = 10 kHz, T_N = 100 μs."
         }
       ]
     },
     {
-      "id": "control-digital-8085",
-      "title": "2. Control Systems (Routh-Hurwitz & Steady-State Error) + Digital Logic & 8085",
-      "textbook": "Norman Nise Ch. 6–7 • Morris Mano Ch. 2–5 • Ramesh Gaonkar (8085)",
-      "basicsBn": "কন্ট্রোল সিস্টেমে একটি ক্লোজড-লুপ সিস্টেম স্থিতিশীল (Stable) হওয়ার মৌলিক শর্ত হলো এর সকল পোল (Characteristic Equation-এর মূল) s-plane-এর বাম অর্ধাংশে (Left Half Plane, Re(s) < 0) থাকতে হবে। Routh-Hurwitz টেবিলের প্রথম কলামে কোনো সাইন চেঞ্জ না থাকলে সিস্টেম Stable, আর যতটি সাইন চেঞ্জ হবে ঠিক ততটি পোল Right Half Plane-এ (Unstable) থাকবে! ডিজিটাল লজিকে NAND এবং NOR গেটকে Universal Gate বলা হয় এবং 8085 মাইক্রোপ্রসেসর হলো ৮-বিট ডেটা বাস ও ১৬-বিট অ্যাড্রেস বাসবিশিষ্ট (সর্বোচ্চ 2¹⁶ = 64 KB মেমোরি)।",
+      "id": "control-systems",
+      "title": "2. Control Systems — Transfer Functions, Time Response, Routh-Hurwitz, Root Locus & Bode Plot",
+      "textbook": "Control Systems Engineering — Norman S. Nise (Ch. 2–10) • Modern Control Engineering — K. Ogata",
+      "basicsBn": "কন্ট্রোল সিস্টেম হলো কোনো ভৌত প্রক্রিয়ার (যেমন বিদ্যুৎকেন্দ্রের টারবাইন স্পিড গভর্নর, অল্টারনেটরের AVR ভোল্টেজ কন্ট্রোল, বা ফ্যাক্টরির তাপমাত্রা ও মোটর স্পিড) আউটপুটকে স্বয়ংক্রিয়ভাবে কাঙ্ক্ষিত মানের (Reference) সাথে মিলিয়ে রাখার প্রকৌশল। ক্লোজড-লুপ নেগেটিভ ফিডব্যাক সিস্টেমের ট্রান্সফার ফাংশন T(s) = G(s) / [1 + G(s)H(s)], যার হর 1 + G(s)H(s) = 0 হলো Characteristic Equation। এই সমীকরণের মূলগুলোই (Closed-Loop Poles) নির্ধারণ করে সিস্টেমটি স্থিতিশীল (Stable) হবে কি না — সকল পোল s-plane-এর বাম অর্ধাংশে (Left Half Plane, Re(s) < 0) থাকলে সিস্টেম BIBO Stable! অজানা গেইন K-এর কোন রেঞ্জে সিস্টেম স্থিতিশীল থাকবে তা Routh-Hurwitz টেবিল ও Root Locus দিয়ে, এবং ফ্রিকোয়েন্সি-ডোমেইন স্ট্যাবিলিটি মার্জিন (Gain Margin ও Phase Margin) Bode Plot দিয়ে নির্ণয় করা হয়।",
+      "sections": [
+        {
+          "heading": "2.1 Transfer Function, Block Diagrams, Mason's Gain Formula & Poles/Zeros",
+          "body": "সকল প্রাথমিক শর্ত (Initial Conditions) শূন্য ধরে আউটপুটের ল্যাপ্লাস ট্রান্সফর্ম ও ইনপুটের ল্যাপ্লাস ট্রান্সফর্মের অনুপাতই হলো Transfer Function G(s) = Y(s)/U(s)। জটিল ফিডব্যাক নেটওয়ার্ককে সিগন্যাল ফ্লো গ্রাফ (SFG) এঁকে Mason's Gain Formula [T = (1/Δ) Σ P_k Δ_k] ব্যবহার করে ব্লক ডায়াগ্রাম রিডাকশন ছাড়াই সরাসরি ট্রান্সফার ফাংশন বের করা যায়।",
+          "bullets": [
+            "Negative vs Positive Feedback: Negative Feedback T(s) = G / (1 + GH); Positive Feedback T(s) = G / (1 - GH)।",
+            "BIBO Stability Rule: সব পোল বাম অর্ধাংশে (Re(s) < 0) → Stable; কোনো একটি পোল ডান অর্ধাংশে (Re(s) > 0) বা jω-অক্ষে পুনরাবৃত্ত পোল থাকলে → Unstable; jω-অক্ষে কেবল সাধারণ (Non-repeated) পোল থাকলে → Marginally Stable (স্থির অসিলেশন)!"
+          ]
+        },
+        {
+          "heading": "2.2 Second-Order Time Response (ζ, ω_n, %OS, T_p, T_s) & PID Control",
+          "body": "বেশিরভাগ বাস্তব ইলেকট্রোমেকানিক্যাল সিস্টেমকে স্ট্যান্ডার্ড ২য়-ক্রমের (Second-Order) সিস্টেম T(s) = ω_n² / (s² + 2ζω_n s + ω_n²) হিসেবে মডেল করা হয়। এখানে Natural Frequency (ω_n) গতি নির্ধারণ করে এবং Damping Ratio (ζ) নির্ধারণ করে রেসপন্সে কতটা ওভারশুট ও অসিলেশন হবে। ইন্ডাস্ট্রিয়াল অটোমেশনে (PLC/SCADA) ৯০% ক্ষেত্রে PID (Proportional-Integral-Derivative) কন্ট্রোলার ব্যবহৃত হয়।",
+          "bullets": [
+            "4 Damping Cases: ζ = 0 (Undamped — অবিরাম দোলন), 0 < ζ < 1 (Underdamped — দ্রুত কিন্তু Overshoot আছে), ζ = 1 (Critically Damped — ওভারশুট ছাড়া দ্রুততম), ζ > 1 (Overdamped — ধীর ও কোনো ওভারশুট নেই)।",
+            "PID Roles: Proportional (K_p) রাইজ টাইম কমায় কিন্তু e_ss পুরো শূন্য করে না; Integral (K_i/s) সিস্টেম টাইপ ১ বাড়িয়ে স্টেডি-স্টেট এরর শূন্য করে (কিন্তু স্ট্যাবিলিটি কিছুটা কমায়); Derivative (K_d s) ড্যাম্পিং বাড়িয়ে ওভারশুট কমায় ও স্ট্যাবিলিটি উন্নত করে!"
+          ]
+        },
+        {
+          "heading": "2.3 System Type (0, 1, 2) & Steady-State Error (e_ss)",
+          "body": "ইউনিটি-ফিডব্যাক সিস্টেমের ওপেন-লুপ ট্রান্সফার ফাংশন G(s)-এর হরে অরিজিনে (s = 0) যতটি ফ্রি ইন্টিগ্রেটর (1/s^N) থাকে, সেই সংখ্যা N-কেই System Type বলে (সিস্টেম Order নয়!)। Type যত বাড়ে, জটিল ইনপুটের (Step, Ramp, Parabolic) জন্য স্টেডি-স্টেট এরর তত কমতে থাকে।",
+          "bullets": [
+            "Type 0 (No pole at origin): Step-এ সসীম এরর 1/(1+K_p); Ramp ও Parabolic-এ অসীম এরর (∞)।",
+            "Type 1 (One pole 1/s at origin): Step-এ এরর ZERO (0); Ramp-এ সসীম এরর 1/K_v; Parabolic-এ অসীম (∞)।",
+            "Type 2 (Two poles 1/s² at origin): Step ও Ramp উভয়েই এরর ZERO (0); Parabolic-এ সসীম এরর 1/K_a।"
+          ]
+        },
+        {
+          "heading": "2.4 Routh-Hurwitz Stability, Root Locus & Frequency Response (Bode/Nyquist)",
+          "body": "উচ্চ-ক্রমের পলিনোমিয়ালের মূল (Roots) না বের করেই কেবল সহগগুলো সাজিয়ে Routh Array-এর প্রথম কলামের সাইন চেঞ্জ গুনেই RHP পোলের সংখ্যা নির্ণয় করা যায়। আর গেইন K (0 থেকে ∞) পরিবর্তনের সাথে ক্লোজড-লুপ পোলগুলোর গতিপথ হলো Root Locus। ফ্রিকোয়েন্সি ডোমেইনে Bode Plot থেকে Gain Margin (GM) ও Phase Margin (PM) বের করে সিস্টেমটি অস্থিতিশীলতা থেকে কতটা নিরাপদ দূরত্বে আছে তা মাপা হয়।",
+          "bullets": [
+            "Root Locus Key Rules: Pটি ওপেন-লুপ পোল থেকে শুরু হয়ে Zটি জিরোতে শেষ হয়; বাকি (P - Z)টি শাখা অ্যাঙ্গেল (2q+1)180°/(P-Z) বরাবর অসীমে যায়, যার Centroid σ_a = (ΣPoles - ΣZeros)/(P - Z)।",
+            "Adding Poles vs Zeros: ওপেন-লুপে নতুন পোল যোগ করলে Root Locus ডানে সরে (স্ট্যাবিলিটি কমে); নতুন জিরো যোগ করলে বামে সরে (স্ট্যাবিলিটি বাড়ে — Lead Compensator!)।",
+            "Bode Stability Condition: মিনিমাম-ফেজ সিস্টেম স্থিতিশীল হওয়ার শর্ত GM > 0 dB এবং PM > 0° (অর্থাৎ Gain Crossover Frequency ω_gc < Phase Crossover Frequency ω_pc)!"
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "title": "Steady-State Error (e_ss) by System Type for Unit Inputs (Unity Feedback)",
+          "headers": ["System Type (N)", "Unit Step Input (1/s)", "Unit Ramp Input (1/s²)", "Unit Parabolic Input (1/s³)"],
+          "rows": [
+            ["Type 0 (No 1/s)", "e_ss = 1 / (1 + K_p)  [Finite]", "∞", "∞"],
+            ["Type 1 (One 1/s)", "0 (Zero Error!)", "e_ss = 1 / K_v  [Finite]", "∞"],
+            ["Type 2 (Two 1/s²)", "0 (Zero Error!)", "0 (Zero Error!)", "e_ss = 1 / K_a  [Finite]"]
+          ]
+        },
+        {
+          "title": "PID Controller Effects on Closed-Loop Time Response",
+          "headers": ["Controller Term", "Rise Time", "Overshoot (%OS)", "Settling Time", "Steady-State Error (e_ss)"],
+          "rows": [
+            ["Proportional (K_p)", "Decreases (Faster)", "Increases", "Small change", "Decreases (Never zero for Type 0)"],
+            ["Integral (K_i / s)", "Decreases", "Increases", "Increases (Less stable)", "ELIMINATES (e_ss → 0)!"],
+            ["Derivative (K_d s)", "Minor change", "DECREASES (Adds damping!)", "Decreases (More stable)", "No direct effect"]
+          ]
+        }
+      ],
       "formulas": [
-        { "name": "Closed-Loop Transfer Function", "eq": "T(s) = G(s) / [1 + G(s)H(s)]   (Negative Feedback)  |  Char. Eq: 1 + G(s)H(s) = 0" },
-        { "name": "Standard 2nd-Order System", "eq": "T(s) = ω_n² / (s² + 2ζω_n s + ω_n²)  |  0 < ζ < 1 Underdamped, ζ = 1 Critically, ζ > 1 Overdamped" },
-        { "name": "Static Error Constants & e_ss", "eq": "Step: e_ss = 1/(1 + K_p)  |  Ramp: e_ss = 1/K_v  |  Parabolic: e_ss = 1/K_a" },
-        { "name": "De Morgan's Theorems & Universal Gates", "eq": "(A + B)' = A' · B'  |  (A · B)' = A' + B'  |  Universal Gates: NAND & NOR" },
-        { "name": "8085 Microprocessor Specs", "eq": "8-bit Data Bus, 16-bit Address Bus (64 KB Memory), 5 Flags (S, Z, AC, P, CY), 5 Hardware Interrupts (TRAP highest!)" }
+        { "name": "Closed-Loop Transfer Function & Mason's Gain", "eq": "T(s) = G(s) / [1 + G(s)H(s)]   (Negative Feedback)\nCharacteristic Equation: 1 + G(s)H(s) = 0\nMason's Gain: T = (1 / Δ) Σ (P_k · Δ_k)" },
+        { "name": "Standard 2nd-Order Time-Domain Specs", "eq": "T(s) = ω_n² / (s² + 2ζω_n s + ω_n²)  |  ω_d = ω_n √(1 - ζ²)\nPeak Time: T_p = π / ω_d  |  Settling Time (2%): T_s = 4 / (ζ ω_n)\n% Overshoot: %OS = 100 × exp[-ζπ / √(1 - ζ²)]" },
+        { "name": "Static Error Constants (Unity Feedback)", "eq": "K_p = lim_(s→0) G(s)  |  K_v = lim_(s→0) s G(s)  |  K_a = lim_(s→0) s² G(s)\ne_ss(step) = 1/(1 + K_p)  |  e_ss(ramp) = 1/K_v  |  e_ss(parab) = 1/K_a" },
+        { "name": "Root Locus Asymptotes & Centroid", "eq": "Number of Asymptotes = P - Z\nAngles: θ_q = (2q + 1) × 180° / (P - Z)   (q = 0, 1, ..., P-Z-1)\nCentroid: σ_a = [Σ(Real parts of Poles) - Σ(Real parts of Zeros)] / (P - Z)" },
+        { "name": "Bode Plot Gain Margin & Phase Margin", "eq": "Gain Margin: GM(dB) = -20 log_10 |G(jω_pc)H(jω_pc)|   (at ∠GH = -180°)\nPhase Margin: PM = 180° + ∠G(jω_gc)H(jω_gc)   (at |GH| = 1 or 0 dB)\nStable iff GM > 0 dB and PM > 0°" }
+      ],
+      "workedExamples": [
+        {
+          "title": "Worked Example 1: 2nd-Order Step Response Specifications (Norman Nise Ch. 4)",
+          "problem": "A unity-feedback control system has forward-path transfer function G(s) = 25 / [s(s + 6)]. Calculate: (a) Closed-loop transfer function T(s), (b) Natural frequency ω_n and damping ratio ζ, (c) Damped frequency ω_d and peak time T_p, and (d) 2% settling time T_s and percentage overshoot %OS.",
+          "steps": "Given:\nG(s) = 25 / [s(s + 6)], H(s) = 1.\n\nStep 1 (Closed-Loop Transfer Function T(s)):\nT(s) = G(s) / [1 + G(s)] = 25 / [s(s + 6) + 25] = 25 / (s² + 6s + 25).\n\nStep 2 (Find ω_n and ζ by Comparing with Standard Form):\ns² + 2ζω_n s + ω_n² = s² + 6s + 25.\nω_n² = 25  →  ω_n = 5 rad/s.\n2 ζ ω_n = 6  →  2 ζ (5) = 6  →  ζ = 6 / 10 = 0.6 (Underdamped).\n\nStep 3 (Damped Frequency ω_d & Peak Time T_p):\nω_d = ω_n √(1 - ζ²) = 5 × √(1 - 0.36) = 5 × √0.64 = 5 × 0.8 = 4.0 rad/s.\nT_p = π / ω_d = 3.1416 / 4.0 = 0.785 s.\n\nStep 4 (2% Settling Time T_s & Percentage Overshoot %OS):\nT_s(2%) = 4 / (ζ ω_n) = 4 / (0.6 × 5) = 4 / 3 = 1.333 s.\n%OS = 100 × exp[-ζπ / √(1 - ζ²)] = 100 × exp[-(0.6 × 3.1416) / 0.8]\n%OS = 100 × exp(-2.3562) = 100 × 0.09478 = 9.48%.\n\nAnswer: ω_n = 5 rad/s, ζ = 0.6, ω_d = 4 rad/s, T_p = 0.785 s, T_s = 1.33 s, %OS = 9.48%."
+        },
+        {
+          "title": "Worked Example 2: System Type, Static Error Constants & Steady-State Error",
+          "problem": "A unity-feedback control system has open-loop transfer function G(s) = [40(s + 2)] / [s(s + 4)(s + 5)]. Determine: (a) System Type, (b) Static error constants K_p, K_v, and K_a, and (c) Steady-state error e_ss for a unit step input, a unit ramp input, and a ramp input r(t) = 10 t u(t).",
+          "steps": "Given:\nG(s) = [40(s + 2)] / [s(s + 4)(s + 5)], H(s) = 1.\n\nStep 1 (System Type):\nThere is one free integrator (s¹) in the denominator of G(s) → System Type = 1.\n\nStep 2 (Static Error Constants):\nK_p = lim_(s→0) G(s) = (40 × 2) / (0 × 4 × 5) = ∞.\nK_v = lim_(s→0) s · G(s) = lim_(s→0) [40(s + 2)] / [(s + 4)(s + 5)] = 80 / 20 = 4.0 s⁻¹.\nK_a = lim_(s→0) s² · G(s) = 0.\n\nStep 3 (Steady-State Errors):\n- Unit Step Input: e_ss = 1 / (1 + K_p) = 1 / (1 + ∞) = 0.\n- Unit Ramp Input r(t) = t u(t): e_ss = 1 / K_v = 1 / 4.0 = 0.25.\n- Scaled Ramp Input r(t) = 10 t u(t): e_ss = 10 / K_v = 10 / 4.0 = 2.5.\n\nAnswer: Type 1; K_p = ∞, K_v = 4, K_a = 0; e_ss(step) = 0, e_ss(unit ramp) = 0.25, e_ss(10t) = 2.5."
+        }
       ],
       "setterTraps": [
-        "BUET Trap #1 (8085 TRAP Interrupt): 8085-এ একমাত্র Non-Maskable ও Highest Priority ইন্টারাপ্ট হলো TRAP (RST 4.5, Vector Address 0024H)!",
-        "Control Trap #2 (Routh Necessary Condition): Characteristic Equation-এ কোনো সহগ (coefficient) শূন্য বা নেগেটিভ হলেই টেবিল না বানিয়েই বলে দেওয়া যায় সিস্টেমটি Stable নয়!",
-        "Digital Trap #3 (Race-Around Condition): JK Flip-Flop-এ J=1, K=1 অবস্থায় Clock Pulse বেশি সময় High থাকলে আউটপুট বারবার টগল করে (Race-Around) — সমাধান হলো Master-Slave JK বা Edge-Triggered Flip-Flop!"
+        "Control Trap #1 (Routh Necessary Condition): Characteristic Equation-এ কোনো সহগ (coefficient) শূন্য (missing term) বা নেগেটিভ হলেই টেবিল না বানিয়েই বলে দেওয়া যায় সিস্টেমটি Stable নয়!",
+        "BUET Trap #2 (System Type vs Order): System Type হলো কেবল অরিজিনের পোল সংখ্যা (1/s^N), কিন্তু System Order হলো হরের সর্বোচ্চ ঘাত — দুটো এক নয়!",
+        "BUET Trap #3 (Open-Loop vs Closed-Loop Poles): স্ট্যাবিলিটি সবসময় Closed-Loop Poles [1 + G(s)H(s) = 0]-এর ওপর নির্ভর করে, Open-Loop G(s)-এর পোলের ওপর নয়!",
+        "Control Trap #4 (Non-Unity Feedback Error): K_p, K_v, K_a সূত্রগুলো সরাসরি কেবল Unity Feedback (H(s) = 1) সিস্টেমেই প্রযোজ্য!"
       ],
-      "uncommonFramework": "Routh-Hurwitz অঙ্ক এলে প্রথমেই চেক করুন সব s-এর ঘাতের সহগ পজিটিভ আছে কি না। এরপর ২টি সারি সাজিয়ে ক্রস-মাল্টিপ্লাই করে প্রথম কলামের সব মান > 0 বসিয়ে K-এর রেঞ্জ বের করুন — BUET-এ এই প্রশ্নটি সবচেয়ে বেশি আসে!",
+      "uncommonFramework": "কন্ট্রোল সিস্টেম অঙ্ক সমাধানের ৪-ধাপ রোডম্যাপ:\nধাপ ১ (Routh-Hurwitz): আগে 1 + G(s)H(s) = 0 লিখে সব সহগ পজিটিভ কি না দেখুন → ২ সারি সাজিয়ে ক্রস-মাল্টিপ্লাই করে প্রথম কলাম > 0 বসিয়ে K-এর রেঞ্জ বের করুন।\nধাপ ২ (2nd-Order Specs): T(s)-কে ω_n²/(s² + 2ζω_n s + ω_n²) ফর্মে সাজিয়ে ω_n ও ζ বের করলেই T_p, T_s, %OS ১ মিনিটেই চলে আসে।\nধাপ ৩ (Steady-State Error): আগে স্থিতিশীলতা নিশ্চিত করে G(s)-এ s-এর ঘাত গুনে Type নির্ধারণ করুন → K_p, K_v, K_a বের করুন।\nধাপ ৪ (Root Locus): পোল-জিরো প্লট করুন → রিয়েল-অ্যাক্সিস সেগমেন্ট (ডানে বিজোড় সংখ্যক পোল/জিরো) → Centroid ও Asymptotes → dK/ds = 0 দিয়ে Breakaway এবং Routh দিয়ে jω ক্রসিং বের করুন।",
       "mcqs": [
         {
           "q": "For a closed-loop control system to be BIBO stable, all roots of its characteristic equation 1 + G(s)H(s) = 0 must lie in:",
           "options": ["Right half of s-plane", "Left half of s-plane", "Imaginary axis", "Origin"],
           "ans": 1,
           "examTag": "BUET AE / BCS Tech",
-          "exp": "Poles with strictly negative real parts (Left Half s-Plane) decay exponentially (e^(-σt) → 0), ensuring BIBO stability."
-        },
-        {
-          "q": "Which of the following is the ONLY non-maskable hardware interrupt with highest priority in the Intel 8085 microprocessor?",
-          "options": ["INTR", "RST 7.5", "RST 6.5", "TRAP"],
-          "ans": 3,
-          "examTag": "BUET / Bank IT / BCS Tech",
-          "exp": "TRAP is non-maskable, edge + level triggered, has highest priority, and vectors to 0024H."
-        },
-        {
-          "q": "How much maximum physical memory can an Intel 8085 microprocessor directly address with its 16-bit address bus?",
-          "options": ["16 KB", "32 KB", "64 KB", "1 MB"],
-          "ans": 2,
-          "examTag": "BCS ICT / Bank IT / DESCO",
-          "exp": "With 16 address lines, total unique memory locations = 2¹⁶ = 65,536 bytes = 64 KB. (Intel 8086 has 20-bit address bus = 2²⁰ = 1 MB)."
-        },
-        {
-          "q": "Which logic gates are known as Universal Gates because any Boolean function can be built using only one type of them?",
-          "options": ["AND and OR", "XOR and XNOR", "NAND and NOR", "NOT and AND"],
-          "ans": 2,
-          "examTag": "BCS Preli / BUET / 11th–17th",
-          "exp": "Both NAND and NOR gates are functionally complete (Universal Gates)."
+          "exp": "Each pole s = -σ ± jω produces a time-domain term proportional to e^(-σt).\nFor all transients to decay to zero as t → ∞ (BIBO stability), σ must be strictly positive → all poles must lie strictly in the Left Half of the s-plane (Re(s) < 0)."
         },
         {
           "q": "A unity-feedback system has damping ratio ζ = 0.707. This system is classified as:",
           "options": ["Undamped", "Underdamped", "Critically damped", "Overdamped"],
           "ans": 1,
           "examTag": "BUET AE / PGCB",
-          "exp": "ζ = 0 (Undamped), 0 < ζ < 1 (Underdamped), ζ = 1 (Critically damped), ζ > 1 (Overdamped)."
+          "exp": "2nd-Order Damping Classification:\n- ζ = 0 → Undamped\n- 0 < ζ < 1 → Underdamped (includes optimal ζ = 0.707!)\n- ζ = 1 → Critically damped\n- ζ > 1 → Overdamped."
+        },
+        {
+          "q": "What is the steady-state error (e_ss) of a stable Type 1 unity-feedback control system subjected to a unit step input?",
+          "options": ["1", "0.5", "0", "Infinity"],
+          "ans": 2,
+          "examTag": "BUET / BPDB / BCS Tech",
+          "exp": "A Type 1 system contains one free integrator (1/s) in G(s).\nPosition error constant: K_p = lim_(s→0) G(s) = ∞.\nSteady-state error: e_ss = 1 / (1 + K_p) = 1 / ∞ = 0."
+        },
+        {
+          "q": "In Root Locus analysis, adding an open-loop ZERO to G(s)H(s) generally has the effect of:",
+          "options": ["Pulling the root locus to the right (destabilizing)", "Pulling the root locus to the left (improving stability and damping)", "Making the system unstable", "Having no effect on the root locus"],
+          "ans": 1,
+          "examTag": "BUET AE / PGCB",
+          "exp": "Rule of Root Locus Shaping:\n- Adding an open-loop ZERO pulls branches toward the Left Half Plane → improves relative stability & speed (basis of PD / Lead compensation).\n- Adding an open-loop POLE pushes branches toward the Right Half Plane → degrades stability."
+        },
+        {
+          "q": "For a unity-feedback system with G(s) = K / [s(s + 2)(s + 4)], the asymptote angles and real-axis centroid σ_a of the Root Locus are:",
+          "options": ["60°, 180°, 300° and σ_a = -2", "90°, 270° and σ_a = -3", "45°, 135°, 225°, 315° and σ_a = -2", "60°, 180°, 300° and σ_a = -6"],
+          "ans": 0,
+          "examTag": "BUET / BCS Tech",
+          "exp": "Given: Poles at 0, -2, -4 (P = 3); Zeros Z = 0.\nStep 1 (Asymptotes = P - Z = 3):\nAngles = (2q + 1) × 180° / 3 = 60°, 180°, 300°.\nStep 2 (Centroid):\nσ_a = (0 - 2 - 4) / (3 - 0) = -6 / 3 = -2."
+        },
+        {
+          "q": "For a minimum-phase closed-loop control system to be stable in a Bode plot analysis, its Gain Margin (GM) and Phase Margin (PM) must satisfy:",
+          "options": ["GM < 0 dB and PM < 0°", "GM > 0 dB and PM > 0°", "GM = 0 dB and PM = 0°", "GM > 0 dB and PM < 0°"],
+          "ans": 1,
+          "examTag": "PGCB / BTCL / BUET",
+          "exp": "Stability Criterion in Bode Plot:\nBoth Gain Margin (in dB) and Phase Margin (in degrees) must be strictly POSITIVE (GM > 0 dB and PM > 0°), meaning ω_gc < ω_pc."
+        },
+        {
+          "q": "In a PID controller, which action eliminates steady-state error for a step input, and which action adds damping to reduce overshoot?",
+          "options": ["Proportional and Integral", "Integral and Derivative", "Derivative and Integral", "Proportional and Derivative"],
+          "ans": 1,
+          "examTag": "PGCB / DESCO / BPDB",
+          "exp": "PID Functional Roles:\n- Integral (I) adds a pole at the origin (1/s), increasing system type by 1 and driving step steady-state error to ZERO.\n- Derivative (D) responds to rate of error change, providing predictive damping that lowers % overshoot."
+        },
+        {
+          "q": "In a Bode magnitude plot, what is the asymptotic slope contributed by a double integrator term (1 / s²)?",
+          "options": ["-20 dB/decade", "-40 dB/decade", "+40 dB/decade", "-60 dB/decade"],
+          "ans": 1,
+          "examTag": "BUET / BTCL",
+          "exp": "Each single pole (1/s) contributes -20 dB/decade slope and -90° phase.\nTherefore, a double pole at origin (1/s²) contributes 2 × (-20) = -40 dB/decade slope and -180° constant phase."
+        },
+        {
+          "q": "If a closed-loop transfer function has a pair of simple (non-repeated) complex conjugate poles at s = ±j4 and all other poles strictly in the Left Half Plane, the system is:",
+          "options": ["Asymptotically stable", "Marginally stable (sustained oscillations at 4 rad/s)", "Unstable (exponentially growing)", "Overdamped"],
+          "ans": 1,
+          "examTag": "BCS Tech / BUET",
+          "exp": "Simple poles on the jω-axis (s = ±j4) have zero real part (σ = 0), producing a bounded sinusoidal term cos(4t) that neither decays nor grows → Marginally Stable.\n(Note: Repeated poles on jω-axis, e.g. 1/s², produce t·cos(ωt) → Unstable!)."
+        },
+        {
+          "q": "By inspecting the characteristic equation s⁴ + 2s³ + 3s + 5 = 0, without building the Routh table, we can immediately conclude the system is:",
+          "options": ["Strictly stable", "Not stable (missing s² term violates necessary condition)", "Critically damped", "Type 2"],
+          "ans": 1,
+          "examTag": "BUET Trap / PGCB",
+          "exp": "Routh-Hurwitz Necessary Condition:\nEvery power of s from highest degree down to s⁰ must be present with strictly positive coefficients.\nHere the s² coefficient is ZERO (missing term) → guaranteed NOT stable (at least one pole in RHP or on jω-axis)."
         }
       ],
       "written": [
         {
-          "title": "BUET Classic Written — Routh-Hurwitz Stability Range of K",
-          "question": "The characteristic equation of a unity feedback control system is s³ + 3s² + 2s + K = 0. Using the Routh-Hurwitz criterion, determine the range of K for which the system is stable.",
-          "solution": "Construct the Routh Array:\ns³ |  1    2\ns² |  3    K\ns¹ | (6 - K)/3    0\ns⁰ |  K\n\nFor stability, all elements in the FIRST column must be strictly positive (> 0):\n1. 1 > 0 (OK)\n2. 3 > 0 (OK)\n3. (6 - K)/3 > 0  →  6 - K > 0  →  K < 6\n4. K > 0\n\nCombining both conditions: 0 < K < 6.\n(Bonus: At K = 6, the system oscillates marginally with auxiliary equation 3s² + 6 = 0 → ω = √2 rad/s.)"
+          "title": "BUET Classic Written — Routh-Hurwitz Stability Range of K & Marginal Frequency",
+          "question": "The characteristic equation of a unity feedback control system is s³ + 3s² + 2s + K = 0. Using the Routh-Hurwitz criterion, determine the range of K for which the system is stable, and find the oscillation frequency at the stability boundary.",
+          "solution": "Given Characteristic Equation:\ns³ + 3s² + 2s + K = 0.\n\nStep 1 (Construct the Routh Array):\ns³ |  1          2\ns² |  3          K\ns¹ | (6 - K)/3   0\ns⁰ |  K\n\nStep 2 (Apply Stability Conditions — First Column Strictly Positive):\n1. Row s³: 1 > 0 (Satisfied)\n2. Row s²: 3 > 0 (Satisfied)\n3. Row s¹: (6 - K)/3 > 0  →  6 - K > 0  →  K < 6\n4. Row s⁰: K > 0\nCombining conditions: 0 < K < 6.\n\nStep 3 (Frequency of Sustained Oscillation at K = 6):\nAt K = 6, the s¹ row becomes all zeros. Form Auxiliary Equation from s² row:\nA(s) = 3s² + K = 3s² + 6 = 0\ns² = -2  →  s = ±j√2 rad/s.\nOscillation frequency ω = √2 ≈ 1.414 rad/s.\n\nAnswer: Stable for 0 < K < 6; Marginal oscillation frequency ω = 1.414 rad/s."
+        },
+        {
+          "title": "BUET Written — Complete Root Locus Analytical Parameters",
+          "question": "A unity-feedback control system has open-loop transfer function G(s) = K / [s(s + 2)(s + 4)]. Find: (a) Asymptote angles and real-axis centroid σ_a, (b) Real-axis breakaway point, and (c) Gain K and frequency ω where the Root Locus crosses the imaginary (jω) axis.",
+          "solution": "Given:\nG(s) = K / [s(s + 2)(s + 4)], Poles at s = 0, -2, -4 (P = 3); Zeros Z = 0.\n\nStep 1 (Asymptotes & Centroid):\nNumber of asymptotes = P - Z = 3.\nAngles: θ = (2q + 1) × 180° / 3 = 60°, 180°, 300°.\nCentroid: σ_a = (0 - 2 - 4) / 3 = -6 / 3 = -2.\n\nStep 2 (Real-Axis Breakaway Point):\nCharacteristic Eq: s(s + 2)(s + 4) + K = 0  →  K = -(s³ + 6s² + 8s).\nSet dK/ds = 0:\n-(3s² + 12s + 8) = 0  →  3s² + 12s + 8 = 0.\ns = [-12 ± √(144 - 96)] / 6 = [-12 ± √48] / 6 = -2 ± 1.155.\nRoots: s = -0.845 and s = -3.155.\nReal-axis locus exists on (-2, 0) and (-∞, -4) [odd number of poles to the right].\nThus, valid breakaway point is s = -0.845.\n\nStep 3 (Imaginary-Axis Crossing via Routh Array):\ns³ + 6s² + 8s + K = 0.\nRouth s¹ element = (6 × 8 - 1 × K) / 6 = (48 - K) / 6 = 0  →  K_crit = 48.\nAuxiliary Equation from s² row: 6s² + 48 = 0  →  s² = -8  →  s = ±j2.828 rad/s.\n\nAnswer: Asymptotes 60°, 180°, 300° at σ_a = -2; Breakaway at s = -0.845; jω-crossing at ω = 2.83 rad/s for K = 48."
+        },
+        {
+          "title": "BCS Technical Written — Open-Loop vs Closed-Loop Control & PID Controller Tuning",
+          "question": "Compare Open-Loop and Closed-Loop control systems on five key engineering criteria. Explain the mathematical expression and practical function of a PID controller in an industrial plant.",
+          "solution": "Part 1 — Open-Loop vs Closed-Loop Control Comparison:\n1. Feedback Path: Open-loop has NO feedback sensor; Closed-loop continuously measures output and feeds back error e(t) = r(t) - y(t).\n2. Accuracy & Disturbances: Open-loop is highly sensitive to load disturbances & parameter drift; Closed-loop automatically corrects disturbances.\n3. Stability: Open-loop is inherently stable if the plant is stable; Closed-loop can become UNSTABLE if loop gain/phase is improperly designed.\n4. Bandwidth: Closed-loop negative feedback widens operational bandwidth.\n5. Cost & Complexity: Open-loop is cheap & simple (e.g., washing machine timer, toaster); Closed-loop is costlier (e.g., power plant AVR, governor, AC thermostat).\n\nPart 2 — PID Controller Equation & Functions:\nu(t) = K_p · e(t) + K_i ∫ e(t) dt + K_d (de(t)/dt)   →   G_c(s) = K_p + K_i/s + K_d s.\n- Proportional (K_p): Produces immediate corrective output proportional to current error; speeds up response but leaves residual offset error.\n- Integral (K_i/s): Accumulates past error over time; drives steady-state error strictly to zero by increasing system type.\n- Derivative (K_d s): Anticipates future error trend via rate-of-change; injects damping to curb overshoot and shorten settling time."
+        }
+      ]
+    },
+    {
+      "id": "digital-logic-8085",
+      "title": "3. Digital Logic Design (Boolean, K-Map, Flip-Flops, Counters) & 8085 Microprocessor",
+      "textbook": "Digital Design — M. Morris Mano (Ch. 2–6) • Microprocessor Architecture, Programming & Applications with the 8085 — Ramesh Gaonkar",
+      "basicsBn": "ডিজিটাল ইলেকট্রনিক্সের মূল ভাষা হলো বাইনারি (0 ও 1) এবং বুলিয়ান অ্যালজেব্রা। NAND ও NOR গেটকে Universal Gate বলা হয় কারণ কেবল এই যেকোনো এক ধরনের গেট দিয়েই যেকোনো ডিজিটাল সার্কিট বানানো সম্ভব! ডিজিটাল সার্কিট দুই প্রকার: Combinational Circuit (Adder, MUX, Decoder — আউটপুট কেবল বর্তমান ইনপুটের ওপর নির্ভর করে, কোনো মেমোরি নেই) এবং Sequential Circuit (Flip-Flop, Counter, Shift Register — আউটপুট বর্তমান ইনপুট ও পূর্ববর্তী অবস্থার ওপর নির্ভর করে)। অন্যদিকে Intel 8085 হলো ৮-বিট মাইক্রোপ্রসেসর (৮-বিট ডেটা বাস, ১৬-বিট অ্যাড্রেস বাস → সর্বোচ্চ 2¹⁶ = 64 KB মেমোরি, ৫টি স্ট্যাটাস ফ্ল্যাগ ও ৫টি হার্ডওয়্যার ইন্টারাপ্ট যেখানে TRAP সর্বোচ্চ প্রায়োরিটি ও একমাত্র Non-Maskable!) — যার আর্কিটেকচার ও অ্যাসেম্বলি BUET, BCS ও Bank IT পরীক্ষায় নিয়মিত আসে।",
+      "sections": [
+        {
+          "heading": "3.1 Number Systems, 2's Complement, De Morgan's Laws & Karnaugh Maps (K-Map)",
+          "body": "কম্পিউটারের ভেতরে ঋণাত্মক সংখ্যা সংরক্ষণ ও বিয়োগের কাজ যোগের মাধ্যমে করার জন্য 2's Complement (1's Complement + 1) ব্যবহৃত হয় — এতে ধনাত্মক ও ঋণাত্মক শূন্যের কোনো দ্বৈততা থাকে না! জটিল বুলিয়ান এক্সপ্রেশনকে ন্যূনতম গেটে নামিয়ে আনতে Karnaugh Map (K-Map) ব্যবহার করে পাশাপাশি 2^k সংখ্যক (2, 4, 8) 1-কে গ্রুপ করা হয় (ডোন্ট-কেয়ার X-কে প্রয়োজনমতো 1 বা 0 ধরা যায়)।",
+          "bullets": [
+            "De Morgan's Theorems: (A + B)' = A' · B' (NOR = Bubbled AND) এবং (A · B)' = A' + B' (NAND = Bubbled OR)।",
+            "Minimum Universal Gates to Build Basic Gates: NAND দিয়ে NOT = 1, AND = 2, OR = 3, XOR = 4, XNOR = 5! (NOR দিয়ে XOR = 5, XNOR = 4!)।",
+            "Gray Code: পাশাপাশি দুটি সংখ্যার মধ্যে মাত্র ১টি বিট পরিবর্তিত হয় (তাই K-Map-এর সারি/কলাম 00, 01, 11, 10 ক্রমে সাজানো হয় এবং রোটারি এনকোডারে এরর কম হয়)।"
+          ]
+        },
+        {
+          "heading": "3.2 Combinational Circuits (Adder, Multiplexer, Decoder) & Sequential Flip-Flops",
+          "body": "Half Adder ২টি বিট যোগ করে (Sum = A⊕B, Carry = AB), আর Full Adder ৩টি বিট যোগ করে (২টি Half Adder + ১টি OR গেট দিয়ে বানানো যায়)। Multiplexer (2^n : 1 MUX) হলো 'Data Selector' যা nটি সিলেক্ট লাইনের সাহায্যে একটিমাত্র আউটপুট নির্বাচন করে এবং এটি দিয়ে যেকোনো বুলিয়ান ফাংশন বাস্তবায়ন করা যায়। মেমোরির ১-বিট মৌলিক একক হলো Flip-Flop (SR, JK, D, T)।",
+          "bullets": [
+            "SR Flip-Flop Forbidden State: S = 1, R = 1 অবস্থা অবৈধ/অনিশ্চিত (Invalid) — এটি দূর করতেই JK Flip-Flop তৈরি হয় যেখানে J = 1, K = 1 হলে আউটপুট টগল (Toggle: Q_next = Q') হয়!",
+            "Race-Around Condition in JK FF: লেভেল-ট্রিগারড JK FF-এ J = K = 1 অবস্থায় ক্লক পালস প্রশস্ত হলে (t_p > t_pd) আউটপুট বারবার টগল করে অনিশ্চিত হয়ে পড়ে → সমাধান: Master-Slave JK বা Edge-Triggered FF!",
+            "MOD-N Counter: Nটি স্টেট গুনতে ন্যূনতম nটি Flip-Flop লাগে যাতে 2^n ≥ N হয় (যেমন MOD-10/Decade কাউন্টারে 4টি FF লাগে, আউটপুট ফ্রিকোয়েন্সি = f_clk / N)।"
+          ]
+        },
+        {
+          "heading": "3.3 Intel 8085 Microprocessor Architecture, Buses, Flags & Pin Functions",
+          "body": "Intel 8085 একটি ৪০-পিনের ৮-বিট মাইক্রোপ্রসেসর (ক্লক সাধারণত ~3 MHz, +5 V সাপ্লাই)। এতে ৮-বিট দ্বিমুখী ডেটা বাস ও ১৬-বিট একমুখী অ্যাড্রেস বাস আছে; পিন বাঁচাতে নিচের ৮টি অ্যাড্রেস লাইন (A_0–A_7) ও ডেটা লাইন (D_0–D_7) একসাথে মাল্টিপ্লেক্সড (AD_0–AD_7) করা থাকে, যা প্রথম ক্লক সাইকেলে (T1) ALE (Address Latch Enable) পিন হাই করে এক্সটার্নাল ল্যাচ (74LS373) দিয়ে আলাদা করা হয়।",
+          "bullets": [
+            "8085 Registers: 8-bit Accumulator (A), 6 General Purpose 8-bit registers (B, C, D, E, H, L — জোড়ায় 16-bit BC, DE, HL), এবং ২টি ১৬-বিট স্পেশাল রেজিস্টার: Program Counter (PC — পরবর্তী ইনস্ট্রাকশনের অ্যাড্রেস ধরে) ও Stack Pointer (SP — স্ট্যাকের টপ অ্যাড্রেস ধরে)।",
+            "5 Status Flags (D7..D0 = S, Z, -, AC, -, P, -, CY): Sign (S), Zero (Z), Auxiliary Carry (AC — BCD যোগে ব্যবহৃত), Parity (P — জোড় সংখ্যক 1 হলে 1), Carry (CY)।",
+            "Memory Interfacing Formula: একটি 2^k বাইট মেমোরি চিপের জন্য kটি অ্যাড্রেস লাইন লাগে (যেমন 4 KB = 2¹² → A_0–A_11; 8 KB = 2¹³ → A_0–A_12)।"
+          ]
+        },
+        {
+          "heading": "3.4 8085 Hardware Interrupts (Vector Table) & Essential Assembly Instructions",
+          "body": "ইমার্জেন্সি সিগন্যাল হ্যান্ডেল করতে 8085-এ ৫টি হার্ডওয়্যার ইন্টারাপ্ট পিন আছে (প্রায়োরিটি ক্রম: TRAP > RST 7.5 > RST 6.5 > RST 5.5 > INTR)। এর মধ্যে প্রথম ৪টি Vectored (নির্দিষ্ট মেমোরি অ্যাড্রেসে জাম্প করে: Vector = N × 8 in Hex!), আর INTR হলো Non-Vectored (এক্সটার্নাল হার্ডওয়্যার থেকে অ্যাড্রেস নিতে হয়)।",
+          "bullets": [
+            "TRAP (RST 4.5): সর্বোচ্চ প্রায়োরিটি, একমাত্র Non-Maskable (DI ইনস্ট্রাকশন দিয়েও বন্ধ করা যায় না!), Edge + Level উভয় ট্রিগারড, Vector = 4.5 × 8 = 36 = 0024H।",
+            "RST 7.5 vs 6.5 vs 5.5: RST 7.5 কেবল Positive-Edge triggered (Vector 003CH); RST 6.5 (0034H) ও RST 5.5 (002CH) হলো High-Level triggered — তিনটেই Maskable (SIM ইনস্ট্রাকশন দিয়ে মাস্ক করা যায়)!",
+            "BUET Assembly Favorites: MVI A, data (2-byte immediate), LXI H, 2050H (3-byte 16-bit load), XRA A (1-byte, A=00H, Z=1, CY=0), DAA (Decimal Adjust Accumulator for BCD)!"
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "title": "Flip-Flops Characteristic & Excitation Summary",
+          "headers": ["Flip-Flop", "Characteristic Equation Q(t+1)", "Special Behavior / Condition", "Primary Use"],
+          "rows": [
+            ["SR FF", "S + R'·Q  (Condition: S·R = 0)", "S=1, R=1 is INVALID / Forbidden", "Basic latch, switch debouncing"],
+            ["JK FF", "J·Q' + K'·Q", "J=1, K=1 TOGGLES output (Race-around if level-triggered)", "Universal FF, counters"],
+            ["D (Delay) FF", "D", "Output follows D at clock edge (Zero invalid state)", "Data storage registers, shift registers"],
+            ["T (Toggle) FF", "T ⊕ Q = T·Q' + T'·Q", "T=1 toggles, T=0 holds (Made by tying J=K=T)", "Binary ripple & synchronous counters"]
+          ]
+        },
+        {
+          "title": "Intel 8085 Hardware Interrupts Vector & Priority Table (BUET Must-Memorize!)",
+          "headers": ["Interrupt (Priority Order)", "Vectored?", "Vector Address", "Maskable?", "Triggering Mode"],
+          "rows": [
+            ["1. TRAP (RST 4.5) — Highest", "Yes", "0024H (4.5 × 8 = 36)", "NO (Non-Maskable!)", "Both Edge & High-Level"],
+            ["2. RST 7.5", "Yes", "003CH (7.5 × 8 = 60)", "Yes (Maskable)", "Positive Edge-Triggered only"],
+            ["3. RST 6.5", "Yes", "0034H (6.5 × 8 = 52)", "Yes (Maskable)", "High Level-Triggered"],
+            ["4. RST 5.5", "Yes", "002CH (5.5 × 8 = 44)", "Yes (Maskable)", "High Level-Triggered"],
+            ["5. INTR — Lowest", "NO (Non-Vectored)", "Supplied externally", "Yes (Maskable)", "High Level-Triggered"]
+          ]
+        }
+      ],
+      "formulas": [
+        { "name": "Boolean Algebra & De Morgan's Laws", "eq": "(A + B)' = A' · B'  |  (A · B)' = A' + B'\nAbsorption: A + AB = A  |  A + A'B = A + B\nXOR: A ⊕ B = A'B + AB'  |  XNOR: (A ⊕ B)' = AB + A'B'" },
+        { "name": "Combinational & Sequential Counting Rules", "eq": "2^n : 1 MUX needs n select lines  |  n-to-2^n Decoder has 2^n outputs\nMOD-N Counter needs n Flip-Flops where 2^n ≥ N  |  f_out = f_clk / N" },
+        { "name": "8085 Memory & Vector Address Formulas", "eq": "Max Directly Addressable Memory = 2^(Address Bus Bits) = 2¹⁶ = 64 KB\n8085 RST N Vector Address = (N × 8) converted to 4-digit Hex\n(e.g., RST 7.5 → 7.5 × 8 = 60_10 = 003CH)" },
+        { "name": "ADC Resolution & Step Size (Digital-Analog)", "eq": "n-bit ADC Levels = 2^n  |  Step Size (Resolution) = V_FS / (2^n - 1)\nMax Quantization Error = ±(1/2) LSB" },
+        { "name": "8085 Clock Cycle & Execution Time", "eq": "T-State Period T = 1 / f_clk  (Internal f_clk = f_crystal / 2!)\nInstruction Time = Total T-States × T" }
+      ],
+      "workedExamples": [
+        {
+          "title": "Worked Example 1: 4-Variable Karnaugh Map (K-Map) Simplification (Morris Mano Ch. 3)",
+          "problem": "Minimize the 4-variable Boolean function F(A, B, C, D) = Σm(0, 1, 2, 5, 8, 9, 10) into its simplest Sum-of-Products (SOP) form using a Karnaugh Map.",
+          "steps": "Given:\nMinterms with F = 1: m0(0000), m1(0001), m2(0010), m5(0101), m8(1000), m9(1001), m10(1010).\n\nStep 1 (Plot the 4×4 K-Map with Gray-code order 00, 01, 11, 10):\nRow AB = 00: 1 at CD=00 (m0), 1 at CD=01 (m1), 0 at CD=11, 1 at CD=10 (m2).\nRow AB = 01: 0 at CD=00, 1 at CD=01 (m5), 0 at CD=11, 0 at CD=10.\nRow AB = 11: all 0s.\nRow AB = 10: 1 at CD=00 (m8), 1 at CD=01 (m9), 0 at CD=11, 1 at CD=10 (m10).\n\nStep 2 (Form Largest Power-of-2 Groups):\n- Quad 1 (Four corners — m0, m2, m8, m10): A changes (0,1), B stays 0; C changes (0,1), D stays 0 → Term = B'D'.\n- Quad 2 (Top & Bottom Left — m0, m1, m8, m9): A changes (0,1), B stays 0; C stays 0, D changes (0,1) → Term = B'C'.\n- Pair 3 (To cover remaining m5 — m1, m5): A stays 0, B changes (0,1); C stays 0, D stays 1 → Term = A'C'D.\n\nStep 3 (Verify All 7 Minterms Are Covered & No Extra Minterms Included):\nB'D' → {0, 2, 8, 10}; B'C' → {0, 1, 8, 9}; A'C'D → {1, 5}.\nUnion = {0, 1, 2, 5, 8, 9, 10} — Exact minimal SOP!\n\nAnswer: F(A, B, C, D) = B'D' + B'C' + A'C'D."
+        },
+        {
+          "title": "Worked Example 2: MOD-10 Ripple Counter & 8085 4 KB EPROM Address Range",
+          "problem": "(a) How many flip-flops are required to build a MOD-10 (Decade) ripple counter? Which flip-flop outputs connect to the reset NAND gate, and what is the output frequency if input clock is 100 kHz?\n(b) A 4 KB EPROM chip is interfaced to an Intel 8085 microprocessor starting at base address 2000H. Find the number of chip address lines and the exact ending hex address.",
+          "steps": "Part (a) MOD-10 (Decade) Ripple Counter:\nStep 1 (Flip-Flop Count): 2^n ≥ 10 → 2³ = 8 (too small), 2⁴ = 16 ≥ 10 → n = 4 Flip-Flops (Q_3 Q_2 Q_1 Q_0).\nStep 2 (Reset Logic): Valid states are 0000 (0) through 1001 (9). On state 10 = 1010_2, Q_3 = 1 and Q_1 = 1.\nConnect Q_3 and Q_1 to a 2-input NAND gate whose output drives the active-low CLEAR' pin of all 4 flip-flops.\nStep 3 (Output Frequency): f_out = f_clk / N = 100 kHz / 10 = 10 kHz.\n\nPart (b) 8085 4 KB EPROM Address Range:\nStep 1 (Chip Address Lines): 4 KB = 4 × 1,024 = 4,096 bytes = 2¹² bytes → 12 address lines (A_0 through A_11).\nStep 2 (Hex Offset): 4,096 locations span offsets 0000H to 0FFFH (since 0FFFH = 4,095).\nStep 3 (Ending Address): Ending Address = Base + Offset = 2000H + 0FFFH = 2FFFH.\n\nAnswer: (a) 4 FFs, NAND inputs Q_3 & Q_1, f_out = 10 kHz; (b) 12 address lines, Range 2000H–2FFFH."
+        }
+      ],
+      "setterTraps": [
+        "BUET Trap #1 (8085 TRAP Interrupt): 8085-এ একমাত্র Non-Maskable ও Highest Priority ইন্টারাপ্ট হলো TRAP (RST 4.5, Vector Address 0024H)!",
+        "Digital Trap #2 (Race-Around Condition): JK Flip-Flop-এ J=1, K=1 অবস্থায় Clock Pulse বেশি সময় High থাকলে আউটপুট বারবার টগল করে (Race-Around) — সমাধান হলো Master-Slave JK বা Edge-Triggered Flip-Flop!",
+        "BUET Trap #3 (8085 Crystal vs Internal Clock): 8085-এ বাহ্যিক ক্রিস্টাল অসিলেটর ফ্রিকোয়েন্সি (যেমন 6 MHz) ভেতরে ২ দিয়ে ভাগ হয়ে অপারেটিং ক্লক (3 MHz) হয় — সময় হিসাবের সময় f_clk = f_crystal / 2 নিতে ভুলবেন না!",
+        "Digital Trap #4 (NAND vs NOR for XOR): ২-ইনপুট NAND গেট দিয়ে XOR বানাতে লাগে ৪টি গেট, কিন্তু NOR গেট দিয়ে লাগে ৫টি গেট!"
+      ],
+      "uncommonFramework": "ডিজিটাল লজিক ও 8085 প্রশ্ন সমাধানের ৪ ধাপ:\nধাপ ১ (K-Map): সবসময় সারি ও কলামে Gray Code (00, 01, 11, 10) বসান এবং কর্নার র‍্যাপ-অ্যারাউন্ড গ্রুপ চেক করতে ভুলবেন না।\nধাপ ২ (Flip-Flop / Counter): MOD-N কাউন্টারে 2^n ≥ N এবং রিসেট স্টেট হলো ঠিক N-এর বাইনারি রূপ (যেমন MOD-10-এ 1010)।\nধাপ ৩ (8085 Interrupts): যেকোনো RST N-এর ভেক্টর অ্যাড্রেস মুখস্থ না থাকলেও N × 8 করে হেক্সাডেসিমালে নিলেই উত্তর বেরিয়ে যাবে (যেমন 6.5 × 8 = 52_10 = 0034H)!\nধাপ ৪ (8085 Assembly): প্রতি ইনস্ট্রাকশনের আগে ও পরে Accumulator (A), HL পেয়ার এবং CY/Z ফ্ল্যাগের মান পাশে ছোট টেবিলে ট্রেস করুন।",
+      "mcqs": [
+        {
+          "q": "Which of the following is the ONLY non-maskable hardware interrupt with highest priority in the Intel 8085 microprocessor?",
+          "options": ["INTR", "RST 7.5", "RST 6.5", "TRAP"],
+          "ans": 3,
+          "examTag": "BUET / Bank IT / BCS Tech",
+          "exp": "8085 Interrupt Hierarchy: TRAP > RST 7.5 > RST 6.5 > RST 5.5 > INTR.\nTRAP (RST 4.5) is the ONLY non-maskable interrupt, has highest priority, is both edge & level triggered, and vectors to 0024H."
+        },
+        {
+          "q": "How much maximum physical memory can an Intel 8085 microprocessor directly address with its 16-bit address bus?",
+          "options": ["16 KB", "32 KB", "64 KB", "1 MB"],
+          "ans": 2,
+          "examTag": "BCS ICT / Bank IT / DESCO",
+          "exp": "Given: 8085 Address Bus width = 16 bits (A_0–A_15).\nFormula: Max Memory = 2¹⁶ bytes = 65,536 bytes = 64 KB.\n(Note: Intel 8086 has 20-bit address bus → 2²⁰ = 1 MB)."
+        },
+        {
+          "q": "Which logic gates are known as Universal Gates because any Boolean function can be built using only one type of them?",
+          "options": ["AND and OR", "XOR and XNOR", "NAND and NOR", "NOT and AND"],
+          "ans": 2,
+          "examTag": "BCS Preli / BUET / 11th–17th",
+          "exp": "Universal Gates: NAND and NOR are functionally complete.\nReason: Every basic gate (NOT, AND, OR, XOR, XNOR) and any complex digital system can be built using ONLY NAND gates or ONLY NOR gates."
+        },
+        {
+          "q": "What is the 8-bit 2's complement binary representation of the decimal number -18?",
+          "options": ["1001 0010", "1110 1101", "1110 1110", "1110 1100"],
+          "ans": 2,
+          "examTag": "BUET / Bank IT / BCS ICT",
+          "exp": "Step 1 (+18 in 8-bit binary): 0001 0010 (16 + 2 = 18).\nStep 2 (1's Complement — flip all bits): 1110 1101.\nStep 3 (2's Complement — add 1): 1110 1101 + 1 = 1110 1110.\nVerification: -128 + 64 + 32 + 8 + 4 + 2 = -128 + 110 = -18."
+        },
+        {
+          "q": "What is the MINIMUM number of 2-input NAND gates required to implement a 2-input XOR gate?",
+          "options": ["2", "3", "4", "5"],
+          "ans": 2,
+          "examTag": "BUET AE / BCS Tech",
+          "exp": "Minimum 2-input NAND gates needed:\n- NOT = 1\n- AND = 2\n- OR = 3\n- XOR = 4\n- XNOR = 5.\n(Note: Using 2-input NOR gates, XOR needs 5 and XNOR needs 4)."
+        },
+        {
+          "q": "How many select (control) input lines are required for a 16-to-1 Multiplexer (MUX)?",
+          "options": ["2", "4", "8", "16"],
+          "ans": 1,
+          "examTag": "Bank IT / BTCL / BREB",
+          "exp": "For an N-to-1 MUX, number of select lines s = log_2(N).\nGiven N = 16: s = log_2(16) = 4 select lines (since 2⁴ = 16)."
+        },
+        {
+          "q": "The Race-Around condition in a level-triggered JK Flip-Flop (when J = 1, K = 1 and clock pulse width exceeds propagation delay) is eliminated by using a:",
+          "options": ["SR Latch", "Master-Slave JK or Edge-Triggered Flip-Flop", "Higher supply voltage", "Resistor in series with clock"],
+          "ans": 1,
+          "examTag": "BUET / BCS Tech / DPDC",
+          "exp": "When J = K = 1, a level-triggered JK FF toggles repeatedly during a single wide clock pulse.\nA Master-Slave JK FF isolates output changes until the falling clock edge (or an Edge-Triggered FF samples only at the transition instant), guaranteeing exactly ONE toggle per clock pulse."
+        },
+        {
+          "q": "What is the minimum number of flip-flops required to construct a MOD-12 binary counter?",
+          "options": ["3", "4", "6", "12"],
+          "ans": 1,
+          "examTag": "DESCO / Bank IT / BUET",
+          "exp": "Condition for MOD-N counter: 2^n ≥ N.\nFor N = 12: 2³ = 8 < 12 (insufficient); 2⁴ = 16 ≥ 12 (sufficient).\nThus minimum flip-flops required = 4."
+        },
+        {
+          "q": "What are the vector addresses of the Intel 8085 hardware interrupts TRAP (RST 4.5) and RST 7.5 respectively?",
+          "options": ["0020H and 0038H", "0024H and 003CH", "002CH and 0034H", "0000H and 0040H"],
+          "ans": 1,
+          "examTag": "BUET AE / Bank IT / BCS Tech",
+          "exp": "8085 Vector Address Formula: Vector = (RST Number × 8) in Hex.\n- TRAP (RST 4.5): 4.5 × 8 = 36_10 = 0024H.\n- RST 7.5: 7.5 × 8 = 60_10 = 003CH."
+        },
+        {
+          "q": "In the Intel 8085 microprocessor, which control pin goes HIGH during the first clock cycle (T1) to demultiplex the lower 8-bit address (A_0–A_7) from the AD_0–AD_7 bus?",
+          "options": ["RD'", "WR'", "ALE (Address Latch Enable)", "HOLD"],
+          "ans": 2,
+          "examTag": "BUET / BTCL / BPSC",
+          "exp": "Pins AD_0–AD_7 carry lower address A_0–A_7 during T1 and data D_0–D_7 during T2–T3.\nALE (Address Latch Enable) pulses HIGH in T1 to trigger an external 74LS373 latch that holds A_0–A_7."
+        },
+        {
+          "q": "How many active status flags are present in the 8-bit Flag Register of the Intel 8085 microprocessor?",
+          "options": ["4", "5", "6", "8"],
+          "ans": 1,
+          "examTag": "BCS ICT / Bank IT",
+          "exp": "Although the 8085 Flag Register is 8 bits wide, only 5 bits are active status flags:\nSign (S), Zero (Z), Auxiliary Carry (AC), Parity (P), and Carry (CY). The other 3 bits are unused."
+        },
+        {
+          "q": "In Intel 8085 assembly programming, executing the single-byte instruction 'XRA A' (XOR Accumulator with itself) results in:",
+          "options": ["A = FFH, Z = 0, CY = 1", "A = 00H, Z = 1, CY = 0", "A unchanged, CY = 1", "Stack Pointer reset to 0000H"],
+          "ans": 1,
+          "examTag": "BUET / Bank IT / BCS Tech",
+          "exp": "Any bit XORed with itself yields 0 (A ⊕ A = 0).\nTherefore 'XRA A' clears Accumulator to A = 00H, sets Zero flag Z = 1, sets Parity P = 1, and clears Carry flag CY = 0 — the fastest 1-byte way to clear A!"
+        }
+      ],
+      "written": [
+        {
+          "title": "BUET / BCS Technical Written — Full Adder Truth Table, Equations & Implementation",
+          "question": "Write the complete truth table of a 1-bit Full Adder (inputs A, B, C_in; outputs Sum, C_out). Derive its simplified Boolean expressions and prove algebraically how a Full Adder can be implemented using TWO Half Adders and ONE OR gate.",
+          "solution": "1. Full Adder Truth Table (A, B, C_in → Sum, C_out):\n0, 0, 0 → Sum = 0, C_out = 0\n0, 0, 1 → Sum = 1, C_out = 0\n0, 1, 0 → Sum = 1, C_out = 0\n0, 1, 1 → Sum = 0, C_out = 1\n1, 0, 0 → Sum = 1, C_out = 0\n1, 0, 1 → Sum = 0, C_out = 1\n1, 1, 0 → Sum = 0, C_out = 1\n1, 1, 1 → Sum = 1, C_out = 1\n\n2. Simplified Boolean Expressions:\nSum = Σm(1, 2, 4, 7) = A ⊕ B ⊕ C_in.\nC_out = Σm(3, 5, 6, 7) = AB + BC_in + AC_in.\n\n3. Proof of Implementation Using Two Half Adders + One OR Gate:\n- Half Adder 1 (inputs A, B): S_1 = A ⊕ B, C_1 = A · B.\n- Half Adder 2 (inputs S_1, C_in): Sum = S_1 ⊕ C_in = A ⊕ B ⊕ C_in; C_2 = S_1 · C_in = (A ⊕ B)C_in.\n- OR Gate combining C_1 and C_2:\n  C_out = C_1 + C_2 = AB + (A'B + AB')C_in\n        = AB(1 + C_in) + A'BC_in + AB'C_in\n        = AB + ABC_in + A'BC_in + AB'C_in\n        = AB + BC_in(A + A') + AC_in(B + B') = AB + BC_in + AC_in (Proved!)."
+        },
+        {
+          "title": "BUET Written — SR, JK, D & T Flip-Flop Equations & Eliminating Race-Around",
+          "question": "Write the characteristic equations of SR, JK, D, and T Flip-Flops. Explain why the Race-Around condition occurs in a level-triggered JK Flip-Flop and how a Master-Slave JK Flip-Flop eliminates it.",
+          "solution": "1. Characteristic Equations:\n- SR Flip-Flop: Q(t+1) = S + R'·Q(t)  [Restricted: S·R = 0].\n- JK Flip-Flop: Q(t+1) = J·Q'(t) + K'·Q(t)  [No invalid state; J=K=1 toggles].\n- D Flip-Flop: Q(t+1) = D  [Created by setting K = J' = D'].\n- T Flip-Flop: Q(t+1) = T ⊕ Q(t)  [Created by tying J = K = T].\n\n2. Race-Around Condition in Level-Triggered JK FF:\n- When J = 1 and K = 1, the output toggles (Q → Q').\n- In a level-triggered JK latch, if the clock pulse stays HIGH for duration t_p greater than the internal propagation delay t_pd (t_p > t_pd), the newly toggled output feeds back to the input AND gates while CLK is STILL HIGH.\n- This causes the output to toggle back and forth repeatedly (0 → 1 → 0 → 1...) within one clock pulse, leaving the final state unpredictable!\n\n3. Elimination via Master-Slave JK Flip-Flop:\n- Cascades two JK latches: Master (enabled when CLK = 1) and Slave (enabled when CLK = 0 via an inverted clock).\n- During CLK = 1, Master samples J, K and updates internally, while Slave is DISABLED so external Q stays locked (preventing feedback racing).\n- On the falling edge (CLK → 0), Master locks out and Slave copies Master's state to Q — guaranteeing strictly ONE clean toggle per clock cycle."
+        },
+        {
+          "title": "BUET / Bank IT / BCS Tech Written — Intel 8085 Assembly Addition with Carry & Execution Trace",
+          "question": "Write an annotated Intel 8085 assembly language program to add two 8-bit unsigned hexadecimal numbers stored at memory locations 2050H and 2051H, storing the 8-bit sum at 2052H and the carry (00H or 01H) at 2053H. Trace the exact contents of 2052H and 2053H if [2050H] = 95H and [2051H] = 8CH.",
+          "solution": "Part 1 — Intel 8085 Assembly Program:\nLXI H, 2050H   ; Point HL pair to first operand at 2050H\nMVI C, 00H     ; Clear register C to hold Carry (initial = 00H)\nMOV A, M       ; Load first number [2050H] into Accumulator A\nINX H          ; Increment HL to 2051H\nADD M          ; Add [2051H] to A; result in A, carry in CY flag\nJNC STORE      ; If CY = 0, jump directly to STORE\nINR C          ; If CY = 1, increment C to 01H\nSTORE: INX H   ; Increment HL to 2052H\nMOV M, A       ; Store 8-bit Sum at 2052H\nINX H          ; Increment HL to 2053H\nMOV M, C       ; Store Carry (00H or 01H) at 2053H\nHLT            ; Halt execution\n\nPart 2 — Execution Trace for [2050H] = 95H and [2051H] = 8CH:\nConvert to decimal/hex addition:\n95H = 1001 0101_2 (149_10)\n8CH = 1000 1100_2 (140_10)\nSum = 149 + 140 = 289_10 = 256 + 33 = 121H (1 0010 0001_2).\n- After ADD M: Accumulator A = 21H, Carry Flag CY = 1.\n- Since CY = 1, JNC is NOT taken → INR C executes → C = 01H.\n- Stored Results: [2052H] = 21H (Sum), [2053H] = 01H (Carry).\n\nAnswer: [2052H] = 21H, [2053H] = 01H."
         }
       ]
     }

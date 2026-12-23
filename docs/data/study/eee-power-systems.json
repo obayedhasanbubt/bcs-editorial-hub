@@ -2,125 +2,548 @@
   "id": "eee-power-systems",
   "name": "Power Systems & Protection",
   "group": "EEE Core",
-  "textbookRef": "Power System Analysis — Hadi Saadat • Elements of Power System Analysis — W.D. Stevenson • V.K. Mehta",
+  "textbookRef": "Power System Analysis — Hadi Saadat • Elements of Power System Analysis — W.D. Stevenson • Principles of Power System — V.K. Mehta",
   "examWeight": "PGCB / BPDB / DESCO / DPDC: 25–30% • BCS Technical EEE Written: 35–40 Marks",
   "topics": [
     {
       "id": "per-unit-faults",
-      "title": "1. Per-Unit (pu) System & Symmetrical / Unsymmetrical Fault Analysis",
-      "textbook": "Hadi Saadat Ch. 3, 9, 10 • Stevenson Ch. 10–12",
-      "basicsBn": "বৃহৎ পাওয়ার সিস্টেমে বিভিন্ন ভোল্টেজ লেভেলের (11 kV, 132 kV, 230 kV, 400 kV) ট্রান্সফরমার ও লাইনকে একই স্কেলে এনে হিসাব সহজ করাই Per-Unit (pu) সিস্টেমের কাজ। ফল্ট অ্যানালাইসিসে সবচেয়ে বেশি ঘটে Single Line-to-Ground (SLG — প্রায় ৭০%) ফল্ট, আর সবচেয়ে ভয়াবহ (Most Severe) হলো ৩-ফেজ Symmetrical (L-L-L) ফল্ট।",
+      "title": "1. Per-Unit (pu) System, Symmetrical & Unsymmetrical Fault Analysis",
+      "textbook": "Hadi Saadat Ch. 3, 9, 10 • W.D. Stevenson Ch. 10–12",
+      "basicsBn": "বৃহৎ জাতীয় পাওয়ার গ্রিডে (যেমন বাংলাদেশের PGCB সিস্টেমে 11 kV জেনারেশন থেকে 132 kV, 230 kV ও 400 kV সঞ্চালন লাইন) অসংখ্য ট্রান্সফরমার ও বিভিন্ন ভোল্টেজ লেভেল থাকায় সরাসরি ওহম (Ω)-এ হিসাব করা জটিল। Per-Unit (pu) সিস্টেমে প্রতিটি রাশিকে তার নিজস্ব Base মান দিয়ে ভাগ করে এককবিহীন সংখ্যায় প্রকাশ করলে ট্রান্সফরমারের টার্নস-রেশিও অদৃশ্য হয়ে যায় এবং সম্পূর্ণ নেটওয়ার্ক একটি একক রেফারেন্স স্কেলে চলে আসে! পাওয়ার সিস্টেমে ফল্ট দুই প্রকার: Symmetrical Fault (৩-ফেজ শর্ট-সার্কিট — মাত্র ~৫% ঘটে কিন্তু সবচেয়ে ভয়াবহ) এবং Unsymmetrical Fault (SLG ~৭০%, LL ~১৫%, DLG ~১০%), যেগুলো সমাধানের জন্য Fortescue's Symmetrical Components (Positive, Negative ও Zero Sequence) ব্যবহার করা হয়।",
+      "sections": [
+        {
+          "heading": "1.1 Per-Unit (pu) System, Base Conversion & Why Utilities Love It",
+          "body": "Per-Unit মান = Actual Value / Base Value। একটি পুরো পাওয়ার নেটওয়ার্কে কেবল একটি কমন Apparent Power Base (MVA_base, যেমন 100 MVA) এবং যেকোনো একটি জোনের Voltage Base (kV_base) বেছে নিলেই, ট্রান্সফরমারের টার্নস রেশিও অনুসারে বাকি সব জোনের kV_base স্বয়ংক্রিয়ভাবে নির্ধারিত হয়। এতে ট্রান্সফরমারের pu ইম্পিড্যান্স HV ও LV উভয় সাইড থেকেই হুবহু সমান থাকে!",
+          "bullets": [
+            "3-Phase Base Formulas: Z_base = (kV_base)² / MVA_base (Ω) এবং I_base = MVA_base / (√3 × kV_base) (kA)।",
+            "Change of Base Formula: যন্ত্রপাতির নেমপ্লেট pu মানকে নতুন কমন বেসে নিতে: Z_pu(new) = Z_pu(old) × (kV_old / kV_new)² × (MVA_new / MVA_old)।",
+            "Realistic Sanity Check: সব জেনারেটর ও ট্রান্সফরমারের নিজস্ব বেসে X_pu প্রায় একই সীমায় (0.05–0.25 pu) থাকে, ফলে হিসাবের ভুল সহজেই ধরা পড়ে!"
+          ]
+        },
+        {
+          "heading": "1.2 Symmetrical 3-Phase Fault & Fault MVA Method",
+          "body": "যদিও ৩-ফেজ ডেড শর্ট-সার্কিট (L-L-L) মোট ফল্টের মাত্র ৫%, তবুও সার্কিট ব্রেকারের রেটিং নির্ধারণে এর হিসাব বাধ্যতামূলক কারণ এটি সাধারণত সবচেয়ে বড় ফল্ট কারেন্ট দেয়। ব্যালান্সড ৩-ফেজ ফল্টে কেবল Positive-Sequence নেটওয়ার্ক সক্রিয় থাকে; ফল্ট পয়েন্ট থেকে সমতুল্য Thevenin Reactance X_th(pu) বের করলেই এক লাইনে Fault MVA = MVA_base / X_th(pu) চলে আসে।",
+          "bullets": [
+            "Subtransient, Transient & Steady-State Reactances: ফল্টের প্রথম কয়েক সাইকেলে জেনারেটরের রিঅ্যাক্ট্যান্স সবচেয়ে কম থাকে (X_d'' < X_d' < X_d), ফলে Subtransient কারেন্ট I'' সর্বোচ্চ হয়!",
+            "Circuit Breaker Sizing: ব্রেকারের মেকিং ক্যাপাসিটি Subtransient reactance (X_d'') এবং ব্রেকিং ক্যাপাসিটি X_d'' বা X_d'-এর ভিত্তিতে নির্ধারিত হয়।",
+            "Current-Limiting Reactors: গ্রিড বড় হলে Fault MVA ব্রেকারের ক্ষমতা ছাড়িয়ে যেতে পারে; তখন জেনারেটর, ফিডার বা বাস-বারে সিরিজে Air-Core Reactor বসিয়ে X_th বাড়িয়ে ফল্ট কারেন্ট কমানো হয়।"
+          ]
+        },
+        {
+          "heading": "1.3 Fortescue's Symmetrical Components & Sequence Networks",
+          "body": "যেকোনো আনব্যালান্সড ৩-ফেজ ফ্যাজর সেটকে (I_a, I_b, I_c) তিনটি ব্যালান্সড সেটের যোগফলে ভাঙা যায়: (১) Positive Sequence (a-b-c সিকোয়েন্স, জেনারেটর কেবল পজিটিভ সিকোয়েন্স EMF উৎপন্ন করে), (২) Negative Sequence (a-c-b উল্টো সিকোয়েন্স — রোটরে ডাবল-ফ্রিকোয়েন্সি 100 Hz এডি কারেন্ট ও তাপ তৈরি করে!), এবং (৩) Zero Sequence (তিন ফেজ একই মান ও একই ফেজে — কেবল গ্রাউন্ড/নিউট্রাল পথ থাকলেই প্রবাহিত হয়!)।",
+          "bullets": [
+            "Operator a = 1∠120° = -0.5 + j0.866: a² = 1∠240°, a³ = 1, এবং 1 + a + a² = 0।",
+            "Neutral Grounding Impedance (3 Z_n): জেনারেটর বা ট্রান্সফরমারের নিউট্রাল Z_n ইম্পিড্যান্স দিয়ে গ্রাউন্ড করা থাকলে নিউট্রাল কারেন্ট I_n = I_a + I_b + I_c = 3 I_a0 হওয়ায় Zero-Sequence নেটওয়ার্কে 3 Z_n সিরিজে যুক্ত হয়!",
+            "Transformer Zero-Sequence Path: কেবল Grounded Star (Y_g) লাইনের দিকে জিরো-সিকোয়েন্স যেতে দেয় (Series Switch Closed); আর Delta (Δ) জিরো-সিকোয়েন্সকে লাইনে যেতে বাধা দেয় কিন্তু নিজের ভেতরে সার্কুলেট করায় (Shunt Switch Closed)!"
+          ]
+        },
+        {
+          "heading": "1.4 Unsymmetrical Faults (SLG, LL, DLG) Sequence Interconnections",
+          "body": "আনব্যালান্সড ফল্ট বিশ্লেষণের সৌন্দর্য হলো প্রতিটি ফল্ট টাইপের জন্য তিন সিকোয়েন্স নেটওয়ার্কের সংযোগ একেবারে নির্দিষ্ট: SLG ফল্টে তিন নেটওয়ার্ক সিরিজে, LL ফল্টে কেবল Z_1 ও Z_2 প্যারালালে (Z_0 নেই!), এবং DLG ফল্টে তিন নেটওয়ার্কই প্যারালালে যুক্ত হয়।",
+          "bullets": [
+            "SLG Fault (Single Line-to-Ground): Z_1, Z_2, Z_0 সিরিজে → I_a1 = I_a2 = I_a0 = V_f / (Z_1 + Z_2 + Z_0 + 3 Z_f) এবং I_fault = 3 I_a1।",
+            "When SLG Exceeds 3-Phase Fault: সলিডলি গ্রাউন্ডেড জেনারেটরের টার্মিনালে X_0 অত্যন্ত ছোট (X_0 < X_1) হলে I_f(SLG) > I_f(3ph) হয় — তাই নিউট্রালে ছোট রিঅ্যাক্টর বসানো হয়!",
+            "LL Fault (Line-to-Line): গ্রাউন্ড না থাকায় I_a0 = 0! Z_1 ও Z_2 প্যারালালে → I_a1 = -I_a2 = V_f / (Z_1 + Z_2), এবং |I_fault| = √3 |I_a1| (যদি Z_1 = Z_2 হয়, তবে I_f(LL) = 0.866 × I_f(3ph))।"
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "title": "Comparison of Power System Fault Types (SLG, LL, DLG, 3-Phase LLL)",
+          "headers": ["Fault Type", "Occurrence %", "Sequence Network Connection", "Fault Current Formula (Bolted, Z_f = 0)", "Zero-Seq I_a0"],
+          "rows": [
+            ["SLG (Single Line-to-Ground)", "~70% (Most Frequent)", "Z_1, Z_2, Z_0 in SERIES", "I_f = 3 V_f / (Z_1 + Z_2 + Z_0)", "Present (I_a0 = I_a1)"],
+            ["LL (Line-to-Line)", "~15%", "Z_1 & Z_2 in PARALLEL (No Z_0)", "I_f = √3 V_f / (Z_1 + Z_2)", "ZERO (I_a0 = 0)"],
+            ["DLG (Double Line-to-Ground)", "~10%", "Z_1, Z_2, Z_0 in PARALLEL", "I_a1 = V_f / [Z_1 + (Z_2 || Z_0)]; I_n = 3 I_a0", "Present"],
+            ["3-Phase Symmetrical (LLL)", "~5% (Most Severe)", "Only Positive Sequence (Z_1)", "I_f = V_f / Z_1  |  Fault MVA = MVA_b / X_1", "ZERO (I_a0 = 0)"]
+          ]
+        },
+        {
+          "title": "Zero-Sequence Equivalent Connections for 3-Phase Transformers",
+          "headers": ["Transformer Connection", "Primary Side (Series / Shunt)", "Secondary Side (Series / Shunt)", "Passes Zero-Seq Across?"],
+          "rows": [
+            ["Grounded Y – Grounded Y (Y_g – Y_g)", "Series Closed", "Series Closed", "YES (Direct through-path)"],
+            ["Grounded Y – Delta (Y_g – Δ)", "Series Closed", "Series Open, Shunt Closed", "NO (Trapped in Delta winding)"],
+            ["Ungrounded Y – Delta (Y – Δ)", "Both Open", "Shunt Closed", "NO (Open circuit to line)"],
+            ["Delta – Delta (Δ – Δ)", "Shunt Closed", "Shunt Closed", "NO (Isolated from both lines)"]
+          ]
+        }
+      ],
       "formulas": [
-        { "name": "Base Impedance & Base Current (3-Phase)", "eq": "Z_base = (kV_base)² / MVA_base (Ω)  |  I_base = MVA_base / (√3 × kV_base) (kA)" },
-        { "name": "Change of Base Formula (BUET Favorite!)", "eq": "Z_pu(new) = Z_pu(old) × (kV_old / kV_new)² × (MVA_new / MVA_old)" },
-        { "name": "3-Phase Short-Circuit Fault MVA", "eq": "Fault MVA = MVA_base / X_th(pu)  |  I_fault(pu) = V_prefault(pu) / X_th(pu)" },
-        { "name": "Symmetrical Components (a = 1∠120°)", "eq": "SLG Fault: Z_1 + Z_2 + Z_0 in SERIES  |  LL Fault: Z_1 & Z_2 in PARALLEL (No Z_0!)" },
-        { "name": "Fault Occurrence Frequency", "eq": "SLG (~70%) > LL (~15%) > DLG (~10%) > 3-Phase LLL (~5%, Most Severe!)" }
+        { "name": "3-Phase Base Impedance & Base Current", "eq": "Z_base = (kV_base)² / MVA_base  (Ω)\nI_base = MVA_base / (√3 × kV_base)  (kA)" },
+        { "name": "Per-Unit Change of Base (BUET Favorite!)", "eq": "Z_pu(new) = Z_pu(old) × (kV_old / kV_new)² × (MVA_new / MVA_old)" },
+        { "name": "3-Phase Short-Circuit Fault MVA & Current", "eq": "Fault MVA = MVA_base / X_th(pu)\nI_fault(pu) = V_prefault(pu) / X_th(pu)  |  I_fault(kA) = Fault MVA / (√3 × kV_base)" },
+        { "name": "Symmetrical Components Transformation (a = 1∠120°)", "eq": "I_a = I_a0 + I_a1 + I_a2  |  I_n = I_a + I_b + I_c = 3 I_a0\n1 + a + a² = 0  |  a³ = 1" },
+        { "name": "SLG & LL Fault Current Equations (Bolted)", "eq": "SLG: I_f = 3 V_f / (Z_1 + Z_2 + Z_0 + 3 Z_n)\nLL: |I_f| = √3 V_f / |Z_1 + Z_2|  (= 0.866 × I_f(3ph) when Z_1 = Z_2)" }
+      ],
+      "workedExamples": [
+        {
+          "title": "Worked Example 1: Comparing 3-Phase, SLG & LL Fault Currents on a Solidly Grounded Alternator",
+          "problem": "A 50 MVA, 11 kV, solidly grounded Y-connected alternator has X_1 = 0.25 pu, X_2 = 0.20 pu, and X_0 = 0.05 pu. Assuming no-load prefault voltage V_f = 1.0∠0° pu, calculate the fault currents in pu and in kA for: (a) 3-phase symmetrical fault, (b) Single line-to-ground (SLG) fault, and (c) Line-to-line (LL) fault at its terminals.",
+          "steps": "Given:\nMVA_base = 50 MVA, kV_base = 11 kV, X_1 = 0.25 pu, X_2 = 0.20 pu, X_0 = 0.05 pu, V_f = 1.0 pu.\n\nStep 1 (Base Current):\nI_base = MVA_base / (√3 × kV_base) = 50 / (1.73205 × 11) = 50 / 19.0526 = 2.624 kA.\n\nStep 2 (3-Phase Symmetrical Fault — LLL):\n|I_f(LLL)| = V_f / X_1 = 1.0 / 0.25 = 4.0 pu.\nActual Current = 4.0 × 2.624 = 10.50 kA.\n\nStep 3 (Single Line-to-Ground Fault — SLG):\nX_total = X_1 + X_2 + X_0 = 0.25 + 0.20 + 0.05 = 0.50 pu.\n|I_a1| = V_f / X_total = 1.0 / 0.50 = 2.0 pu.\n|I_f(SLG)| = 3 × |I_a1| = 3 × 2.0 = 6.0 pu.\nActual Current = 6.0 × 2.624 = 15.75 kA (Notice: Exceeds 3-phase fault!).\n\nStep 4 (Line-to-Line Fault — LL):\n|I_a1| = V_f / (X_1 + X_2) = 1.0 / (0.25 + 0.20) = 1.0 / 0.45 = 2.222 pu.\n|I_f(LL)| = √3 × |I_a1| = 1.732 × 2.222 = 3.849 pu.\nActual Current = 3.849 × 2.624 = 10.10 kA.\n\nAnswer: LLL = 4.0 pu (10.50 kA), SLG = 6.0 pu (15.75 kA), LL = 3.85 pu (10.10 kA)."
+        },
+        {
+          "title": "Worked Example 2: Multi-Zone Per-Unit Reactance Diagram & 132 kV Bus Fault Current",
+          "problem": "A 50 MVA, 11 kV generator (X = 0.15 pu) feeds a 50 MVA, 11/132 kV step-up transformer (X = 0.10 pu), which connects to a 132 kV transmission line having reactance X_line = 34.85 Ω. Using a common base of 100 MVA and 11 kV on the generator side, calculate the 3-phase Fault MVA and Fault Current (in A) at the receiving end of the 132 kV line.",
+          "steps": "Given:\nCommon Base: MVA_base = 100 MVA; Gen zone kV_base = 11 kV; Line zone kV_base = 132 kV.\n\nStep 1 (Generator & Transformer Reactances on New 100 MVA Base):\nX_gen(new) = 0.15 × (11/11)² × (100/50) = 0.15 × 2 = 0.30 pu.\nX_tx(new) = 0.10 × (132/132)² × (100/50) = 0.10 × 2 = 0.20 pu.\n\nStep 2 (Convert Transmission Line Ω to Per-Unit):\nZ_base(132 kV) = (kV_base)² / MVA_base = (132)² / 100 = 17,424 / 100 = 174.24 Ω.\nX_line(pu) = X_line(Ω) / Z_base = 34.85 / 174.24 = 0.20 pu.\n\nStep 3 (Total Thevenin Reactance at Receiving End):\nX_th(pu) = X_gen + X_tx + X_line = 0.30 + 0.20 + 0.20 = 0.70 pu.\n\nStep 4 (3-Phase Fault MVA & Fault Current):\nFault MVA = MVA_base / X_th(pu) = 100 / 0.70 = 142.86 MVA.\nI_fault = Fault MVA / (√3 × kV_base) = 142.86 / (1.73205 × 132) = 142.86 / 228.63 = 0.6248 kA ≈ 625 A.\n\nAnswer: X_th = 0.70 pu, Fault MVA = 142.86 MVA, I_fault = 625 A."
+        }
       ],
       "setterTraps": [
         "BUET Trap #1 (Change of Base Squares): Change of Base ফর্মুলায় Voltage অনুপাতের ওপর Square (kV_old / kV_new)² থাকে, কিন্তু MVA অনুপাতে Square থাকে না — তাড়াহুড়োয় অনেকেই MVA-তেও square দিয়ে ভুল করে!",
         "PGCB Trap #2 (Zero Sequence in LL Fault): Line-to-Line (L-L) ফল্টে গ্রাউন্ড সংযুক্ত না থাকায় Zero-sequence current (I_a0) সর্বদা শূন্য (0)!",
-        "Power Trap #3 (Transformer pu Impedance): কোনো ট্রান্সফরমারের Per-Unit ইম্পিড্যান্স HV সাইড এবং LV সাইড — উভয় দিক থেকেই হুবহু সমান!"
+        "Power Trap #3 (Transformer pu Impedance): কোনো ট্রান্সফরমারের Per-Unit ইম্পিড্যান্স HV সাইড এবং LV সাইড — উভয় দিক থেকেই হুবহু সমান!",
+        "BUET Trap #4 (3 Z_n Factor): নিউট্রাল গ্রাউন্ডিং রিঅ্যাক্টর Z_n বা ফল্ট ইম্পিড্যান্স Z_f-কে Zero-Sequence নেটওয়ার্কে বসানোর সময় ৩ গুণ (3 Z_n এবং 3 Z_f) করতে ভুলবেন না!"
       ],
-      "uncommonFramework": "যেকোনো Per-Unit Fault অঙ্ক সমাধানের ৪ ধাপ: (১) পুরো সিস্টেমের জন্য একটি কমন MVA_base ও প্রতিটি সেকশনের kV_base ঠিক করুন; (২) Change-of-Base সূত্র দিয়ে সব জেনারেটর, ট্রান্সফরমার ও লাইনের X_pu(new) বের করুন; (৩) ফল্ট পয়েন্ট থেকে সমতুল্য X_th(pu) নির্ণয় করুন; (৪) Fault MVA = MVA_base / X_th(pu) এবং I_fault = Fault MVA / (√3 × kV_base)।",
+      "uncommonFramework": "যেকোনো Per-Unit ও Fault অঙ্ক সমাধানের ৪ ধাপ:\nধাপ ১: পুরো সিস্টেমের জন্য একটি কমন MVA_base এবং ট্রান্সফরমার টার্নস-রেশিও ধরে প্রতিটি জোনের kV_base লিখে ফেলুন।\nধাপ ২: Change-of-Base সূত্র দিয়ে সব জেনারেটর, ট্রান্সফরমার ও (Z_Ω / Z_base দিয়ে) লাইনের X_pu(new) বের করুন।\nধাপ ৩: ফল্ট পয়েন্ট থেকে Positive/Negative/Zero-sequence Thevenin রিঅ্যাক্ট্যান্স নির্ণয় করুন।\nধাপ ৪: ফল্টের ধরন অনুযায়ী (LLL: 1/X_1; SLG: 3/(X_1+X_2+X_0); LL: √3/(X_1+X_2)) I_fault(pu) বের করে I_base দিয়ে গুণ করে kA-তে রূপান্তর করুন।",
       "mcqs": [
         {
           "q": "A 50 MVA, 11 kV generator has a subtransient reactance of 0.2 pu. What is its reactance on a new base of 100 MVA and 11 kV?",
           "options": ["0.1 pu", "0.2 pu", "0.4 pu", "0.8 pu"],
           "ans": 2,
           "examTag": "PGCB / BUET AE",
-          "exp": "X_new = X_old × (kV_old/kV_new)² × (MVA_new/MVA_old) = 0.2 × (11/11)² × (100/50) = 0.2 × 2 = 0.4 pu."
+          "exp": "Given: X_old = 0.2 pu, MVA_old = 50, MVA_new = 100, kV_old = kV_new = 11 kV.\nFormula: X_new = X_old × (kV_old / kV_new)² × (MVA_new / MVA_old).\nCalculation: X_new = 0.2 × (11/11)² × (100/50) = 0.2 × 1 × 2 = 0.4 pu."
         },
         {
           "q": "Which type of fault occurs MOST frequently in overhead power transmission systems?",
           "options": ["Three-phase symmetrical fault", "Single line-to-ground (SLG) fault", "Line-to-line (LL) fault", "Double line-to-ground (DLG) fault"],
           "ans": 1,
           "examTag": "BPDB / DESCO / BCS Tech",
-          "exp": "Single Line-to-Ground (SLG) faults account for ~70% of all overhead line faults, while 3-phase faults (~5%) are the most severe."
+          "exp": "Overhead line fault distribution:\n- SLG: ~70% (Most frequent!)\n- LL: ~15%\n- DLG: ~10%\n- 3-Phase Symmetrical (LLL): ~5% (Least frequent, generally most severe)."
         },
         {
           "q": "For a Line-to-Line (L-L) fault without ground involvement, the zero-sequence current I_a0 is:",
           "options": ["Equal to positive sequence current", "Zero", "Three times fault current", "Infinite"],
           "ans": 1,
           "examTag": "BUET / PGCB",
-          "exp": "Zero-sequence current only flows when there is a path to ground/neutral. In an ungrounded L-L fault, I_a0 = 0."
+          "exp": "Zero-sequence current I_a0 = (I_a + I_b + I_c)/3 can only flow if there is a return path to ground/neutral.\nIn an ungrounded LL fault, I_a = 0 and I_b = -I_c → I_a + I_b + I_c = 0 → I_a0 = 0."
         },
         {
           "q": "If the equivalent Thevenin reactance at a 132 kV bus on a 100 MVA base is j0.25 pu, what is the 3-phase Fault MVA?",
           "options": ["25 MVA", "100 MVA", "250 MVA", "400 MVA"],
           "ans": 3,
           "examTag": "PGCB / DPDC",
-          "exp": "Fault MVA = MVA_base / X_th(pu) = 100 / 0.25 = 400 MVA."
+          "exp": "Given: MVA_base = 100 MVA, X_th(pu) = 0.25 pu.\nFormula: Fault MVA = MVA_base / X_th(pu).\nCalculation: Fault MVA = 100 / 0.25 = 400 MVA."
+        },
+        {
+          "q": "What is the base impedance Z_base (in Ohms) for a 132 kV transmission line on a 100 MVA three-phase base?",
+          "options": ["132 Ω", "174.24 Ω", "17.42 Ω", "1320 Ω"],
+          "ans": 1,
+          "examTag": "PGCB / BUET AE",
+          "exp": "Given: kV_base = 132 kV, MVA_base = 100 MVA.\nFormula: Z_base = (kV_base)² / MVA_base.\nCalculation: Z_base = (132)² / 100 = 17,424 / 100 = 174.24 Ω."
+        },
+        {
+          "q": "In symmetrical component analysis, where operator a = 1∠120°, what is the value of (1 + a + a²)?",
+          "options": ["1", "3", "0", "-1"],
+          "ans": 2,
+          "examTag": "BCS Tech / BUET",
+          "exp": "Given: a = 1∠120° = -0.5 + j0.866, a² = 1∠240° = -0.5 - j0.866.\nSum: 1 + (-0.5 + j0.866) + (-0.5 - j0.866) = 1 - 1 + j0 = 0."
+        },
+        {
+          "q": "A 11/132 kV, 50 MVA power transformer has a leakage reactance of 0.12 pu referred to its LV side. What is its per-unit reactance referred to its HV side?",
+          "options": ["0.01 pu", "0.12 pu", "1.44 pu", "17.28 pu"],
+          "ans": 1,
+          "examTag": "PGCB / BPDB",
+          "exp": "Key property of Per-Unit system:\nAlthough ohmic reactance changes by turns ratio squared (a²), Z_base also changes by a²!\nTherefore, Z_pu(HV) = Z_pu(LV) = 0.12 pu identically."
+        },
+        {
+          "q": "When a Y-connected generator neutral is grounded through a reactance X_n, what impedance appears in its zero-sequence network?",
+          "options": ["X_n", "X_n / 3", "3 X_n", "0"],
+          "ans": 2,
+          "examTag": "BUET / PGCB",
+          "exp": "The neutral current is the sum of all three phase currents: I_n = I_a + I_b + I_c = 3 I_a0.\nVoltage drop across neutral reactance = I_n X_n = (3 I_a0) X_n = I_a0 (3 X_n).\nThus 3 X_n must be placed in series in the zero-sequence network."
+        },
+        {
+          "q": "At the terminals of a solidly grounded unloaded synchronous generator, the SLG fault current exceeds the 3-phase fault current whenever:",
+          "options": ["X_0 > X_1", "X_0 < X_1 (with X_2 ≈ X_1)", "X_0 = ∞", "X_1 = 0"],
+          "ans": 1,
+          "examTag": "BUET / BCS Tech",
+          "exp": "Compare currents: I_f(3ph) = 1/X_1 vs I_f(SLG) = 3/(X_1 + X_2 + X_0).\nIf X_2 ≈ X_1 and X_0 < X_1, then (X_1 + X_2 + X_0) < 3 X_1.\nHence 3/(X_1 + X_2 + X_0) > 1/X_1 → SLG fault current > 3-phase fault current!"
+        },
+        {
+          "q": "For a balanced 3-phase load drawing normal positive-sequence currents, the negative-sequence (I_a2) and zero-sequence (I_a0) components are:",
+          "options": ["Equal to I_a1", "Both zero", "Infinite", "Shifted by 90°"],
+          "ans": 1,
+          "examTag": "DESCO / BREB",
+          "exp": "By definition, a balanced positive-sequence set consists strictly of Positive-Sequence components.\nNegative-sequence (I_a2) and Zero-sequence (I_a0) components are identically ZERO (they appear only during unbalance or faults)."
         }
       ],
       "written": [
         {
           "title": "BUET / PGCB Classic Written — Per-Unit Base Conversion & 3-Phase Fault Current",
-          "question": "A 20 MVA, 11 kV generator (X = 0.15 pu) feeds a 132 kV bus through a 25 MVA, 11/132 kV transformer (X = 0.10 pu). Using a common base of 100 MVA and 11 kV on the generator side, calculate the 3-phase fault MVA and fault current (in kA) for a bolted 3-phase fault on the 132 kV bus.",
-          "solution": "Common Base: MVA_base = 100 MVA, kV_base(gen) = 11 kV, kV_base(HV) = 132 kV.\n\nStep 1 (Convert Reactances to New Base):\nX_gen(new) = 0.15 × (11/11)² × (100/20) = 0.15 × 5 = 0.75 pu.\nX_tx(new) = 0.10 × (132/132)² × (100/25) = 0.10 × 4 = 0.40 pu.\n\nStep 2 (Total Thevenin Reactance at 132 kV Bus):\nX_th = X_gen(new) + X_tx(new) = 0.75 + 0.40 = 1.15 pu.\n\nStep 3 (3-Phase Fault MVA & Fault Current):\nFault MVA = MVA_base / X_th = 100 / 1.15 = 86.96 MVA.\nI_fault = Fault MVA / (√3 × kV_base) = 86.96 / (1.732 × 132) = 86.96 / 228.63 ≈ 0.380 kA = 380.4 A."
+          "question": "A 20 MVA, 11 kV generator (X = 0.15 pu) feeds a 132 kV bus through a 25 MVA, 11/132 kV transformer (X = 0.10 pu). Using a common base of 100 MVA and 11 kV on the generator side, calculate the 3-phase fault MVA and fault current (in A) for a bolted 3-phase fault on the 132 kV bus.",
+          "solution": "Common Base:\nMVA_base = 100 MVA, kV_base(gen) = 11 kV, kV_base(HV) = 132 kV.\n\nStep 1 (Convert Reactances to Common 100 MVA Base):\nX_gen(new) = 0.15 × (11/11)² × (100/20) = 0.15 × 5 = 0.75 pu.\nX_tx(new) = 0.10 × (132/132)² × (100/25) = 0.10 × 4 = 0.40 pu.\n\nStep 2 (Total Thevenin Reactance at 132 kV Bus):\nX_th = X_gen(new) + X_tx(new) = 0.75 + 0.40 = 1.15 pu.\n\nStep 3 (3-Phase Fault MVA & Fault Current):\nFault MVA = MVA_base / X_th = 100 / 1.15 = 86.96 MVA.\nI_fault = Fault MVA / (√3 × kV_base) = 86.96 / (1.73205 × 132) = 86.96 / 228.63 = 0.3804 kA = 380.4 A.\n\nAnswer: Fault MVA = 86.96 MVA, I_fault = 380.4 A."
+        },
+        {
+          "title": "BUET / PGCB Written — Neutral Grounding Reactor Sizing to Limit SLG Fault Current",
+          "question": "A 100 MVA, 11 kV, 3-phase Y-connected alternator has X_1 = 0.20 pu, X_2 = 0.20 pu, and X_0 = 0.05 pu. Calculate the inductive reactance X_n (in pu and in Ohms) to be connected in its neutral-to-ground path so that the SLG fault current at its terminals does not exceed the 3-phase symmetrical fault current.",
+          "solution": "Given:\nMVA_base = 100 MVA, kV_base = 11 kV, X_1 = 0.20 pu, X_2 = 0.20 pu, X_0 = 0.05 pu.\n\nStep 1 (3-Phase Symmetrical Fault Current in pu):\nI_f(3ph) = V_f / X_1 = 1.0 / 0.20 = 5.0 pu.\n\nStep 2 (SLG Fault Current Expression with Neutral Reactance X_n):\nRemember: Neutral impedance appears as 3 X_n in the zero-sequence network!\nI_f(SLG) = 3 V_f / (X_1 + X_2 + X_0 + 3 X_n).\n\nStep 3 (Equate I_f(SLG) = I_f(3ph) = 5.0 pu):\n3 / (0.20 + 0.20 + 0.05 + 3 X_n) = 5.0\n0.45 + 3 X_n = 3 / 5.0 = 0.60\n3 X_n = 0.60 - 0.45 = 0.15\nX_n(pu) = 0.05 pu.\n\nStep 4 (Convert X_n to Ohms):\nZ_base = (kV_base)² / MVA_base = 11² / 100 = 121 / 100 = 1.21 Ω.\nX_n(Ω) = X_n(pu) × Z_base = 0.05 × 1.21 = 0.0605 Ω.\n\nAnswer: X_n = 0.05 pu = 0.0605 Ω."
+        },
+        {
+          "title": "BCS Technical Written — Advantages of Per-Unit System & Zero-Sequence Behavior of Y-Δ Transformers",
+          "question": "List five major advantages of using the Per-Unit (pu) system in power system analysis, and explain why a Delta winding blocks zero-sequence current from passing into the connected transmission line.",
+          "solution": "Part 1 — Five Advantages of Per-Unit System:\n1. Eliminates Transformer Turns Ratios: All voltage zones collapse into a single impedance diagram without ideal transformers.\n2. Equal HV & LV Impedance: A transformer's pu impedance is identical whether referred to its HV or LV winding.\n3. Removes √3 Factors: Three-phase formulas become identical to single-phase formulas (S_pu = V_pu I_pu*).\n4. Narrow Standard Range: Equipment pu parameters fall in predictable narrow bands regardless of MVA rating, making errors easy to spot.\n5. Ideal for Digital Computation: Prevents numerical scaling/overflow issues in Load Flow and Short-Circuit software (ETAP, PSSE).\n\nPart 2 — Why Delta Winding Blocks Zero-Sequence Current:\n- Zero-sequence currents (I_a0, I_b0, I_c0) are equal in magnitude and IN-PHASE across all three phases.\n- In a Delta-connected winding, these three in-phase currents can circulate freely inside the closed Delta loop (providing a balancing MMF path).\n- However, at every line terminal of the Delta, line current is the difference of two phase currents (I_A = I_ab - I_ca = I_0 - I_0 = 0)!\n- Thus zero-sequence currents are completely trapped inside the Delta loop and CANNOT flow into the external 3-phase lines."
         }
       ]
     },
     {
-      "id": "transmission-protection-plants",
-      "title": "2. Transmission Lines, Ferranti Effect, Protection Relays & Load Factor",
-      "textbook": "Hadi Saadat Ch. 5 • V.K. Mehta Principles of Power System",
-      "basicsBn": "দীর্ঘ ট্রান্সমিশন লাইন যখন No-Load বা হালকা লোডে চলে, তখন লাইনের শান্ট ক্যাপাসিট্যান্সের চার্জিং কারেন্টের কারণে Receiving-End ভোল্টেজ Sending-End ভোল্টেজের চেয়ে বেশি হয়ে যায় — একেই Ferranti Effect বলে। পাওয়ার সিস্টেমে গ্রিড সুরক্ষার জন্য Distance/Mho Relay (ট্রান্সমিশন লাইন), Differential Relay (জেনারেটর ও ট্রান্সফরমার), ও Buchholz Relay (অয়েল-ইমার্সড ট্রান্সফরমারের অভ্যন্তরীণ ফল্ট)-এর ব্যবহার পরীক্ষায় বারবার আসে।",
+      "id": "transmission-lines-load-flow",
+      "title": "2. Transmission Lines, ABCD Parameters, Ferranti Effect, Corona & Power Plant Economics",
+      "textbook": "Hadi Saadat Ch. 4–5, 7 • V.K. Mehta Principles of Power System",
+      "basicsBn": "পাওয়ার জেনারেশন স্টেশন (যেমন পায়রা বা আশুগঞ্জ) থেকে শত শত কিলোমিটার দূরে লোড সেন্টারে (ঢাকা/চট্টগ্রাম) বিদ্যুৎ পাঠাতে High-Voltage AC (132/230/400 kV) ও HVDC (ভেড়ামারা ইন্টারকানেক্টর) ট্রান্সমিশন লাইন ব্যবহৃত হয় — কারণ ভোল্টেজ বাড়ালে একই পাওয়ারের জন্য কারেন্ট কমে এবং লাইন লস (I²R ∝ 1/V²) নাটকীয়ভাবে হ্রাস পায়! দৈর্ঘ্য অনুযায়ী ট্রান্সমিশন লাইনকে Short (< 80 km), Medium (80–250 km) এবং Long (> 250 km) ভাগে ভাগ করে ABCD প্যারামিটার দিয়ে মডেল করা হয়। দীর্ঘ লাইনে নো-লোড বা হালকা লোডে শান্ট ক্যাপাসিট্যান্সের চার্জিং কারেন্টের কারণে রিসিভিং-এন্ড ভোল্টেজ সেন্ডিং-এন্ড ভোল্টেজের চেয়ে বেড়ে যায় (Ferranti Effect), যা Shunt Reactor বসিয়ে নিয়ন্ত্রণ করা হয়। এছাড়া পাওয়ার প্ল্যান্ট অর্থনীতিতে Load Factor, Diversity Factor ও Equal Incremental Cost (Economic Dispatch) অত্যন্ত গুরুত্বপূর্ণ।",
+      "sections": [
+        {
+          "heading": "2.1 Why High-Voltage Transmission & Short/Medium/Long Line Models (ABCD)",
+          "body": "যেকোনো ট্রান্সমিশন লাইনকে একটি টু-পোর্ট নেটওয়ার্ক হিসেবে লেখা যায়: V_S = A V_R + B I_R এবং I_S = C V_R + D I_R। সব প্যাসিভ ট্রান্সমিশন লাইন Symmetrical (A = D) এবং Reciprocal (AD - BC = 1)। শর্ট লাইনে (< 80 km) শান্ট ক্যাপাসিট্যান্স নগণ্য ধরা হয় (C = 0), মিডিয়াম লাইনে (80–250 km) ক্যাপাসিট্যান্সকে মাঝখানে (Nominal-T) বা দুই প্রান্তে (Nominal-π) কেন্দ্রীভূত ধরা হয়, আর লং লাইনে (> 250 km) ডিস্ট্রিবিউটেড হাইপারবোলিক প্যারামিটার (A = cosh(γl), B = Z_c sinh(γl)) ব্যবহার করা হয়।",
+          "bullets": [
+            "Copper Volume vs Voltage: নির্দিষ্ট পাওয়ার ও নির্দিষ্ট লাইন লসের জন্য প্রয়োজনীয় কন্ডাক্টর ভলিউম ∝ 1 / (V² cos²θ) — অর্থাৎ ভোল্টেজ দ্বিগুণ করলে তারের খরচ ৪ গুণ কমে!",
+            "Surge Impedance & SIL: লসলেস লাইনের Surge Impedance Z_c = √(L/C) (ওভারহেড লাইনে ~400 Ω, আন্ডারগ্রাউন্ড কেবলে ~40 Ω)। যখন লোড SIL = V_L² / Z_c-এর সমান হয়, তখন লাইন নিজে যত Q শোষণ করে ঠিক তত Q উৎপন্ন করে → সারা লাইনে ভোল্টেজ ফ্ল্যাট থাকে!",
+            "Real Power Flow Over Transmission Line: P = (V_S V_R / X) sinδ — তাই লাইনের রিয়েল পাওয়ার ফ্লো নির্ভর করে ভোল্টেজ অ্যাঙ্গেল δ-এর ওপর, আর রিঅ্যাকটিভ পাওয়ার (Q) ফ্লো নির্ভর করে ভোল্টেজ ম্যাগনিচুডের পার্থক্যের (V_S - V_R) ওপর!"
+          ]
+        },
+        {
+          "heading": "2.2 Ferranti Effect, Skin Effect, Proximity Effect & Corona Discharge",
+          "body": "হালকা লোডে দীর্ঘ লাইনের ক্যাপাসিটিভ চার্জিং কারেন্ট (I_c) ভোল্টেজের চেয়ে ৯০° এগিয়ে থাকায় লাইনের সিরিজ ইন্ডাক্ট্যান্সে (jωL) একটি নেগেটিভ ভোল্টেজ ড্রপ তৈরি করে, যার ফলে |V_R| > |V_S| (Ferranti Effect) ঘটে। অপরদিকে AC কারেন্ট কন্ডাক্টরের কেন্দ্রের বদলে বাইরের পৃষ্ঠের কাছাকাছি দিয়ে প্রবাহিত হতে চায় (Skin Effect, δ ∝ 1/√f), ফলে AC রেজিস্ট্যান্স DC রেজিস্ট্যান্সের চেয়ে বেশি হয়।",
+          "bullets": [
+            "Ferranti Effect Remedy: রাতের হালকা লোডে 230/400 kV সাবস্টেশনে Shunt Reactor (ইন্ডাক্টর) যুক্ত করে অতিরিক্ত লিডিং চার্জিং কারেন্ট শোষণ করা হয়।",
+            "Corona Discharge: কন্ডাক্টরের পৃষ্ঠের ইলেকট্রিক ফিল্ড বাতাসের ডাই-ইলেকট্রিক স্ট্রেন্থ (30 kV/cm peak বা 21.2 kV/cm rms) ছাড়িয়ে গেলে বাতাস আয়োনাইজড হয়ে বেগুনি আভা, হিসিং শব্দ, ওজোন গ্যাস ও পাওয়ার লস (P_c ∝ (f+25)(V - V_c)²) তৈরি করে!",
+            "Bundled Conductors (230/400 kV PGCB): প্রতি ফেজে ২ বা ৪টি সাব-কন্ডাক্টর স্পেসার দিয়ে জুড়ে দিলে কার্যকর ব্যাসার্ধ (GMR) বাড়ে → লাইন ইন্ডাক্ট্যান্স কমে (SIL ও ট্রান্সমিশন ক্ষমতা বাড়ে!) এবং পৃষ্ঠের ইলেকট্রিক ফিল্ড কমে Corona লস হ্রাস পায়।"
+          ]
+        },
+        {
+          "heading": "2.3 Overhead Line Insulators, String Efficiency & Sag-Tension",
+          "body": "হাই-ভোল্টেজ টাওয়ারে সাসপেনশন ইনসুলেটর ডিস্কগুলো সিরিজে ঝোলানো থাকে। প্রতিটি ডিস্কের নিজস্ব ক্যাপাসিট্যান্স (C) ছাড়াও পিন ও ধাতব টাওয়ারের মাঝে Shunt Capacitance (C_1 = m·C) থাকে, যার ফলে সব ডিস্কে ভোল্টেজ সমানভাবে ভাগ হয় না — কন্ডাক্টরের সবচেয়ে কাছের নিচের ডিস্কটির ওপর সর্বোচ্চ ভোল্টেজ চাপ পড়ে!",
+          "bullets": [
+            "String Efficiency: η = V_phase / (n × V_bottom) × 100% — এটি বাড়াতে Grading Ring (Guard Ring) ব্যবহার করা হয়।",
+            "Conductor Sag Formula: সমান উচ্চতার টাওয়ারের মাঝে ঝুলন্ত তারের স্যাগ S = (w L²) / (8 T), যেখানে w = প্রতি মিটার ওজন, L = স্প্যান দৈর্ঘ্য, T = টেনশন।",
+            "ACSR Conductor: Aluminum Conductor Steel Reinforced — বাইরের অ্যালুমিনিয়াম তড়িৎ পরিবহন করে (হালকা ও সস্তা), আর ভেতরের স্টিল কোর টেনসাইল স্ট্রেংথ জোগায়!"
+          ]
+        },
+        {
+          "heading": "2.4 Power Plant Factors & Economic Load Dispatch (BPDB Generation)",
+          "body": "বিদ্যুৎকেন্দ্রের অর্থনৈতিক দক্ষতা মাপতে তিনটি অনুপাত ব্যবহৃত হয়: Load Factor (Avg Load / Max Demand ≤ 1), Demand Factor (Max Demand / Connected Load ≤ 1), এবং Diversity Factor (Sum of Individual Max Demands / Simultaneous Max Demand > 1)। একাধিক জেনারেটিং ইউনিট একসাথে চালালে মোট জ্বালানি খরচ সর্বনিম্ন করতে প্রতিটি ইউনিটের Incremental Fuel Cost সমান রাখতে হয় (dC_1/dP_1 = dC_2/dP_2 = λ)!",
+          "bullets": [
+            "Why Diversity Factor > 1 Is Good: বিভিন্ন গ্রাহকের পিক চাহিদা একসাথে না হওয়ায় (যেমন দিনে অফিস, রাতে বাসাবাড়ি) স্টেশনের সম্মিলিত পিক লোড কমে → কম ইনস্টলড ক্যাপাসিটিতে বেশি গ্রাহককে সেবা দেওয়া যায়!",
+            "Base Load vs Peak Load Plants: পারমাণবিক (রূপপুর) ও কয়লা (পায়রা/রামপাল) হলো Base Load প্ল্যান্ট (২৪ ঘণ্টা চলে, কম অপারেটিং খরচ); আর গ্যাস টারবাইন ও পাম্পড-হাইড্রো হলো Peak Load প্ল্যান্ট (দ্রুত স্টার্ট-স্টপ করা যায়)।"
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "title": "Short vs Medium vs Long Transmission Line Classification",
+          "headers": ["Parameter", "Short Line", "Medium Line (Nominal-T / π)", "Long Line (Distributed)"],
+          "rows": [
+            ["Line Length", "< 80 km", "80 km – 250 km", "> 250 km"],
+            ["Operating Voltage", "< 20 kV (e.g., 11 kV)", "20 kV – 100 kV (e.g., 33/66 kV)", "> 100 kV (132 / 230 / 400 kV)"],
+            ["Shunt Capacitance (Y)", "Neglected (C = 0)", "Lumped (T or π network)", "Uniformly Distributed along length"],
+            ["ABCD Parameters", "A = D = 1, B = Z, C = 0", "Nominal-π: A = D = 1 + YZ/2, B = Z, C = Y(1 + YZ/4)", "A = D = cosh(γl), B = Z_c sinh(γl), C = (1/Z_c)sinh(γl)"]
+          ]
+        },
+        {
+          "title": "Power Plant Economics Factors Summary",
+          "headers": ["Factor", "Formula", "Typical Value", "Economic Significance"],
+          "rows": [
+            ["Load Factor (LF)", "Average Load / Maximum Demand", "< 1 (e.g., 0.5–0.8)", "Higher LF → Lower cost per kWh generated"],
+            ["Demand Factor (DF)", "Maximum Demand / Connected Load", "< 1", "Helps size substation transformer capacity"],
+            ["Diversity Factor", "Σ(Individual Max Demands) / Station Max Demand", "ALWAYS > 1!", "Higher Diversity → Smaller plant needed, lower tariff"],
+            ["Plant Capacity Factor", "Average Load / Installed Plant Capacity", "< LF (< 1)", "Indicates reserve capacity = Installed - Max Demand"]
+          ]
+        }
+      ],
       "formulas": [
-        { "name": "Transmission Line ABCD Constants", "eq": "Symmetrical: A = D  |  Reciprocal: AD - BC = 1  |  Short Line: A=1, B=Z, C=0, D=1" },
-        { "name": "Surge Impedance & SIL", "eq": "Z_c = √(L/C) (≈ 400 Ω Overhead, ≈ 40 Ω Cable)  |  SIL = V_L² / Z_c (MW)" },
-        { "name": "Skin Effect & Corona", "eq": "Skin Depth δ ∝ 1/√f (Zero in DC!)  |  Bundled Conductors reduce GMR/Inductance & Corona" },
-        { "name": "Load Factor, Demand & Diversity Factor", "eq": "LF = Avg Load / Max Demand (≤ 1)  |  DF = Max Demand / Connected Load (≤ 1)  |  Diversity Factor > 1" },
-        { "name": "Economic Dispatch (No Loss)", "eq": "Equal Incremental Cost: dC_1/dP_1 = dC_2/dP_2 = λ" }
+        { "name": "Transmission Line ABCD & Reciprocity", "eq": "V_S = A V_R + B I_R  |  I_S = C V_R + D I_R\nSymmetrical: A = D  |  Reciprocal: A·D - B·C = 1" },
+        { "name": "Surge Impedance & SIL (Lossless Line)", "eq": "Z_c = √(L / C)  (≈ 400 Ω Overhead, ≈ 40 Ω Cable)\nSIL = V_L² / Z_c  (MW, with V_L in kV)" },
+        { "name": "Short Line Voltage Regulation & Real Power Transfer", "eq": "%VR ≈ [I (R cosθ ± X sinθ) / V_R] × 100%  (+ Lagging, - Leading)\nP_transfer = (V_S · V_R / X) · sinδ  (Lossless line)" },
+        { "name": "String Efficiency & Conductor Sag", "eq": "String Efficiency η = [V_phase / (n × V_bottom)] × 100%\nSag (equal towers): S = (w · L²) / (8 · T)  (m)" },
+        { "name": "Power Plant Factors & Annual Energy", "eq": "Annual Energy (MWh) = Avg Load (MW) × 8,760 hrs\nLoad Factor = Avg Load / Max Demand  |  Reserve Capacity = Installed Cap - Max Demand" },
+        { "name": "Economic Dispatch (Lossless Grid)", "eq": "dC_1 / dP_1 = dC_2 / dP_2 = ... = λ  (Equal Incremental Cost)\nSubject to: P_1 + P_2 + ... = P_Demand" }
+      ],
+      "workedExamples": [
+        {
+          "title": "Worked Example 1: 33 kV Short Sub-Transmission Line Voltage Regulation & Efficiency",
+          "problem": "A 3-phase, 50 Hz, 33 kV short transmission line has per-phase resistance R = 2 Ω and reactance X = 5 Ω. It delivers 6 MW at 0.8 lagging PF to a DESCO substation at 33 kV (line-to-line). Calculate: (a) Line current I, (b) Approximate sending-end voltage V_S and % Voltage Regulation, and (c) Transmission efficiency.",
+          "steps": "Given:\nV_RL = 33 kV → V_R(ph) = 33,000 / √3 = 19,052.6 V; P = 6 MW = 6,000 kW; cosθ = 0.8 (sinθ = 0.6); R = 2 Ω/ph; X = 5 Ω/ph.\n\nStep 1 (Line Current I):\nI = P / (√3 × V_RL × cosθ) = 6,000,000 / (1.73205 × 33,000 × 0.8)\nI = 6,000,000 / 45,726.1 = 131.22 A.\n\nStep 2 (Per-Phase Voltage Drop & % Voltage Regulation):\nΔV ≈ I (R cosθ + X sinθ) = 131.22 × (2 × 0.8 + 5 × 0.6)\nΔV = 131.22 × (1.6 + 3.0) = 131.22 × 4.6 = 603.6 V.\nV_S(ph) ≈ V_R(ph) + ΔV = 19,052.6 + 603.6 = 19,656.2 V  (Line-to-line V_SL ≈ 34.05 kV).\n%VR = (ΔV / V_R(ph)) × 100% = (603.6 / 19,052.6) × 100% = 3.17%.\n\nStep 3 (3-Phase Line Loss & Transmission Efficiency):\nP_loss = 3 × I² × R = 3 × (131.22)² × 2 = 6 × 17,218.7 = 103.31 kW = 0.1033 MW.\nη = [P_out / (P_out + P_loss)] × 100% = [6.0 / (6.0 + 0.1033)] × 100% = 98.31%.\n\nAnswer: I = 131.2 A, V_SL = 34.05 kV, %VR = 3.17%, η = 98.31%."
+        },
+        {
+          "title": "Worked Example 2: Economic Load Dispatch of Two Generating Units (Hadi Saadat Ch. 7)",
+          "problem": "Two thermal generating units have incremental fuel cost curves:\ndC_1/dP_1 = 0.2 P_1 + 40 (Tk/MWh)\ndC_2/dP_2 = 0.3 P_2 + 30 (Tk/MWh)\nNeglecting transmission losses, determine the optimal economic load sharing (P_1 and P_2) and system incremental cost λ to supply a total load demand of 250 MW.",
+          "steps": "Given:\nIC_1 = 0.2 P_1 + 40; IC_2 = 0.3 P_2 + 30; Total Demand P_D = P_1 + P_2 = 250 MW.\n\nStep 1 (Apply Equal Incremental Cost Criterion):\ndC_1 / dP_1 = dC_2 / dP_2 = λ\n0.2 P_1 + 40 = 0.3 P_2 + 30\n0.2 P_1 - 0.3 P_2 = -10\nMultiply by 10: 2 P_1 - 3 P_2 = -100   --- (Eq. 1)\n\nStep 2 (Substitute P_1 = 250 - P_2 into Eq. 1):\n2(250 - P_2) - 3 P_2 = -100\n500 - 2 P_2 - 3 P_2 = -100\n5 P_2 = 600  →  P_2 = 120 MW.\n\nStep 3 (Find P_1 and Verify λ):\nP_1 = 250 - 120 = 130 MW.\nCheck λ_1 = 0.2(130) + 40 = 26 + 40 = 66 Tk/MWh.\nCheck λ_2 = 0.3(120) + 30 = 36 + 30 = 66 Tk/MWh (Exact Match!).\n\nAnswer: P_1 = 130 MW, P_2 = 120 MW, λ = 66 Tk/MWh."
+        }
       ],
       "setterTraps": [
         "BUET Trap #1 (Diversity Factor > 1): Load Factor ও Demand Factor সর্বদা ≤ 1 হয়, কিন্তু Diversity Factor সর্বদা > 1 হয় (Higher Diversity Factor → Lower generation cost)!",
-        "PGCB Trap #2 (Buchholz Relay): Buchholz Relay হলো গ্যাস-চালিত (Gas-actuated) রিলে যা কেবল Oil-immersed Transformer-এর ট্যাংক ও কনজারভেটরের মাঝে বসানো হয় — Dry-type ট্রান্সফরমারে কাজ করে না!",
-        "Power Trap #3 (CT Secondary Open): Current Transformer (CT)-এর সেকেন্ডারি কখনো Open রাখা যাবে না! Open রাখলে পুরো কারেন্ট magnetizing current হয়ে কোরে মারাত্মক হাই ভোল্টেজ তৈরি করে ইনসুলেশন পুড়িয়ে দেবে।"
+        "PGCB Trap #2 (Skin Effect in HVDC): HVDC লাইনে ফ্রিকোয়েন্সি শূন্য (f = 0) হওয়ায় কোনো Skin Effect, কোনো Inductance Drop এবং কোনো Ferranti Effect থাকে না!",
+        "BUET Trap #3 (Overhead vs Cable Surge Impedance): ওভারহেড লাইনের Z_c ≈ 400 Ω, কিন্তু আন্ডারগ্রাউন্ড কেবলের C অনেক বেশি হওয়ায় Z_c ≈ 40 Ω (প্রায় ১০ গুণ কম!)।",
+        "Power Trap #4 (Unit of Annual Hours): ১ বছরে সর্বদা 365 × 24 = 8,760 ঘণ্টা ধরতে হবে (8,000 বা 8,640 নয়!)।"
       ],
-      "uncommonFramework": "Protection বা Transmission থিওরি প্রশ্ন কমন না পড়লে সর্বদা ৩টি বাস্তব ইঞ্জিনিয়ারিং পয়েন্ট দিয়ে উত্তর সাজান: (১) Physical Cause (যেমন: Shunt Capacitance / Ionization / Flux Saturation), (২) Mathematical Relation (যেমন: V_R > V_S, δ ∝ 1/√f, AD-BC=1), এবং (৩) Practical Grid Remedy (Shunt Reactor, Bundled Conductor, SF6 Circuit Breaker)।",
+      "uncommonFramework": "ট্রান্সমিশন ও পাওয়ার প্ল্যান্ট অঙ্ক সমাধানের ৪ ধাপ:\nধাপ ১ (3-Phase Line): সবসময় আগে লাইন ভোল্টেজ V_L-কে √3 দিয়ে ভাগ করে Per-Phase ভোল্টেজ V_ph বের করুন এবং ৩-ফেজ লস = 3 I² R হিসাব করুন।\nধাপ ২ (Ferranti / ABCD): নো-লোডে I_R = 0 বসিয়ে V_R = V_S / A সূত্র দিয়ে সরাসরি ভোল্টেজ রাইজ বের করুন।\nধাপ ৩ (Power Plant): Max Demand × LF = Avg Load → × 8760 = Annual Energy; আর Installed Cap = Avg Load / PCF।\nধাপ ৪ (Economic Dispatch): dC_1/dP_1 = dC_2/dP_2 = λ এবং ΣP_i = P_D সমাধান করে প্রতি ইউনিটের সীমা (P_min ≤ P_i ≤ P_max) যাচাই করুন।",
       "mcqs": [
         {
           "q": "The Ferranti effect occurs on long transmission lines under no-load or light-load conditions mainly due to:",
           "options": ["Series resistance", "Line charging current through shunt capacitance", "Corona discharge", "Skin effect"],
           "ans": 1,
           "examTag": "PGCB / BPDB / BUET",
-          "exp": "Under light/no-load, capacitive charging current leads voltage and produces a voltage drop across line inductance that makes |V_R| > |V_S|. Compensated using shunt reactors."
-        },
-        {
-          "q": "Which protective relay is gas-actuated and installed between the main tank and conservator of an oil-immersed transformer?",
-          "options": ["Mho relay", "Buchholz relay", "Overcurrent relay", "Reverse power relay"],
-          "ans": 1,
-          "examTag": "DESCO / DPDC / BCS Tech",
-          "exp": "Buchholz relay detects gas bubbles produced by decomposition of transformer oil during incipient internal faults."
-        },
-        {
-          "q": "Why must the secondary winding of an energized Current Transformer (CT) NEVER be left open-circuited?",
-          "options": ["It causes zero flux", "Dangerously high voltage is induced across the open secondary", "Primary current becomes zero", "Frequency drops to zero"],
-          "ans": 1,
-          "examTag": "PGCB / BREB / BUET",
-          "exp": "With secondary open, there is no demagnetizing secondary MMF, so all primary current magnetizes the core into heavy saturation, inducing dangerously high peak voltages."
+          "exp": "Under no-load/light-load, the line draws leading capacitive charging current I_c.\nThis current flowing through series inductance L causes a voltage rise so that |V_R| > |V_S|.\nRemedy: Install Shunt Reactors at receiving end."
         },
         {
           "q": "Which power-plant factor is ALWAYS greater than unity (> 1) in a multi-consumer system?",
           "options": ["Load Factor", "Demand Factor", "Plant Capacity Factor", "Diversity Factor"],
           "ans": 3,
           "examTag": "BPDB / NESCO / BPSC",
-          "exp": "Diversity Factor = (Sum of individual maximum demands) / (Simultaneous maximum demand of the station) > 1."
+          "exp": "Formula: Diversity Factor = (Sum of individual maximum demands) / (Simultaneous maximum demand of the station).\nBecause consumers peak at different times, the numerator always exceeds the denominator → Diversity Factor > 1."
         },
         {
           "q": "A 230 kV lossless overhead transmission line has surge impedance Z_c = 400 Ω. Its Surge Impedance Loading (SIL) is:",
           "options": ["57.5 MW", "132.25 MW", "230 MW", "529 MW"],
           "ans": 1,
           "examTag": "PGCB / BUET AE",
-          "exp": "SIL = V_L² / Z_c = (230)² / 400 = 52,900 / 400 = 132.25 MW."
+          "exp": "Given: V_L = 230 kV, Z_c = 400 Ω.\nFormula: SIL = V_L² / Z_c (in MW when V_L is in kV).\nCalculation: SIL = (230)² / 400 = 52,900 / 400 = 132.25 MW."
+        },
+        {
+          "q": "For any passive, symmetrical, and reciprocal 2-port transmission line represented by ABCD parameters, which two conditions ALWAYS hold?",
+          "options": ["A = B and AD + BC = 1", "A = D and AD - BC = 1", "B = C and AD - BC = 0", "A = D and AD + BC = 0"],
+          "ans": 1,
+          "examTag": "BUET / PGCB / BCS Tech",
+          "exp": "Standard 2-Port Network Identities:\n1. Symmetry (same impedance from either end): A = D.\n2. Reciprocity (bilateral passive network): Determinant AD - BC = 1."
+        },
+        {
+          "q": "What are the ABCD parameters of a Short Transmission Line having total series impedance Z?",
+          "options": ["A=1, B=Z, C=0, D=1", "A=1, B=0, C=Z, D=1", "A=Z, B=1, C=0, D=Z", "A=1+YZ/2, B=Z, C=Y, D=1"],
+          "ans": 0,
+          "examTag": "DESCO / DPDC",
+          "exp": "In a short line (< 80 km), shunt admittance Y = 0.\nThus V_S = 1·V_R + Z·I_R and I_S = 0·V_R + 1·I_R.\nComparing with standard form: A = 1, B = Z, C = 0, D = 1."
+        },
+        {
+          "q": "The primary engineering purpose of using Bundled Conductors on 230 kV and 400 kV PGCB EHV transmission lines is to:",
+          "options": ["Increase line inductance", "Reduce line inductance and corona loss by increasing effective GMR", "Eliminate tower grounding", "Increase skin effect"],
+          "ans": 1,
+          "examTag": "PGCB / BUET AE",
+          "exp": "Bundling 2 or 4 sub-conductors per phase increases the Geometric Mean Radius (GMR).\n1. Larger GMR reduces inductance L = 2×10⁻⁷ ln(GMD/GMR), raising power transfer capacity.\n2. Lower surface electric stress increases critical disruptive voltage, reducing Corona loss & radio interference."
+        },
+        {
+          "q": "In a High-Voltage DC (HVDC) transmission link (such as the Bheramara HVDC station), the Skin Effect is:",
+          "options": ["Maximum", "Half of 50 Hz AC", "Zero", "Infinite"],
+          "ans": 2,
+          "examTag": "PGCB / BPDB / BPSC",
+          "exp": "Skin depth δ = 1 / √(π f μ σ).\nFor DC, frequency f = 0 Hz → skin depth δ → ∞.\nCurrent distributes uniformly across the entire conductor cross-section, so Skin Effect is ZERO!"
+        },
+        {
+          "q": "A 3-unit suspension insulator string supports a phase voltage of 18 kV. If the voltage across the bottom-most unit (nearest the conductor) is 7.5 kV, what is the String Efficiency?",
+          "options": ["60%", "75%", "80%", "90%"],
+          "ans": 2,
+          "examTag": "PGCB / BREB / BUET",
+          "exp": "Given: n = 3 units, V_phase = 18 kV, V_bottom = 7.5 kV.\nFormula: String Efficiency η = [V_phase / (n × V_bottom)] × 100%.\nCalculation: η = [18 / (3 × 7.5)] × 100% = (18 / 22.5) × 100% = 80%."
+        },
+        {
+          "q": "If the span length (L) between two equal-level transmission towers is DOUBLED while conductor weight (w) and tension (T) remain unchanged, the Sag (S) becomes:",
+          "options": ["2 times", "4 times", "Half", "Unchanged"],
+          "ans": 1,
+          "examTag": "DESCO / NESCO / BCS Tech",
+          "exp": "Parabolic Sag Formula: S = (w × L²) / (8 × T).\nSag is proportional to the SQUARE of span length (S ∝ L²).\nIf L → 2L, then S → (2)² S = 4 S (4 times)."
+        },
+        {
+          "q": "A higher Load Factor (closer to 1.0) for an electric power generating station results in:",
+          "options": ["Higher cost per kWh generated", "Lower cost per kWh generated", "Higher peak demand", "Zero fixed cost"],
+          "ans": 1,
+          "examTag": "BPDB / BPSC",
+          "exp": "Higher Load Factor means more total kWh units are generated using the same installed plant capacity.\nSpreading fixed capital & maintenance charges over more kWh units lowers the average generation cost per kWh."
         }
       ],
       "written": [
         {
           "title": "BUET / BPDB Written Numerical — Load Factor & Annual Energy Generation",
           "question": "A power station has a maximum demand of 50 MW, an annual load factor of 60%, and a plant capacity factor of 48%. Calculate: (a) Total energy generated per year (in MWh), (b) Installed plant capacity (in MW), and (c) Reserve capacity.",
-          "solution": "Step 1 (Average Load):\nAvg Load = Max Demand × Load Factor = 50 MW × 0.60 = 30 MW.\n\nStep 2 (Annual Energy Generated — 1 year = 8,760 hours):\nEnergy = Avg Load × 8,760 = 30 × 8,760 = 262,800 MWh.\n\nStep 3 (Installed Plant Capacity):\nPlant Capacity Factor = Avg Load / Plant Capacity\nPlant Capacity = 30 / 0.48 = 62.5 MW.\n\nStep 4 (Reserve Capacity):\nReserve Capacity = Installed Capacity - Max Demand = 62.5 - 50 = 12.5 MW."
+          "solution": "Given:\nMax Demand = 50 MW, Load Factor (LF) = 0.60, Plant Capacity Factor (PCF) = 0.48.\n\nStep 1 (Average Load):\nAvg Load = Max Demand × LF = 50 MW × 0.60 = 30 MW.\n\nStep 2 (Annual Energy Generated — 1 year = 8,760 hours):\nAnnual Energy = Avg Load × 8,760 = 30 × 8,760 = 262,800 MWh.\n\nStep 3 (Installed Plant Capacity):\nPCF = Avg Load / Installed Capacity\nInstalled Capacity = 30 / 0.48 = 62.5 MW.\n\nStep 4 (Reserve Capacity):\nReserve Capacity = Installed Capacity - Max Demand = 62.5 - 50 = 12.5 MW.\n\nAnswer: Annual Energy = 262,800 MWh, Installed Capacity = 62.5 MW, Reserve Capacity = 12.5 MW."
+        },
+        {
+          "title": "PGCB / BUET Written — Nominal-π ABCD Verification & Ferranti Voltage Rise Calculation",
+          "question": "For a Nominal-π medium transmission line, prove that AD - BC = 1. A 230 kV lossless transmission line has total series impedance Z = j100 Ω and total shunt admittance Y = j0.001 S. Using the Nominal-π model, calculate the receiving-end no-load voltage when the sending-end voltage is held at 230 kV.",
+          "solution": "Part 1 (Proof of Reciprocity for Nominal-π Model):\nFor Nominal-π: A = D = 1 + (YZ / 2), B = Z, C = Y(1 + YZ / 4).\nAD - BC = (1 + YZ/2)² - Z · Y(1 + YZ/4)\nAD - BC = [1 + YZ + (Y²Z² / 4)] - [YZ + (Y²Z² / 4)] = 1 (Proved!).\n\nPart 2 (No-Load Receiving-End Voltage — Ferranti Effect):\nGiven: V_S = 230 kV, Z = j100 Ω, Y = j0.001 S, I_R = 0 (No-Load).\nStep 1 (Calculate A parameter):\nY × Z = (j0.001) × (j100) = j² (0.1) = -0.10.\nA = 1 + (YZ / 2) = 1 + (-0.10 / 2) = 1 - 0.05 = 0.95.\n\nStep 2 (Find Receiving-End Voltage V_R):\nSince V_S = A V_R + B(0) = A V_R:\nV_R = V_S / A = 230 / 0.95 = 242.11 kV.\n(A voltage rise of 12.11 kV or +5.26% occurs due to Ferranti Effect; compensated via Shunt Reactors.)\n\nAnswer: V_R(no-load) = 242.11 kV."
+        },
+        {
+          "title": "BUET / BPDB Written — Corona Phenomenon, Factors Affecting It & Mitigation",
+          "question": "What is Corona discharge in high-voltage overhead transmission lines? State Peek's formula for corona power loss, list four factors affecting corona, and explain three methods to minimize it.",
+          "solution": "1. Physical Mechanism of Corona:\n- When the electric field gradient at the surface of a high-voltage conductor exceeds the dielectric breakdown strength of air (~30 kV/cm peak or 21.2 kV/cm rms at NTP), the surrounding air ionizes and becomes locally conductive.\n- Visible effects: Violet glow, hissing sound, ozone gas production (corrodes conductors), power loss, and radio/TV interference.\n\n2. Peek's Corona Power Loss Formula:\nP_c = (242.2 / δ) · (f + 25) · √(r / D) · (V_ph - V_d)² × 10⁻⁵  kW/km/phase\nwhere δ = air density factor, f = frequency, r = conductor radius, D = phase spacing, V_d = critical disruptive voltage.\n\n3. Four Factors Affecting Corona:\n- Atmosphere/Weather: Rain, fog, humidity, and lower air density (high temperature/altitude) drastically lower V_d and increase corona loss.\n- Conductor Surface: Rough/stranded/dirty conductors create local high-field spikes.\n- Line Voltage & Frequency: Higher voltage (above V_d) increases loss quadratically; higher f increases loss linearly.\n- Conductor Radius & Spacing: Smaller r or closer spacing D increases surface electric field.\n\n4. Three Practical Mitigation Methods:\n- Use Bundled Conductors (2 or 4 sub-conductors/phase) to increase effective GMR and reduce surface gradient.\n- Use larger-diameter ACSR or hollow conductors.\n- Increase spacing between phase conductors (balanced against tower cost)."
+        }
+      ]
+    },
+    {
+      "id": "switchgear-protection",
+      "title": "3. Power System Protection, Relays, Circuit Breakers & Grid Stability",
+      "textbook": "Hadi Saadat Ch. 11 • V.K. Mehta Principles of Power System Ch. 21–24 • B. Ram Switchgear & Protection",
+      "basicsBn": "একটি আধুনিক পাওয়ার গ্রিডে যেকোনো মুহূর্তে বজ্রপাত, তার ছিঁড়ে যাওয়া বা ইনসুলেশন ফেইলিউরের ফলে ভয়াবহ শর্ট-সার্কিট ফল্ট ঘটতে পারে। পাওয়ার সিস্টেম প্রটেকশনের মূল লক্ষ্য হলো কেবল ফল্টি অংশটিকে মিলিসেকেন্ডের মধ্যে শনাক্ত করে (Protective Relay) বিচ্ছিন্ন করা (Circuit Breaker), যাতে বাকি সুস্থ গ্রিড নিরবচ্ছিন্ন থাকে! রিলে হলো প্রটেকশনের 'মস্তিষ্ক' (Brain) যা CT ও PT থেকে সিগন্যাল নেয়, আর সার্কিট ব্রেকার হলো 'পেশি' (Muscle) যা হাজার হাজার অ্যাম্পিয়ারের আর্ক নিভিয়ে লাইন কাটে। PGCB-এর 132/230/400 kV লাইনে Distance (Mho) Relay ও SF6 ব্রেকার, ট্রান্সফরমারে Differential ও Buchholz Relay, এবং ১১–৩৩ kV ডিস্ট্রিবিউশনে IDMT Overcurrent Relay ও Vacuum Circuit Breaker (VCB) ব্যবহৃত হয়।",
+      "sections": [
+        {
+          "heading": "3.1 Instrument Transformers (CT & PT) and Essential Relay Qualities",
+          "body": "সাবস্টেশনের 132 kV ভোল্টেজ ও 1000 A কারেন্ট সরাসরি রিলে বা মিটারে দেওয়া সম্ভব নয়। তাই Current Transformer (CT — সেকেন্ডারি স্ট্যান্ডার্ড 5 A বা 1 A) এবং Potential Transformer (PT — সেকেন্ডারি স্ট্যান্ডার্ড 110 V) দিয়ে সিগন্যাল কমিয়ে রিলেতে পাঠানো হয়। একটি আদর্শ প্রটেকশন সিস্টেমের ৪টি গুণ থাকতে হয়: Selectivity (কেবল ফল্টি অংশ কাটা), Speed (দ্রুততা), Sensitivity (ক্ষুদ্র ফল্টও ধরা), এবং Reliability (প্রয়োজনে নিশ্চিত কাজ করা)।",
+          "bullets": [
+            "NEVER Open-Circuit an Energized CT Secondary: CT মূলত সিরিজ ট্রান্সফরমার (প্রাইমারি কারেন্ট লোড দ্বারা নির্ধারিত)। সেকেন্ডারি ওপেন করলে ডিম্যাগনেটাইজিং MMF শূন্য হয়ে পুরো প্রাইমারি কারেন্ট কোরকে স্যাচুরেট করে এবং ওপেন টার্মিনালে প্রাণঘাতী হাই-ভোল্টেজ স্পাইক তৈরি করে!",
+            "IDMT Overcurrent Relay: Inverse Definite Minimum Time রিলেতে ফল্ট কারেন্ট যত বেশি (PSM = I_relay / I_pickup বেশি), ট্রিপিং সময় তত কম! Time Multiplier Setting (TMS) দিয়ে আপস্ট্রিম ও ডাউনস্ট্রিম রিলের মাঝে টাইম-গ্রেডিং (0.3–0.4 s মার্জিন) করা হয়।"
+          ]
+        },
+        {
+          "heading": "3.2 Distance (Mho) Relays, Differential Protection & Buchholz Relay",
+          "body": "দীর্ঘ ট্রান্সমিশন লাইনে সাধারণ Overcurrent রিলে ব্যর্থ হয় কারণ সোর্স ইম্পিড্যান্স বদলালে ফল্ট কারেন্ট বদলে যায়। তাই Distance Relay (Z = V / I পরিমাপ করে — যা সরাসরি ফল্টের দূরত্ব নির্দেশ করে!) ৩টি জোনে সেট করা হয়। আর জেনারেটর ও পাওয়ার ট্রান্সফরমারের অভ্যন্তরীণ ফল্ট ধরতে Merz-Price Differential Protection ও গ্যাস-চালিত Buchholz Relay ব্যবহৃত হয়।",
+          "bullets": [
+            "3-Zone Distance Protection: Zone 1 = লাইনের 80–85% (Instantaneous, 0 s — CT/PT এররের কারণে 100% দেওয়া হয় না!); Zone 2 = 100% লাইন + পরের লাইনের 20–50% (~0.3–0.4 s); Zone 3 = রিমোট ব্যাকআপ (~0.8–1.0 s)।",
+            "Distance Relay Selection: শর্ট লাইনে Reactance Relay (আর্ক রেজিস্ট্যান্সের প্রভাব কম), মিডিয়াম লাইনে Impedance Relay, এবং লং EHV লাইনে Mho (Admittance) Relay (সহজাতভাবে ডিরেকশনাল ও পাওয়ার সুইংয়ে কম সংবেদনশীল!)।",
+            "Y-Δ Transformer Differential CT Rule: Y-Δ ট্রান্সফরমারের ৩০° ফেজ শিফট ও জিরো-সিকোয়েন্স কারেন্ট বাতিল করতে Star সাইডের CT-কে Delta-তে এবং Delta সাইডের CT-কে Star-এ কানেক্ট করতে হয়!",
+            "Buchholz Relay: অয়েল-ইমার্সড ট্রান্সফরমারের মেইন ট্যাংক ও কনজারভেটরের সংযোগ পাইপে থাকে; মৃদু অভ্যন্তরীণ ফল্টে গ্যাস জমে উপরের ফ্লোট অ্যালার্ম দেয়, আর তীব্র শর্ট-সার্কিটে তেলের ধাক্কায় নিচের ফ্ল্যাপ ব্রেকার ট্রিপ করে!"
+          ]
+        },
+        {
+          "heading": "3.3 Circuit Breakers, Arc Extinction, Restriking Voltage & Ratings",
+          "body": "ফল্ট কারেন্ট চলাকালীন সার্কিট ব্রেকারের কন্টাক্ট আলাদা হলে মাঝের বাতাস/গ্যাস আয়োনাইজড হয়ে প্রচণ্ড উত্তপ্ত প্লাজমা আর্ক তৈরি করে। AC কারেন্ট প্রতি অর্ধ-সাইকেলে (প্রতি 10 ms-এ 50 Hz-এ) স্বাভাবিকভাবে শূন্য (Current Zero) হয় — ঠিক সেই মুহূর্তেই ব্রেকারের ডাই-ইলেকট্রিক স্ট্রেন্থ পুনরুদ্ধারের হার (Dielectric Recovery) যদি ট্রানজিয়েন্ট Restriking Voltage-এর বৃদ্ধির হার (RRRV)-এর চেয়ে বেশি হয়, তবেই আর্ক স্থায়ীভাবে নিভে যায়!",
+          "bullets": [
+            "Making vs Breaking Current: মেকিং ক্যাপাসিটি হলো পিক অ্যাসিমেট্রিক্যাল কারেন্ট যা ব্রেকার ফল্টের ওপর ক্লোজ করার সময় সহ্য করে: I_making (peak) = 2.55 × I_breaking (symmetrical rms) [যেখানে 2.55 = 1.8 × √2]।",
+            "SF6 Gas Properties: Sulfur Hexafluoride (SF6) অত্যন্ত Electronegative গ্যাস (মুক্ত ইলেকট্রন শুষে নেয়), ডাই-ইলেকট্রিক স্ট্রেন্থ বাতাসের ২–৩ গুণ ও আর্ক নেভানোর ক্ষমতা বাতাসের ১০০ গুণ — তাই PGCB-এর 132/230/400 kV গ্রিডে আদর্শ।",
+            "Vacuum Circuit Breaker (VCB): 11 kV ও 33 kV DESCO/DPDC/BREB সাবস্টেশনে সর্বাধিক ব্যবহৃত — কোনো গ্যাস বা তেল নেই, অগ্নিঝুঁকি শূন্য, অত্যন্ত দ্রুত ডাই-ইলেকট্রিক রিকভারি।"
+          ]
+        },
+        {
+          "heading": "3.4 Power System Stability, Swing Equation & Equal-Area Criterion",
+          "body": "গ্রিডে বড় কোনো ফল্ট বা জেনারেটর ট্রিপ হলে সব অল্টারনেটরের রোটর একসাথে সিঙ্ক্রোনিজম ধরে রাখতে পারাকে Power System Stability বলে। এর গাণিতিক রূপ হলো Swing Equation: M(d²δ/dt²) = P_m - P_e = P_a, যেখানে M = GH / (πf)। গ্রাফিক্যাল Equal-Area Criterion অনুযায়ী, ফল্ট চলাকালীন রোটর যে পরিমাণ ত্বরণ শক্তি (Accelerating Area A_1) অর্জন করে, ফল্ট ক্লিয়ার হওয়ার পর ডিসিলারেটিং এরিয়া (A_2) তার সমান বা বেশি হলেই গ্রিড স্থিতিশীল থাকে!",
+          "bullets": [
+            "Three Stability Types: Steady-State Stability (ধীর লোড পরিবর্তন, δ < 90°), Transient Stability (বড় শর্ট-সার্কিট/লাইন ট্রিপের প্রথম ১–২ সেকেন্ড), এবং Dynamic/Small-Signal Stability।",
+            "Improving Transient Stability: (1) হাই-স্পিড রিলে ও সার্কিট ব্রেকার (Critical Clearing Time-এর আগেই ফল্ট কাটা!), (2) অটো-রিক্লোজিং, (3) ডাবল সার্কিট লাইন / সিরিজ ক্যাপাসিটর দিয়ে X_eq কমানো, (4) ফাস্ট এক্সাইটেশন (AVR) ও পাওয়ার সিস্টেম স্ট্যাবিলাইজার (PSS)।"
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "title": "Protective Relay Selection Guide for Bangladesh Power Grid (PGCB / DESCO)",
+          "headers": ["Protected Equipment", "Primary Relay Used", "Backup / Auxiliary Protection", "Operating Principle"],
+          "rows": [
+            ["Long EHV Line (132/230/400 kV)", "Distance (Mho) Relay + Carrier Aided", "Zone 2 / Zone 3 Distance & Earth Fault", "Measures Z = V/I (Admittance circle on R-X plane)"],
+            ["Power Transformer (> 5 MVA)", "Percentage Differential (87T)", "Buchholz Relay (Gas) + IDMT Overcurrent", "Compares |I_1 - I_2|; Buchholz detects internal gas/oil surge"],
+            ["Synchronous Generator", "Merz-Price Differential (87G)", "Reverse Power (32), Loss of Field, Earth Fault", "Detects stator phase/ground internal faults"],
+            ["Distribution Feeder (11/33 kV)", "IDMT Overcurrent (51) & Instantaneous (50)", "Earth Fault Relay (51N) + Recloser", "Inverse time-current curve (Higher fault → Faster trip)"]
+          ]
+        },
+        {
+          "title": "Comparison of Modern Circuit Breakers",
+          "headers": ["Circuit Breaker Type", "Arc Quenching Medium", "Voltage Range", "Key Advantage / Bangladesh Use"],
+          "rows": [
+            ["Vacuum CB (VCB)", "High Vacuum (10⁻⁶ Torr)", "3.3 kV – 36 kV", "Fastest recovery, zero fire risk; standard in DESCO/DPDC 11 & 33 kV"],
+            ["SF6 CB", "Pressurized SF6 Gas", "33 kV – 765 kV", "Electronegative, silent, compact; standard in PGCB 132/230/400 kV"],
+            ["Air-Blast CB", "High-pressure compressed air", "132 kV – 400 kV (Older)", "Very fast, suitable for auto-reclosing; noisy & high compressor cost"],
+            ["Bulk / Minimum Oil CB", "Mineral insulating oil", "Up to 132 kV (Legacy)", "Oil decomposes to H₂ gas to cool arc; fire hazard (being phased out)"]
+          ]
+        }
+      ],
+      "formulas": [
+        { "name": "IDMT Overcurrent Relay PSM & Operating Time", "eq": "PSM = I_relay / (I_rated × Plug Setting)\nStandard IDMT Time: t_op = [0.14 / (PSM^0.02 - 1)] × TMS  (seconds)" },
+        { "name": "Circuit Breaker Breaking & Making Capacity", "eq": "3-Phase Symmetrical Breaking MVA = √3 × V_L(kV) × I_b(kA)\nMaking Current (Peak): I_m = 2.55 × I_b(rms)   [2.55 = 1.8 × √2]" },
+        { "name": "Natural Frequency & Critical Damping Resistance (CB)", "eq": "f_n = 1 / [2π √(LC)]  (Hz)\nCritical Damping Resistance (Resistance Switching): R_crit = 0.5 × √(L / C)  (Ω)" },
+        { "name": "Stored Kinetic Energy & Inertia Constant (H)", "eq": "KE_stored = G_rated (MVA) × H (MJ/MVA)  (MJ)\nInertia Parameter M = (G · H) / (π · f)  (MJ·s/rad)  or  (G · H) / (180 · f)  (MJ·s/deg)" },
+        { "name": "Swing Equation & Equal-Area Stability Criterion", "eq": "M · (d²δ / dt²) = P_m - P_e = P_a\nTransient Stability Condition: Decelerating Area A_2 ≥ Accelerating Area A_1" }
+      ],
+      "workedExamples": [
+        {
+          "title": "Worked Example 1: IDMT Overcurrent Relay PSM & Tripping Time (11 kV Feeder)",
+          "problem": "An 11 kV distribution feeder is protected by a 5 A standard IDMT overcurrent relay fed from a 400/5 A CT. The relay has a Plug Setting (PS) of 125% and Time Multiplier Setting (TMS) of 0.4. If a 3-phase fault current of 5,000 A occurs on the feeder, calculate: (a) Relay coil current, (b) Plug Setting Multiplier (PSM), and (c) Actual relay operating time using t = [0.14 / (PSM^0.02 - 1)] × TMS.",
+          "steps": "Given:\nCT ratio = 400/5 A, Relay rating = 5 A, PS = 125% = 1.25, TMS = 0.4, Primary fault current I_f = 5,000 A.\n\nStep 1 (Relay Coil Current from CT Secondary):\nI_relay = I_f × (5 / 400) = 5,000 × (5 / 400) = 62.5 A.\n\nStep 2 (Pickup Current & Plug Setting Multiplier PSM):\nI_pickup = Relay Rating × PS = 5 A × 1.25 = 6.25 A.\nPSM = I_relay / I_pickup = 62.5 / 6.25 = 10.\n\nStep 3 (Standard IDMT Time at TMS = 1.0):\n10^0.02 = 1.04713.\nt_std = 0.14 / (1.04713 - 1) = 0.14 / 0.04713 = 2.97 s.\n\nStep 4 (Actual Relay Tripping Time):\nt_op = t_std × TMS = 2.97 × 0.4 = 1.19 s.\n\nAnswer: I_relay = 62.5 A, PSM = 10, Operating Time = 1.19 s."
+        },
+        {
+          "title": "Worked Example 2: 132 kV SF6 Circuit Breaker Breaking, Making & Short-Time Ratings",
+          "problem": "A 132 kV, 3-phase, 50 Hz SF6 circuit breaker at a PGCB grid substation is rated for a symmetrical breaking capacity of 3,500 MVA. Calculate: (a) Rated symmetrical breaking current (kA rms), (b) Rated making current (kA peak), and (c) 3-second short-time current rating.",
+          "steps": "Given:\nV_L = 132 kV, Symmetrical Breaking Capacity S_b = 3,500 MVA.\n\nStep 1 (Rated Symmetrical Breaking Current I_b):\nS_b = √3 × V_L × I_b\nI_b = 3,500 / (1.73205 × 132) = 3,500 / 228.63 = 15.31 kA (rms).\n\nStep 2 (Rated Making Current I_m — Peak Asymmetric):\nStandard IEC/IEEE relation: I_m = 2.55 × I_b (where 2.55 = 1.8 × √2).\nI_m = 2.55 × 15.31 = 39.04 kA (peak).\n\nStep 3 (Short-Time Current Rating for 3 Seconds):\nBy standard convention, the rated 3-second short-time withstand current equals the rated symmetrical breaking current:\nI_short-time = 15.31 kA (rms) for 3 seconds.\n\nAnswer: I_b = 15.31 kA (rms), I_m = 39.04 kA (peak), Short-time rating = 15.31 kA (rms)."
+        }
+      ],
+      "setterTraps": [
+        "PGCB Trap #1 (Buchholz Relay): Buchholz Relay হলো গ্যাস-চালিত (Gas-actuated) রিলে যা কেবল Oil-immersed Transformer-এর ট্যাংক ও কনজারভেটরের মাঝে বসানো হয় — Dry-type ট্রান্সফরমারে কাজ করে না!",
+        "Power Trap #2 (CT Secondary Open): Current Transformer (CT)-এর সেকেন্ডারি কখনো Open রাখা যাবে না! Open রাখলে পুরো কারেন্ট magnetizing current হয়ে কোরে মারাত্মক হাই ভোল্টেজ তৈরি করে ইনসুলেশন পুড়িয়ে দেবে।",
+        "BUET Trap #3 (Zone 1 = 80%, Not 100%): Distance Relay-এর Zone 1 কখনোই লাইনের 100% সেট করা হয় না (80–85% রাখা হয়) — কারণ CT/PT এরর ও ট্রানজিয়েন্ট ওভাররিচের ফলে পরের লাইনের ফল্টে ভুল ট্রিপ (Maloperation) ঘটতে পারে!",
+        "PGCB Trap #4 (Making vs Breaking Units): Breaking Current হলো RMS মান (kA rms), কিন্তু Making Current সর্বদা PEAK মান (2.55 × I_b)!"
+      ],
+      "uncommonFramework": "Switchgear ও Protection প্রশ্ন সলভের ৪-পয়েন্ট ফর্মুলা:\nধাপ ১ (Relay Selection): লং লাইন = Mho, শর্ট লাইন = Reactance, ট্রান্সফরমার/জেনারেটর ইন্টারনাল = Differential (+ Buchholz), ডিস্ট্রিবিউশন = IDMT Overcurrent।\nধাপ ২ (CT/IDMT Math): প্রথমে I_relay = I_fault × (CT_sec / CT_pri) এবং I_pickup = I_rated × PS বের করে PSM = I_relay / I_pickup নির্ণয় করুন।\nধাপ ৩ (Circuit Breaker): Breaking MVA = √3 V_L I_b (rms) এবং Making Current = 2.55 I_b (peak)।\nধাপ ৪ (Stability): Swing Equation (P_a = P_m - P_e) ও Equal-Area Criterion (A_2 ≥ A_1) চিত্রসহ ব্যাখ্যা করুন।",
+      "mcqs": [
+        {
+          "q": "Which protective relay is gas-actuated and installed between the main tank and conservator of an oil-immersed transformer?",
+          "options": ["Mho relay", "Buchholz relay", "Overcurrent relay", "Reverse power relay"],
+          "ans": 1,
+          "examTag": "DESCO / DPDC / BCS Tech",
+          "exp": "Buchholz relay is a mechanical gas- and oil-surge-actuated relay mounted in the pipe between the main tank and conservator.\nIncipient internal faults decompose transformer oil into gas bubbles that trigger the alarm/trip float."
+        },
+        {
+          "q": "Why must the secondary winding of an energized Current Transformer (CT) NEVER be left open-circuited?",
+          "options": ["It causes zero flux", "Dangerously high voltage is induced across the open secondary", "Primary current becomes zero", "Frequency drops to zero"],
+          "ans": 1,
+          "examTag": "PGCB / BREB / BUET",
+          "exp": "In a CT, primary current is dictated by the main power line.\nOpening the secondary removes opposing secondary MMF, driving the entire primary current into core magnetization → heavy saturation and dangerously high peak induced voltages across the secondary terminals."
+        },
+        {
+          "q": "Which type of distance relay is inherently directional and preferred for protecting LONG EHV transmission lines (132/230/400 kV)?",
+          "options": ["Impedance relay", "Reactance relay", "Mho (Admittance) relay", "Buchholz relay"],
+          "ans": 2,
+          "examTag": "PGCB / BUET AE",
+          "exp": "Distance Relay Matching:\n- Short lines: Reactance relay (unaffected by arc resistance).\n- Medium lines: Impedance relay.\n- Long EHV lines: Mho relay (its circle passes through the origin on the R-X plane → inherently directional and least affected by power swings!)."
+        },
+        {
+          "q": "Merz-Price differential protection is used on large power transformers and alternators primarily to protect against:",
+          "options": ["External overloads", "Internal winding faults (phase-to-phase and phase-to-ground)", "System under-frequency", "Lightning surges on distant lines"],
+          "ans": 1,
+          "examTag": "BPDB / PGCB / DESCO",
+          "exp": "Differential protection compares incoming and outgoing currents (|I_1 - I_2|).\nFor external faults or normal load, I_1 = I_2 → zero differential current (no trip).\nFor internal faults inside the CT zone, I_1 ≠ I_2 → instantaneous trip!"
+        },
+        {
+          "q": "The ratio of Rated Making Current (peak) to Rated Symmetrical Breaking Current (rms) of a circuit breaker is:",
+          "options": ["1.414", "1.732", "2.55", "3.0"],
+          "ans": 2,
+          "examTag": "PGCB / DPDC / BUET",
+          "exp": "Making Current occurs at the first major peak including DC offset (doubling factor ≈ 1.8).\nFormula: I_making(peak) = 1.8 × √2 × I_breaking(rms) = 2.55 × I_breaking(rms)."
+        },
+        {
+          "q": "For 230/400 kV PGCB EHV substations and 11/33 kV DESCO distribution switchgear, the standard modern circuit breakers used are respectively:",
+          "options": ["Oil CB and Air-Break CB", "SF6 CB and Vacuum CB (VCB)", "VCB and SF6 CB", "MCB and MCCB"],
+          "ans": 1,
+          "examTag": "PGCB / DESCO / BREB",
+          "exp": "Modern Utility Standard:\n- EHV (132/230/400 kV): SF6 Circuit Breakers (superior dielectric & arc-quenching strength).\n- Medium Voltage (11/33 kV): Vacuum Circuit Breakers (VCB — compact, fireproof, long contact life)."
+        },
+        {
+          "q": "To eliminate the 30° phase shift in Merz-Price differential protection of a Star-Delta (Y-Δ) power transformer, the CTs on the Star side and Delta side are connected respectively in:",
+          "options": ["Star and Star", "Delta and Delta", "Delta and Star", "Star and Delta"],
+          "ans": 2,
+          "examTag": "PGCB / BUET / BCS Tech",
+          "exp": "Golden Rule for Transformer Differential CTs:\nAlways connect CTs in the OPPOSITE configuration of the power transformer winding!\n- Power Star (Y) side → CTs in Delta (Δ).\n- Power Delta (Δ) side → CTs in Star (Y).\nThis cancels the 30° phase shift and blocks external zero-sequence currents."
+        },
+        {
+          "q": "What is the critical damping resistance R_crit connected across circuit breaker contacts (Resistance Switching) to completely suppress restriking voltage oscillations?",
+          "options": ["√(L/C)", "0.5 √(L/C)", "2 √(L/C)", "1 / (2π√(LC))"],
+          "ans": 1,
+          "examTag": "BUET AE / PGCB",
+          "exp": "In parallel RLC damping of circuit breaker transient recovery voltage:\nCritical damping condition is R_crit = (1/2) √(L / C) = 0.5 √(L / C).\nThis reduces RRRV and eliminates high-frequency voltage oscillations."
+        },
+        {
+          "q": "A 100 MVA synchronous generator has an inertia constant H = 5 MJ/MVA. What is the total kinetic energy stored in its rotating mass at synchronous speed?",
+          "options": ["20 MJ", "105 MJ", "500 MJ", "2500 MJ"],
+          "ans": 2,
+          "examTag": "BPDB / PGCB / BUET",
+          "exp": "Given: Rated G = 100 MVA, Inertia constant H = 5 MJ/MVA.\nFormula: Stored Kinetic Energy KE = G × H.\nCalculation: KE = 100 MVA × 5 MJ/MVA = 500 MJ."
+        },
+        {
+          "q": "According to the Equal-Area Criterion for transient stability, a synchronous generator remains stable after a disturbance if:",
+          "options": ["Accelerating area A_1 > Decelerating area A_2", "Maximum available decelerating area A_2 ≥ Accelerating area A_1", "Rotor angle δ reaches 180°", "Mechanical input power drops to zero"],
+          "ans": 1,
+          "examTag": "PGCB / BCS Tech / BUET",
+          "exp": "During a fault, P_e < P_m so rotor accelerates and gains kinetic energy proportional to Area A_1.\nAfter fault clearance, P_e > P_m so rotor decelerates.\nFor the rotor to stop swinging before losing synchronism, available decelerating area A_2 must be ≥ A_1."
+        }
+      ],
+      "written": [
+        {
+          "title": "PGCB / BUET Written — Differential Protection CT Ratio & Connections for Y-Δ Transformer",
+          "question": "A 3-phase, 10 MVA, 33/11 kV Star-Delta (Y-Δ) power transformer is protected by Merz-Price differential protection. If the CTs on the 33 kV (Star) side have a ratio of 200/5 A, specify the proper CT connections on both sides and calculate the exact CT ratio needed on the 11 kV (Delta) side.",
+          "solution": "Given:\nS = 10 MVA, V_HV = 33 kV (Star), V_LV = 11 kV (Delta), HV CT ratio = 200/5 A.\n\nStep 1 (Full-Load Line Currents):\n33 kV (Star) side: I_L1 = 10,000 / (√3 × 33) = 174.95 A.\n11 kV (Delta) side: I_L2 = 10,000 / (√3 × 11) = 524.86 A.\n\nStep 2 (CT Winding Connections to Compensate 30° Phase Shift):\n- On 33 kV (Star) side: Connect CTs in DELTA (Δ).\n- On 11 kV (Delta) side: Connect CTs in STAR (Y).\n\nStep 3 (Pilot Wire Current from 33 kV Side):\nCT secondary phase current = 174.95 × (5 / 200) = 4.374 A.\nSince HV CTs are in Delta, pilot (line) current = √3 × 4.374 = 7.576 A.\n\nStep 4 (Required CT Ratio on 11 kV Star-Connected CTs):\nFor zero differential current at full load, LV CT secondary must also produce 7.576 A when primary line current is 524.86 A.\nTurns Ratio = 524.86 / 7.576 = 69.28.\nExpressed on a standard 5 A secondary base: (69.28 × 5) / 5 = 346.4 / 5 A (practically 350/5 A with tap compensation).\n\nAnswer: 33 kV CTs in Delta, 11 kV CTs in Star; Required 11 kV CT ratio = 346.4/5 A (nearest standard 350/5 A)."
+        },
+        {
+          "title": "PGCB / BUET Written — 3-Zone Distance Protection & Why Zone 1 Is Limited to 80%",
+          "question": "Explain the 3-Zone stepped time-distance protection scheme used on 132 kV and 230 kV transmission lines. Why is Zone 1 never set to cover 100% of the protected line?",
+          "solution": "3-Zone Stepped Distance Protection Scheme:\n1. Zone 1 (Primary Instantaneous Protection):\n- Reach: Set to 80%–85% of the protected transmission line impedance.\n- Operating Time: Instantaneous (0 s delay, ~15–30 ms relay + CB time).\n\n2. Zone 2 (Covers Remaining 15–20% + Adjacent Busbar Backup):\n- Reach: Set to 100% of the protected line PLUS 20%–50% of the shortest adjacent outgoing line.\n- Operating Time: Delayed by 0.3–0.4 seconds to coordinate with Zone 1 of the next substation.\n\n3. Zone 3 (Remote Backup Protection):\n- Reach: Set to 100% of the protected line PLUS 100% of the longest adjacent line (plus a small margin).\n- Operating Time: Delayed by 0.8–1.0 seconds to allow local primary & Zone 2 relays to clear first.\n\nWhy Zone 1 Is NOT Set to 100%:\n- Instrument transformer inaccuracies (CT/PT ratio & phase angle errors, typically ±5%), line parameter uncertainties, and DC-offset transient overreach make it impossible to distinguish accurately between a fault at 99% of the line vs a fault at 1% into the next line.\n- Setting Zone 1 to 100% would cause loss of selectivity (unwanted instantaneous tripping for faults on the adjacent section!)."
+        },
+        {
+          "title": "BCS Technical Written — Swing Equation, Equal-Area Criterion & Grid Stability Improvement",
+          "question": "Write the Swing Equation of a synchronous machine, explain the Equal-Area Criterion of transient stability, and list five practical engineering methods used by grid operators (like PGCB) to improve transient stability.",
+          "solution": "1. Swing Equation:\nM (d²δ / dt²) = P_m - P_e = P_a\nwhere M = (G · H) / (πf) is the angular momentum constant, δ is rotor power angle, P_m is mechanical input power, P_e = P_max sinδ is electrical output power, and P_a is accelerating power.\n\n2. Equal-Area Criterion (Transient Stability):\n- Multiplying the swing equation by 2(dδ/dt) and integrating shows that for the rotor to reach a maximum swing angle δ_max where dδ/dt = 0, the net integral ∫(P_m - P_e) dδ must equal zero.\n- Geometrically, the Accelerating Area A_1 (where P_m > P_e during fault) must be matched by an equal or larger Decelerating Area A_2 (where P_e > P_m after fault clearing before critical angle δ_max = π - δ_0).\n- Stability Condition: A_2(available) ≥ A_1.\n\n3. Five Practical Methods to Improve Transient Stability:\n1. High-Speed Protective Relays & Circuit Breakers: Faster fault clearing drastically reduces accelerating area A_1.\n2. High-Speed Auto-Reclosing: Restores temporary overhead line faults within ~0.3–0.5 s.\n3. Reducing Transfer Reactance X: Using double-circuit lines, bundled conductors, and series capacitors raises P_max = E V / X.\n4. Fast-Acting AVR & Power System Stabilizers (PSS): Boosts internal EMF E during faults.\n5. Dynamic Braking Resistors & Fast Valving / Under-Frequency Load Shedding (UFLS): Balances P_m and P_e rapidly."
         }
       ]
     }

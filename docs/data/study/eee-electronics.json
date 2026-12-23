@@ -2,118 +2,570 @@
   "id": "eee-electronics",
   "name": "Electronics & Power Electronics",
   "group": "EEE Core",
-  "textbookRef": "Electronic Devices & Circuit Theory — Boylestad & Nashelsky • Microelectronic Circuits — Sedra & Smith • Power Electronics — M.H. Rashid",
+  "textbookRef": "Electronic Devices & Circuit Theory — R.L. Boylestad & L. Nashelsky • Microelectronic Circuits — A.S. Sedra & K.C. Smith • Power Electronics — M.H. Rashid",
   "examWeight": "BUET Power Sector & BTCL: 15–20% • BCS Technical EEE Written: 35 Marks",
   "topics": [
     {
       "id": "diode-bjt-mosfet",
-      "title": "1. Diodes, Rectifiers, BJT & MOSFET Biasing and Amplifiers",
+      "title": "1. Diodes, Rectifiers, Zener Regulators, BJT & MOSFET Biasing and Amplifiers",
       "textbook": "Boylestad Ch. 1–7 • Sedra & Smith Ch. 4–6",
-      "basicsBn": "সেমিকন্ডাক্টর ডায়োড ফরওয়ার্ড বায়াসে সিলিকনের (Si) জন্য ~0.7V এবং জার্মেনিয়ামের (Ge) জন্য ~0.3V ব্যারিয়ার পটেনশিয়াল অতিক্রম করে কারেন্ট প্রবাহিত করে। BJT হলো কারেন্ট-কন্ট্রোলড ডিভাইস (I_C = β I_B), আর MOSFET হলো ভোল্টেজ-কন্ট্রোলড ডিভাইস (অত্যন্ত উচ্চ ইনপুট ইম্পিড্যান্স)। অ্যামপ্লিফায়ার হিসেবে BJT-কে Active Region-এ এবং সুইচ হিসেবে Cut-off ও Saturation Region-এ অপারেট করা হয়।",
+      "basicsBn": "সেমিকন্ডাক্টর ডায়োড হলো ইলেকট্রনিক্সের একমুখী ভালভ (One-Way Valve): ফরওয়ার্ড বায়াসে সিলিকনের (Si) জন্য ~0.7 V এবং জার্মেনিয়ামের (Ge) জন্য ~0.3 V ব্যারিয়ার পটেনশিয়াল অতিক্রম করে কারেন্ট প্রবাহিত করে, আর রিভার্স বায়াসে কারেন্ট আটকে দেয় (ব্যতিক্রম Zener Diode, যা রিভার্স ব্রেকডাউনে ধ্রুবক ভোল্টেজ রেগুলেটর হিসেবে কাজ করে)। ডায়োড দিয়ে AC থেকে DC বানানোকে Rectification বলে — যেখানে ফুল-ওয়েভ ব্রিজ রেক্টিফায়ারের দক্ষতা (81.2%) হাফ-ওয়েভের (40.6%) দ্বিগুণ এবং রিপল ফ্রিকোয়েন্সি 2f = 100 Hz। অ্যামপ্লিফিকেশন ও সুইচিংয়ের মূল স্তম্ভ দুটি ট্রানজিস্টর: BJT হলো কারেন্ট-কন্ট্রোলড ডিভাইস (I_C = β I_B), আর MOSFET হলো ভোল্টেজ-কন্ট্রোলড ডিভাইস যার গেট অক্সাইড ইনসুলেটেড থাকায় ইনপুট ইম্পিড্যান্স প্রায় অসীম!",
+      "sections": [
+        {
+          "heading": "1.1 PN Junction Diode, Rectifiers & Zener Voltage Regulation",
+          "body": "PN জংশনের ডিপ্লিশন লেয়ারে সৃষ্ট অন্তর্নির্মিত বিভব প্রাচীর ভাঙতে ফরওয়ার্ড বায়াসে Si ডায়োডের 0.7 V লাগে। রেক্টিফায়ার সার্কিটে একটি শান্ট ফিল্টার ক্যাপাসিটর (C) লাগালে রিপল ভোল্টেজ V_r(pp) ≈ I_dc / (f_r C) অনেক কমে গিয়ে মসৃণ DC পাওয়া যায়। এরপর ইনপুট ভোল্টেজ বা লোড বদলালেও আউটপুট ভোল্টেজ স্থির রাখতে রিভার্স-বায়াসড Zener Diode ব্যবহার করা হয়।",
+          "bullets": [
+            "Bridge vs Center-Tap FWR: ব্রিজ রেক্টিফায়ারে ৪টি ডায়োড লাগে এবং প্রতি অর্ধ-সাইকেলে ২টি ডায়োড ড্রপ (1.4 V) হয়, কিন্তু এর PIV মাত্র V_m এবং ব্যয়বহুল সেন্টার-ট্যাপ ট্রান্সফরমার লাগে না!",
+            "Zener ON/OFF Test: Zener অঙ্কে প্রথমে Zener সরিয়ে লোডের আড়াআড়িতে V_oc = V_in × R_L/(R_s + R_L) বের করুন; V_oc ≥ V_Z হলেই কেবল Zener অন আছে (নাহলে অফ এবং I_Z = 0!)।",
+            "Zener Power Rating: সবচেয়ে বেশি কারেন্ট Zener-এর ভেতর দিয়ে যায় যখন লোড খোলা থাকে (No-Load, I_L = 0 → I_Z(max) = I_s)!"
+          ]
+        },
+        {
+          "heading": "1.2 BJT Operating Regions, Biasing Stability & Small-Signal Configurations",
+          "body": "একটি BJT-এর তিনটি অপারেটিং অঞ্চল রয়েছে: (১) Active Region (EB ফরওয়ার্ড, CB রিভার্স — লিনিয়ার অ্যামপ্লিফায়ার হিসেবে কাজ করে, I_C = β I_B), (২) Saturation Region (উভয় জংশন ফরওয়ার্ড — ক্লোজড সুইচ, V_CE(sat) ≈ 0.2 V), এবং (৩) Cut-off Region (উভয় জংশন রিভার্স — ওপেন সুইচ, I_C ≈ 0)। তাপমাত্রা বাড়লে β বদলে গিয়ে Fixed-Bias সার্কিটের Q-point সরে যায়; তাই বাস্তবে Voltage-Divider Bias (R_1, R_2, R_E) ব্যবহার করা হয় যা β-এর পরিবর্তন থেকে Q-point-কে স্থিতিশীল রাখে।",
+          "bullets": [
+            "Early Effect (Base-Width Modulation): রিভার্স ভোল্টেজ V_CB বাড়ালে কালেক্টর-বেস ডিপ্লিশন লেয়ার বেসের ভেতরে ঢুকে বেসকে সরু করে দেয়, ফলে I_C সামান্য বাড়ে (r_o = V_A / I_C)।",
+            "Common Emitter (CE): ভোল্টেজ গেইন ও কারেন্ট গেইন উভয়ই উচ্চ, তবে ইনপুট ও আউটপুটের মাঝে 180° ফেজ শিফট থাকে — সর্বাধিক ব্যবহৃত ভোল্টেজ অ্যামপ্লিফায়ার।",
+            "Common Collector (CC / Emitter Follower): ভোল্টেজ গেইন A_v ≈ 1, 0° ফেজ শিফট, অত্যন্ত উচ্চ Z_in ও খুব কম Z_out — আদর্শ ইম্পিড্যান্স ম্যাচিং Buffer!"
+          ]
+        },
+        {
+          "heading": "1.3 MOSFET Physics, Triode vs Saturation & CMOS Logic Dominance",
+          "body": "Enhancement-mode n-MOSFET-এ গেট ও চ্যানেলের মাঝে অতি পাতলা SiO₂ ইনসুলেটর থাকায় DC গেট কারেন্ট I_G = 0 A। গেট ভোল্টেজ থ্রেশহোল্ড ভোল্টেজ (V_th) ছাড়িয়ে গেলে (V_GS > V_th) চ্যানেল তৈরি হয়। অ্যামপ্লিফায়ার হিসেবে MOSFET-কে Saturation (Pinch-Off) অঞ্চলে চালাতে হয় (V_DS ≥ V_GS - V_th), যেখানে ড্রেন কারেন্ট কোয়াড্রাটিক সূত্র I_D = (1/2) k_n (V_GS - V_th)² মেনে চলে।",
+          "bullets": [
+            "Triode (Ohmic) vs Saturation Alert: খেয়াল রাখবেন — BJT-তে 'Saturation' মানে সুইচ ON, কিন্তু MOSFET-এ 'Saturation' মানে অ্যামপ্লিফায়ার (Constant Current) অঞ্চল, আর 'Triode' মানে সুইচ ON!",
+            "Why Microprocessors Use CMOS (MOSFET): জিরো স্ট্যাটিক গেট কারেন্ট, ক্ষুদ্র আকার (nanometer scaling), থার্মাল রানঅ্যাওয়ে না থাকা (Negative temp coeff of I_D at high current) এবং নগণ্য স্ট্যাটিক পাওয়ার লস।"
+          ]
+        },
+        {
+          "heading": "1.4 Amplifier Classes (A, B, AB, C) & Maximum Theoretical Efficiency",
+          "body": "পাওয়ার অ্যামপ্লিফায়ারগুলো আউটপুট কারেন্ট কত ডিগ্রি কোণ (Conduction Angle) ধরে প্রবাহিত হয় তার ভিত্তিতে ভাগ করা হয়। Class A পুরো ৩৬০° ধরে অন থাকায় বিকৃতি (Distortion) সর্বনিম্ন কিন্তু দক্ষতা খুব কম (২৫% সরাসরি, ৫০% ট্রান্সফরমার-কাপলড)। Class B ১৮০° চলে (দক্ষতা ৭৮.৫%) কিন্তু ০.৭ V ডেড-জোনের কারণে Crossover Distortion ঘটে — যা Class AB বায়াসিং দিয়ে দূর করা হয়।",
+          "bullets": [
+            "Class A: 360° conduction, η_max = 25% (RC coupled) / 50% (Transformer coupled).",
+            "Class B (Push-Pull): 180° conduction, η_max = π/4 = 78.5%, suffers Crossover Distortion.",
+            "Class AB: 180°–360° conduction — অডিও অ্যামপ্লিফায়ারের গোল্ড স্ট্যান্ডার্ড (উচ্চ দক্ষতা + শূন্য ক্রসওভার বিকৃতি)।",
+            "Class C: < 180° conduction, η > 85–90% — কেবল টিউনড RF ট্রান্সমিটারে ব্যবহৃত হয়।"
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "title": "Comparison of Rectifier Circuits (Ideal Diodes, Resistive Load)",
+          "headers": ["Parameter", "Half-Wave Rectifier (HWR)", "Center-Tap Full-Wave (CT-FWR)", "Bridge Full-Wave Rectifier"],
+          "rows": [
+            ["Number of Diodes", "1", "2", "4"],
+            ["Average DC Voltage (V_dc)", "V_m / π ≈ 0.318 V_m", "2 V_m / π ≈ 0.637 V_m", "2 V_m / π ≈ 0.637 V_m"],
+            ["RMS Output Voltage (V_rms)", "V_m / 2 = 0.5 V_m", "V_m / √2 ≈ 0.707 V_m", "V_m / √2 ≈ 0.707 V_m"],
+            ["Max Rectification Efficiency", "40.6%", "81.2%", "81.2%"],
+            ["Ripple Factor (γ)", "1.21", "0.482", "0.482"],
+            ["Output Ripple Frequency (50 Hz in)", "f = 50 Hz", "2f = 100 Hz", "2f = 100 Hz"],
+            ["Peak Inverse Voltage (PIV)", "V_m", "2 V_m (Higher rating needed!)", "V_m (Lower rating!)"]
+          ]
+        },
+        {
+          "title": "BJT Amplifier Configurations (CB vs CE vs CC) Comparison",
+          "headers": ["Parameter", "Common Base (CB)", "Common Emitter (CE)", "Common Collector (CC / Emitter Follower)"],
+          "rows": [
+            ["Input Impedance (Z_in)", "Very Low (~20–50 Ω)", "Medium (~1–2 kΩ)", "Very High (~100–500 kΩ)"],
+            ["Output Impedance (Z_out)", "Very High (~MΩ)", "Medium-High (~40–50 kΩ)", "Very Low (~20–100 Ω)"],
+            ["Voltage Gain (A_v)", "High", "High", "≈ 1 (Unity)"],
+            ["Current Gain (A_i)", "≈ 1 (α < 1)", "High (β)", "Very High (β + 1)"],
+            ["Phase Shift (V_out vs V_in)", "0° (In-phase)", "180° (Inverted!)", "0° (In-phase)"],
+            ["Primary Application", "High-frequency RF / Current buffer", "General-purpose voltage amplifier", "Impedance matching / Voltage buffer"]
+          ]
+        }
+      ],
       "formulas": [
-        { "name": "Half-Wave vs Full-Wave Rectifier", "eq": "HWR: V_dc = V_m/π, η_max = 40.6%, γ = 1.21  |  FWR: V_dc = 2V_m/π, η_max = 81.2%, γ = 0.482" },
-        { "name": "Bridge vs Center-Tap PIV", "eq": "Bridge Rectifier PIV = V_m (2 diodes drop)  |  Center-Tap FWR PIV = 2V_m (1 diode drop)" },
-        { "name": "BJT Current Relations", "eq": "I_E = I_B + I_C  |  I_C = β I_B = α I_E  |  β = α / (1 - α)  |  α = β / (1 + β)" },
-        { "name": "MOSFET Saturation Current", "eq": "I_D = (1/2) k_n (V_GS - V_th)²   [Condition: V_DS ≥ V_GS - V_th]" },
-        { "name": "BJT Configurations Comparison", "eq": "CE: High A_v & A_i (180° phase shift!)  |  CC (Emitter Follower): A_v ≈ 1, High Z_in, Low Z_out (Buffer)" }
+        { "name": "Rectifier Formulas (HWR vs FWR)", "eq": "HWR: V_dc = V_m/π, V_rms = V_m/2, η_max = 40.6%, γ = 1.21, f_r = f\nFWR: V_dc = 2V_m/π, V_rms = V_m/√2, η_max = 81.2%, γ = 0.482, f_r = 2f" },
+        { "name": "Zener Diode Regulator Equations", "eq": "Condition ON: V_oc = V_in · R_L / (R_s + R_L) ≥ V_Z\nI_s = (V_in - V_Z) / R_s  |  I_L = V_Z / R_L  |  I_Z = I_s - I_L  |  P_Z = V_Z · I_Z" },
+        { "name": "BJT DC Current Relations", "eq": "I_E = I_B + I_C = (β + 1) I_B  |  I_C = β I_B = α I_E\nβ = α / (1 - α)  |  α = β / (1 + β)" },
+        { "name": "BJT Small-Signal Hybrid-π / r_e Model", "eq": "r_e = V_T / I_E ≈ 26 mV / I_E  |  g_m = I_C / V_T  |  r_π = β / g_m ≈ (β + 1) r_e\nUnbypassed CE Gain: A_v ≈ -R_C / (r_e + R_E)" },
+        { "name": "Enhancement n-MOSFET Equations", "eq": "Saturation (V_DS ≥ V_GS - V_th): I_D = (1/2) k_n (V_GS - V_th)²\nTransconductance: g_m = k_n (V_GS - V_th) = √(2 k_n I_D)" }
+      ],
+      "workedExamples": [
+        {
+          "title": "Worked Example 1: Zener Diode Voltage Regulator & Minimum Load Resistance (Boylestad Ch. 2)",
+          "problem": "A Zener diode voltage regulator has V_in = 16 V, series resistor R_s = 200 Ω, Zener voltage V_Z = 10 V, and load resistor R_L = 500 Ω. Calculate: (a) Output load voltage V_L, (b) Source current I_s, load current I_L, and Zener current I_Z, (c) Power dissipated in the Zener diode P_Z, and (d) Minimum load resistance R_L(min) for maintaining regulation.",
+          "steps": "Given:\nV_in = 16 V, R_s = 200 Ω, V_Z = 10 V, R_L = 500 Ω.\n\nStep 1 (Verify if Zener Is ON by Removing It):\nV_oc = V_in × [R_L / (R_s + R_L)] = 16 × [500 / (200 + 500)] = 16 × (5/7) = 11.43 V.\nSince V_oc (11.43 V) > V_Z (10 V), the Zener diode IS IN BREAKDOWN (ON).\nTherefore, V_L = V_Z = 10 V.\n\nStep 2 (Calculate I_s, I_L, and I_Z):\nI_s = (V_in - V_Z) / R_s = (16 - 10) / 200 = 6 / 200 = 0.030 A = 30 mA.\nI_L = V_Z / R_L = 10 / 500 = 0.020 A = 20 mA.\nI_Z = I_s - I_L = 30 - 20 = 10 mA.\n\nStep 3 (Zener Power Dissipation):\nP_Z = V_Z × I_Z = 10 V × 10 mA = 100 mW = 0.1 W.\n\nStep 4 (Minimum R_L for Regulation — Threshold I_Z = 0 → I_L(max) = I_s = 30 mA):\nR_L(min) = V_Z / I_L(max) = 10 V / 0.030 A = 333.33 Ω.\n\nAnswer: V_L = 10 V, I_s = 30 mA, I_L = 20 mA, I_Z = 10 mA, P_Z = 100 mW, R_L(min) = 333.3 Ω."
+        },
+        {
+          "title": "Worked Example 2: BJT Voltage-Divider Biasing (Exact Thevenin Q-Point Analysis)",
+          "problem": "A Silicon NPN BJT (V_BE = 0.7 V, β = 100) is biased in a voltage-divider circuit with V_CC = 20 V, R_1 = 30 kΩ, R_2 = 10 kΩ, R_C = 2 kΩ, and R_E = 1 kΩ. Using exact Thevenin analysis, find I_B, I_C, and V_CE.",
+          "steps": "Given:\nV_CC = 20 V, R_1 = 30 kΩ, R_2 = 10 kΩ, R_C = 2 kΩ, R_E = 1 kΩ, β = 100, V_BE = 0.7 V.\n\nStep 1 (Thevenin Equivalent at the Base Terminal):\nV_th = V_CC × [R_2 / (R_1 + R_2)] = 20 × [10 / (30 + 10)] = 20 × 0.25 = 5.0 V.\nR_th = R_1 || R_2 = (30 × 10) / (30 + 10) = 300 / 40 = 7.5 kΩ.\n\nStep 2 (Base-Emitter Loop KVL to Find I_B):\nV_th - I_B R_th - V_BE - (β + 1) I_B R_E = 0\nI_B = (V_th - V_BE) / [R_th + (β + 1) R_E]\nI_B = (5.0 - 0.7) / [7.5 kΩ + (101 × 1 kΩ)] = 4.3 / 108.5 kΩ = 0.03963 mA ≈ 39.63 μA.\n\nStep 3 (Collector & Emitter Currents):\nI_C = β × I_B = 100 × 0.03963 mA = 3.963 mA.\nI_E = (β + 1) I_B = 101 × 0.03963 mA = 4.003 mA.\n\nStep 4 (Collector-Emitter Loop KVL to Find V_CE):\nV_CE = V_CC - I_C R_C - I_E R_E\nV_CE = 20 - (3.963 × 2) - (4.003 × 1) = 20 - 7.926 - 4.003 = 8.07 V.\nCheck: V_CE (8.07 V) > 0.2 V → Active Region confirmed!\n\nAnswer: I_B = 39.6 μA, I_C = 3.96 mA, V_CE = 8.07 V."
+        }
       ],
       "setterTraps": [
         "BUET Trap #1 (Ripple Frequency): 50 Hz সাপ্লাইতে Half-Wave Rectifier-এর আউটপুট রিপল ফ্রিকোয়েন্সি 50 Hz, কিন্তু Full-Wave / Bridge Rectifier-এর রিপল ফ্রিকোয়েন্সি দ্বিগুণ (2f = 100 Hz)!",
         "BUET Trap #2 (BJT Saturation Check): BJT DC Biasing অঙ্কে সবসময় V_CE চেক করবেন — যদি ধরে নেওয়া I_C = β I_B দিয়ে V_CE < 0.2 V আসে, তবে ট্রানজিস্টর Saturation-এ আছে (তখন V_CE(sat) = 0.2 V ধরে I_C(sat) নতুন করে বের করতে হবে)!",
-        "BCS Trap #3 (Zener Diode): ভোল্টেজ রেগুলেটর হিসেবে Zener Diode সর্বদা Reverse-Bias Breakdown Region-এ কাজ করে!"
+        "BCS Trap #3 (Zener Diode): ভোল্টেজ রেগুলেটর হিসেবে Zener Diode সর্বদা Reverse-Bias Breakdown Region-এ কাজ করে!",
+        "BUET Trap #4 (BJT vs MOSFET Saturation Meaning): BJT-তে অ্যামপ্লিফায়ার অঞ্চল হলো Active (আর সুইচ ON = Saturation); কিন্তু MOSFET-এ ঠিক উল্টো — অ্যামপ্লিফায়ার অঞ্চল হলো Saturation (আর সুইচ ON = Triode/Ohmic)!"
       ],
-      "uncommonFramework": "BJT বা MOSFET DC Biasing অঙ্ক সলভের ৪ ধাপ: (১) Active/Saturation মোড অনুমান করুন; (২) ইনপুট লুপে KVL লাগিয়ে I_B (BJT) বা V_GS (MOSFET) বের করুন; (৩) I_C = β I_B বা I_D বের করে আউটপুট লুপে KVL দিয়ে V_CE / V_DS নির্ণয় করুন; (৪) শর্ত যাচাই করুন (V_CE > 0.2 V হলে Active ঠিক আছে, নাহলে Saturation ধরে পুনর্গণনা করুন)।",
+      "uncommonFramework": "BJT বা MOSFET DC Biasing অঙ্ক সলভের ৪ ধাপ:\nধাপ ১: Active (BJT) বা Saturation (MOSFET) মোড অনুমান করুন (ভোল্টেজ-ডিভাইডার বায়াস থাকলে আগে বেসে Thevenin V_th, R_th বের করুন)।\nধাপ ২: ইনপুট লুপে KVL লাগিয়ে I_B (BJT) বা V_GS (MOSFET) নির্ণয় করুন।\nধাপ ৩: I_C = β I_B অথবা I_D = 0.5 k_n(V_GS - V_th)² বের করে আউটপুট লুপে KVL দিয়ে V_CE বা V_DS বের করুন।\nধাপ ৪: মোড যাচাই করুন (BJT: V_CE > 0.2 V; MOSFET: V_DS ≥ V_GS - V_th); শর্ত ভঙ্গ হলে Saturation (BJT) বা Triode (MOSFET) সূত্র দিয়ে পুনর্গণনা করুন।",
       "mcqs": [
         {
           "q": "If a BJT has α = 0.98, what is its common-emitter current gain β?",
           "options": ["49", "50", "98", "100"],
           "ans": 0,
           "examTag": "BUET AE / BTCL / BCS Tech",
-          "exp": "β = α / (1 - α) = 0.98 / (1 - 0.98) = 0.98 / 0.02 = 49."
+          "exp": "Given: α = 0.98.\nFormula: β = α / (1 - α).\nCalculation: β = 0.98 / (1 - 0.98) = 0.98 / 0.02 = 49."
         },
         {
           "q": "For a 50 Hz AC input, what is the output ripple frequency of a Full-Wave Bridge Rectifier?",
           "options": ["25 Hz", "50 Hz", "100 Hz", "200 Hz"],
           "ans": 2,
           "examTag": "DESCO / DPDC / BPSC",
-          "exp": "Full-wave rectification flips both half-cycles to positive, doubling the fundamental ripple frequency to 2f = 2 × 50 = 100 Hz."
+          "exp": "Given: Supply frequency f = 50 Hz.\nIn a full-wave rectifier, both positive and negative half-cycles produce positive output pulses.\nThus ripple frequency f_r = 2 × f = 2 × 50 = 100 Hz."
         },
         {
           "q": "Which BJT amplifier configuration provides high input impedance, low output impedance, and near-unity voltage gain (used as a buffer)?",
           "options": ["Common Base (CB)", "Common Emitter (CE)", "Common Collector (CC / Emitter Follower)", "Darlington Pair"],
           "ans": 2,
           "examTag": "BUET / MIST",
-          "exp": "Common Collector (Emitter Follower) has A_v ≈ 1, 0° phase shift, high Z_in, and low Z_out, making it ideal for impedance matching."
+          "exp": "Common Collector (Emitter Follower) characteristics:\n- Voltage gain A_v ≈ 1 (0° phase shift).\n- Very high Z_in and very low Z_out.\nTherefore, it is widely used as a voltage buffer / impedance matcher."
         },
         {
           "q": "A Zener diode is designed to operate as a voltage regulator in which region?",
           "options": ["Forward active region", "Reverse breakdown region", "Cut-off region", "Pinch-off region"],
           "ans": 1,
           "examTag": "BREB / BCS Tech",
-          "exp": "In reverse breakdown, a Zener diode maintains a nearly constant voltage V_Z across its terminals over a wide range of currents."
+          "exp": "Operating Mode: Reverse Breakdown Region.\nPrinciple: When reverse-biased beyond V_Z, a Zener diode maintains a nearly constant voltage V_Z across its terminals over a wide range of reverse currents.\nApplication: Shunt DC voltage regulation."
+        },
+        {
+          "q": "At room temperature (300 K), the approximate forward barrier (cut-in) potentials of Silicon (Si) and Germanium (Ge) diodes are respectively:",
+          "options": ["0.3 V and 0.7 V", "0.7 V and 0.3 V", "1.1 V and 0.7 V", "0.7 V and 1.1 V"],
+          "ans": 1,
+          "examTag": "BPSC / BREB / BTCL",
+          "exp": "Standard PN Junction Cut-in Voltages at 300 K:\n- Silicon (Si): ~0.7 V (Bandgap 1.1 eV).\n- Germanium (Ge): ~0.3 V (Bandgap 0.67 eV)."
+        },
+        {
+          "q": "For the same peak secondary voltage V_m, the Peak Inverse Voltage (PIV) rating required per diode in a Center-Tap Full-Wave Rectifier and a Bridge Rectifier are respectively:",
+          "options": ["V_m and 2 V_m", "2 V_m and V_m", "V_m and V_m", "2 V_m and 2 V_m"],
+          "ans": 1,
+          "examTag": "BUET AE / DESCO",
+          "exp": "PIV Comparison:\n- Center-Tap FWR: Non-conducting diode sees full end-to-end secondary voltage = 2 V_m.\n- Bridge Rectifier: Each non-conducting diode sees only V_m (half the PIV rating needed!)."
+        },
+        {
+          "q": "What are the maximum theoretical rectification efficiency and ripple factor of a Full-Wave Rectifier (resistive load, no filter)?",
+          "options": ["40.6% and 1.21", "81.2% and 0.482", "50.0% and 0.707", "90.0% and 0.11"],
+          "ans": 1,
+          "examTag": "BTCL / BCS Tech / DPDC",
+          "exp": "Full-Wave Rectifier Ideal Metrics:\n- Max efficiency η_max = 8 / π² = 81.2%.\n- Ripple factor γ = √[(V_rms / V_dc)² - 1] = √[(π / 2√2)² - 1] = 0.482.\n(Compare HWR: η_max = 40.6%, γ = 1.21)."
+        },
+        {
+          "q": "What phase shift does a standard Common-Emitter (CE) BJT amplifier introduce between its AC input and AC output voltage?",
+          "options": ["0°", "90°", "180°", "270°"],
+          "ans": 2,
+          "examTag": "BUET / NESCO",
+          "exp": "When V_in increases, I_B and I_C increase → I_C R_C drop increases → V_out = V_CC - I_C R_C decreases.\nThus CE amplifier inverts the signal by 180° (CB and CC have 0° phase shift)."
+        },
+        {
+          "q": "For an NPN BJT to operate in the Active Region (as a linear amplifier), its Emitter-Base (EB) and Collector-Base (CB) junctions must be respectively:",
+          "options": ["Both forward-biased", "Both reverse-biased", "Forward-biased and Reverse-biased", "Reverse-biased and Forward-biased"],
+          "ans": 2,
+          "examTag": "PGCB / BCS Tech",
+          "exp": "BJT Biasing Regions:\n- Active (Amplifier): EB Forward, CB Reverse.\n- Saturation (Closed Switch): EB Forward, CB Forward.\n- Cut-off (Open Switch): EB Reverse, CB Reverse."
+        },
+        {
+          "q": "An enhancement-mode n-MOSFET has k_n = 2 mA/V² and V_th = 1 V. If it operates in saturation with V_GS = 4 V, what is its drain current I_D?",
+          "options": ["3 mA", "6 mA", "9 mA", "18 mA"],
+          "ans": 2,
+          "examTag": "BUET AE / BTCL",
+          "exp": "Given: k_n = 2 mA/V², V_th = 1 V, V_GS = 4 V.\nMOSFET Saturation Formula: I_D = (1/2) k_n (V_GS - V_th)².\nCalculation: I_D = 0.5 × 2 × (4 - 1)² = 1 × 3² = 9 mA."
+        },
+        {
+          "q": "Compared to a BJT, a MOSFET has:",
+          "options": ["Lower input impedance and higher gate current", "Extremely high input impedance and voltage-controlled drain current", "Higher thermal runaway risk", "Zero threshold voltage always"],
+          "ans": 1,
+          "examTag": "BCS Tech / Bank IT / BUET",
+          "exp": "The gate of a MOSFET is separated from the channel by a thin SiO₂ insulating oxide layer.\nThus DC gate current I_G ≈ 0, input impedance is ~10¹² Ω, and I_D is controlled purely by electric field (V_GS)."
+        },
+        {
+          "q": "The Early Effect (Base-Width Modulation) in a BJT refers to the narrowing of the effective base width caused by:",
+          "options": ["Increasing emitter forward bias", "Increasing reverse collector-base voltage V_CB", "Decreasing temperature", "Shorting the collector to ground"],
+          "ans": 1,
+          "examTag": "BUET / Sedra-Smith",
+          "exp": "Increasing reverse V_CB widens the collector-base depletion region, which extends further into the lightly doped base.\nThis reduces effective base width, slightly raises I_C (creating finite output resistance r_o = V_A / I_C), and if excessive causes Punch-Through."
         }
       ],
       "written": [
         {
           "title": "BUET Pattern Written — BJT Fixed-Bias DC Operating Point (Q-Point)",
           "question": "A silicon BJT (V_BE = 0.7 V, β = 100) is connected in a fixed-bias circuit with V_CC = 12 V, R_B = 226 kΩ, and R_C = 1 kΩ. Find I_B, I_C, and V_CE. State the operating region.",
-          "solution": "Step 1 (Base-Emitter Input Loop KVL):\nV_CC - I_B R_B - V_BE = 0\nI_B = (V_CC - V_BE) / R_B = (12 - 0.7) / 226 kΩ = 11.3 / 226 kΩ = 0.05 mA = 50 μA.\n\nStep 2 (Collector Current — Assuming Active Mode):\nI_C = β × I_B = 100 × 0.05 mA = 5 mA.\n\nStep 3 (Collector-Emitter Output Loop KVL):\nV_CE = V_CC - I_C R_C = 12 - (5 mA × 1 kΩ) = 12 - 5 = 7 V.\n\nStep 4 (Region Verification):\nSince V_CE = 7 V > V_CE(sat) (0.2 V), the BJT is firmly in the ACTIVE region.\nQ-Point = (V_CE = 7 V, I_C = 5 mA)."
+          "solution": "Given:\nV_CC = 12 V, R_B = 226 kΩ, R_C = 1 kΩ, β = 100, V_BE = 0.7 V.\n\nStep 1 (Base-Emitter Input Loop KVL):\nV_CC - I_B R_B - V_BE = 0\nI_B = (V_CC - V_BE) / R_B = (12 - 0.7) / 226 kΩ = 11.3 / 226 kΩ = 0.05 mA = 50 μA.\n\nStep 2 (Collector Current — Assuming Active Mode):\nI_C = β × I_B = 100 × 0.05 mA = 5 mA.\n\nStep 3 (Collector-Emitter Output Loop KVL):\nV_CE = V_CC - I_C R_C = 12 - (5 mA × 1 kΩ) = 12 - 5 = 7 V.\n\nStep 4 (Region Verification):\nSince V_CE = 7 V > V_CE(sat) (0.2 V), the BJT is firmly in the ACTIVE region.\n\nAnswer: I_B = 50 μA, I_C = 5 mA, V_CE = 7 V (Active Region)."
+        },
+        {
+          "title": "BUET Written — Enhancement n-MOSFET DC Operating Point & Mode Verification",
+          "question": "An enhancement-mode n-MOSFET has V_th = 2 V and k_n = 1 mA/V². Its source is grounded, its gate is biased at V_GS = 4 V, and its drain is connected to V_DD = 10 V through a resistor R_D = 1 kΩ. Calculate I_D and V_DS, and prove whether the MOSFET operates in Saturation or Triode region.",
+          "solution": "Given:\nV_th = 2 V, k_n = 1 mA/V², V_GS = 4 V, V_DD = 10 V, R_D = 1 kΩ.\n\nStep 1 (Check Turn-ON Condition):\nSince V_GS (4 V) > V_th (2 V), the MOSFET is ON.\n\nStep 2 (Assume Saturation Region & Calculate I_D):\nI_D = (1/2) × k_n × (V_GS - V_th)²\nI_D = 0.5 × 1 mA/V² × (4 - 2)² = 0.5 × 4 = 2.0 mA.\n\nStep 3 (Calculate Drain-Source Voltage V_DS):\nV_DS = V_DD - I_D R_D = 10 - (2.0 mA × 1 kΩ) = 10 - 2 = 8.0 V.\n\nStep 4 (Verify Saturation Condition: V_DS ≥ V_GS - V_th):\nOverdrive voltage V_OV = V_GS - V_th = 4 - 2 = 2.0 V.\nSince V_DS (8.0 V) ≥ 2.0 V, the Saturation assumption is VALID!\n\nAnswer: I_D = 2.0 mA, V_DS = 8.0 V (Saturation Region)."
+        },
+        {
+          "title": "BCS Technical Written — Practical Silicon Bridge Rectifier Output & PIV Calculation",
+          "question": "A 220 V (rms), 50 Hz AC mains feeds a 10:1 step-down transformer connected to a Silicon Bridge Rectifier (V_D = 0.7 V per diode) driving a resistive load R_L = 100 Ω. Calculate: (a) Secondary peak voltage V_m, (b) Peak output voltage across R_L, (c) Average DC voltage V_dc and DC current I_dc, and (d) Minimum PIV rating per diode.",
+          "solution": "Given:\nV_pri(rms) = 220 V, Turns ratio 10:1, V_D = 0.7 V, R_L = 100 Ω.\n\nStep 1 (Secondary RMS & Peak Voltage):\nV_sec(rms) = 220 / 10 = 22 V.\nV_m = V_sec(rms) × √2 = 22 × 1.4142 = 31.11 V.\n\nStep 2 (Peak Output Voltage Across R_L):\nIn a bridge rectifier, TWO silicon diodes conduct in series during every half-cycle:\nV_p(out) = V_m - 2 V_D = 31.11 - 2(0.7) = 31.11 - 1.4 = 29.71 V.\n\nStep 3 (Average DC Output Voltage & Current):\nV_dc = (2 × V_p(out)) / π = (2 × 29.71) / 3.1416 = 18.91 V.\nI_dc = V_dc / R_L = 18.91 / 100 = 0.1891 A = 189.1 mA.\n\nStep 4 (Peak Inverse Voltage per Diode):\nPIV = V_m - V_D = 31.11 - 0.7 = 30.41 V (designers specify PIV ≥ V_m = 31.1 V, typically 50 V+).\n\nAnswer: V_m = 31.11 V, V_p(out) = 29.71 V, V_dc = 18.91 V, I_dc = 189.1 mA, PIV ≥ 31.1 V."
         }
       ]
     },
     {
-      "id": "opamp-power-electronics",
-      "title": "2. Ideal Op-Amp Circuits & Power Electronics (SCR, Buck/Boost Choppers, Inverters)",
-      "textbook": "Boylestad Ch. 10 • M.H. Rashid Power Electronics Ch. 5–6",
-      "basicsBn": "আদর্শ Op-Amp-এর দুটি গোল্ডেন রুল জানলেই ৯০% অঙ্ক সমাধান হয়ে যায়: (১) ইনপুট টার্মিনালে কোনো কারেন্ট ঢোকে না (I+ = I- = 0, কারণ Z_in = ∞), এবং (২) নেগেটিভ ফিডব্যাক থাকলে দুই ইনপুট নোডের ভোল্টেজ সমান হয় (V+ = V- — Virtual Short)। পাওয়ার ইলেকট্রনিক্সে DC-to-DC কনভার্টার (Chopper)-এ Buck কনভার্টার ভোল্টেজ কমায় (V_o = D·V_s) এবং Boost কনভার্টার ভোল্টেজ বাড়ায় (V_o = V_s / (1-D))।",
+      "id": "opamp-oscillators",
+      "title": "2. Operational Amplifiers (Op-Amp), Active Filters, Feedback & Oscillators",
+      "textbook": "Boylestad Ch. 10–14 • Sedra & Smith Ch. 2, 10, 17",
+      "basicsBn": "Operational Amplifier (Op-Amp, যেমন জনপ্রিয় IC 741) হলো অত্যন্ত উচ্চ ওপেন-লুপ গেইনবিশিষ্ট (A_ol ≈ 10⁵) ডিফারেনশিয়াল অ্যামপ্লিফায়ার, যা নেগেটিভ ফিডব্যাকের মাধ্যমে নির্ভুলভাবে সিগন্যাল অ্যামপ্লিফাই, যোগ (Summing), বিয়োগ (Difference), ইন্টিগ্রেট, ডিফারেনশিয়েট ও ফিল্টার করতে পারে। আদর্শ Op-Amp-এর মাত্র ২টি গোল্ডেন রুল জানলেই ৯০% অঙ্ক সমাধান করা যায়: (১) ইনপুট টার্মিনালে কোনো কারেন্ট ঢোকে না (I_+ = I_- = 0), এবং (২) নেগেটিভ ফিডব্যাক থাকলে V_+ = V_- (Virtual Short)। অপরদিকে কোনো এক্সটার্নাল ইনপুট সিগন্যাল ছাড়াই DC পাওয়ার থেকে নির্দিষ্ট ফ্রিকোয়েন্সির AC সাইন ওয়েভ তৈরি করতে Positive Feedback ব্যবহার করে Oscillator (Wien-Bridge, RC Phase-Shift, Hartley, Colpitts, Crystal) তৈরি করা হয় যা Barkhausen Criterion (|Aβ| = 1, ∠Aβ = 0°) মেনে চলে।",
+      "sections": [
+        {
+          "heading": "2.1 Ideal Op-Amp Golden Rules & Classic Linear Topologies",
+          "body": "আদর্শ Op-Amp-এর ইনপুট ইম্পিড্যান্স অসীম (Z_in = ∞), আউটপুট ইম্পিড্যান্স শূন্য (Z_out = 0), ওপেন-লুপ গেইন অসীম (A_ol = ∞), ব্যান্ডউইথ অসীম এবং CMRR অসীম। যেহেতু V_o = A_ol (V_+ - V_-) সীমিত মানের হতে হবে (±V_sat-এর মধ্যে), তাই A_ol → ∞ হলে নেগেটিভ ফিডব্যাক স্বয়ংক্রিয়ভাবে (V_+ - V_-) = 0 অর্থাৎ V_+ = V_- (Virtual Short) বাধ্য করে!",
+          "bullets": [
+            "Inverting Amplifier: V_o = -(R_f / R_1) V_in; ইনপুট ইম্পিড্যান্স = R_1 (Virtual Ground নোডের কারণে)।",
+            "Non-Inverting Amplifier: V_o = (1 + R_f / R_1) V_in; ইনপুট ইম্পিড্যান্স ≈ ∞। (R_f = 0, R_1 = ∞ করলে Unity-Gain Voltage Follower / Buffer হয়!)।",
+            "Integrator & Differentiator: ফিডব্যাকে C থাকলে Integrator [V_o = -(1/RC)∫V_in dt — Low-Pass Filter!]; ইনপুটে C থাকলে Differentiator [V_o = -RC(dV_in/dt) — High-Pass Filter!]।"
+          ]
+        },
+        {
+          "heading": "2.2 Practical Op-Amp Limits: CMRR, Gain-Bandwidth Product (GBW) & Slew Rate",
+          "body": "বাস্তব Op-Amp (যেমন μA741) আদর্শ নয় — এর তিনটি সীমাবদ্ধতা BUET ও BTCL পরীক্ষায় বারবার আসে। (১) CMRR (Common-Mode Rejection Ratio = A_d / A_cm) দেখায় এটি দুই ইনপুটের কমন নয়েজ কতটা বর্জন করতে পারে; (২) Gain-Bandwidth Product (GBW = A_cl × BW = ধ্রুবক) — অর্থাৎ ক্লোজড-লুপ গেইন বাড়ালে ব্যান্ডউইথ ঠিক সেই অনুপাতে কমে যায়; এবং (৩) Slew Rate (SR = (dV_o/dt)_max, V/μs) — যা আউটপুট ভোল্টেজ পরিবর্তনের সর্বোচ্চ গতি নির্ধারণ করে।",
+          "bullets": [
+            "CMRR in dB: CMRR(dB) = 20 log_10(A_d / A_cm) — সাধারণত 80–100 dB।",
+            "Slew Rate Distortion Limit: একটি V_p পিক অ্যাম্প্লিচিউডের সাইন ওয়েভ বিকৃতি ছাড়া পাস করার সর্বোচ্চ ফ্রিকোয়েন্সি f_max = SR / (2π V_p) — এর বেশি ফ্রিকোয়েন্সি দিলে সাইন ওয়েভ ত্রিভুজ (Triangular) হয়ে যায়!",
+            "Output Saturation: হিসাব করে V_o যাই আসুক না কেন, আউটপুট কখনোই সাপ্লাই ভোল্টেজ ±V_CC (±V_sat) অতিক্রম করতে পারে না!"
+          ]
+        },
+        {
+          "heading": "2.3 Negative Feedback vs Positive Feedback (Schmitt Trigger)",
+          "body": "অ্যামপ্লিফায়ারের আউটপুটের একটি ভগ্নাংশ β ইনপুটের বিপরীত ফেজে ফিরিয়ে দিলে (Negative Feedback) ক্লোজড-লুপ গেইন কমে A_f = A / (1 + Aβ) হয়, কিন্তু এর বিনিময়ে ৪টি বিশাল সুবিধা পাওয়া যায়: ব্যান্ডউইথ (1 + Aβ) গুণ বাড়ে, নন-লিনিয়ার বিকৃতি কমে, গেইন তাপমাত্রা/ট্রানজিস্টর পরিবর্তনে স্থিতিশীল থাকে, এবং ইনপুট/আউটপুট ইম্পিড্যান্স পছন্দমতো পরিবর্তন করা যায়!",
+          "bullets": [
+            "Impedance Rule of Negative Feedback: ইনপুটে Series মিক্সিং R_in বাড়ায়, Shunt মিক্সিং R_in কমায়; আউটপুটে Voltage (Shunt) স্যাম্পলিং R_out কমায়, Current (Series) স্যাম্পলিং R_out বাড়ায়!",
+            "Schmitt Trigger (Positive Feedback): নয়েজি অ্যানালগ সিগন্যালকে পরিষ্কার ডিজিটাল স্কয়ার ওয়েভে রূপান্তর করতে পজিটিভ ফিডব্যাক দিয়ে দুটি আলাদা থ্রেশহোল্ড (UTP ও LTP) অর্থাৎ Hysteresis তৈরি করা হয়।"
+          ]
+        },
+        {
+          "heading": "2.4 Oscillators & Barkhausen Criterion (RC, LC & Crystal)",
+          "body": "অসিলেটরে কোনো বাহ্যিক ইনপুট থাকে না — সার্কিটের ভেতরের থার্মাল নয়েজকে Positive Feedback দিয়ে নির্দিষ্ট একটি ফ্রিকোয়েন্সিতে বিবর্ধিত করে টেকসই (Sustained) সাইন ওয়েভ তৈরি করা হয়। এর জন্য Barkhausen Criterion অবশ্যই পূরণ হতে হবে: লুপ গেইনের মান |Aβ| = 1 এবং মোট লুপ ফেজ শিফট 0° বা 360°।",
+          "bullets": [
+            "Wien-Bridge Oscillator (Audio: 10 Hz – 1 MHz): ফরোয়ার্ডে Non-inverting অ্যামপ্লিফায়ার (0° শিফট) ও ফিডব্যাকে RC Lead-Lag ব্রিজ (f_0 = 1/(2πRC), β = 1/3) → শর্ত A_v ≥ 3 (R_f = 2 R_1)।",
+            "RC Phase-Shift Oscillator (Audio): ইনভার্টিং অ্যামপ্লিফায়ার (180°) + ৩টি RC সেকশন (আরও 180°) → f_0 = 1/(2πRC√6) এবং শর্ত |A_v| ≥ 29।",
+            "Hartley vs Colpitts (RF > 1 MHz): Hartley-তে ২টি ইন্ডাক্টর ও ১টি ক্যাপাসিটর (L_eq = L_1 + L_2); Colpitts-এ ২টি ক্যাপাসিটর ও ১টি ইন্ডাক্টর (C_eq = C_1 C_2/(C_1+C_2))।",
+            "Crystal Oscillator (Quartz Piezoelectric): সর্বোচ্চ ফ্রিকোয়েন্সি স্থিতিশীলতা (Q ≈ 10⁴–10⁶) — মাইক্রোপ্রসেসর ক্লক, ঘড়ি ও টেলিকম ট্রান্সমিটারে ব্যবহৃত।"
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "title": "Ideal vs Practical Op-Amp (IC μA741) Characteristics",
+          "headers": ["Parameter", "Ideal Op-Amp", "Practical Op-Amp (μA741)"],
+          "rows": [
+            ["Open-Loop Voltage Gain (A_ol)", "∞ (Infinite)", "~2 × 10⁵ (106 dB)"],
+            ["Input Impedance (Z_in)", "∞ (I_+ = I_- = 0)", "~2 MΩ (FET-input op-amps: 10¹² Ω)"],
+            ["Output Impedance (Z_out)", "0 Ω", "~75 Ω"],
+            ["Bandwidth / Unity-Gain GBW", "∞", "GBW ≈ 1 MHz"],
+            ["Common-Mode Rejection Ratio (CMRR)", "∞", "~90 dB"],
+            ["Slew Rate (SR)", "∞", "~0.5 V/μs"]
+          ]
+        },
+        {
+          "title": "Standard Sinusoidal Oscillators Comparison",
+          "headers": ["Oscillator Type", "Frequency Range", "Frequency Formula f_0", "Minimum Gain Condition"],
+          "rows": [
+            ["Wien-Bridge (RC)", "Audio (Hz – 1 MHz)", "1 / (2π R C)", "A_v ≥ 3  (Non-inverting: R_f/R_1 = 2)"],
+            ["RC Phase-Shift (3-stage)", "Audio (Hz – 100 kHz)", "1 / (2π R C √6)", "|A_v| ≥ 29  (Inverting)"],
+            ["Hartley (LC)", "RF (1 MHz – 30 MHz)", "1 / [2π √((L_1 + L_2) C)]", "A_v ≥ L_1 / L_2"],
+            ["Colpitts (LC)", "RF (1 MHz – 500 MHz)", "1 / [2π √(L · C_1 C_2 / (C_1 + C_2))]", "A_v ≥ C_2 / C_1"],
+            ["Quartz Crystal", "Precision Clock (kHz – MHz)", "Piezoelectric mechanical resonance", "Ultra-high Q (10⁴–10⁶), highest stability"]
+          ]
+        }
+      ],
       "formulas": [
-        { "name": "Ideal Op-Amp Golden Rules", "eq": "I_+ = I_- = 0 (Z_in = ∞)  |  Negative Feedback → V_+ = V_- (Virtual Short)" },
-        { "name": "Inverting & Non-Inverting Gain", "eq": "Inverting: V_o = -(R_f / R_1) V_in  |  Non-Inverting: V_o = (1 + R_f / R_1) V_in" },
-        { "name": "Difference Amplifier (Matched)", "eq": "If R_2/R_1 = R_4/R_3 → V_o = (R_2 / R_1)(V_2 - V_1)" },
-        { "name": "DC-DC Choppers (Duty Cycle D)", "eq": "Buck: V_o = D · V_s  |  Boost: V_o = V_s / (1 - D)  |  Buck-Boost: V_o = -V_s · D / (1 - D)" },
-        { "name": "SCR (Thyristor) Latching vs Holding", "eq": "Latching Current I_L (turn-ON) > Holding Current I_H (turn-OFF)  [Normally I_L ≈ 2 to 3 × I_H]" }
+        { "name": "Ideal Op-Amp Golden Rules & Basic Gains", "eq": "I_+ = I_- = 0  |  Negative Feedback → V_+ = V_-\nInverting: V_o = -(R_f / R_1) V_in  |  Non-Inverting: V_o = (1 + R_f / R_1) V_in" },
+        { "name": "Summing, Difference & Integrator Op-Amp", "eq": "Inverting Summer: V_o = -R_f (V_1/R_1 + V_2/R_2 + ...)\nMatched Difference Amp (R_2/R_1 = R_4/R_3): V_o = (R_2 / R_1)(V_2 - V_1)\nIntegrator: v_o(t) = -(1 / RC) ∫ v_in(t) dt" },
+        { "name": "CMRR, GBW & Slew Rate Limits", "eq": "CMRR(dB) = 20 log_10(A_d / A_cm)\nGain-Bandwidth Product: GBW = A_cl × BW_3dB = Constant\nMax Undistorted Sine Frequency: f_max = SR / (2π V_p)" },
+        { "name": "Negative Feedback Relations", "eq": "Closed-Loop Gain: A_f = A / (1 + Aβ)\nClosed-Loop Bandwidth: BW_f = BW × (1 + Aβ)" },
+        { "name": "Barkhausen Criterion & RC Oscillators", "eq": "Barkhausen: |Aβ| = 1  and  ∠Aβ = 0° (or 360°)\nWien-Bridge: f_0 = 1/(2πRC), A_v ≥ 3  |  RC Phase-Shift: f_0 = 1/(2πRC√6), |A_v| ≥ 29" }
+      ],
+      "workedExamples": [
+        {
+          "title": "Worked Example 1: Op-Amp Difference Amplifier & Output Saturation Check",
+          "problem": "An ideal difference amplifier powered by ±15 V supplies has R_1 = R_3 = 10 kΩ and R_2 = R_4 = 50 kΩ (V_1 applied to inverting path via R_1, V_2 applied to non-inverting path via R_3). Calculate the actual output voltage V_o for: (a) V_1 = 2.0 V, V_2 = 3.5 V, and (b) V_1 = 1.0 V, V_2 = 5.0 V.",
+          "steps": "Given:\nR_1 = R_3 = 10 kΩ, R_2 = R_4 = 50 kΩ, Power supply = ±15 V.\n\nStep 1 (Verify Matched Ratio & Differential Gain):\nSince R_2/R_1 = 50/10 = 5 equals R_4/R_3 = 50/10 = 5:\nV_o = (R_2 / R_1)(V_2 - V_1) = 5 × (V_2 - V_1).\n\nStep 2 (Case a: V_1 = 2.0 V, V_2 = 3.5 V):\nV_o = 5 × (3.5 - 2.0) = 5 × 1.5 = +7.5 V.\nSaturation Check: |+7.5 V| < 15 V → Linear operation! V_o = +7.5 V.\n\nStep 3 (Case b: V_1 = 1.0 V, V_2 = 5.0 V):\nLinear formula predicts: V_o = 5 × (5.0 - 1.0) = +20.0 V.\nSaturation Check: +20.0 V EXCEEDS the +15 V supply rail!\nTherefore, the op-amp clips at its positive saturation rail: V_o = +15 V.\n\nAnswer: (a) V_o = +7.5 V; (b) V_o = +15 V (Saturated)."
+        },
+        {
+          "title": "Worked Example 2: Wien-Bridge Oscillator Design & Slew-Rate Frequency Limit",
+          "problem": "(a) A Wien-Bridge oscillator uses R = 10 kΩ and C = 0.01 μF in its lead-lag network, with R_1 = 10 kΩ in the non-inverting amplifier. Find the oscillation frequency f_0 and minimum feedback resistor R_f.\n(b) If the op-amp used has a Slew Rate SR = 0.5 V/μs and produces a sine wave of peak amplitude V_p = 10 V, find the maximum undistorted frequency f_max.",
+          "steps": "Part (a) Wien-Bridge Oscillator:\nGiven: R = 10 kΩ = 10⁴ Ω, C = 0.01 μF = 10⁻⁸ F, R_1 = 10 kΩ.\nStep 1 (Oscillation Frequency):\nf_0 = 1 / (2π R C) = 1 / (2 × 3.1416 × 10⁴ × 10⁻⁸)\nf_0 = 1 / (6.2832 × 10⁻⁴) = 1,591.5 Hz ≈ 1.59 kHz.\nStep 2 (Minimum Feedback Resistor R_f):\nCondition for sustained oscillation: A_v = 1 + (R_f / R_1) ≥ 3\nR_f / R_1 ≥ 2  →  R_f ≥ 2 × 10 kΩ = 20 kΩ.\n\nPart (b) Slew Rate Maximum Frequency:\nGiven: SR = 0.5 V/μs = 5 × 10⁵ V/s, V_p = 10 V.\nFormula: f_max = SR / (2π V_p).\nf_max = (5 × 10⁵) / (2 × 3.1416 × 10) = 500,000 / 62.832 = 7,957.7 Hz ≈ 7.96 kHz.\n(Since f_0 = 1.59 kHz < 7.96 kHz, the Wien-Bridge output will be distortion-free!)\n\nAnswer: (a) f_0 = 1.59 kHz, R_f ≥ 20 kΩ; (b) f_max = 7.96 kHz."
+        }
       ],
       "setterTraps": [
-        "BUET Trap #1 (Virtual Ground Only With Negative Feedback): Virtual Short (V+ = V-) কেবল Negative Feedback থাকলেই কাজ করে! Positive feedback বা Open-loop (Comparator)-এ আউটপুট সরাসরি +V_sat বা -V_sat এ চলে যায়!",
+        "BUET Trap #1 (Virtual Ground Only With Negative Feedback): Virtual Short (V_+ = V_-) কেবল Negative Feedback থাকলেই কাজ করে! Positive feedback বা Open-loop (Comparator)-এ আউটপুট সরাসরি +V_sat বা -V_sat এ চলে যায়!",
         "BUET Trap #2 (Saturation Check): হিসাব করে যদি V_o = 20 V আসে কিন্তু Op-Amp সাপ্লাই ±15 V হয়, তবে প্রকৃত উত্তর হবে +15 V (Saturated)!",
-        "Power Electronics Trap #3 (SCR Turn-Off): একবার SCR অন হয়ে গেলে Gate সিগন্যাল সরালেও তা বন্ধ হয় না — Anode current কে Holding current (I_H)-এর নিচে নামাতে হয় (Commutation)!"
+        "BTCL Trap #3 (Inverting vs Non-Inverting Gain): Non-inverting গেইনে `1 + (R_f/R_1)`-এর `1+` যোগ করতে ভুলবেন না! (R_f = 10k, R_1 = 2k হলে Inverting = -5, কিন্তু Non-inverting = +6!)।",
+        "BUET Trap #4 (Slew Rate Uses Peak V_p, Not RMS): f_max = SR / (2π V_p) সূত্রে অবশ্যই পিক অ্যাম্প্লিচিউড V_p বসাতে হবে — RMS ভোল্টেজ দেওয়া থাকলে আগে √2 দিয়ে গুণ করুন!"
       ],
-      "uncommonFramework": "যেকোনো জটিল Op-Amp সার্কিট দেখে ভয় পাবেন না: শুধু V+ এবং V- নোডে KCL লিখুন (I+ = I- = 0 বসিয়ে) এবং V- = V+ প্রতিস্থাপন করুন — ১ মিনিটেই V_o চলে আসবে!",
+      "uncommonFramework": "যেকোনো জটিল Op-Amp সার্কিট সমাধানের ৪-ধাপ কৌশল:\nধাপ ১: আগে চেক করুন ফিডব্যাক ইনভার্টিং (-) টার্মিনালে (Negative Feedback) আছে কি না; না থাকলে এটি Comparator/Schmitt Trigger!\nধাপ ২: I_+ = 0 ও I_- = 0 ধরে প্রথমে V_+ নোডের ভোল্টেজ বের করুন (সাধারণত ভোল্টেজ ডিভাইডার বা 0 V)।\nধাপ ৩: Virtual Short (V_- = V_+) বসিয়ে V_- নোডে KCL লিখে V_o-এর জন্য সমাধান করুন।\nধাপ ৪: প্রাপ্ত |V_o| সাপ্লাই ভোল্টেজ (±V_sat)-এর ভেতরে আছে কি না যাচাই করুন।",
       "mcqs": [
         {
           "q": "An ideal non-inverting op-amp has R_1 = 2 kΩ and feedback resistor R_f = 10 kΩ. For V_in = 1.5 V, what is V_out?",
           "options": ["-7.5 V", "7.5 V", "9.0 V", "-9.0 V"],
           "ans": 2,
           "examTag": "BUET AE / PGCB / DESCO",
-          "exp": "Non-inverting gain A_v = 1 + (R_f / R_1) = 1 + (10/2) = 6. V_out = 6 × 1.5 V = 9.0 V."
-        },
-        {
-          "q": "In a step-up (Boost) DC-DC converter operating in continuous conduction mode with V_s = 24 V and duty cycle D = 0.6, the output voltage V_o is:",
-          "options": ["14.4 V", "36 V", "40 V", "60 V"],
-          "ans": 3,
-          "examTag": "BUET / BPDB / BCS Tech",
-          "exp": "For a Boost converter, V_o = V_s / (1 - D) = 24 / (1 - 0.6) = 24 / 0.4 = 60 V."
-        },
-        {
-          "q": "For a Silicon Controlled Rectifier (SCR), which statement comparing Latching Current (I_L) and Holding Current (I_H) is TRUE?",
-          "options": ["I_L < I_H", "I_L > I_H", "I_L = I_H", "I_H is associated with turn-on"],
-          "ans": 1,
-          "examTag": "BPSC / DPDC",
-          "exp": "Latching current I_L is the minimum anode current required to maintain ON state right after gate removal (turn-on). Holding current I_H is the minimum current to stay ON before turn-off. Always I_L > I_H."
+          "exp": "Given: R_1 = 2 kΩ, R_f = 10 kΩ, V_in = 1.5 V.\nNon-Inverting Gain: A_v = 1 + (R_f / R_1) = 1 + (10 / 2) = 1 + 5 = 6.\nOutput Voltage: V_out = A_v × V_in = 6 × 1.5 = 9.0 V."
         },
         {
           "q": "An ideal op-amp has:",
           "options": ["Zero input impedance and infinite output impedance", "Infinite input impedance, zero output impedance, and infinite open-loop gain", "Low CMRR and low slew rate", "Unity open-loop gain"],
           "ans": 1,
           "examTag": "BCS Tech / BREB",
-          "exp": "Ideal Op-Amp properties: Z_in = ∞, Z_out = 0, A_ol = ∞, Bandwidth = ∞, CMRR = ∞."
+          "exp": "Ideal Op-Amp Properties:\n- Z_in = ∞ (zero input current)\n- Z_out = 0\n- Open-loop gain A_ol = ∞\n- Bandwidth = ∞, CMRR = ∞, Slew Rate = ∞."
+        },
+        {
+          "q": "An ideal op-amp Voltage Follower (Buffer) provides:",
+          "options": ["High voltage gain and low input impedance", "Unity voltage gain (A_v = 1) and infinite input impedance", "Inverting gain of -1", "Zero output voltage"],
+          "ans": 1,
+          "examTag": "BTCL / DESCO",
+          "exp": "In a Voltage Follower, output is wired directly to the inverting input (R_f = 0, R_1 = ∞).\nGain A_v = 1 + 0 = 1 (0° phase shift), Z_in = ∞, Z_out = 0 — prevents loading effects between stages."
+        },
+        {
+          "q": "If an op-amp has a differential voltage gain A_d = 10,000 and a common-mode gain A_cm = 0.1, what is its CMRR in dB?",
+          "options": ["60 dB", "80 dB", "100 dB", "120 dB"],
+          "ans": 2,
+          "examTag": "BUET AE / BTCL",
+          "exp": "Given: A_d = 10,000 = 10⁴, A_cm = 0.1 = 10⁻¹.\nStep 1: Linear CMRR = A_d / A_cm = 10⁴ / 10⁻¹ = 10⁵.\nStep 2: CMRR(dB) = 20 × log_10(10⁵) = 20 × 5 = 100 dB."
+        },
+        {
+          "q": "An op-amp has a Gain-Bandwidth Product (GBW) of 1 MHz. When configured for a closed-loop gain of 20, its -3 dB bandwidth is:",
+          "options": ["20 MHz", "500 kHz", "50 kHz", "20 kHz"],
+          "ans": 2,
+          "examTag": "BTCL / BUET / BCS Tech",
+          "exp": "Given: GBW = 1 MHz = 1,000 kHz, Closed-loop gain A_cl = 20.\nFormula: A_cl × BW = GBW.\nCalculation: BW = 1,000 kHz / 20 = 50 kHz."
+        },
+        {
+          "q": "According to the Barkhausen Criterion for sustained sinusoidal oscillations, the loop gain Aβ must satisfy:",
+          "options": ["|Aβ| < 1 and ∠Aβ = 180°", "|Aβ| = 1 and ∠Aβ = 0° (or 360°)", "|Aβ| = 0 and ∠Aβ = 90°", "|Aβ| = ∞ and ∠Aβ = 180°"],
+          "ans": 1,
+          "examTag": "BUET / BTCL / BPSC",
+          "exp": "Barkhausen Criterion requires:\n1. Loop gain magnitude |Aβ| = 1 (unity).\n2. Total phase shift around the feedback loop ∠Aβ = 0° or 360° (positive feedback)."
+        },
+        {
+          "q": "In a 3-stage RC Phase-Shift Oscillator using an inverting amplifier, the oscillation frequency and minimum amplifier gain magnitude are respectively:",
+          "options": ["1/(2πRC) and 3", "1/(2πRC√6) and 29", "1/(2π√LC) and 1", "1/(2πRC√3) and 10"],
+          "ans": 1,
+          "examTag": "BUET AE / BCS Tech",
+          "exp": "Each of the 3 identical RC stages provides ~60° phase shift (total 180°, plus 180° from inverting amp = 360°).\nAt f_0 = 1 / (2π R C √6), feedback attenuation is β = 1/29.\nTherefore minimum gain |A_v| ≥ 29."
+        },
+        {
+          "q": "What minimum non-inverting voltage gain A_v is required for sustained oscillation in a Wien-Bridge oscillator?",
+          "options": ["1", "2", "3", "29"],
+          "ans": 2,
+          "examTag": "BTCL / DESCO",
+          "exp": "At f_0 = 1/(2πRC), the Wien lead-lag feedback network has zero phase shift and attenuation β = 1/3.\nTo satisfy Barkhausen (A_v × β = 1), we need A_v = 1 / (1/3) = 3 (meaning R_f / R_1 = 2)."
+        },
+        {
+          "q": "Applying negative feedback to a voltage amplifier generally results in:",
+          "options": ["Higher gain and narrower bandwidth", "Lower gain, wider bandwidth, and lower distortion", "Higher distortion and instability", "Sustained sinusoidal oscillation"],
+          "ans": 1,
+          "examTag": "PGCB / BCS Tech",
+          "exp": "Negative feedback trades excess gain for performance:\n- Gain drops: A_f = A / (1 + Aβ).\n- Bandwidth widens: BW_f = BW(1 + Aβ).\n- Distortion and noise drop by (1 + Aβ), and gain becomes stable against temperature/component drift."
+        },
+        {
+          "q": "A Schmitt Trigger circuit uses which type of feedback to create Hysteresis (two distinct switching thresholds)?",
+          "options": ["Negative feedback", "Positive feedback", "Zero feedback", "Thermal feedback"],
+          "ans": 1,
+          "examTag": "BUET / Bank IT / BTCL",
+          "exp": "A Schmitt Trigger feeds part of the output back to the NON-INVERTING (+) terminal (Positive Feedback).\nThis creates an Upper Threshold Point (UTP) and Lower Threshold Point (LTP), giving Hysteresis that prevents false triggering from noisy inputs."
         }
       ],
       "written": [
         {
           "title": "BUET Written Numerical — Op-Amp Inverting Summing Amplifier",
           "question": "An inverting summing op-amp (supply ±15 V) has feedback resistor R_f = 20 kΩ and two inputs: V_1 = 2 V through R_1 = 10 kΩ, and V_2 = 1.5 V through R_2 = 5 kΩ. Calculate the output voltage V_out.",
-          "solution": "By Virtual Ground (V_- = V_+ = 0 V) and KCL at the inverting node:\n(V_1 - 0)/R_1 + (V_2 - 0)/R_2 + (V_out - 0)/R_f = 0\nV_out = -R_f × (V_1/R_1 + V_2/R_2)\nV_out = -20 kΩ × (2 / 10 kΩ + 1.5 / 5 kΩ)\nV_out = -20 × (0.2 + 0.3) = -20 × 0.5 = -10 V.\n\nSaturation Check: |-10 V| < 15 V supply, so output is NOT saturated.\nAnswer: V_out = -10 V."
+          "solution": "Given:\nSupply = ±15 V, R_f = 20 kΩ, V_1 = 2 V (R_1 = 10 kΩ), V_2 = 1.5 V (R_2 = 5 kΩ).\n\nStep 1 (Virtual Ground & KCL at Inverting Node V_- = V_+ = 0 V):\n(V_1 - 0)/R_1 + (V_2 - 0)/R_2 + (V_out - 0)/R_f = 0\nV_out = -R_f × (V_1/R_1 + V_2/R_2).\n\nStep 2 (Substitute Values):\nV_out = -20 kΩ × (2 / 10 kΩ + 1.5 / 5 kΩ)\nV_out = -20 × (0.2 + 0.3) = -20 × 0.5 = -10 V.\n\nStep 3 (Saturation Check):\n|-10 V| < 15 V supply rail → Op-amp is in linear operation (not saturated).\n\nAnswer: V_out = -10 V."
+        },
+        {
+          "title": "BUET Written — Ideal Op-Amp Integrator & Practical Active Low-Pass Filter",
+          "question": "(a) An ideal op-amp integrator has R = 10 kΩ and C = 1 μF with initial output v_out(0) = 0 V. Calculate v_out at t = 5 ms when a constant DC step input V_in = +2 V is applied at t = 0.\n(b) A resistor R_f = 100 kΩ is connected in parallel with C = 1 μF to prevent DC drift saturation. Find the DC voltage gain and -3 dB cutoff frequency f_c of this practical active low-pass filter.",
+          "solution": "Part (a) Ideal Integrator Output at t = 5 ms:\nGiven: R = 10 kΩ = 10⁴ Ω, C = 1 μF = 10⁻⁶ F, V_in = +2 V, t = 5 ms = 0.005 s.\nStep 1 (Time Constant): R × C = 10⁴ × 10⁻⁶ = 0.01 s.\nStep 2 (Integration Formula):\nv_out(t) = -(1 / RC) ∫_0^t V_in dt = -(1 / 0.01) × 2 × t = -200 t  (V).\nStep 3 (Evaluate at t = 0.005 s):\nv_out(5 ms) = -200 × 0.005 = -1.0 V.\n\nPart (b) Practical Active Low-Pass Filter (with R_f = 100 kΩ || C = 1 μF):\nStep 1 (DC Gain at f = 0, where C is open circuit):\nA_dc = -R_f / R = -100 kΩ / 10 kΩ = -10.\nStep 2 (-3 dB Cutoff Frequency f_c):\nf_c = 1 / (2π R_f C) = 1 / (2 × 3.1416 × 10⁵ × 10⁻⁶) = 1 / 0.62832 ≈ 1.59 Hz.\n\nAnswer: (a) v_out(5 ms) = -1.0 V; (b) A_dc = -10, f_c = 1.59 Hz."
+        },
+        {
+          "title": "BCS Technical Written — Four Negative Feedback Topologies & Colpitts vs Hartley Oscillators",
+          "question": "Summarize how the four negative feedback topologies affect input resistance (R_in) and output resistance (R_out) of an amplifier. Briefly distinguish between Hartley and Colpitts RF oscillators.",
+          "solution": "Part 1 — Effect of Negative Feedback Topologies on R_in and R_out:\n(Rule: Series connection INCREASES impedance by (1 + Aβ); Shunt connection DECREASES impedance by (1 + Aβ)!)\n1. Voltage-Series Feedback (Voltage Amplifier, e.g., Non-Inverting Op-Amp):\n   - Input: Series → R_in INCREASES.\n   - Output: Voltage (Shunt) → R_out DECREASES.\n2. Voltage-Shunt Feedback (Transresistance Amplifier, e.g., Inverting Op-Amp):\n   - Input: Shunt → R_in DECREASES.\n   - Output: Voltage (Shunt) → R_out DECREASES.\n3. Current-Series Feedback (Transconductance Amplifier, e.g., Unbypassed Emitter Resistor):\n   - Input: Series → R_in INCREASES.\n   - Output: Current (Series) → R_out INCREASES.\n4. Current-Shunt Feedback (Current Amplifier):\n   - Input: Shunt → R_in DECREASES.\n   - Output: Current (Series) → R_out INCREASES.\n\nPart 2 — Hartley vs Colpitts LC Oscillators (RF Band > 1 MHz):\n- Hartley Oscillator: Tank circuit uses a tapped inductor (TWO inductors L_1, L_2 in series) and ONE capacitor C. Frequency f_0 = 1 / [2π √((L_1 + L_2)C)].\n- Colpitts Oscillator: Tank circuit uses a capacitive voltage divider (TWO capacitors C_1, C_2 in series) and ONE inductor L. Frequency f_0 = 1 / [2π √(L · C_1 C_2/(C_1+C_2))]. Preferred at higher VHF frequencies because capacitors are easier to fabricate cleanly than tapped coils."
+        }
+      ]
+    },
+    {
+      "id": "power-electronics",
+      "title": "3. Power Electronics — SCR/IGBT, Controlled Rectifiers, DC-DC Choppers & Inverters",
+      "textbook": "Power Electronics: Circuits, Devices & Applications — M.H. Rashid (Ch. 2, 5, 6, 7, 10)",
+      "basicsBn": "পাওয়ার ইলেকট্রনিক্স হলো উচ্চ দক্ষতায় (৯০–৯৮%) বৈদ্যুতিক শক্তিকে এক রূপ থেকে অন্য রূপে (AC→DC Rectifier, DC→DC Chopper, DC→AC Inverter, AC→AC Cycloconverter/Dimmer) রূপান্তর ও নিয়ন্ত্রণের বিজ্ঞান। এখানে পাওয়ার সেমিকন্ডাক্টর সুইচগুলো (SCR, MOSFET, IGBT, TRIAC) লিনিয়ার অঞ্চলে না চালিয়ে কেবল সম্পূর্ণ ON (V ≈ 0) ও সম্পূর্ণ OFF (I ≈ 0) অবস্থায় সুইচিং করা হয় — যাতে সুইচিং লস (P = V × I) সর্বনিম্ন থাকে! বাংলাদেশের বাস্তব জীবনে সোলার হোম সিস্টেম ও MPPT চার্জ কন্ট্রোলার (Buck/Boost Chopper), IPS/UPS (PWM Inverter), গার্মেন্টসের VFD মোটর ড্রাইভ (IGBT Inverter), ফ্যান রেগুলেটর (TRIAC) এবং ভেড়ামারা HVDC স্টেশনে (12-Pulse Thyristor Converter) পাওয়ার ইলেকট্রনিক্স সরাসরি ব্যবহৃত হয়।",
+      "sections": [
+        {
+          "heading": "3.1 Power Semiconductor Switches: SCR (Thyristor), TRIAC, MOSFET & IGBT",
+          "body": "সঠিক সুইচ নির্বাচন পাওয়ার ইলেকট্রনিক্স ডিজাইনের মূল চাবিকাঠি। SCR (Silicon Controlled Rectifier) হলো ৪-লেয়ার (PNPN), ৩-টার্মিনাল (Anode, Cathode, Gate) সেমি-কন্ট্রোলড সুইচ — গেট পালস দিয়ে এটিকে ON করা যায়, কিন্তু একবার অন হলে গেটের নিয়ন্ত্রণ চলে যায় এবং Anode কারেন্টকে Holding Current (I_H)-এর নিচে নামিয়ে (Commutation) অফ করতে হয়! অন্যদিকে আধুনিক IGBT-তে MOSFET-এর সহজ ভোল্টেজ-কন্ট্রোলড গেট এবং BJT-এর উচ্চ কারেন্ট ও কম অন-স্টেট ড্রপ — দুই গুণই একসাথে আছে।",
+          "bullets": [
+            "Latching Current (I_L) vs Holding Current (I_H): I_L হলো টার্ন-অন করার পর গেট পালস সরিয়ে নিলেও SCR চালু রাখার সর্বনিম্ন কারেন্ট; আর I_H হলো চালু থাকা SCR-কে বন্ধ না হওয়ার সর্বনিম্ন কারেন্ট। সর্বদা I_L > I_H (সাধারণত I_L ≈ 2–3 × I_H)!",
+            "dv/dt & di/dt Protection: SCR-এর আড়াআড়িতে RC Snubber লাগিয়ে উচ্চ dv/dt (অবাঞ্ছিত ফলস ট্রিগারিং) থেকে রক্ষা করা হয়, আর সিরিজে ইন্ডাক্টর লাগিয়ে উচ্চ di/dt (লোকাল হট-স্পট) থেকে রক্ষা করা হয়।",
+            "TRIAC: দুটি বিপরীতমুখী (Anti-parallel) SCR-এর সমতুল্য বাই-ডিরেকশনাল AC সুইচ — বাসাবাড়ির ফ্যান রেগুলেটর ও লাইট ডিমারে ব্যবহৃত।"
+          ]
+        },
+        {
+          "heading": "3.2 Controlled Rectifiers (Phase-Angle α Control) & Freewheeling Diode",
+          "body": "ডায়োডের বদলে SCR ব্যবহার করলে প্রতি অর্ধ-সাইকেলে ফায়ারিং অ্যাঙ্গেল α (0° থেকে 180°) পরিবর্তন করে আউটপুট DC ভোল্টেজ মসৃণভাবে নিয়ন্ত্রণ করা যায় — একে Phase-Controlled Rectifier বলে। ইন্ডাক্টিভ লোডে (যেমন DC মোটর আর্মেচার) কারেন্ট হঠাৎ শূন্য হতে না পারায় α থেকে π+α পর্যন্ত আউটপুট ভোল্টেজ নেগেটিভ হয়ে যায়, ফলে গড় V_dc ও পাওয়ার ফ্যাক্টর কমে যায়!",
+          "bullets": [
+            "Single-Phase Full-Wave SCR Bridge (Resistive Load): V_dc = (V_m / π)(1 + cosα)।",
+            "Single-Phase Full-Wave SCR Bridge (Continuous RL Load): V_dc = (2 V_m / π) cosα — লক্ষণীয় যে 90° < α < 180° হলে V_dc নেগেটিভ হয়ে কনভার্টারটি Line-Commutated Inverter হিসেবে DC থেকে AC গ্রিডে পাওয়ার ফিরিয়ে দেয় (যেমন HVDC স্টেশন)!",
+            "Role of Freewheeling Diode (FWD): ইন্ডাক্টিভ লোডের সমান্তরালে একটি ডায়োড লাগালে নেগেটিভ অর্ধ-সাইকেলে লোড কারেন্ট ডায়োডের ভেতর দিয়ে ফ্রি-হুইল করে → নেগেটিভ ভোল্টেজ ক্ল্যাম্প হয়ে যায়, V_dc = (V_m/π)(1 + cosα)-এ উন্নীত হয় এবং সাপ্লাই পাওয়ার ফ্যাক্টর বাড়ে!"
+          ]
+        },
+        {
+          "heading": "3.3 DC-DC Converters (Choppers): Buck, Boost & Buck-Boost",
+          "body": "DC-DC কনভার্টার উচ্চ ফ্রিকোয়েন্সিতে (kHz) একটি MOSFET/IGBT সুইচকে Duty Cycle D = T_on / T অনুপাতে অন-অফ করে এবং ইন্ডাক্টর ও ক্যাপাসিটরের মাধ্যমে শক্তি সঞ্চয় ও স্থানান্তর করে। স্টেডি স্টেটে যেকোনো চপারের ভোল্টেজ অনুপাত মাত্র এক লাইনের নীতিতে (Inductor Volt-Second Balance: ∫v_L dt = 0 over one period T) বের করা যায়!",
+          "bullets": [
+            "Buck (Step-Down): V_o = D · V_s (সর্বদা V_o < V_s; উদাহরণ: 48 V সোলার প্যানেল থেকে 12 V ব্যাটারি চার্জিং)।",
+            "Boost (Step-Up): V_o = V_s / (1 - D) (সর্বদা V_o > V_s; উদাহরণ: 12 V ব্যাটারি থেকে 36 V/350 V ইনভার্টার বাস তৈরি)।",
+            "Buck-Boost (Inverting): V_o = -V_s · [D / (1 - D)] — D < 0.5 হলে Step-Down, D > 0.5 হলে Step-Up, এবং আউটপুট পোলারিটি উল্টো (-)।",
+            "Ideal Power Balance: লসলেস কনভার্টারে P_in = P_out → V_s I_s = V_o I_o (ভোল্টেজ বাড়লে কারেন্ট ঠিক সেই অনুপাতে কমে!)।"
+          ]
+        },
+        {
+          "heading": "3.4 DC-AC Inverters & Sinusoidal Pulse Width Modulation (SPWM)",
+          "body": "ইনভার্টার ব্যাটারি বা সোলার প্যানেলের DC পাওয়ারকে 50 Hz AC-তে রূপান্তর করে (বাংলাদেশের IPS/UPS, সোলার গ্রিড-টাই ইনভার্টার ও VFD)। সাধারণ স্কয়ার-ওয়েভ ফুল-ব্রিজ ইনভার্টারের আউটপুটে ৩য়, ৫ম, ৭ম হারমোনিক প্রচুর থাকে যা মোটর ও ফ্যানকে গরম করে এবং গুনগুন শব্দ তৈরি করে। তাই আধুনিক Pure Sine-Wave ইনভার্টারে Sinusoidal PWM (SPWM) ব্যবহার করা হয়!",
+          "bullets": [
+            "Square-Wave Full-Bridge Inverter: ফান্ডামেন্টাল RMS ভোল্টেজ V_1(rms) = (2√2 / π) V_dc ≈ 0.90 V_dc (Half-Bridge-এ ঠিক অর্ধেক ≈ 0.45 V_dc)।",
+            "SPWM Mechanism: একটি 50 Hz সাইন রেফারেন্স ওয়েভকে উচ্চ-ফ্রিকোয়েন্সির (যেমন 10–20 kHz) ট্রায়াঙ্গুলার ক্যারিয়ার ওয়েভের সাথে কম্পেয়ার করে সুইচিং পালস তৈরি হয় → নিম্ন হারমোনিকগুলো (3rd, 5th, 7th) দূর হয়ে উচ্চ ফ্রিকোয়েন্সিতে সরে যায়, যা ছোট একটি LC ফিল্টার দিয়েই বিশুদ্ধ সাইন ওয়েভে পরিণত হয়!"
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "title": "Comparison of Power Semiconductor Devices",
+          "headers": ["Device", "Control Type", "Turn-OFF Control?", "Switching Speed", "Power Rating & Typical Use"],
+          "rows": [
+            ["SCR (Thyristor)", "Current Pulse (Gate)", "NO (Semi-controlled; Commutation needed)", "Slow (~500 Hz)", "Very High (MW, kV) — HVDC, Heavy DC Drives"],
+            ["Power MOSFET", "Voltage (Gate-Source)", "YES (Fully Controlled)", "Fastest (100 kHz – MHz)", "Low-Medium Voltage — SMPS, Buck/Boost Choppers"],
+            ["IGBT", "Voltage (Gate-Emitter)", "YES (Fully Controlled)", "Medium-Fast (5–50 kHz)", "High Voltage/Current — VFD, EV, UPS/Solar Inverters"],
+            ["TRIAC", "Current Pulse (Gate)", "NO (Line Commutated)", "Slow (50/60 Hz)", "Bidirectional AC — Fan Regulators, Light Dimmers"]
+          ]
+        },
+        {
+          "title": "DC-DC Choppers (Buck vs Boost vs Buck-Boost) in Continuous Conduction Mode",
+          "headers": ["Converter Type", "Output Voltage V_o", "Voltage Range", "Polarity", "Input/Output Current Ratio"],
+          "rows": [
+            ["Buck (Step-Down)", "V_o = D · V_s", "0 < V_o < V_s", "Non-Inverting (+)", "I_s = D · I_o"],
+            ["Boost (Step-Up)", "V_o = V_s / (1 - D)", "V_o > V_s", "Non-Inverting (+)", "I_s = I_o / (1 - D)"],
+            ["Buck-Boost", "V_o = -V_s · D / (1 - D)", "Step-Down (D<0.5) / Step-Up (D>0.5)", "Inverting (-)", "I_s = I_o · D / (1 - D)"]
+          ]
+        }
+      ],
+      "formulas": [
+        { "name": "1-Phase Controlled SCR Bridge Rectifier", "eq": "Resistive Load (or RL with Freewheeling Diode): V_dc = (V_m / π)(1 + cosα)\nContinuous RL Load (No FWD): V_dc = (2 V_m / π) cosα\n3-Phase Full-Bridge SCR (Continuous): V_dc = (3 V_mL / π) cosα" },
+        { "name": "DC-DC Choppers (CCM, Duty Cycle D = T_on / T)", "eq": "Buck: V_o = D · V_s  |  Boost: V_o = V_s / (1 - D)\nBuck-Boost: V_o = -V_s · [D / (1 - D)]\nBuck Inductor Ripple: ΔI_L = [V_o (1 - D)] / (f_s · L)" },
+        { "name": "SCR Latching, Holding & Snubber Protection", "eq": "Latching Current I_L (Turn-ON) > Holding Current I_H (Turn-OFF)\nRC Snubber protects against dv/dt  |  Series Inductor protects against di/dt" },
+        { "name": "1-Phase Square-Wave Inverter Fundamental Voltage", "eq": "Full-Bridge: V_1(rms) = (2√2 / π) V_dc ≈ 0.90 V_dc\nHalf-Bridge: V_1(rms) = (√2 / π) V_dc ≈ 0.45 V_dc" },
+        { "name": "SPWM Modulation Indices", "eq": "Amplitude Modulation Index: m_a = V_ref(peak) / V_carrier(peak)  (0 < m_a ≤ 1)\nFrequency Modulation Index: m_f = f_carrier / f_reference" }
+      ],
+      "workedExamples": [
+        {
+          "title": "Worked Example 1: 1-Phase Full-Wave SCR Controlled Rectifier (R Load vs Continuous RL Load)",
+          "problem": "A single-phase full-wave SCR bridge rectifier is supplied from 220 V (rms), 50 Hz AC mains and fired at a delay angle α = 60°. Calculate: (a) Average DC output voltage V_dc and DC current I_dc for a purely resistive load R = 10 Ω, and (b) Average DC output voltage if the load is highly inductive (continuous conduction, no freewheeling diode).",
+          "steps": "Given:\nV_rms = 220 V, f = 50 Hz, α = 60° (cos 60° = 0.5), R = 10 Ω.\n\nStep 1 (Peak Supply Voltage V_m):\nV_m = V_rms × √2 = 220 × 1.4142 = 311.13 V.\n\nStep 2 (Part a — Purely Resistive Load):\nV_dc(R) = (V_m / π) × (1 + cosα)\nV_dc(R) = (311.13 / 3.1416) × (1 + 0.5) = 99.035 × 1.5 = 148.55 V.\nI_dc = V_dc(R) / R = 148.55 / 10 = 14.86 A.\n\nStep 3 (Part b — Highly Inductive Load, Continuous Conduction, No FWD):\nV_dc(RL) = (2 V_m / π) × cosα\nV_dc(RL) = (2 × 99.035) × 0.5 = 99.04 V.\n(Notice: V_dc is lower because output voltage goes negative from π to π + α!)\n\nAnswer: (a) V_dc = 148.55 V, I_dc = 14.86 A; (b) V_dc(RL) = 99.04 V."
+        },
+        {
+          "title": "Worked Example 2: Buck DC-DC Converter Design for 48 V Solar Bus to 12 V Load",
+          "problem": "An ideal Buck converter operating in continuous conduction mode at f_s = 20 kHz steps down a 48 V DC solar bus to 12 V across a 6 Ω resistive load. Calculate: (a) Duty cycle D and switch ON-time T_on, (b) Load current I_o and average source current I_s, and (c) Inductance L needed to limit peak-to-peak inductor current ripple to ΔI_L = 0.4 A.",
+          "steps": "Given:\nV_s = 48 V, V_o = 12 V, R = 6 Ω, f_s = 20 kHz = 20,000 Hz, ΔI_L = 0.4 A.\n\nStep 1 (Duty Cycle D & ON-Time T_on):\nD = V_o / V_s = 12 / 48 = 0.25 (25%).\nSwitching period T = 1 / f_s = 1 / 20,000 = 50 μs.\nT_on = D × T = 0.25 × 50 μs = 12.5 μs.\n\nStep 2 (Load Current & Ideal Source Current):\nI_o = V_o / R = 12 / 6 = 2.0 A.\nBy ideal power balance (V_s I_s = V_o I_o):\nI_s = D × I_o = 0.25 × 2.0 = 0.50 A.\n(Check: P_in = 48 × 0.5 = 24 W = P_out = 12 × 2.0 — Exact!)\n\nStep 3 (Inductance L for ΔI_L = 0.4 A):\nFormula: ΔI_L = [V_o (1 - D)] / (f_s × L)\nL = [12 × (1 - 0.25)] / (20,000 × 0.4) = 9 / 8,000 = 0.001125 H = 1.125 mH.\n\nAnswer: D = 0.25, T_on = 12.5 μs, I_o = 2.0 A, I_s = 0.5 A, L = 1.125 mH."
+        }
+      ],
+      "setterTraps": [
+        "Power Electronics Trap #1 (SCR Turn-Off): একবার SCR অন হয়ে গেলে Gate সিগন্যাল সরালেও তা বন্ধ হয় না — Anode current কে Holding current (I_H)-এর নিচে নামাতে হয় (Commutation)!",
+        "BUET Trap #2 (Latching > Holding): পরীক্ষায় উল্টো অপশন দেয় — মনে রাখুন Latching Current (Turn-ON) সর্বদা Holding Current (Turn-OFF)-এর চেয়ে বড় (I_L > I_H)!",
+        "BUET Trap #3 (Snubber vs Series Inductor): RC Snubber রক্ষা করে dv/dt থেকে, আর Series Inductor রক্ষা করে di/dt থেকে — দুটোকে গুলিয়ে ফেলবেন না!",
+        "Power Trap #4 (Buck-Boost Polarity): Buck-Boost কনভার্টারের আউটপুট ভোল্টেজ সর্বদা নেগেটিভ (Inverted) হয়: V_o = -V_s · D/(1-D)!"
+      ],
+      "uncommonFramework": "পাওয়ার ইলেকট্রনিক্স অঙ্ক সমাধানের ৪-ধাপ রোডম্যাপ:\nধাপ ১ (Converter ID): আগে চিহ্নিত করুন Controlled Rectifier (AC→DC), Chopper (DC→DC) নাকি Inverter (DC→AC)।\nধাপ ২ (Chopper Volt-Second Balance): ফর্মুলা ভুলে গেলেও চিন্তা নেই — সুইচ ON ও OFF অবস্থায় ইন্ডাক্টর ভোল্টেজ লিখে V_on·D + V_off·(1-D) = 0 বসালেই ১ লাইনে V_o/V_s চলে আসে!\nধাপ ৩ (Power Balance): আদর্শ কনভার্টারে P_in = P_out (V_s I_s = V_o I_o) দিয়ে দ্রুত ইনপুট/আউটপুট কারেন্ট বের করুন।\nধাপ ৪ (SCR Rectifier): লোডটি Pure R (সূত্র 1+cosα) নাকি Continuous RL (সূত্র 2 cosα) তা অবশ্যই চেক করুন।",
+      "mcqs": [
+        {
+          "q": "In a step-up (Boost) DC-DC converter operating in continuous conduction mode with V_s = 24 V and duty cycle D = 0.6, the output voltage V_o is:",
+          "options": ["14.4 V", "36 V", "40 V", "60 V"],
+          "ans": 3,
+          "examTag": "BUET / BPDB / BCS Tech",
+          "exp": "Given: V_s = 24 V, D = 0.6.\nBoost Converter Formula: V_o = V_s / (1 - D).\nCalculation: V_o = 24 / (1 - 0.6) = 24 / 0.4 = 60 V."
+        },
+        {
+          "q": "For a Silicon Controlled Rectifier (SCR), which statement comparing Latching Current (I_L) and Holding Current (I_H) is TRUE?",
+          "options": ["I_L < I_H", "I_L > I_H", "I_L = I_H", "I_H is associated with turn-on"],
+          "ans": 1,
+          "examTag": "BPSC / DPDC",
+          "exp": "Definitions:\n- Latching current I_L: Minimum anode current to stay ON right after gate pulse removal (Turn-ON process).\n- Holding current I_H: Minimum anode current to remain ON before turning off (Turn-OFF process).\nAlways I_L > I_H (typically I_L ≈ 2 to 3 times I_H)."
+        },
+        {
+          "q": "A step-down Buck DC-DC converter with input V_s = 100 V operates at a duty cycle D = 0.35 in continuous conduction mode. What is its average output voltage V_o?",
+          "options": ["35 V", "65 V", "153.8 V", "285.7 V"],
+          "ans": 0,
+          "examTag": "DESCO / BREB / BUET",
+          "exp": "Given: V_s = 100 V, D = 0.35.\nBuck Converter Formula: V_o = D × V_s.\nCalculation: V_o = 0.35 × 100 = 35 V."
+        },
+        {
+          "q": "An ideal Buck-Boost converter with V_s = 20 V and duty cycle D = 0.6 produces an output voltage V_o of:",
+          "options": ["+30 V", "-30 V", "-12 V", "+50 V"],
+          "ans": 1,
+          "examTag": "BUET AE / PGCB",
+          "exp": "Given: V_s = 20 V, D = 0.6.\nBuck-Boost Formula (Inverting!): V_o = -V_s × [D / (1 - D)].\nCalculation: V_o = -20 × [0.6 / (1 - 0.6)] = -20 × (0.6 / 0.4) = -20 × 1.5 = -30 V."
+        },
+        {
+          "q": "An Insulated Gate Bipolar Transistor (IGBT) combines the best characteristics of which two devices?",
+          "options": ["SCR and Diode", "MOSFET (high input impedance) and BJT (low ON-state drop / high current)", "TRIAC and Zener Diode", "JFET and Tunnel Diode"],
+          "ans": 1,
+          "examTag": "PGCB / BPDB / BCS Tech",
+          "exp": "IGBT Architecture:\n- Input stage: Insulated MOS gate → voltage-controlled, negligible drive power.\n- Output stage: Bipolar conduction → low V_CE(sat) and high voltage/current rating.\nIdeal for VFDs, EV inverters, and industrial UPS."
+        },
+        {
+          "q": "Connecting a Freewheeling Diode across an inductive (RL) load in a phase-controlled rectifier primarily:",
+          "options": ["Increases output ripple", "Prevents negative output voltage excursions and improves input power factor", "Reduces average output voltage", "Turns off the AC supply"],
+          "ans": 1,
+          "examTag": "BUET / DESCO",
+          "exp": "When supply voltage reverses polarity, the freewheeling diode turns ON and clamps load voltage to ~0 V while circulating inductive load current.\nThis eliminates negative voltage segments, raises V_dc, and improves input power factor."
+        },
+        {
+          "q": "An RC Snubber circuit connected in parallel across an SCR protects the device from false triggering caused by excessive:",
+          "options": ["di/dt (rate of rise of current)", "dv/dt (rate of rise of forward voltage)", "Reverse leakage current", "Gate thermal noise"],
+          "ans": 1,
+          "examTag": "BUET AE / DPDC / BPSC",
+          "exp": "Rapid forward voltage rise (high dv/dt) drives capacitive charging current (i = C_j dv/dt) across the SCR's middle junction, falsely turning it ON.\nAn RC Snubber across Anode-Cathode limits dv/dt (while a series inductor limits di/dt)."
+        },
+        {
+          "q": "For a single-phase Full-Bridge square-wave inverter supplied by a 100 V DC battery bus, the RMS value of the fundamental AC output voltage is approximately:",
+          "options": ["45 V", "70.7 V", "90 V", "100 V"],
+          "ans": 2,
+          "examTag": "BUET / NESCO / BTCL",
+          "exp": "Given: V_dc = 100 V.\nFull-Bridge Fundamental RMS Formula: V_1(rms) = (2√2 / π) × V_dc ≈ 0.90 × V_dc.\nCalculation: V_1(rms) = 0.90 × 100 = 90 V.\n(Note: Half-bridge gives 0.45 × V_dc = 45 V)."
+        },
+        {
+          "q": "Which bidirectional power semiconductor switch is equivalent to two anti-parallel SCRs with a common gate and is widely used in AC ceiling fan regulators?",
+          "options": ["IGBT", "GTO", "TRIAC", "Schottky Diode"],
+          "ans": 2,
+          "examTag": "BREB / BCS Tech",
+          "exp": "Structure: TRIAC (Triode for Alternating Current) is equivalent to two anti-parallel SCRs sharing a single gate terminal.\nBehavior: Conducts bidirectionally in both positive and negative AC half-cycles.\nApplication: Low-cost AC phase control (ceiling fan speed regulators & light dimmers)."
+        },
+        {
+          "q": "When a 3-phase fully controlled SCR bridge converter (such as at an HVDC station) operates with firing angle 90° < α < 180° in continuous conduction, it functions as a:",
+          "options": ["Uncontrolled rectifier", "Line-commutated inverter (power flows DC → AC)", "Buck chopper", "Short circuit"],
+          "ans": 1,
+          "examTag": "PGCB / BUET",
+          "exp": "Formula: V_dc = (3 V_mL / π) cosα.\nFor 90° < α < 180°, cosα < 0 so V_dc becomes NEGATIVE while I_dc remains positive.\nThus power P = V_dc × I_dc < 0 → Power flows from DC side back to the AC grid (Inverter Mode)!"
+        }
+      ],
+      "written": [
+        {
+          "title": "BUET / PGCB Written — Boost Converter Volt-Second Balance Derivation & Numerical",
+          "question": "Using the Inductor Volt-Second Balance principle, derive the voltage gain V_o / V_s of an ideal Boost DC-DC converter in Continuous Conduction Mode. A Boost converter steps up a 12 V battery to 36 V across an 18 Ω load. Find: (a) Required duty cycle D, (b) Load current I_o, and (c) Average inductor/source current I_L.",
+          "solution": "Part 1 (Derivation via Inductor Volt-Second Balance):\n- During Switch ON (duration D·T): Diode is reverse-biased; inductor is connected directly across V_s → v_L(ON) = V_s.\n- During Switch OFF (duration (1 - D)·T): Diode conducts; inductor discharges into output → v_L(OFF) = V_s - V_o.\n- In steady state, average inductor voltage over one switching period T must be zero:\nV_s (D T) + (V_s - V_o)(1 - D) T = 0\nV_s D + V_s - V_s D - V_o(1 - D) = 0\nV_s = V_o (1 - D)  →  V_o / V_s = 1 / (1 - D)  (Proved!).\n\nPart 2 (Numerical Calculation):\nGiven: V_s = 12 V, V_o = 36 V, R = 18 Ω.\n(a) Duty Cycle D:\n36 / 12 = 1 / (1 - D)  →  1 - D = 1/3  →  D = 2/3 = 0.667 (66.7%).\n(b) Output Load Current:\nI_o = V_o / R = 36 / 18 = 2.0 A. (Output Power P_o = 36 × 2 = 72 W).\n(c) Average Inductor / Source Current:\nBy ideal power balance (P_in = P_out): I_L = I_s = P_o / V_s = 72 / 12 = 6.0 A.\n(Check: I_L = I_o / (1 - D) = 2.0 / (1/3) = 6.0 A — Exact!)\n\nAnswer: D = 66.7%, I_o = 2.0 A, I_L = 6.0 A."
+        },
+        {
+          "title": "BUET Written — SCR Two-Transistor Latching Model, Commutation & Protection",
+          "question": "Explain the latching (turn-on) mechanism of an SCR using its two-transistor (PNP + NPN) analogy. Distinguish between Latching Current and Holding Current, and explain how an SCR is protected against high dv/dt and di/dt.",
+          "solution": "1. Two-Transistor Analogy of SCR Latching:\n- A 4-layer PNPN thyristor can be split conceptually into a PNP transistor (Q_1) and an NPN transistor (Q_2) connected in regenerative positive feedback (collector of Q_1 feeds base of Q_2 and vice versa).\n- Solving the combined currents yields:\n  I_A = (α_2 I_G + I_CBO1 + I_CBO2) / [1 - (α_1 + α_2)].\n- Normally (α_1 + α_2) ≪ 1 so I_A ≈ 0 (OFF state).\n- Applying a small positive gate pulse I_G increases I_A, which raises current gains α_1 and α_2 until (α_1 + α_2) → 1. The denominator approaches zero and I_A latches rapidly to full load current (limited only by external load) — even after I_G is removed!\n\n2. Latching Current (I_L) vs Holding Current (I_H):\n- Latching Current (I_L): Minimum anode current required during TURN-ON so the SCR stays latched ON once gate drive is removed.\n- Holding Current (I_H): Minimum anode current required to keep an already conducting SCR from turning OFF. Always I_L > I_H.\n- Turn-Off (Commutation): Achieved by forcing I_A < I_H via Natural Commutation (AC zero-crossing) or Forced Commutation (auxiliary capacitor/switch).\n\n3. Protection Circuits:\n- dv/dt Protection: Connect an RC Snubber network in parallel across Anode-Cathode to limit rate of voltage rise and prevent false triggering.\n- di/dt Protection: Connect a small air-core inductor in series with the SCR to limit rapid initial current surge and prevent localized junction overheating."
+        },
+        {
+          "title": "BCS Technical / DESCO Written — Single-Phase Full-Bridge Inverter & Sinusoidal PWM (SPWM)",
+          "question": "Explain the working of a single-phase Full-Bridge DC-AC Inverter. Write the Fourier harmonic expression of its square-wave output, and explain how Sinusoidal Pulse Width Modulation (SPWM) eliminates low-order harmonics in modern solar and IPS inverters.",
+          "solution": "1. Single-Phase Full-Bridge Inverter Operation:\n- Uses four controlled switches (S_1, S_2, S_3, S_4 — typically IGBTs or MOSFETs with anti-parallel freewheeling diodes) across a DC bus V_dc.\n- Half-cycle 1 (0 to T/2): Diagonal pair (S_1, S_2) is turned ON → Load voltage v_o = +V_dc.\n- Half-cycle 2 (T/2 to T): Diagonal pair (S_3, S_4) is turned ON → Load voltage v_o = -V_dc.\n- Result: Alternating square wave of amplitude ±V_dc at frequency f = 1/T (50 Hz).\n\n2. Fourier Harmonic Spectrum of Square Wave:\nv_o(t) = Σ_(n = 1, 3, 5...) [4 V_dc / (n π)] sin(n ω t).\n- Fundamental RMS value: V_1(rms) = (2√2 / π) V_dc ≈ 0.90 V_dc.\n- Drawback: Contains strong low-order odd harmonics (3rd = 33.3%, 5th = 20%, 7th = 14.3%) that overheat motors and are expensive to filter.\n\n3. Harmonic Elimination via Sinusoidal PWM (SPWM):\n- A 50 Hz sinusoidal reference signal (V_ref) is compared continuously against a high-frequency (e.g., 10–20 kHz) triangular carrier wave (V_carrier).\n- Switch pairs turn ON/OFF whenever V_ref > V_carrier, creating a train of pulses whose widths vary sinusoidally.\n- Effect: The fundamental 50 Hz amplitude is controlled smoothly by m_a = V_ref/V_carrier, while unwanted harmonics are pushed up to sidebands around the high carrier frequency (m_f ± k), where a tiny, inexpensive LC low-pass filter removes them to produce Pure Sine-Wave AC!"
         }
       ]
     }
