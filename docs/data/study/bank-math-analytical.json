@@ -1,0 +1,69 @@
+{
+  "id": "bank-math-analytical",
+  "name": "Bank Math (English Medium) & IBA Analytical Ability",
+  "group": "Bank & IBA",
+  "textbookRef": "R.S. Aggarwal Quantitative Aptitude • GMAT Official Guide • GRE Big Book • Khairul's Bank Math",
+  "examWeight": "Bangladesh Bank AD/AP & Combined Bank: 30 Preli + 50–70 Written (Strictly English!) • NSI/IBA: 25",
+  "topics": [
+    {
+      "id": "bank-math-english",
+      "title": "1. Bangladesh Bank & Combined Bank Math (Strictly English — Vertical Step-by-Step)",
+      "textbook": "R.S. Aggarwal • Previous BB AD & Combined Bank Written Solutions",
+      "basicsBn": "মনে রাখবেন: বাংলাদেশ ব্যাংক (AD/AP) এবং সমন্বিত ব্যাংকের গণিত প্রিলি ও লিখিত — উভয়ই সম্পূর্ণ ইংরেজিতে (English Medium) আসে! তাই ইংরেজি Word Problem (যেমন: upstream/downstream, marked price, pipe & cistern, mixture, relative speed) পড়ে দ্রুত সমীকরণ বানানো শিখতে হবে। নিচে প্রতিটি অঙ্ক একদম পরিষ্কারভাবে নিচে নিচে (Vertical Step-by-Step) সমাধান করা হয়েছে!",
+      "formulas": [
+        { "name": "Boat & Stream (নৌকা ও স্রোত)", "eq": "Downstream Speed (D) = u + v  (Boat + Stream)\nUpstream Speed (U)   = u - v  (Boat - Stream)\nBoat Speed u   = (D + U) / 2\nStream Speed v = (D - U) / 2" },
+        { "name": "Train & Relative Speed", "eq": "km/h → m/s: Multiply by 5/18\nm/s → km/h: Multiply by 18/5\nOpposite direction: Relative Speed = S1 + S2\nSame direction:     Relative Speed = |S1 - S2|" },
+        { "name": "Work & Pipes Combined", "eq": "If A takes x hrs & B takes y hrs together:\n  Combined Time = (x × y) / (x + y)\nIf Pipe A fills (x) & Pipe B empties (y):\n  Net Time = (x × y) / (y - x)" },
+        { "name": "Permutation, Combination & Probability", "eq": "nPr = n! / (n - r)!   [Order Matters]\nnCr = n! / [r! (n - r)!]  [Selection Only]\nProbability P(E) = Favorable Outcomes / Total Outcomes" }
+      ],
+      "setterTraps": [
+        "BB AD Trap #1 (Unit Conversion): ট্রেনের দৈর্ঘ্য মিটারে আর গতিবেগ km/h-এ দেওয়া থাকে — শুরুতেই ৫/১৮ দিয়ে গুণ করে m/s-এ না নিলে পুরো অঙ্ক ভুল হবে!",
+        "Bank Math Trap #2 (Average Speed): একই দূরত্ব x km/h-এ গিয়ে y km/h-এ ফিরলে গড় গতিবেগ (x+y)/2 নয় — সঠিক সূত্র হলো 2xy / (x + y)!",
+        "BIBM Trap #3 (Written Formatting): Bank Written Math-এ শুধু শর্টকাট বসাবেন না — 'Let the cost price be x' লিখে নিচে নিচে ধাপে ধাপে সমাধান দেখান!"
+      ],
+      "uncommonFramework": "English Bank Word Problem সমাধানের ৪ ধাপ:\nStep 1: Identify what is asked and define `Let x = ...`\nStep 2: Convert ALL units to the same scale (m/s or km/h, months → years).\nStep 3: Translate English keywords ('is' → '=', 'more than' → '+', 'of' → '×', 'per cent' → '/100').\nStep 4: Solve line-by-line vertically and box the final answer with units!",
+      "mcqs": [
+        { "q": "A train 150 meters long is running at 54 km/h. How many seconds will it take to cross a 250-meter-long bridge?", "options": ["20 sec", "24 sec", "26.67 sec", "30 sec"], "ans": 2, "examTag": "BB AD / Combined Bank SO", "exp": "Step 1 (Total Distance to cross bridge):\n  Distance = Train Length + Bridge Length\n           = 150 + 250 = 400 meters\n\nStep 2 (Convert Speed to m/s):\n  Speed = 54 × (5 / 18) = 15 m/s\n\nStep 3 (Time = Distance / Speed):\n  Time = 400 / 15 = 80 / 3 = 26.67 seconds" },
+        { "q": "A boat travels 24 km downstream in 2 hours and 16 km upstream in 2 hours. What is the speed of the boat in still water?", "options": ["8 km/h", "10 km/h", "12 km/h", "2 km/h"], "ans": 1, "examTag": "BB AD / IBA Math", "exp": "Step 1 (Downstream & Upstream speeds):\n  Downstream (D) = 24 / 2 = 12 km/h\n  Upstream (U)   = 16 / 2 = 8 km/h\n\nStep 2 (Boat speed in still water):\n  u = (D + U) / 2\n    = (12 + 8) / 2\n    = 20 / 2\n    = 10 km/h" },
+        { "q": "A car travels from Dhaka to Cumilla at 40 km/h and returns along the same route at 60 km/h. What is its average speed for the entire round trip?", "options": ["48 km/h", "50 km/h", "52 km/h", "45 km/h"], "ans": 0, "examTag": "Combined Bank / NSI AD", "exp": "Formula for equal distance round trip:\n  Avg Speed = (2 × x × y) / (x + y)\n\nSubstitute x = 40, y = 60:\n  = (2 × 40 × 60) / (40 + 60)\n  = 4800 / 100\n  = 48 km/h  (NOT 50 km/h!)" },
+        { "q": "Pipe A can fill a cistern in 10 hours, while Pipe B can empty the full cistern in 15 hours. If both are opened together, in how many hours will the cistern be full?", "options": ["20 hours", "25 hours", "30 hours", "6 hours"], "ans": 2, "examTag": "BB AD / BIBM", "exp": "Step 1 (1-hour net work):\n  Net Fill Rate = 1/10 - 1/15\n                = (3 - 2) / 30\n                = 1 / 30 per hour\n\nStep 2 (Total Time):\n  Time = 30 hours" },
+        { "q": "A bag contains 4 red balls and 6 blue balls. If one ball is drawn at random, what is the probability that it is red?", "options": ["2/5", "3/5", "1/4", "4/6"], "ans": 0, "examTag": "Bank SO / Private Bank", "exp": "Total balls = 4 + 6 = 10\nRed balls   = 4\n\nProbability P(Red) = 4 / 10 = 2 / 5" },
+        { "q": "In how many ways can a committee of 3 members be chosen from 6 candidates?", "options": ["18", "20", "120", "15"], "ans": 1, "examTag": "BB AD / IBA", "exp": "Order does not matter → Use Combination (6C3):\n  6C3 = 6! / (3! × 3!)\n      = (6 × 5 × 4) / (3 × 2 × 1)\n      = 120 / 6\n      = 20 ways" }
+      ],
+      "written": [
+        {
+          "title": "BB AD / Combined Bank Written (10 Marks) — Mixture & Replacement Problem",
+          "question": "A 60-liter mixture of milk and water contains milk and water in the ratio 2:1. How many liters of water must be added to make the ratio of milk to water 1:2?",
+          "solution": "Given:\n  Total Mixture = 60 liters\n  Initial Ratio (Milk : Water) = 2 : 1\n\nStep 1 (Find Initial Quantities):\n  Sum of ratio parts = 2 + 1 = 3\n  Initial Milk  = 60 × (2 / 3) = 40 liters\n  Initial Water = 60 × (1 / 3) = 20 liters\n\nStep 2 (Set Up Equation):\n  Let x liters of water be added.\n  New Milk  = 40 liters (unchanged)\n  New Water = (20 + x) liters\n\n  According to the new ratio (1 : 2):\n    40 / (20 + x) = 1 / 2\n\nStep 3 (Cross-Multiply & Solve):\n  20 + x = 40 × 2\n  20 + x = 80\n  x = 80 - 20\n  x = 60 liters\n\nAnswer: 60 liters of water must be added."
+        }
+      ]
+    },
+    {
+      "id": "iba-analytical-core",
+      "title": "2. IBA & NSI Analytical Ability (Syllogism, Data Sufficiency & Logic Puzzles)",
+      "textbook": "GRE Big Book • GMAT Official Guide (IBA Faculty Direct Source!)",
+      "basicsBn": "IBA (DU), NSI Assistant Director, পেট্রোবাংলা ও প্রাইভেট ব্যাংকের সবচেয়ে স্কোরিং অংশ হলো Analytical Ability। এতে সাধারণত ৩ ধরনের প্রশ্ন আসে: (১) Syllogism (Venn Diagram এঁকে সলভ করবেন), (২) Data Sufficiency (অঙ্ক পুরোটা না কষে কেবল ডেটা যথেষ্ট কি না যাচাই করবেন!), এবং (৩) Linear/Circular Seating Puzzles (শর্তগুলো ছোট সাংকেতিক নিয়মে লিখে ফেলবেন)।",
+      "formulas": [
+        { "name": "Data Sufficiency 5 Standard Rules", "eq": "Statement (1) ALONE is sufficient? Check independently!\nStatement (2) ALONE is sufficient? FORGET (1) while checking (2)!\nRemember: A unique 'NO' answer IS sufficient in Yes/No questions!" },
+        { "name": "Logical Contrapositive (Guaranteed IBA Rule!)", "eq": "If P → Q is TRUE:\n  Then (NOT Q) → (NOT P) is ALWAYS TRUE! (Contrapositive)\n  Warning: Q → P (Converse) is NOT necessarily true!" }
+      ],
+      "setterTraps": [
+        "IBA Trap #1 (Converse Fallacy): 'If it rains, the ground is wet' সত্য হলে 'The ground is wet, so it rained' কিন্তু সত্য নয়! কেবল 'The ground is NOT wet, so it did NOT rain' ১০০% সত্য!",
+        "IBA Trap #2 (Data Sufficiency x² = 16): x² = 16 থেকে x-এর মান +4 এবং -4 দুটি আসে — তাই x > 0 না বলা থাকলে এটি একটি একক মান নির্ণয়ের জন্য Sufficient নয়!"
+      ],
+      "uncommonFramework": "IBA Puzzle দ্রুত সমাধানের নিয়ম: প্রথমে সবচেয়ে সীমাবদ্ধ শর্ত (Fixed position যেমন 'A sits at extreme left') বসান, তারপর 'Adjacent/Next to' ব্লকগুলো বসান, শেষে 'Not next to' শর্ত দিয়ে ভুল অপশন বাদ দিন!",
+      "mcqs": [
+        { "q": "Logical Deduction (IBA): `If a candidate masters basics, they pass the exam.` Which statement MUST be logically equivalent?", "options": ["If a candidate passes, they mastered basics.", "If a candidate did NOT pass, they did NOT master basics.", "If a candidate did not master basics, they will not pass.", "Everyone passes the exam."], "ans": 1, "examTag": "IBA / NSI AD", "exp": "Contrapositive rule:\n  P → Q  ≡  (¬Q → ¬P)\nHere P = masters basics, Q = passes exam.\nSo: NOT pass → NOT master basics is 100% logically equivalent." },
+        { "q": "Data Sufficiency (IBA/Bank): What is the value of x?\n(1) x² = 25\n(2) x < 0", "options": ["(1) alone is sufficient", "(2) alone is sufficient", "BOTH (1) and (2) TOGETHER are sufficient, but neither alone", "Even together they are NOT sufficient"], "ans": 2, "examTag": "IBA / BB AD / Private Bank", "exp": "Check (1) alone: x² = 25 → x = +5 or -5 (NOT unique → insufficient).\nCheck (2) alone: x < 0 (infinitely many values → insufficient).\nCombine (1) + (2): x = -5 (Unique value! → Sufficient together)." },
+        { "q": "Seating Puzzle: Five friends A, B, C, D, E sit in a row. C is in the middle. A and B sit at the two ends. D sits to the immediate left of C. Who sits to the immediate right of C?", "options": ["A", "B", "D", "E"], "ans": 3, "examTag": "NSI AD / IBA / Bank", "exp": "Row of 5 slots: [1] [2] [3] [4] [5]\nStep 1: C is in middle → [3] = C\nStep 2: A & B at ends → [1] & [5] are A/B\nStep 3: D is immediate left of C → [2] = D\nStep 4: Only slot [4] (immediate right of C) remains for E!\nAnswer: E." }
+      ],
+      "written": [
+        {
+          "title": "IBA / NSI AD Written — Critical Reasoning Argument Evaluation",
+          "question": "Statement: 'Last year, City X increased traffic fines by 50%, yet road accidents rose by 10%. Therefore, higher fines are ineffective.' Identify the main logical flaw in this argument.",
+          "solution": "Main Logical Flaws (Write 3 Crisp Points):\n\n1. Weak Enforcement vs Fine Size:\n   Raising fines on paper has zero effect if traffic police do not enforce penalties consistently.\n\n2. Confounding Variables Ignored:\n   The number of registered vehicles, road construction bottlenecks, or poor weather might have increased sharply during the same year — without higher fines, accidents might have risen by 30% instead of 10%.\n\n3. Correlation ≠ Causation:\n   Two events occurring in the same year do not prove that higher fines failed to deter reckless driving."
+        }
+      ]
+    }
+  ]
+}

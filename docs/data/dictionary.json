@@ -3745,5 +3745,2318 @@
     ],
     "bcsRef": "35th & 42nd BCS",
     "example": "Journalists must verify the veracity of viral social-media claims."
+  },
+  "abstain": {
+    "word": "abstain",
+    "uccharon": "অ্যাবস্টেইন (ab-STAYN)",
+    "pos": "verb",
+    "bn": "বিরত থাকা / ভোটদান বা কিছু থেকে নিজেকে দূরে রাখা",
+    "en": "To restrain oneself from doing or enjoying something.",
+    "synonyms": [
+      "refrain",
+      "forbear",
+      "desist",
+      "avoid"
+    ],
+    "antonyms": [
+      "indulge",
+      "participate",
+      "engage"
+    ],
+    "bcsRef": "Oxford C1 / Cambridge IELTS",
+    "example": "Several member states chose to abstain during the UN vote."
+  },
+  "accentuate": {
+    "word": "accentuate",
+    "uccharon": "অ্যাকসেনচুয়েট (ak-SEN-choo-ayt)",
+    "pos": "verb",
+    "bn": "জোর দেওয়া / আরও স্পষ্ট করে তোলা",
+    "en": "To make more noticeable or prominent.",
+    "synonyms": [
+      "emphasize",
+      "highlight",
+      "underscore",
+      "heighten"
+    ],
+    "antonyms": [
+      "downplay",
+      "minimize",
+      "mask"
+    ],
+    "bcsRef": "Cambridge IELTS Band 8",
+    "example": "Rapid urbanization tends to accentuate housing shortages."
+  },
+  "accolade": {
+    "word": "accolade",
+    "uccharon": "অ্যাকোলেড (AK-uh-layd)",
+    "pos": "noun",
+    "bn": "উচ্চ প্রশংসা / সম্মাননা",
+    "en": "An award or privilege granted as a special honor.",
+    "synonyms": [
+      "award",
+      "honor",
+      "tribute",
+      "laurel"
+    ],
+    "antonyms": [
+      "criticism",
+      "condemnation",
+      "censure"
+    ],
+    "bcsRef": "Oxford C2 / IBA / BB",
+    "example": "The young engineer won international accolades for solar grid innovation."
+  },
+  "acquiesce": {
+    "word": "acquiesce",
+    "uccharon": "অ্যাকুইয়েস (ak-wee-ES)",
+    "pos": "verb",
+    "bn": "বিনা প্রতিবাদে মেনে নেওয়া / মৌন সম্মতি দেওয়া",
+    "en": "To accept something reluctantly but without protest.",
+    "synonyms": [
+      "comply",
+      "consent",
+      "yield",
+      "accede"
+    ],
+    "antonyms": [
+      "resist",
+      "refuse",
+      "object",
+      "protest"
+    ],
+    "bcsRef": "Oxford C2 / GRE / IBA",
+    "example": "Regulators must never acquiesce to unlawful bank loan write-offs."
+  },
+  "adept": {
+    "word": "adept",
+    "uccharon": "অ্যাডেপ্ট (uh-DEPT)",
+    "pos": "adjective",
+    "bn": "দক্ষ / নিপুণ / পারদর্শী",
+    "en": "Very skilled or proficient at something.",
+    "synonyms": [
+      "proficient",
+      "skilled",
+      "expert",
+      "adroit"
+    ],
+    "antonyms": [
+      "inept",
+      "clumsy",
+      "unskilled"
+    ],
+    "bcsRef": "Cambridge IELTS / Bank",
+    "example": "She is adept at solving complex power-system load-flow equations."
+  },
+  "adverse": {
+    "word": "adverse",
+    "uccharon": "অ্যাডভার্স (AD-vurs)",
+    "pos": "adjective",
+    "bn": "প্রতিকূল / ক্ষতিকর / বিরূপ",
+    "en": "Preventing success or development; harmful; unfavorable.",
+    "synonyms": [
+      "unfavorable",
+      "hostile",
+      "detrimental",
+      "harmful"
+    ],
+    "antonyms": [
+      "favorable",
+      "beneficial",
+      "propitious"
+    ],
+    "bcsRef": "Oxford C1 / IELTS / BCS",
+    "example": "Adverse weather events disrupted coastal power distribution lines."
+  },
+  "advocate": {
+    "word": "advocate",
+    "uccharon": "অ্যাডভোকেট (AD-vuh-kayt)",
+    "pos": "verb / noun",
+    "bn": "সমর্থন করা / পক্ষে ওকালতি করা",
+    "en": "To publicly recommend or support a cause or policy.",
+    "synonyms": [
+      "champion",
+      "endorse",
+      "promote",
+      "support"
+    ],
+    "antonyms": [
+      "oppose",
+      "condemn",
+      "reject"
+    ],
+    "bcsRef": "Oxford C1 / Cambridge IELTS",
+    "example": "Economists advocate broader direct taxation over regressive VAT."
+  },
+  "affluent": {
+    "word": "affluent",
+    "uccharon": "অ্যাফ্লুয়েন্ট (AF-loo-uhnt)",
+    "pos": "adjective",
+    "bn": "বিত্তশালী / সচ্ছল / ধনী",
+    "en": "Having a great deal of money; wealthy.",
+    "synonyms": [
+      "wealthy",
+      "prosperous",
+      "opulent",
+      "rich"
+    ],
+    "antonyms": [
+      "impoverished",
+      "destitute",
+      "indigent"
+    ],
+    "bcsRef": "Cambridge IELTS / Oxford C1",
+    "example": "Affluent nations bear historical responsibility for carbon emissions."
+  },
+  "aggregate": {
+    "word": "aggregate",
+    "uccharon": "অ্যাগ্রিগেট (AG-ri-git)",
+    "pos": "noun / adj",
+    "bn": "সমষ্টিগত / মোট",
+    "en": "A whole formed by combining several separate elements.",
+    "synonyms": [
+      "total",
+      "combined",
+      "cumulative",
+      "collective"
+    ],
+    "antonyms": [
+      "individual",
+      "partial",
+      "isolated"
+    ],
+    "bcsRef": "Oxford C1 / BB Economy",
+    "example": "Aggregate demand cooled after the central bank tightened liquidity."
+  },
+  "allocate": {
+    "word": "allocate",
+    "uccharon": "অ্যালোকেট (AL-uh-kayt)",
+    "pos": "verb",
+    "bn": "বরাদ্দ করা / বণ্টন করা",
+    "en": "To distribute resources or funds for a particular purpose.",
+    "synonyms": [
+      "assign",
+      "allot",
+      "apportion",
+      "designate"
+    ],
+    "antonyms": [
+      "withhold",
+      "hoard",
+      "retain"
+    ],
+    "bcsRef": "Oxford C1 / IELTS Academic",
+    "example": "The budget must allocate higher funding to technical research."
+  },
+  "ambivalent": {
+    "word": "ambivalent",
+    "uccharon": "অ্যামবিভ্যালেন্ট (am-BIV-uh-luhnt)",
+    "pos": "adjective",
+    "bn": "দ্বিধাগ্রস্ত / বিপরীতমুখী অনুভূতিসম্পন্ন",
+    "en": "Having mixed feelings or contradictory ideas about something.",
+    "synonyms": [
+      "uncertain",
+      "unsure",
+      "conflicted",
+      "undecided"
+    ],
+    "antonyms": [
+      "decisive",
+      "certain",
+      "resolute"
+    ],
+    "bcsRef": "Oxford C2 / Cambridge IELTS",
+    "example": "Voters remained ambivalent about the sudden fuel tariff hike."
+  },
+  "analogous": {
+    "word": "analogous",
+    "uccharon": "অ্যানালগাস (uh-NAL-uh-guhs)",
+    "pos": "adjective",
+    "bn": "সাদৃশ্যপূর্ণ / অনুরূপ",
+    "en": "Comparable in certain respects to clarify an explanation.",
+    "synonyms": [
+      "comparable",
+      "similar",
+      "parallel",
+      "akin"
+    ],
+    "antonyms": [
+      "dissimilar",
+      "unrelated",
+      "divergent"
+    ],
+    "bcsRef": "Cambridge IELTS / Oxford C1",
+    "example": "Electrical voltage is analogous to water pressure in a pipe."
+  },
+  "apprehensive": {
+    "word": "apprehensive",
+    "uccharon": "অ্যাপ্রিহেনসিভ (ap-ri-HEN-siv)",
+    "pos": "adjective",
+    "bn": "শঙ্কিত / উদ্বিগ্ন",
+    "en": "Anxious or fearful that something bad will happen.",
+    "synonyms": [
+      "anxious",
+      "worried",
+      "uneasy",
+      "nervous"
+    ],
+    "antonyms": [
+      "confident",
+      "calm",
+      "assured"
+    ],
+    "bcsRef": "Oxford C1 / Bank English",
+    "example": "Exporters are apprehensive about post-LDC European tariff hikes."
+  },
+  "arduous": {
+    "word": "arduous",
+    "uccharon": "আর্ডুয়াস (AR-joo-uhs)",
+    "pos": "adjective",
+    "bn": "কঠোর পরিশ্রমসাধ্য / দুঃসাধ্য",
+    "en": "Involving or requiring strenuous effort; difficult and tiring.",
+    "synonyms": [
+      "strenuous",
+      "laborious",
+      "grueling",
+      "rigorous"
+    ],
+    "antonyms": [
+      "easy",
+      "effortless",
+      "simple"
+    ],
+    "bcsRef": "Oxford C2 / IELTS / BCS",
+    "example": "Preparing for BCS Both Cadre is an arduous yet rewarding journey."
+  },
+  "articulate": {
+    "word": "articulate",
+    "uccharon": "আর্টিকুলেট (ar-TIK-yuh-lit)",
+    "pos": "adj / verb",
+    "bn": "স্পষ্টভাবে প্রকাশ করা / সুস্পষ্টভাষী",
+    "en": "Having or showing the ability to speak fluently and coherently.",
+    "synonyms": [
+      "eloquent",
+      "fluent",
+      "expressive",
+      "coherent"
+    ],
+    "antonyms": [
+      "inarticulate",
+      "mumbled",
+      "vague"
+    ],
+    "bcsRef": "Oxford C1 / Cambridge IELTS",
+    "example": "Viva candidates must articulate balanced viewpoints under pressure."
+  },
+  "ascertain": {
+    "word": "ascertain",
+    "uccharon": "অ্যাসারটেইন (as-er-TAYN)",
+    "pos": "verb",
+    "bn": "নিশ্চিতভাবে জানা / যাচাই করে নির্ণয় করা",
+    "en": "To find something out for certain; make sure of.",
+    "synonyms": [
+      "verify",
+      "determine",
+      "confirm",
+      "establish"
+    ],
+    "antonyms": [
+      "guess",
+      "overlook",
+      "ignore"
+    ],
+    "bcsRef": "Oxford C1 / BB / NSI",
+    "example": "Auditors inspected branch ledgers to ascertain exact NPL figures."
+  },
+  "assiduous": {
+    "word": "assiduous",
+    "uccharon": "অ্যাসিডুয়াস (uh-SIJ-oo-uhs)",
+    "pos": "adjective",
+    "bn": "অধ্যবসায়ী / অত্যন্ত যত্নশীল ও পরিশ্রমী",
+    "en": "Showing great care, attention, and perseverance.",
+    "synonyms": [
+      "diligent",
+      "industrious",
+      "meticulous",
+      "sedulous"
+    ],
+    "antonyms": [
+      "negligent",
+      "lazy",
+      "indolent"
+    ],
+    "bcsRef": "Oxford C2 / GRE / BCS",
+    "example": "Assiduous revision of standard textbooks guarantees conceptual mastery."
+  },
+  "augment": {
+    "word": "augment",
+    "uccharon": "অগমেন্ট (awg-MENT)",
+    "pos": "verb",
+    "bn": "বৃদ্ধি করা / সমৃদ্ধ করা",
+    "en": "To make something greater by adding to it; increase.",
+    "synonyms": [
+      "increase",
+      "expand",
+      "boost",
+      "enhance"
+    ],
+    "antonyms": [
+      "diminish",
+      "reduce",
+      "deplete"
+    ],
+    "bcsRef": "Oxford C1 / Cambridge IELTS",
+    "example": "Solar power parks augment peak-hour national grid capacity."
+  },
+  "auspicious": {
+    "word": "auspicious",
+    "uccharon": "অসপিশাস (aw-SPISH-uhs)",
+    "pos": "adjective",
+    "bn": "শুভ / অনুকূল / মঙ্গলজনক",
+    "en": "Conducive to success; favorable and promising.",
+    "synonyms": [
+      "favorable",
+      "propitious",
+      "promising",
+      "encouraging"
+    ],
+    "antonyms": [
+      "ominous",
+      "inauspicious",
+      "unfavorable"
+    ],
+    "bcsRef": "Oxford C2 / IBA / BCS",
+    "example": "Strong first-quarter remittance growth was an auspicious sign."
+  },
+  "banal": {
+    "word": "banal",
+    "uccharon": "ব্যানাল (buh-NAL)",
+    "pos": "adjective",
+    "bn": "গতানুগতিক / নীরস / সাদামাটা",
+    "en": "So lacking in originality as to be obvious and boring.",
+    "synonyms": [
+      "trite",
+      "cliché",
+      "mundane",
+      "commonplace"
+    ],
+    "antonyms": [
+      "original",
+      "novel",
+      "fresh",
+      "innovative"
+    ],
+    "bcsRef": "Oxford C2 / GRE / IBA",
+    "example": "Avoid banal clichés in IELTS and BCS essay introductions."
+  },
+  "benign": {
+    "word": "benign",
+    "uccharon": "বিনাইন (bi-NYNE)",
+    "pos": "adjective",
+    "bn": "সৌম্য / ক্ষতিকর নয় এমন / সদয়",
+    "en": "Gentle and kindly; not harmful in effect.",
+    "synonyms": [
+      "harmless",
+      "mild",
+      "gentle",
+      "innocuous"
+    ],
+    "antonyms": [
+      "malignant",
+      "harmful",
+      "hostile"
+    ],
+    "bcsRef": "Oxford C1 / IELTS / Medical",
+    "example": "Fortunately, the tumor biopsy turned out to be completely benign."
+  },
+  "brevity": {
+    "word": "brevity",
+    "uccharon": "ব্রেভিটি (BREV-i-tee)",
+    "pos": "noun",
+    "bn": "সংক্ষিপ্ততা / স্বল্পকালস্থায়িত্ব",
+    "en": "Concise and exact use of words in writing or speech.",
+    "synonyms": [
+      "conciseness",
+      "succinctness",
+      "shortness",
+      "terseness"
+    ],
+    "antonyms": [
+      "verbosity",
+      "lengthiness",
+      "prolixity"
+    ],
+    "bcsRef": "Oxford C2 / BCS / IELTS",
+    "example": "Brevity and precision are prized in precis writing."
+  },
+  "burgeon": {
+    "word": "burgeon",
+    "uccharon": "বার্জন (BUR-juhn)",
+    "pos": "verb",
+    "bn": "দ্রুত বৃদ্ধি পাওয়া / প্রস্ফুটিত হওয়া",
+    "en": "To begin to grow or increase rapidly; flourish.",
+    "synonyms": [
+      "flourish",
+      "thrive",
+      "boom",
+      "expand"
+    ],
+    "antonyms": [
+      "decline",
+      "dwindle",
+      "shrink"
+    ],
+    "bcsRef": "Cambridge IELTS Band 8.5",
+    "example": "Dhaka’s burgeoning software industry exports services worldwide."
+  },
+  "cacophony": {
+    "word": "cacophony",
+    "uccharon": "ক্যাকোফোনি (kuh-KOF-uh-nee)",
+    "pos": "noun",
+    "bn": "কর্কশ শব্দ / শ্রুতিকটু কোলাহল",
+    "en": "A harsh, discordant mixture of sounds.",
+    "synonyms": [
+      "din",
+      "racket",
+      "discord",
+      "clamor"
+    ],
+    "antonyms": [
+      "harmony",
+      "melody",
+      "euphony",
+      "silence"
+    ],
+    "bcsRef": "Oxford C2 / GRE / IBA",
+    "example": "Hydraulic horns create an unbearable cacophony on city roads."
+  },
+  "censure": {
+    "word": "censure",
+    "uccharon": "সেন্সার (SEN-sher)",
+    "pos": "verb / noun",
+    "bn": "তীব্র নিন্দা বা ভর্ৎসনা করা",
+    "en": "To express severe disapproval of someone or something formally.",
+    "synonyms": [
+      "criticize",
+      "condemn",
+      "reprimand",
+      "rebuke"
+    ],
+    "antonyms": [
+      "praise",
+      "commend",
+      "applaud",
+      "endorse"
+    ],
+    "bcsRef": "Oxford C2 / BB / Editorial",
+    "example": "The oversight panel issued a formal censure over procurement delays."
+  },
+  "chronic": {
+    "word": "chronic",
+    "uccharon": "ক্রনিক (KRON-ik)",
+    "pos": "adjective",
+    "bn": "দীর্ঘস্থায়ী / পুরনো (রোগ বা সমস্যা)",
+    "en": "Persisting for a long time or constantly recurring.",
+    "synonyms": [
+      "persistent",
+      "long-standing",
+      "prolonged",
+      "habitual"
+    ],
+    "antonyms": [
+      "acute",
+      "temporary",
+      "brief"
+    ],
+    "bcsRef": "Oxford C1 / Cambridge IELTS",
+    "example": "Chronic waterlogging paralyzes urban mobility during monsoon."
+  },
+  "circumvent": {
+    "word": "circumvent",
+    "uccharon": "সার্কামভেন্ট (sur-kuhm-VENT)",
+    "pos": "verb",
+    "bn": "কৌশলে এড়িয়ে যাওয়া / পাশ কাটানো",
+    "en": "To find a way around an obstacle or rule cleverly.",
+    "synonyms": [
+      "bypass",
+      "evade",
+      "sidestep",
+      "skirt"
+    ],
+    "antonyms": [
+      "confront",
+      "obey",
+      "comply with"
+    ],
+    "bcsRef": "Oxford C2 / BB / Legal",
+    "example": "Shell companies are often used to circumvent tax regulations."
+  },
+  "coalition": {
+    "word": "coalition",
+    "uccharon": "কোয়ালিশন (koh-uh-LISH-uhn)",
+    "pos": "noun",
+    "bn": "জোট / সম্মিলিত জোটবন্ধন",
+    "en": "A temporary alliance for combined action, especially political.",
+    "synonyms": [
+      "alliance",
+      "bloc",
+      "federation",
+      "partnership"
+    ],
+    "antonyms": [
+      "division",
+      "rivalry",
+      "isolation"
+    ],
+    "bcsRef": "Oxford C1 / IELTS / Intl",
+    "example": "Climate-vulnerable states formed a negotiating coalition at COP."
+  },
+  "cognitive": {
+    "word": "cognitive",
+    "uccharon": "কগনিটিভ (KOG-ni-tiv)",
+    "pos": "adjective",
+    "bn": "জ্ঞানীয় / বোধশক্তি সংক্রান্ত",
+    "en": "Relating to the mental process of perception, memory, and reasoning.",
+    "synonyms": [
+      "mental",
+      "intellectual",
+      "cerebral",
+      "perceptual"
+    ],
+    "antonyms": [
+      "physical",
+      "bodily"
+    ],
+    "bcsRef": "Cambridge IELTS / Oxford C1",
+    "example": "Early childhood nutrition strongly shapes cognitive development."
+  },
+  "colossal": {
+    "word": "colossal",
+    "uccharon": "কলোসাল (kuh-LOS-uhl)",
+    "pos": "adjective",
+    "bn": "বিশাল / প্রকাণ্ড / অতিকায়",
+    "en": "Extremely large or great.",
+    "synonyms": [
+      "enormous",
+      "gigantic",
+      "mammoth",
+      "immense"
+    ],
+    "antonyms": [
+      "tiny",
+      "minute",
+      "minuscule"
+    ],
+    "bcsRef": "Oxford C1 / Bank / BCS",
+    "example": "The Padma Bridge was a colossal civil engineering undertaking."
+  },
+  "commensurate": {
+    "word": "commensurate",
+    "uccharon": "কমেনশুরেট (kuh-MEN-sher-it)",
+    "pos": "adjective",
+    "bn": "সামঞ্জস্যপূর্ণ / আনুপাতিক",
+    "en": "Corresponding in size, degree, or value; in proportion.",
+    "synonyms": [
+      "proportionate",
+      "equivalent",
+      "comparable",
+      "matching"
+    ],
+    "antonyms": [
+      "disproportionate",
+      "inadequate",
+      "unequal"
+    ],
+    "bcsRef": "Oxford C2 / Cambridge IELTS",
+    "example": "Public salaries should be commensurate with inflation and skill."
+  },
+  "compelling": {
+    "word": "compelling",
+    "uccharon": "কম্পেলিং (kuhm-PEL-ing)",
+    "pos": "adjective",
+    "bn": "অত্যন্ত জোরালো / বিশ্বাসযোগ্য ও আকর্ষণীয়",
+    "en": "Evoking interest, attention, or conviction powerfully.",
+    "synonyms": [
+      "persuasive",
+      "convincing",
+      "cogent",
+      "gripping"
+    ],
+    "antonyms": [
+      "unconvincing",
+      "weak",
+      "boring"
+    ],
+    "bcsRef": "Oxford C1 / IELTS Band 8",
+    "example": "Data from BBS provides a compelling case for rural cold storage."
+  },
+  "comprehensive": {
+    "word": "comprehensive",
+    "uccharon": "কমপ্রিহেনসিভ (kom-pri-HEN-siv)",
+    "pos": "adjective",
+    "bn": "ব্যাপক / সর্বাঙ্গীণ / সম্পূর্ণ",
+    "en": "Including or dealing with all or nearly all elements.",
+    "synonyms": [
+      "thorough",
+      "exhaustive",
+      "complete",
+      "all-inclusive"
+    ],
+    "antonyms": [
+      "partial",
+      "incomplete",
+      "limited"
+    ],
+    "bcsRef": "Oxford C1 / IELTS / BCS",
+    "example": "A comprehensive power master plan must integrate nuclear and solar."
+  },
+  "concede": {
+    "word": "concede",
+    "uccharon": "কনসিড (kuhn-SEED)",
+    "pos": "verb",
+    "bn": "স্বীকার করে নেওয়া / পরাজয় বা সত্য মেনে নেওয়া",
+    "en": "To admit that something is true or valid after first denying it.",
+    "synonyms": [
+      "admit",
+      "acknowledge",
+      "grant",
+      "yield"
+    ],
+    "antonyms": [
+      "deny",
+      "dispute",
+      "contest"
+    ],
+    "bcsRef": "Oxford C1 / IELTS / BB",
+    "example": "Even critics concede that mobile banking boosted financial inclusion."
+  },
+  "conducive": {
+    "word": "conducive",
+    "uccharon": "কনডিউসিভ (kuhn-DOO-siv)",
+    "pos": "adjective",
+    "bn": "সহায়ক / অনুকূল",
+    "en": "Making a certain situation or outcome likely or possible.",
+    "synonyms": [
+      "favorable",
+      "helpful",
+      "beneficial",
+      "propitious"
+    ],
+    "antonyms": [
+      "unfavorable",
+      "harmful",
+      "hindering"
+    ],
+    "bcsRef": "Oxford C2 / IELTS / BCS",
+    "example": "Stable electricity supply is conducive to industrial investment."
+  },
+  "consolidate": {
+    "word": "consolidate",
+    "uccharon": "কনসলিডেট (kuhn-SOL-i-dayt)",
+    "pos": "verb",
+    "bn": "সুসংহত করা / একীভূত ও মজবুত করা",
+    "en": "To make something physically stronger or combine into a single whole.",
+    "synonyms": [
+      "strengthen",
+      "unify",
+      "merge",
+      "fortify"
+    ],
+    "antonyms": [
+      "weaken",
+      "fragment",
+      "divide"
+    ],
+    "bcsRef": "Oxford C1 / Bank / Economy",
+    "example": "Merging weak lenders may help consolidate banking sector stability."
+  },
+  "contentious": {
+    "word": "contentious",
+    "uccharon": "কনটেনশাস (kuhn-TEN-shuhs)",
+    "pos": "adjective",
+    "bn": "বিতর্কিত / বিবাদমান",
+    "en": "Causing or likely to cause an argument; controversial.",
+    "synonyms": [
+      "controversial",
+      "disputable",
+      "debatable",
+      "divisive"
+    ],
+    "antonyms": [
+      "uncontroversial",
+      "agreed",
+      "harmonious"
+    ],
+    "bcsRef": "Oxford C2 / IELTS / Editorial",
+    "example": "Cross-border river water sharing remains a contentious issue."
+  },
+  "contingent": {
+    "word": "contingent",
+    "uccharon": "কনটিনজেন্ট (kuhn-TIN-juhnt)",
+    "pos": "adjective",
+    "bn": "শর্তসাপেক্ষ / নির্ভরশীল",
+    "en": "Subject to chance; occurring only if certain conditions are met.",
+    "synonyms": [
+      "dependent",
+      "conditional",
+      "reliant",
+      "provisional"
+    ],
+    "antonyms": [
+      "independent",
+      "unconditional",
+      "certain"
+    ],
+    "bcsRef": "Oxford C2 / BB / IBA",
+    "example": "IMF loan tranches are contingent upon meeting fiscal reform targets."
+  },
+  "copious": {
+    "word": "copious",
+    "uccharon": "কোপিয়াস (KOH-pee-uhs)",
+    "pos": "adjective",
+    "bn": "প্রচুর / বিপুল পরিমাণ",
+    "en": "Abundant in supply or quantity.",
+    "synonyms": [
+      "abundant",
+      "plentiful",
+      "ample",
+      "profuse"
+    ],
+    "antonyms": [
+      "scarce",
+      "meager",
+      "sparse"
+    ],
+    "bcsRef": "Oxford C2 / GRE / BCS",
+    "example": "Top candidates take copious revision notes from standard textbooks."
+  },
+  "credulous": {
+    "word": "credulous",
+    "uccharon": "ক্রেডিউলাস (KREJ-uh-luhs)",
+    "pos": "adjective",
+    "bn": "সহজবিশ্বাসী / কানপাতলা",
+    "en": "Having or showing too great a readiness to believe things.",
+    "synonyms": [
+      "gullible",
+      "naive",
+      "trusting",
+      "unsuspecting"
+    ],
+    "antonyms": [
+      "skeptical",
+      "cynical",
+      "wary"
+    ],
+    "bcsRef": "Oxford C2 / GRE / IBA",
+    "example": "Online Ponzi schemes prey on credulous small investors."
+  },
+  "culpable": {
+    "word": "culpable",
+    "uccharon": "কাল্পেবল (KUL-puh-buhl)",
+    "pos": "adjective",
+    "bn": "দোষী / নিন্দনীয় / দায়ী",
+    "en": "Deserving blame or legal responsibility.",
+    "synonyms": [
+      "guilty",
+      "blameworthy",
+      "liable",
+      "at fault"
+    ],
+    "antonyms": [
+      "innocent",
+      "blameless",
+      "guiltless"
+    ],
+    "bcsRef": "Oxford C2 / Legal / BCS",
+    "example": "Negligent building inspectors must be held legally culpable."
+  },
+  "curtail": {
+    "word": "curtail",
+    "uccharon": "কার্টেইল (kur-TAYL)",
+    "pos": "verb",
+    "bn": "সংকুচিত করা / কমিয়ে আনা",
+    "en": "To reduce in extent or quantity; impose a restriction on.",
+    "synonyms": [
+      "reduce",
+      "cut",
+      "trim",
+      "restrict"
+    ],
+    "antonyms": [
+      "expand",
+      "extend",
+      "lengthen"
+    ],
+    "bcsRef": "Oxford C1 / IELTS / BB",
+    "example": "Load-shedding forced factories to curtail night-shift output."
+  },
+  "daunting": {
+    "word": "daunting",
+    "uccharon": "ডন্টিং (DAWN-ting)",
+    "pos": "adjective",
+    "bn": "ভীতিকর / নিরুৎসাহজনকভাবে কঠিন",
+    "en": "Seeming difficult to deal with in anticipation; intimidating.",
+    "synonyms": [
+      "intimidating",
+      "formidable",
+      "challenging",
+      "discouraging"
+    ],
+    "antonyms": [
+      "encouraging",
+      "easy",
+      "reassuring"
+    ],
+    "bcsRef": "Oxford C1 / Cambridge IELTS",
+    "example": "A 900-mark written syllabus seems daunting without a daily plan."
+  },
+  "delineate": {
+    "word": "delineate",
+    "uccharon": "ডিলিনিয়েট (di-LIN-ee-ayt)",
+    "pos": "verb",
+    "bn": "স্পষ্টভাবে চিত্রিত বা বর্ণনা করা / সীমারেখা আঁকা",
+    "en": "To describe or portray something precisely.",
+    "synonyms": [
+      "outline",
+      "define",
+      "depict",
+      "specify"
+    ],
+    "antonyms": [
+      "blur",
+      "confuse",
+      "distort"
+    ],
+    "bcsRef": "Oxford C2 / IELTS Band 9",
+    "example": "The Constitution clearly delineates powers of the three state organs."
+  },
+  "deprecate": {
+    "word": "deprecate",
+    "uccharon": "ডেপ্রিকেট (DEP-ri-kayt)",
+    "pos": "verb",
+    "bn": "অসমর্থন বা নিন্দা করা",
+    "en": "To express disapproval of.",
+    "synonyms": [
+      "disapprove",
+      "condemn",
+      "deplore",
+      "criticize"
+    ],
+    "antonyms": [
+      "endorse",
+      "approve",
+      "praise"
+    ],
+    "bcsRef": "Oxford C2 / IT & Editorial",
+    "example": "Modern browsers deprecate insecure HTTP protocols in favor of HTTPS."
+  },
+  "deride": {
+    "word": "deride",
+    "uccharon": "ডিরাইড (di-RYDE)",
+    "pos": "verb",
+    "bn": "উপহাস করা / বিদ্রূপ করা",
+    "en": "To express contempt for; ridicule.",
+    "synonyms": [
+      "mock",
+      "ridicule",
+      "scoff",
+      "taunt"
+    ],
+    "antonyms": [
+      "praise",
+      "respect",
+      "admire"
+    ],
+    "bcsRef": "Oxford C2 / GRE / IBA",
+    "example": "Critics initially derided microfinance before it proved scalable."
+  },
+  "dichotomy": {
+    "word": "dichotomy",
+    "uccharon": "ডাইকোটমি (dy-KOT-uh-mee)",
+    "pos": "noun",
+    "bn": "দ্বিবিভাজন / দুটি বিপরীত ভাগের পার্থক্য",
+    "en": "A division or contrast between two things that are completely different.",
+    "synonyms": [
+      "division",
+      "split",
+      "contrast",
+      "polarity"
+    ],
+    "antonyms": [
+      "unity",
+      "harmony",
+      "similarity"
+    ],
+    "bcsRef": "Oxford C2 / Cambridge IELTS",
+    "example": "Bridging the urban-rural digital dichotomy is vital for equity."
+  },
+  "diffident": {
+    "word": "diffident",
+    "uccharon": "ডিফিডেন্ট (DIF-i-duhnt)",
+    "pos": "adjective",
+    "bn": "আত্মবিশ্বাসহীন / লাজুক / সঙ্কুচিত",
+    "en": "Modest or shy because of a lack of self-confidence.",
+    "synonyms": [
+      "shy",
+      "timid",
+      "bashful",
+      "hesitant"
+    ],
+    "antonyms": [
+      "confident",
+      "bold",
+      "assertive"
+    ],
+    "bcsRef": "Oxford C2 / GRE / BCS",
+    "example": "A diffident tone in a viva board can hide strong technical knowledge."
+  },
+  "diminish": {
+    "word": "diminish",
+    "uccharon": "ডিমিনিশ (di-MIN-ish)",
+    "pos": "verb",
+    "bn": "হ্রাস করা বা কমে যাওয়া",
+    "en": "To make or become less.",
+    "synonyms": [
+      "decrease",
+      "decline",
+      "dwindle",
+      "lessen"
+    ],
+    "antonyms": [
+      "increase",
+      "augment",
+      "grow"
+    ],
+    "bcsRef": "Oxford C1 / Cambridge IELTS",
+    "example": "High food prices diminish household purchasing power."
+  },
+  "discern": {
+    "word": "discern",
+    "uccharon": "ডিসার্ন (di-SURN)",
+    "pos": "verb",
+    "bn": "সূক্ষ্মভাবে উপলব্ধি বা পার্থক্য করা",
+    "en": "To perceive or recognize something clearly.",
+    "synonyms": [
+      "perceive",
+      "detect",
+      "distinguish",
+      "recognize"
+    ],
+    "antonyms": [
+      "overlook",
+      "miss",
+      "ignore"
+    ],
+    "bcsRef": "Oxford C2 / IELTS / BB",
+    "example": "Analysts can discern inflation trends from core CPI data."
+  },
+  "discrepancy": {
+    "word": "discrepancy",
+    "uccharon": "ডিস্ক্রিপ্যান্সি (di-SKREP-uhn-see)",
+    "pos": "noun",
+    "bn": "অমিল / গরমিল / অসংগতি",
+    "en": "An illogical or surprising lack of compatibility or similarity between two facts.",
+    "synonyms": [
+      "inconsistency",
+      "difference",
+      "mismatch",
+      "variance"
+    ],
+    "antonyms": [
+      "consistency",
+      "agreement",
+      "parity"
+    ],
+    "bcsRef": "Oxford C1 / BB / Audit",
+    "example": "The audit uncovered a major discrepancy between export data and receipts."
+  },
+  "dissent": {
+    "word": "dissent",
+    "uccharon": "ডিসেন্ট (di-SENT)",
+    "pos": "noun / verb",
+    "bn": "ভিন্নমত / দ্বিমত পোষণ করা",
+    "en": "The expression or holding of opinions at variance with those officially held.",
+    "synonyms": [
+      "disagreement",
+      "opposition",
+      "protest",
+      "discord"
+    ],
+    "antonyms": [
+      "consensus",
+      "agreement",
+      "assent"
+    ],
+    "bcsRef": "Oxford C1 / IELTS / Political",
+    "example": "Healthy democracies protect peaceful dissent under Article 39."
+  },
+  "eclectic": {
+    "word": "eclectic",
+    "uccharon": "ইকলেকটিক (i-KLEK-tik)",
+    "pos": "adjective",
+    "bn": "বহু উৎস থেকে নির্বাচিত / বিচিত্র",
+    "en": "Deriving ideas, style, or taste from a broad and diverse range of sources.",
+    "synonyms": [
+      "diverse",
+      "varied",
+      "wide-ranging",
+      "multifaceted"
+    ],
+    "antonyms": [
+      "narrow",
+      "uniform",
+      "homogeneous"
+    ],
+    "bcsRef": "Oxford C2 / IELTS Band 8.5",
+    "example": "The library offers an eclectic collection of engineering and history books."
+  },
+  "elucidate": {
+    "word": "elucidate",
+    "uccharon": "ইলুসিডেট (i-LOO-si-dayt)",
+    "pos": "verb",
+    "bn": "সুস্পষ্টভাবে ব্যাখ্যা করা / আলোকপাত করা",
+    "en": "To make something clear; explain thoroughly.",
+    "synonyms": [
+      "clarify",
+      "explain",
+      "illuminate",
+      "expound"
+    ],
+    "antonyms": [
+      "obfuscate",
+      "confuse",
+      "obscure"
+    ],
+    "bcsRef": "Oxford C2 / Cambridge IELTS",
+    "example": "Use neat circuit diagrams to elucidate Thevenin’s theorem in BUET exams."
+  },
+  "emanate": {
+    "word": "emanate",
+    "uccharon": "এ্যমানেট (EM-uh-nayt)",
+    "pos": "verb",
+    "bn": "নিঃসৃত হওয়া / উদ্ভূত হওয়া",
+    "en": "To issue or spread out from a source.",
+    "synonyms": [
+      "originate",
+      "stem",
+      "issue",
+      "radiate"
+    ],
+    "antonyms": [
+      "absorb",
+      "withhold"
+    ],
+    "bcsRef": "Oxford C2 / IELTS / BCS",
+    "example": "Harmful particulate matter emanates from outdated brick kilns."
+  },
+  "empirical": {
+    "word": "empirical",
+    "uccharon": "ইমপিরিক্যাল (em-PIR-i-kuhl)",
+    "pos": "adjective",
+    "bn": "পর্যবেক্ষণ ও পরীক্ষালব্ধ / বাস্তব প্রমাণভিত্তিক",
+    "en": "Based on observation or experience rather than pure theory.",
+    "synonyms": [
+      "experimental",
+      "observed",
+      "evidence-based",
+      "factual"
+    ],
+    "antonyms": [
+      "theoretical",
+      "hypothetical",
+      "speculative"
+    ],
+    "bcsRef": "Oxford C1 / Cambridge IELTS",
+    "example": "Policy decisions must rely on empirical economic data."
+  },
+  "endemic": {
+    "word": "endemic",
+    "uccharon": "এন্ডেমিক (en-DEM-ik)",
+    "pos": "adjective",
+    "bn": "নির্দিষ্ট অঞ্চলে বা সমাজে স্থায়ীভাবে প্রচলিত",
+    "en": "Regularly found among particular people or in a certain area.",
+    "synonyms": [
+      "native",
+      "local",
+      "indigenous",
+      "prevalent"
+    ],
+    "antonyms": [
+      "foreign",
+      "exotic",
+      "rare"
+    ],
+    "bcsRef": "Oxford C1 / IELTS / Medical",
+    "example": "Dengue has shifted from seasonal outbreaks to an endemic urban threat."
+  },
+  "engender": {
+    "word": "engender",
+    "uccharon": "এনজেন্ডার (en-JEN-der)",
+    "pos": "verb",
+    "bn": "সৃষ্টি করা / জন্ম দেওয়া",
+    "en": "To cause or give rise to a feeling, situation, or condition.",
+    "synonyms": [
+      "generate",
+      "produce",
+      "foster",
+      "provoke"
+    ],
+    "antonyms": [
+      "prevent",
+      "suppress",
+      "quell"
+    ],
+    "bcsRef": "Oxford C2 / GRE / Editorial",
+    "example": "Transparent recruitment engenders public trust in civil service."
+  },
+  "enhance": {
+    "word": "enhance",
+    "uccharon": "এনহ্যান্স (en-HANS)",
+    "pos": "verb",
+    "bn": "উন্নত করা / মান বৃদ্ধি করা",
+    "en": "To intensify, increase, or further improve the quality or value.",
+    "synonyms": [
+      "improve",
+      "boost",
+      "elevate",
+      "augment"
+    ],
+    "antonyms": [
+      "diminish",
+      "degrade",
+      "worsen"
+    ],
+    "bcsRef": "Oxford B2/C1 / IELTS",
+    "example": "Smart meters enhance billing accuracy in power distribution."
+  },
+  "entrenched": {
+    "word": "entrenched",
+    "uccharon": "এনট্রেঞ্চড (en-TRENCHT)",
+    "pos": "adjective",
+    "bn": "দৃঢ়ভাবে প্রোথিত / বদ্ধমূল",
+    "en": "Firmly established and difficult or unlikely to change.",
+    "synonyms": [
+      "ingrained",
+      "deep-rooted",
+      "established",
+      "fixed"
+    ],
+    "antonyms": [
+      "temporary",
+      "superficial",
+      "fragile"
+    ],
+    "bcsRef": "Oxford C2 / IELTS / Editorial",
+    "example": "Reforming entrenched bureaucratic habits takes sustained political will."
+  },
+  "equitable": {
+    "word": "equitable",
+    "uccharon": "ইকুইটেবল (EK-wi-tuh-buhl)",
+    "pos": "adjective",
+    "bn": "ন্যায়সংগত / সমতাভিত্তিক",
+    "en": "Fair and impartial.",
+    "synonyms": [
+      "fair",
+      "just",
+      "impartial",
+      "even-handed"
+    ],
+    "antonyms": [
+      "unfair",
+      "inequitable",
+      "biased"
+    ],
+    "bcsRef": "Oxford C1 / IELTS / BCS",
+    "example": "An equitable tax system eases burdens on low-income families."
+  },
+  "erudite": {
+    "word": "erudite",
+    "uccharon": "এরুডাইট (ER-yoo-dyte)",
+    "pos": "adjective",
+    "bn": "মহাপণ্ডিত / গভীর জ্ঞানসম্পন্ন",
+    "en": "Having or showing great scholarly knowledge or learning.",
+    "synonyms": [
+      "scholarly",
+      "learned",
+      "knowledgeable",
+      "cultured"
+    ],
+    "antonyms": [
+      "ignorant",
+      "uneducated",
+      "uninformed"
+    ],
+    "bcsRef": "Oxford C2 / GRE / BCS",
+    "example": "The keynote speaker delivered an erudite lecture on constitutional law."
+  },
+  "esoteric": {
+    "word": "esoteric",
+    "uccharon": "এসোটেরিক (es-uh-TER-ik)",
+    "pos": "adjective",
+    "bn": "দুর্বোধ্য / কেবল বিশেষজ্ঞদের বোধগম্য",
+    "en": "Intended for or likely to be understood by only a small specialized group.",
+    "synonyms": [
+      "obscure",
+      "arcane",
+      "abstruse",
+      "cryptic"
+    ],
+    "antonyms": [
+      "common",
+      "familiar",
+      "accessible",
+      "obvious"
+    ],
+    "bcsRef": "Oxford C2 / GRE / IBA",
+    "example": "Avoid esoteric jargon when writing a general newspaper editorial."
+  },
+  "euphemism": {
+    "word": "euphemism",
+    "uccharon": "ইউফেমিজম (YOO-fuh-miz-uhm)",
+    "pos": "noun",
+    "bn": "শ্রুতিকটু কথার বদলে কোমল/মার্জিত প্রকাশ",
+    "en": "A mild or indirect word substituted for one considered too harsh.",
+    "synonyms": [
+      "polite term",
+      "understatement",
+      "softening"
+    ],
+    "antonyms": [
+      "bluntness",
+      "dysphemism"
+    ],
+    "bcsRef": "Oxford C2 / BCS / IELTS",
+    "example": "Calling mass layoffs \"rightsizing\" is a classic corporate euphemism."
+  },
+  "evanescent": {
+    "word": "evanescent",
+    "uccharon": "ইভ্যানেসেন্ট (ev-uh-NES-uhnt)",
+    "pos": "adjective",
+    "bn": "ক্ষণস্থায়ী / দ্রুত মিলিয়ে যায় এমন",
+    "en": "Soon passing out of sight, memory, or existence.",
+    "synonyms": [
+      "fleeting",
+      "ephemeral",
+      "transient",
+      "brief"
+    ],
+    "antonyms": [
+      "permanent",
+      "enduring",
+      "lasting"
+    ],
+    "bcsRef": "Oxford C2 / GRE",
+    "example": "Without structural reforms, short-term relief remains evanescent."
+  },
+  "exemplary": {
+    "word": "exemplary",
+    "uccharon": "এগজেম্পলারি (ig-ZEM-pluh-ree)",
+    "pos": "adjective",
+    "bn": "অনুকরণীয় / দৃষ্টান্তমূলক",
+    "en": "Serving as a desirable model; very good.",
+    "synonyms": [
+      "model",
+      "admirable",
+      "commendable",
+      "ideal"
+    ],
+    "antonyms": [
+      "deplorable",
+      "unworthy",
+      "flawed"
+    ],
+    "bcsRef": "Oxford C1 / IELTS / BCS",
+    "example": "Exemplary punishment deters highway traffic violations."
+  },
+  "exhaustive": {
+    "word": "exhaustive",
+    "uccharon": "এগজস্টিভ (ig-ZAWS-tiv)",
+    "pos": "adjective",
+    "bn": "সর্বাঙ্গীণ / পুঙ্খানুপুঙ্খ / কোনো কিছু বাদ না দিয়ে",
+    "en": "Examining, including, or considering all elements or aspects.",
+    "synonyms": [
+      "comprehensive",
+      "thorough",
+      "complete",
+      "intensive"
+    ],
+    "antonyms": [
+      "incomplete",
+      "superficial",
+      "cursory"
+    ],
+    "bcsRef": "Oxford C1 / Cambridge IELTS",
+    "example": "An exhaustive textbook review builds rock-solid exam confidence."
+  },
+  "exhilarating": {
+    "word": "exhilarating",
+    "uccharon": "এগজিলারেটিং (ig-ZIL-uh-ray-ting)",
+    "pos": "adjective",
+    "bn": "আনন্দদায়ক / রোমাঞ্চকর ও উদ্দীপনাময়",
+    "en": "Making one feel very happy, animated, or elated.",
+    "synonyms": [
+      "thrilling",
+      "exciting",
+      "invigorating",
+      "stimulating"
+    ],
+    "antonyms": [
+      "boring",
+      "tedious",
+      "dull"
+    ],
+    "bcsRef": "Oxford C1 / IELTS",
+    "example": "Cracking a tough BUET power-system math gives an exhilarating feeling."
+  },
+  "extricate": {
+    "word": "extricate",
+    "uccharon": "এক্সট্রিকেট (EK-stri-kayt)",
+    "pos": "verb",
+    "bn": "জটিল অবস্থা থেকে মুক্ত বা উদ্ধার করা",
+    "en": "To free someone or something from a constraint or difficulty.",
+    "synonyms": [
+      "free",
+      "extract",
+      "release",
+      "disentangle"
+    ],
+    "antonyms": [
+      "entangle",
+      "trap",
+      "involve"
+    ],
+    "bcsRef": "Oxford C2 / GRE / Bank",
+    "example": "Sound policy is required to extricate state banks from bad debt."
+  },
+  "facetious": {
+    "word": "facetious",
+    "uccharon": "ফ্যাসিশাস (fuh-SEE-shuhs)",
+    "pos": "adjective",
+    "bn": "রসিকতাপূর্ণ (প্রায়ই অপ্রাসঙ্গিকভাবে)",
+    "en": "Treating serious issues with deliberately inappropriate humor.",
+    "synonyms": [
+      "flippant",
+      "jocular",
+      "tongue-in-cheek",
+      "playful"
+    ],
+    "antonyms": [
+      "serious",
+      "solemn",
+      "earnest"
+    ],
+    "bcsRef": "Oxford C2 / GRE / Spelling",
+    "example": "Note: \"Facetious\" contains all 5 vowels (a-e-i-o-u) in exact alphabetical order!"
+  },
+  "fluctuation": {
+    "word": "fluctuation",
+    "uccharon": "ফ্লাকচুয়েশন (fluk-choo-AY-shuhn)",
+    "pos": "noun",
+    "bn": "ওঠানামা / অস্থিরতা",
+    "en": "An irregular rising and falling in number or amount.",
+    "synonyms": [
+      "variation",
+      "instability",
+      "oscillation",
+      "shift"
+    ],
+    "antonyms": [
+      "stability",
+      "constancy",
+      "steadiness"
+    ],
+    "bcsRef": "Cambridge IELTS Academic",
+    "example": "Voltage fluctuation damages sensitive industrial motors."
+  },
+  "fortuitous": {
+    "word": "fortuitous",
+    "uccharon": "ফর্চুইটাস (for-TOO-i-tuhs)",
+    "pos": "adjective",
+    "bn": "আকস্মিক ও সৌভাগ্যজনক",
+    "en": "Happening by a lucky chance rather than intention.",
+    "synonyms": [
+      "accidental",
+      "lucky",
+      "serendipitous",
+      "chance"
+    ],
+    "antonyms": [
+      "deliberate",
+      "planned",
+      "unfortunate"
+    ],
+    "bcsRef": "Oxford C2 / GRE / IBA",
+    "example": "A fortuitous dip in global oil prices eased the import bill."
+  },
+  "frivolous": {
+    "word": "frivolous",
+    "uccharon": "ফ্রিভোলাস (FRIV-uh-luhs)",
+    "pos": "adjective",
+    "bn": "তুচ্ছ / হালকা / গুরুত্বহীন",
+    "en": "Not having any serious purpose or value.",
+    "synonyms": [
+      "trivial",
+      "silly",
+      "superficial",
+      "petty"
+    ],
+    "antonyms": [
+      "serious",
+      "important",
+      "sensible"
+    ],
+    "bcsRef": "Oxford C2 / BCS / Bank",
+    "example": "Courts routinely dismiss frivolous litigation to save judicial time."
+  },
+  "galvanize": {
+    "word": "galvanize",
+    "uccharon": "গ্যালভানাইজ (GAL-vuh-nyze)",
+    "pos": "verb",
+    "bn": "উদ্দীপ্ত করা / ঝাঁকুনি দিয়ে সক্রিয় করা",
+    "en": "To shock or excite someone into taking sudden decisive action.",
+    "synonyms": [
+      "stimulate",
+      "spur",
+      "motivate",
+      "energize"
+    ],
+    "antonyms": [
+      "discourage",
+      "deter",
+      "pacify"
+    ],
+    "bcsRef": "Oxford C2 / IELTS / Editorial",
+    "example": "Youth volunteers helped galvanize nationwide flood-relief efforts."
+  },
+  "garrulous": {
+    "word": "garrulous",
+    "uccharon": "গ্যারুলাস (GAR-uh-luhs)",
+    "pos": "adjective",
+    "bn": "বাচাল / অকারণে বেশি কথা বলে এমন",
+    "en": "Excessively talkative, especially on trivial matters.",
+    "synonyms": [
+      "loquacious",
+      "talkative",
+      "chatty",
+      "wordy"
+    ],
+    "antonyms": [
+      "taciturn",
+      "reticent",
+      "laconic"
+    ],
+    "bcsRef": "Oxford C2 / GRE / BCS",
+    "example": "A garrulous speaker often loses the audience’s focus."
+  },
+  "hackneyed": {
+    "word": "hackneyed",
+    "uccharon": "হ্যাকনিড (HAK-need)",
+    "pos": "adjective",
+    "bn": "অতিব্যবহৃত ও প্রাণহীন / একঘেয়ে",
+    "en": "Having been overused; unoriginal and trite.",
+    "synonyms": [
+      "clichéd",
+      "trite",
+      "banal",
+      "stale"
+    ],
+    "antonyms": [
+      "original",
+      "fresh",
+      "novel"
+    ],
+    "bcsRef": "Oxford C2 / IELTS Band 9",
+    "example": "Replace hackneyed phrases with precise academic vocabulary."
+  },
+  "hinder": {
+    "word": "hinder",
+    "uccharon": "হিন্ডার (HIN-der)",
+    "pos": "verb",
+    "bn": "বাধাগ্রস্ত করা / বিলম্বিত করা",
+    "en": "To create difficulties resulting in delay or obstruction.",
+    "synonyms": [
+      "impede",
+      "hamper",
+      "obstruct",
+      "thwart"
+    ],
+    "antonyms": [
+      "help",
+      "facilitate",
+      "assist",
+      "promote"
+    ],
+    "bcsRef": "Oxford B2/C1 / IELTS",
+    "example": "Traffic congestion hinders economic productivity in Dhaka."
+  },
+  "hypothetical": {
+    "word": "hypothetical",
+    "uccharon": "হাইপোথেটিক্যাল (hy-puh-THET-i-kuhl)",
+    "pos": "adjective",
+    "bn": "অনুমানভিত্তিক / কাল্পনিক",
+    "en": "Based on or serving as a hypothesis; imagined rather than proven.",
+    "synonyms": [
+      "theoretical",
+      "supposed",
+      "assumed",
+      "speculative"
+    ],
+    "antonyms": [
+      "actual",
+      "real",
+      "proven",
+      "empirical"
+    ],
+    "bcsRef": "Oxford C1 / Cambridge IELTS",
+    "example": "Viva boards often ask hypothetical administrative dilemma questions."
+  },
+  "idiosyncrasy": {
+    "word": "idiosyncrasy",
+    "uccharon": "ইডিওসিনক্র্যাসি (id-ee-uh-SING-kruh-see)",
+    "pos": "noun",
+    "bn": "স্বকীয় অদ্ভুত বৈশিষ্ট্য বা খেয়াল",
+    "en": "A mode of behavior or way of thought peculiar to an individual.",
+    "synonyms": [
+      "quirk",
+      "peculiarity",
+      "eccentricity",
+      "trait"
+    ],
+    "antonyms": [
+      "normality",
+      "conformity"
+    ],
+    "bcsRef": "Oxford C2 / GRE / IBA",
+    "example": "Every exam authority (BUET, IBA, BPSC) has its own question idiosyncrasies."
+  },
+  "implausible": {
+    "word": "implausible",
+    "uccharon": "ইমপ্লজিবল (im-PLAW-zuh-buhl)",
+    "pos": "adjective",
+    "bn": "অবিশ্বাস্য / অযৌক্তিক",
+    "en": "Not seeming reasonable or probable; failing to convince.",
+    "synonyms": [
+      "unlikely",
+      "improbable",
+      "unbelievable",
+      "dubious"
+    ],
+    "antonyms": [
+      "plausible",
+      "credible",
+      "believable"
+    ],
+    "bcsRef": "Oxford C1 / IELTS",
+    "example": "An implausible GDP forecast quickly loses market credibility."
+  },
+  "incentive": {
+    "word": "incentive",
+    "uccharon": "ইনসেনটিভ (in-SEN-tiv)",
+    "pos": "noun",
+    "bn": "প্রণোদনা / উৎসাহব্যঞ্জক পুরস্কার",
+    "en": "A thing that motivates or encourages someone to do something.",
+    "synonyms": [
+      "motivation",
+      "stimulus",
+      "inducement",
+      "encouragement"
+    ],
+    "antonyms": [
+      "deterrent",
+      "disincentive"
+    ],
+    "bcsRef": "Oxford C1 / IELTS / BB",
+    "example": "Cash incentives on formal remittance channels curb hundi."
+  },
+  "indispensable": {
+    "word": "indispensable",
+    "uccharon": "ইন্ডিস্পেন্সেবল (in-di-SPEN-suh-buhl)",
+    "pos": "adjective",
+    "bn": "অপরিহার্য / যা ছাড়া চলেই না",
+    "en": "Absolutely necessary.",
+    "synonyms": [
+      "essential",
+      "vital",
+      "crucial",
+      "mandatory"
+    ],
+    "antonyms": [
+      "dispensable",
+      "optional",
+      "unnecessary"
+    ],
+    "bcsRef": "Oxford C1 / IELTS / BCS",
+    "example": "Sadiku and Theraja are indispensable textbooks for EEE job prep."
+  },
+  "inevitable": {
+    "word": "inevitable",
+    "uccharon": "ইনএভিটেবল (in-EV-i-tuh-buhl)",
+    "pos": "adjective",
+    "bn": "অনিবার্য / যা এড়ানো যায় না",
+    "en": "Certain to happen; unavoidable.",
+    "synonyms": [
+      "unavoidable",
+      "inescapable",
+      "certain",
+      "bound to happen"
+    ],
+    "antonyms": [
+      "avoidable",
+      "preventable",
+      "uncertain"
+    ],
+    "bcsRef": "Oxford C1 / Cambridge IELTS",
+    "example": "Digital transformation in banking has become inevitable."
+  },
+  "inherent": {
+    "word": "inherent",
+    "uccharon": "ইনহেরেন্ট (in-HEER-uhnt)",
+    "pos": "adjective",
+    "bn": "সহজাত / অন্তর্নিহিত / অবিচ্ছেদ্য",
+    "en": "Existing in something as a permanent, essential attribute.",
+    "synonyms": [
+      "intrinsic",
+      "innate",
+      "built-in",
+      "fundamental"
+    ],
+    "antonyms": [
+      "extrinsic",
+      "external",
+      "acquired"
+    ],
+    "bcsRef": "Oxford C1 / IELTS / Tech",
+    "example": "Every power transmission line has inherent resistance and reactance."
+  },
+  "inhibit": {
+    "word": "inhibit",
+    "uccharon": "ইনহিবিট (in-HIB-it)",
+    "pos": "verb",
+    "bn": "দমিয়ে রাখা / বাধা দেওয়া",
+    "en": "To hinder, restrain, or prevent an action or process.",
+    "synonyms": [
+      "restrain",
+      "impede",
+      "curb",
+      "suppress"
+    ],
+    "antonyms": [
+      "encourage",
+      "promote",
+      "stimulate"
+    ],
+    "bcsRef": "Oxford C1 / IELTS",
+    "example": "High lending rates can inhibit new manufacturing startups."
+  },
+  "innovative": {
+    "word": "innovative",
+    "uccharon": "ইনোভেটিভ (IN-uh-vay-tiv)",
+    "pos": "adjective",
+    "bn": "উদ্ভাবনী / নতুন ধারণাসম্পন্ন",
+    "en": "Featuring new methods; advanced and original.",
+    "synonyms": [
+      "creative",
+      "original",
+      "pioneering",
+      "inventive"
+    ],
+    "antonyms": [
+      "conventional",
+      "outdated",
+      "traditional"
+    ],
+    "bcsRef": "Oxford C1 / IELTS",
+    "example": "Innovative grid batteries help store daytime solar electricity."
+  },
+  "juxtapose": {
+    "word": "juxtapose",
+    "uccharon": "জাক্সটাপোজ (JUK-stuh-pohz)",
+    "pos": "verb",
+    "bn": "তুলনা করার জন্য পাশাপাশি স্থাপন করা",
+    "en": "To place or deal with close together for contrasting effect.",
+    "synonyms": [
+      "compare",
+      "contrast",
+      "place side by side"
+    ],
+    "antonyms": [
+      "separate",
+      "isolate"
+    ],
+    "bcsRef": "Oxford C2 / Cambridge IELTS",
+    "example": "The article juxtaposes green growth goals with coal plant costs."
+  },
+  "magnify": {
+    "word": "magnify",
+    "uccharon": "ম্যাগনিফাই (MAG-nuh-fy)",
+    "pos": "verb",
+    "bn": "বড় করে দেখানো / তীব্রতর করা",
+    "en": "To make something appear larger or more serious than it is.",
+    "synonyms": [
+      "amplify",
+      "enlarge",
+      "exaggerate",
+      "intensify"
+    ],
+    "antonyms": [
+      "minimize",
+      "reduce",
+      "shrink"
+    ],
+    "bcsRef": "Oxford C1 / IELTS",
+    "example": "Social media rumors can magnify minor market panics."
+  },
+  "marginalize": {
+    "word": "marginalize",
+    "uccharon": "মার্জিনালাইজ (MAR-juh-nuh-lyze)",
+    "pos": "verb",
+    "bn": "প্রান্তিক বা কোণঠাসা করে ফেলা",
+    "en": "To treat a person, group, or concept as insignificant or peripheral.",
+    "synonyms": [
+      "sideline",
+      "exclude",
+      "ostracize",
+      "disempower"
+    ],
+    "antonyms": [
+      "include",
+      "empower",
+      "integrate"
+    ],
+    "bcsRef": "Oxford C1 / IELTS / Social",
+    "example": "Inclusive education ensures rural youth are not marginalized."
+  },
+  "nuance": {
+    "word": "nuance",
+    "uccharon": "নিউয়ান্স (NOO-ahns)",
+    "pos": "noun",
+    "bn": "সূক্ষ্ম পার্থক্য বা ভাবের সূক্ষ্ম ছায়া",
+    "en": "A subtle difference in or shade of meaning, expression, or sound.",
+    "synonyms": [
+      "subtlety",
+      "shade",
+      "distinction",
+      "refinement"
+    ],
+    "antonyms": [
+      "obviousness",
+      "coarseness"
+    ],
+    "bcsRef": "Oxford C2 / Cambridge IELTS",
+    "example": "Good translators capture the exact cultural nuance of a Bangla idiom."
+  },
+  "omnipresent": {
+    "word": "omnipresent",
+    "uccharon": "অমনিপ্রেজেন্ট (om-ni-PREZ-uhnt)",
+    "pos": "adjective",
+    "bn": "সর্বব্যাপী / সবখানে উপস্থিত",
+    "en": "Widely or constantly encountered; widespread.",
+    "synonyms": [
+      "ubiquitous",
+      "pervasive",
+      "everywhere",
+      "universal"
+    ],
+    "antonyms": [
+      "rare",
+      "scarce",
+      "absent"
+    ],
+    "bcsRef": "Oxford C2 / IELTS",
+    "example": "Smartphones have become omnipresent tools for online study."
+  },
+  "oscillate": {
+    "word": "oscillate",
+    "uccharon": "অসিলেট (OS-uh-layt)",
+    "pos": "verb",
+    "bn": "দোল খাওয়া / বারবার ওঠানামা করা",
+    "en": "To move or swing back and forth in a regular rhythm; waver.",
+    "synonyms": [
+      "fluctuate",
+      "swing",
+      "vacillate",
+      "vibrate"
+    ],
+    "antonyms": [
+      "stabilize",
+      "stay fixed"
+    ],
+    "bcsRef": "Oxford C2 / EEE & IELTS",
+    "example": "Unstable control loops oscillate continuously when poles lie on the jω axis."
+  },
+  "overhaul": {
+    "word": "overhaul",
+    "uccharon": "ওভারহল (OH-ver-hawl)",
+    "pos": "verb / noun",
+    "bn": "সম্পূর্ণ সংস্কার বা আমূল মেরামত করা",
+    "en": "To take apart and examine thoroughly to repair or modernize.",
+    "synonyms": [
+      "reform",
+      "revamp",
+      "modernize",
+      "restructure"
+    ],
+    "antonyms": [
+      "neglect",
+      "maintain status quo"
+    ],
+    "bcsRef": "Oxford C1 / Editorial / BB",
+    "example": "A comprehensive overhaul of banking supervision is long overdue."
+  },
+  "paramount": {
+    "word": "paramount",
+    "uccharon": "প্যারামাউন্ট (PAR-uh-mownt)",
+    "pos": "adjective",
+    "bn": "সর্বোচ্চ গুরুত্বপূর্ণ / সর্বাধিক প্রাধান্যপ্রাপ্ত",
+    "en": "More important than anything else; supreme.",
+    "synonyms": [
+      "supreme",
+      "foremost",
+      "preeminent",
+      "vital"
+    ],
+    "antonyms": [
+      "secondary",
+      "minor",
+      "trivial"
+    ],
+    "bcsRef": "Oxford C2 / IELTS / BCS",
+    "example": "Grid reliability is of paramount importance for heavy industries."
+  },
+  "perpetuate": {
+    "word": "perpetuate",
+    "uccharon": "পার্পেচুয়েট (per-PECH-oo-ayt)",
+    "pos": "verb",
+    "bn": "চিরস্থায়ী করা / অব্যাহত রাখা",
+    "en": "To make something (typically undesirable) continue indefinitely.",
+    "synonyms": [
+      "prolong",
+      "sustain",
+      "preserve",
+      "maintain"
+    ],
+    "antonyms": [
+      "terminate",
+      "end",
+      "eradicate"
+    ],
+    "bcsRef": "Oxford C2 / Cambridge IELTS",
+    "example": "Weak regulation can perpetuate cycles of loan default."
+  },
+  "pivotal": {
+    "word": "pivotal",
+    "uccharon": "পিভোটাল (PIV-uh-tuhl)",
+    "pos": "adjective",
+    "bn": "কেন্দ্রীয় / অত্যন্ত গুরুত্বপূর্ণ ও নির্ধারক",
+    "en": "Of crucial importance in relation to the development or success of something.",
+    "synonyms": [
+      "crucial",
+      "central",
+      "vital",
+      "decisive"
+    ],
+    "antonyms": [
+      "marginal",
+      "minor",
+      "unimportant"
+    ],
+    "bcsRef": "Oxford C2 / IELTS Band 8",
+    "example": "Power transmission plays a pivotal role in industrial decentralization."
+  },
+  "prevalent": {
+    "word": "prevalent",
+    "uccharon": "প্রেভ্যালেন্ট (PREV-uh-luhnt)",
+    "pos": "adjective",
+    "bn": "ব্যাপকভাবে প্রচলিত / সর্বত্র দৃশ্যমান",
+    "en": "Widespread in a particular area or at a particular time.",
+    "synonyms": [
+      "widespread",
+      "common",
+      "pervasive",
+      "rampant"
+    ],
+    "antonyms": [
+      "rare",
+      "uncommon",
+      "scarce"
+    ],
+    "bcsRef": "Oxford C1 / Cambridge IELTS",
+    "example": "Misinformation is increasingly prevalent during election cycles."
+  },
+  "profound": {
+    "word": "profound",
+    "uccharon": "প্রোফাউন্ড (pruh-FOWND)",
+    "pos": "adjective",
+    "bn": "গভীর / সুদূরপ্রসারী",
+    "en": "Very great or intense; having deep insight or understanding.",
+    "synonyms": [
+      "deep",
+      "intense",
+      "far-reaching",
+      "insightful"
+    ],
+    "antonyms": [
+      "superficial",
+      "shallow",
+      "mild"
+    ],
+    "bcsRef": "Oxford C1 / IELTS",
+    "example": "Artificial intelligence will have a profound impact on white-collar jobs."
+  },
+  "propensity": {
+    "word": "propensity",
+    "uccharon": "প্রোপেনসিটি (pruh-PEN-si-tee)",
+    "pos": "noun",
+    "bn": "স্বাভাবিক প্রবণতা বা ঝোঁক",
+    "en": "An inclination or natural tendency to behave in a particular way.",
+    "synonyms": [
+      "tendency",
+      "inclination",
+      "predisposition",
+      "aptitude"
+    ],
+    "antonyms": [
+      "aversion",
+      "reluctance",
+      "disinclination"
+    ],
+    "bcsRef": "Oxford C2 / GRE / IBA",
+    "example": "Low-income households have a high marginal propensity to consume."
+  },
+  "quintessential": {
+    "word": "quintessential",
+    "uccharon": "কুইনটেসেনশিয়াল (kwin-tuh-SEN-shuhl)",
+    "pos": "adjective",
+    "bn": "সর্বোৎকৃষ্ট দৃষ্টান্তস্বরূপ / খাঁটি প্রতীক",
+    "en": "Representing the most perfect or typical example of a quality or class.",
+    "synonyms": [
+      "typical",
+      "classic",
+      "archetypal",
+      "ultimate"
+    ],
+    "antonyms": [
+      "atypical",
+      "unusual",
+      "uncharacteristic"
+    ],
+    "bcsRef": "Oxford C2 / IELTS Band 9",
+    "example": "The Daily Star op-ed is the quintessential source for BCS English prep."
+  },
+  "reconcile": {
+    "word": "reconcile",
+    "uccharon": "রিকনসাইল (REK-uhn-syle)",
+    "pos": "verb",
+    "bn": "মীমাংসা করা / সামঞ্জস্য বিধান করা",
+    "en": "To restore friendly relations or make two conflicting views compatible.",
+    "synonyms": [
+      "harmonize",
+      "resolve",
+      "settle",
+      "align"
+    ],
+    "antonyms": [
+      "alienate",
+      "estrange",
+      "clash"
+    ],
+    "bcsRef": "Oxford C1 / IELTS / Audit",
+    "example": "Accountants must reconcile bank statements with ledger entries monthly."
+  },
+  "redundant": {
+    "word": "redundant",
+    "uccharon": "রিডানড্যান্ট (ri-DUN-duhnt)",
+    "pos": "adjective",
+    "bn": "অপ্রয়োজনীয় / বাহুল্য / অতিরিক্ত",
+    "en": "Not or no longer needed or useful; superfluous.",
+    "synonyms": [
+      "superfluous",
+      "unnecessary",
+      "excess",
+      "surplus"
+    ],
+    "antonyms": [
+      "essential",
+      "necessary",
+      "indispensable"
+    ],
+    "bcsRef": "Oxford C1 / DBMS & IELTS",
+    "example": "Database normalization eliminates redundant data storage."
+  },
+  "robust": {
+    "word": "robust",
+    "uccharon": "রোবাস্ট (roh-BUST)",
+    "pos": "adjective",
+    "bn": "মজবুত / শক্তিশালী ও টেকসই",
+    "en": "Strong and healthy; vigorous; able to withstand adverse conditions.",
+    "synonyms": [
+      "strong",
+      "sturdy",
+      "resilient",
+      "vigorous"
+    ],
+    "antonyms": [
+      "weak",
+      "fragile",
+      "feeble"
+    ],
+    "bcsRef": "Oxford C1 / Cambridge IELTS",
+    "example": "Bangladesh needs a robust cyber-security shield for its banking core."
+  },
+  "salutary": {
+    "word": "salutary",
+    "uccharon": "সালিউটারি (SAL-yuh-ter-ee)",
+    "pos": "adjective",
+    "bn": "কল্যাণকর / শিক্ষামূলক ও উপকারী",
+    "en": "Producing good effects; beneficial (especially after an unpleasant event).",
+    "synonyms": [
+      "beneficial",
+      "wholesome",
+      "helpful",
+      "constructive"
+    ],
+    "antonyms": [
+      "harmful",
+      "pernicious",
+      "detrimental"
+    ],
+    "bcsRef": "Oxford C2 / GRE / Editorial",
+    "example": "The power audit served as a salutary reminder to cut system losses."
+  },
+  "scrupulous": {
+    "word": "scrupulous",
+    "uccharon": "স্ক্রুপিউলাস (SKROO-pyuh-luhs)",
+    "pos": "adjective",
+    "bn": "অত্যন্ত সৎ, বিবেকবান ও খুঁতখুঁতে",
+    "en": "Diligent, thorough, and extremely attentive to details and moral honesty.",
+    "synonyms": [
+      "meticulous",
+      "conscientious",
+      "honest",
+      "exacting"
+    ],
+    "antonyms": [
+      "careless",
+      "unscrupulous",
+      "sloppy"
+    ],
+    "bcsRef": "Oxford C2 / IELTS / BCS",
+    "example": "Public tenders require scrupulous adherence to procurement rules."
+  },
+  "serendipity": {
+    "word": "serendipity",
+    "uccharon": "সেরেন্ডিপিটি (ser-uhn-DIP-i-tee)",
+    "pos": "noun",
+    "bn": "সৌভাগ্যজনক আকস্মিক আবিষ্কার",
+    "en": "The occurrence of events by chance in a happy or beneficial way.",
+    "synonyms": [
+      "good fortune",
+      "happy chance",
+      "fluke",
+      "luck"
+    ],
+    "antonyms": [
+      "misfortune",
+      "bad luck"
+    ],
+    "bcsRef": "Oxford C2 / IELTS",
+    "example": "Penicillin was discovered through scientific serendipity."
+  },
+  "spurious": {
+    "word": "spurious",
+    "uccharon": "স্পিউরিয়াস (SPYOOR-ee-uhs)",
+    "pos": "adjective",
+    "bn": "জাল / কৃত্রিম / ভুয়া / অসত্য",
+    "en": "Not being what it purports to be; false or fake.",
+    "synonyms": [
+      "fake",
+      "false",
+      "bogus",
+      "counterfeit"
+    ],
+    "antonyms": [
+      "genuine",
+      "authentic",
+      "valid"
+    ],
+    "bcsRef": "Oxford C2 / GRE / BB",
+    "example": "Regulators warned against spurious investment guarantees online."
+  },
+  "staunch": {
+    "word": "staunch",
+    "uccharon": "স্টঞ্চ (STAWNCH)",
+    "pos": "adjective",
+    "bn": "অটল / একনিষ্ঠ / দৃঢ় সমর্থক",
+    "en": "Loyal, committed, and very strong in attitude.",
+    "synonyms": [
+      "loyal",
+      "steadfast",
+      "committed",
+      "devoted"
+    ],
+    "antonyms": [
+      "disloyal",
+      "wavering",
+      "unreliable"
+    ],
+    "bcsRef": "Oxford C2 / IELTS / Editorial",
+    "example": "She has been a staunch advocate of renewable rural microgrids."
+  },
+  "succinct": {
+    "word": "succinct",
+    "uccharon": "সাক্সিঙ্কট (suhk-SINGKT)",
+    "pos": "adjective",
+    "bn": "সংক্ষিপ্ত ও সুস্পষ্ট",
+    "en": "Briefly and clearly expressed.",
+    "synonyms": [
+      "concise",
+      "brief",
+      "terse",
+      "laconic"
+    ],
+    "antonyms": [
+      "verbose",
+      "wordy",
+      "rambling"
+    ],
+    "bcsRef": "Oxford C2 / Cambridge IELTS",
+    "example": "Write succinct bullet points in BCS Written to maximize examiner readability."
+  },
+  "surmount": {
+    "word": "surmount",
+    "uccharon": "সারমাউন্ট (ser-MOWNT)",
+    "pos": "verb",
+    "bn": "অতিক্রম করা / বাধা জয় করা",
+    "en": "To overcome a difficulty or obstacle.",
+    "synonyms": [
+      "overcome",
+      "conquer",
+      "prevail over",
+      "master"
+    ],
+    "antonyms": [
+      "succumb",
+      "surrender",
+      "fail"
+    ],
+    "bcsRef": "Oxford C2 / IELTS",
+    "example": "Consistent daily revision helps candidates surmount exam anxiety."
+  },
+  "transient": {
+    "word": "transient",
+    "uccharon": "ট্রানজিয়েন্ট (TRAN-shuhnt)",
+    "pos": "adjective",
+    "bn": "ক্ষণস্থায়ী / অস্থায়ী (সার্কিট বা সময়ে)",
+    "en": "Lasting only for a short time; impermanent.",
+    "synonyms": [
+      "temporary",
+      "brief",
+      "fleeting",
+      "ephemeral"
+    ],
+    "antonyms": [
+      "permanent",
+      "steady-state",
+      "enduring"
+    ],
+    "bcsRef": "Oxford C2 / EEE & IELTS",
+    "example": "In RL/RC circuits, transient currents decay after ~5 time constants."
+  },
+  "unscrupulous": {
+    "word": "unscrupulous",
+    "uccharon": "আনস্ক্রুপিউলাস (un-SKROO-pyuh-luhs)",
+    "pos": "adjective",
+    "bn": "বিবেকহীন / অসৎ / নীতিহীন",
+    "en": "Having or showing no moral principles; not honest or fair.",
+    "synonyms": [
+      "dishonest",
+      "corrupt",
+      "unethical",
+      "ruthless"
+    ],
+    "antonyms": [
+      "scrupulous",
+      "ethical",
+      "honest"
+    ],
+    "bcsRef": "Oxford C2 / BB / Editorial",
+    "example": "Unscrupulous middlemen hoard essentials before festivals."
+  },
+  "utilitarian": {
+    "word": "utilitarian",
+    "uccharon": "ইউটিলিটারিয়ান (yoo-til-i-TAIR-ee-uhn)",
+    "pos": "adjective",
+    "bn": "ব্যবহারিক / উপযোগিতাবাদী",
+    "en": "Designed to be useful or practical rather than attractive.",
+    "synonyms": [
+      "practical",
+      "functional",
+      "pragmatic"
+    ],
+    "antonyms": [
+      "decorative",
+      "ornamental"
+    ],
+    "bcsRef": "Oxford C2 / IELTS",
+    "example": "Focus on utilitarian study materials that directly earn exam marks."
+  },
+  "validate": {
+    "word": "validate",
+    "uccharon": "ভ্যালিডেট (VAL-i-dayt)",
+    "pos": "verb",
+    "bn": "সত্যতা যাচাই বা বৈধতা প্রমাণ করা",
+    "en": "To check or prove the validity or accuracy of something.",
+    "synonyms": [
+      "verify",
+      "confirm",
+      "substantiate",
+      "corroborate"
+    ],
+    "antonyms": [
+      "invalidate",
+      "refute",
+      "disprove"
+    ],
+    "bcsRef": "Oxford C1 / Cambridge IELTS",
+    "example": "Always validate circuit calculations by checking power conservation (ΣP = 0)."
+  },
+  "vehement": {
+    "word": "vehement",
+    "uccharon": "ভিহেমেন্ট (VEE-uh-muhnt)",
+    "pos": "adjective",
+    "bn": "তীব্র / প্রবল / আবেগপূর্ণ",
+    "en": "Showing strong feeling; forceful, passionate, or intense.",
+    "synonyms": [
+      "fervent",
+      "passionate",
+      "intense",
+      "emphatic"
+    ],
+    "antonyms": [
+      "mild",
+      "apathetic",
+      "indifferent"
+    ],
+    "bcsRef": "Oxford C2 / GRE / Editorial",
+    "example": "Civil society voiced vehement opposition to wetland encroachment."
+  },
+  "wary": {
+    "word": "wary",
+    "uccharon": "ওয়ারি (WAIR-ee)",
+    "pos": "adjective",
+    "bn": "সতর্ক / সাবধানী / সন্দিহান",
+    "en": "Feeling or showing caution about possible dangers or problems.",
+    "synonyms": [
+      "cautious",
+      "vigilant",
+      "guarded",
+      "circumspect"
+    ],
+    "antonyms": [
+      "reckless",
+      "careless",
+      "trusting"
+    ],
+    "bcsRef": "Oxford C1 / IELTS / BB",
+    "example": "Commercial banks are wary of extending unsecured corporate loans."
   }
 }

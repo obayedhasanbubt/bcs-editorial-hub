@@ -1,0 +1,73 @@
+{
+  "id": "it-os-se-office",
+  "name": "Operating Systems, Software Engineering & Applied ICT / Office",
+  "group": "IT & CSE Core",
+  "textbookRef": "Operating System Concepts (Silberschatz) • Software Engineering (Pressman) • NCTB ICT",
+  "examWeight": "Bank IT / BUET CSE: 20–25% • BCS Preli ICT (15 Marks) • 11th–17th Computer Operator: 30%",
+  "topics": [
+    {
+      "id": "os-scheduling-deadlock",
+      "title": "1. Operating Systems — CPU Scheduling, Deadlock & Virtual Memory (Paging)",
+      "textbook": "Silberschatz Ch. 5, 8, 9",
+      "basicsBn": "অপারেটিং সিস্টেমে Process হলো চলমান প্রোগ্রাম যার নিজস্ব মেমোরি স্পেস আছে, আর Thread হলো প্রসেসের ভেতরে হালকা এক্সিকিউশন ইউনিট (একই প্রসেসের থ্রেডগুলো Heap ও Code শেয়ার করে, কিন্তু নিজের Stack ও Register আলাদা রাখে)। CPU Scheduling-এ Shortest Job First (SJF) সর্বনিম্ন গড় Waiting Time দেয় (অপটিমাল!), আর Round Robin টাইম-শেয়ারিং সিস্টেমে ফেয়ারনেস নিশ্চিত করে। Virtual Memory-তে প্রোগ্রাম RAM-এর চেয়ে বড় হলেও Paging-এর মাধ্যমে চালানো যায়, কিন্তু অতিরিক্ত Page Fault হলে সিস্টেম Thrashing-এ পড়ে যায়।",
+      "formulas": [
+        { "name": "CPU Scheduling Formulas", "eq": "Turnaround Time (TAT) = Completion Time - Arrival Time\nWaiting Time (WT) = Turnaround Time - Burst Time\nResponse Time = First CPU Allocation - Arrival Time" },
+        { "name": "4 Necessary Deadlock Conditions", "eq": "1. Mutual Exclusion\n2. Hold and Wait\n3. No Preemption\n4. Circular Wait  (Banker's Algorithm = Deadlock Avoidance!)" },
+        { "name": "Memory Hierarchy (Fastest → Slowest)", "eq": "CPU Registers → L1/L2/L3 Cache (SRAM) → RAM (DRAM) → SSD → HDD" },
+        { "name": "Page Replacement Anomaly", "eq": "Belady's Anomaly (more frames → more page faults) occurs in FIFO, NOT in LRU or Optimal!" }
+      ],
+      "setterTraps": [
+        "BUET Trap #1 (Convoy Effect): FCFS (First-Come First-Served) শিডিউলিংয়ে একটি বড় প্রসেসের পেছনে অনেক ছোট প্রসেস আটকে যাওয়াকে Convoy Effect বলে!",
+        "BUET Trap #2 (Starvation): SJF এবং Priority Scheduling-এ লো-প্রায়োরিটি প্রসেস অনন্তকাল অপেক্ষা করতে পারে (Starvation) — এর সমাধান হলো Aging!",
+        "Bank IT Trap #3 (SRAM vs DRAM): Cache memory তৈরি হয় SRAM (Static RAM — দ্রুত, রিফ্রেশ লাগে না, দামি) দিয়ে; আর Main RAM তৈরি হয় DRAM (ক্যাপাসিটর, রিফ্রেশ লাগে) দিয়ে!"
+      ],
+      "uncommonFramework": "OS Scheduling Written অঙ্ক সমাধানের সহজ পদ্ধতি: (১) সবার আগে টাইমলাইন (Gantt Chart) আঁকুন; (২) প্রতিটি প্রসেসের CT (Completion Time) লিখুন; (৩) TAT = CT - AT এবং WT = TAT - BT টেবিল বানান; (৪) শেষে Avg TAT ও Avg WT ভাগ করে দেখিয়ে দিন!",
+      "mcqs": [
+        { "q": "Which CPU scheduling algorithm gives the MINIMUM average waiting time for a given set of processes (non-preemptive)?", "options": ["FCFS", "Shortest Job First (SJF)", "Round Robin", "Priority Scheduling"], "ans": 1, "examTag": "BUET CSE / BB AP", "exp": "SJF is provably optimal in minimizing average waiting time, though it can cause starvation for long jobs." },
+        { "q": "Banker's Algorithm in an Operating System is used for:", "options": ["Deadlock Prevention", "Deadlock Avoidance", "CPU Scheduling", "Page Replacement"], "ans": 1, "examTag": "Bank IT / BIBM", "exp": "Dijkstra's Banker's Algorithm checks for a 'Safe State' before allocating resources — this is Deadlock Avoidance." },
+        { "q": "Belady's Anomaly (increasing page frames causes MORE page faults) can occur in which page replacement algorithm?", "options": ["LRU", "Optimal", "FIFO", "Clock"], "ans": 2, "examTag": "BUET CSE", "exp": "FIFO suffers from Belady's Anomaly; stack algorithms like LRU and Optimal never suffer from it." },
+        { "q": "What is 'Thrashing' in Virtual Memory management?", "options": ["CPU running at 100% useful work", "System spending more time swapping pages (page faults) than executing instructions", "Hard disk formatting", "Cache hit rate reaching 100%"], "ans": 1, "examTag": "BB AP / Govt IT", "exp": "When degree of multiprogramming is too high, processes lack enough frames, triggering continuous page faults and collapsing CPU utilization (Thrashing)." },
+        { "q": "Which component is shared among multiple threads belonging to the SAME process?", "options": ["Stack", "Program Counter", "CPU Registers", "Heap and Code/Global Data"], "ans": 3, "examTag": "BUET / Bank IT", "exp": "Threads of the same process share Code, Data, Heap, and open files, while each thread has its own private Stack, Registers, and Program Counter." }
+      ],
+      "written": [
+        {
+          "title": "BUET / BB AP Written — SJF & FCFS Gantt Chart + Average Waiting Time",
+          "question": "Three processes arrive at t = 0 with burst times: P1 = 6 ms, P2 = 2 ms, P3 = 4 ms. Calculate Average Waiting Time under (a) FCFS and (b) SJF.",
+          "solution": "(a) FCFS Order: P1 → P2 → P3\nGantt Chart: | 0 -- P1 -- 6 | 6 -- P2 -- 8 | 8 -- P3 -- 12 |\n\nWaiting Times (since Arrival Time = 0 for all):\n  WT(P1) = 0 ms\n  WT(P2) = 6 ms\n  WT(P3) = 8 ms\n  Average WT (FCFS) = (0 + 6 + 8) / 3 = 14 / 3 = 4.67 ms\n\n(b) SJF Order (Shortest Burst First): P2 (2) → P3 (4) → P1 (6)\nGantt Chart: | 0 -- P2 -- 2 | 2 -- P3 -- 6 | 6 -- P1 -- 12 |\n\nWaiting Times:\n  WT(P2) = 0 ms\n  WT(P3) = 2 ms\n  WT(P1) = 6 ms\n  Average WT (SJF) = (0 + 2 + 6) / 3 = 8 / 3 = 2.67 ms\n\nNotice: SJF cuts average waiting time almost in half!"
+        }
+      ]
+    },
+    {
+      "id": "se-web-ict-office",
+      "title": "2. Software Engineering (SDLC/Testing), Web/REST & BCS/11th–17th ICT Office",
+      "textbook": "Pressman Ch. 2, 17 • NCTB HSC ICT",
+      "basicsBn": "সফটওয়্যার ইঞ্জিনিয়ারিংয়ে Agile/Scrum ইটারেটিভ ও দ্রুত পরিবর্তনশীল প্রজেক্টের জন্য সেরা, আর Waterfall মডেল স্থির রিকোয়ারমেন্টের জন্য। টেস্টিংয়ে White-Box Testing-এ কোডের অভ্যন্তরীণ লজিক দেখা হয় (ডেভেলপার করে), আর Black-Box Testing-এ কোড না দেখে কেবল ইনপুট-আউটপুট যাচাই করা হয়। BCS Preli (15 Marks) ও 11th–17th গ্রেড Computer Operator পরীক্ষায় সংখ্যা পদ্ধতি, HTML, Cloud Computing (IaaS/PaaS/SaaS) এবং MS Office শর্টকাট থেকে সরাসরি প্রশ্ন আসে!",
+      "formulas": [
+        { "name": "Software Testing Types", "eq": "White-Box: Internal code/paths tested (Unit testing)\nBlack-Box: Functional I/O without seeing code (Equivalence/Boundary)\nRegression Testing: Verify new changes didn't break old features" },
+        { "name": "Cloud Service Models", "eq": "IaaS (Infrastructure): AWS EC2, Azure VM\nPaaS (Platform): Google App Engine, Heroku\nSaaS (Software): Gmail, Google Docs, Office 365" },
+        { "name": "High-Yield MS Office Shortcuts", "eq": "Ctrl+Z Undo | Ctrl+Y Redo | Ctrl+H Find & Replace\nCtrl+K Insert Hyperlink | F7 Spell Check | F12 Save As\nExcel Absolute Reference: $A$1 | Formula starts with =" },
+        { "name": "HTTP Methods (REST API)", "eq": "GET (Read) | POST (Create) | PUT (Full Update) | PATCH (Partial Update) | DELETE (Remove)" }
+      ],
+      "setterTraps": [
+        "BCS & 11th–17th Trap #1 (ROM vs RAM): BIOS/UEFI স্টোর থাকে নন-ভোলাটাইল ROM/Flash-এ; RAM হলো ভোলাটাইল (বিদ্যুৎ গেলে ডেটা মুছে যায়)।",
+        "Bank IT Trap #2 (Verification vs Validation): Verification = 'Are we building the product right?' (Docs/Reviews); Validation = 'Are we building the right product?' (Actual software testing against user needs)!",
+        "Computer Operator Trap #3 (1 KB / Binary Prefix): 1 Byte = 8 bits, 1 Nibble = 4 bits, 1 KB = 1024 Bytes (2¹⁰), 1 MB = 1024 KB!"
+      ],
+      "uncommonFramework": "ICT বা Software Engineering লিখিত প্রশ্নে কখনো সংজ্ঞা ভুলে গেলে রিয়েল-লাইফ উদাহরণ দিয়ে (যেমন: Gmail = SaaS, ATM = Real-Time System, Agile = 2-week Sprint) ৩টি সুবিধা ও ২টি সীমাবদ্ধতা বুলেট পয়েন্টে লিখুন!",
+      "mcqs": [
+        { "q": "Testing software to ensure that recent code changes have NOT broken existing working functionality is called:", "options": ["Smoke Testing", "Regression Testing", "Stress Testing", "Alpha Testing"], "ans": 1, "examTag": "BB AP / Bank IT", "exp": "Regression testing re-runs previous test suites after updates or bug fixes to confirm no unintended regressions." },
+        { "q": "Gmail and Google Docs are classic examples of which Cloud Computing service model?", "options": ["IaaS", "PaaS", "SaaS", "DaaS"], "ans": 2, "examTag": "BCS Preli ICT / Bank IT", "exp": "SaaS (Software as a Service) delivers ready-to-use applications directly over the browser." },
+        { "q": "In MS Word, which shortcut opens the 'Find and Replace' dialog box?", "options": ["Ctrl + F", "Ctrl + H", "Ctrl + R", "Ctrl + G"], "ans": 1, "examTag": "11th–17th Computer Operator", "exp": "Ctrl+F = Find only; Ctrl+H = Find and Replace; Ctrl+R = Right Align; Ctrl+G = Go To." },
+        { "q": "How many bits make 1 Nibble and 1 Byte respectively?", "options": ["2 and 8", "4 and 8", "4 and 16", "8 and 16"], "ans": 1, "examTag": "BCS Preli / 14th–20th", "exp": "1 Nibble = 4 bits (represents 1 Hexadecimal digit: 0–F); 1 Byte = 8 bits." },
+        { "q": "In RESTful APIs, which HTTP method is used to submit/create a new resource on the server?", "options": ["GET", "POST", "HEAD", "OPTIONS"], "ans": 1, "examTag": "Bank IT / BB AP", "exp": "GET retrieves data; POST creates a new resource; PUT replaces; DELETE removes." }
+      ],
+      "written": [
+        {
+          "title": "BCS ICT / Bank IT Written — Difference Between Waterfall and Agile SDLC",
+          "question": "Compare Waterfall and Agile software development models with suitable real-world use cases.",
+          "solution": "1. Waterfall Model (Linear / Sequential):\n   - Phases: Requirement → Design → Implementation → Testing → Deployment.\n   - Best when requirements are 100% fixed upfront (e.g., government compliance systems).\n   - Weakness: Very costly to change requirements late; working software seen only at the end.\n\n2. Agile Model (Iterative & Incremental — e.g., Scrum):\n   - Delivers working software in short 2–4 week Sprints with continuous user feedback.\n   - Best when requirements evolve rapidly (e.g., mobile banking apps, e-commerce).\n   - Strength: Early risk detection, high customer satisfaction, faster time-to-market."
+        }
+      ]
+    }
+  ]
+}

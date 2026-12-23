@@ -1163,10 +1163,13 @@ body {
 }
 .formula-table th { background: var(--surface-alt); color: var(--navy); font-weight: 700; }
 .formula-code {
-  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Hind Siliguri', monospace;
   font-size: 13px;
   color: var(--primary);
   font-weight: 700;
+  white-space: pre-line;
+  display: block;
+  line-height: 1.65;
 }
 
 .trap-card {
@@ -1234,12 +1237,14 @@ body {
 
 .mcq-exp {
   margin-top: 10px;
-  padding: 10px 13px;
+  padding: 12px 15px;
   border-radius: 8px;
   background: var(--surface-alt);
-  border-left: 3px solid var(--primary);
-  font-size: 13px;
-  color: var(--ink-soft);
+  border-left: 3.5px solid var(--primary);
+  font-size: 13.5px;
+  line-height: 1.7;
+  color: var(--ink);
+  white-space: pre-line;
   font-family: 'Plus Jakarta Sans', 'Hind Siliguri', sans-serif;
 }
 

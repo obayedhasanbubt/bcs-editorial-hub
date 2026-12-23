@@ -1,0 +1,86 @@
+{
+  "id": "it-programming-dsa",
+  "name": "Programming (C/C++/Java), OOP & Data Structures / Algorithms",
+  "group": "IT & CSE Core",
+  "textbookRef": "The C Programming Language (K&R) • Introduction to Algorithms (CLRS) • Data Structures (Seymour Lipschutz)",
+  "examWeight": "BB Assistant Programmer / Combined Bank Officer (IT) / BUET CSE Govt IT: 35–40% of Technical Paper",
+  "topics": [
+    {
+      "id": "c-oop-pointers",
+      "title": "1. C/C++/Java Basics, Pointers, Recursion & 4 Pillars of OOP",
+      "textbook": "K&R Ch. 1–5 • Herbert Schildt Java Complete Reference",
+      "basicsBn": "Bank IT ও BUET CSE পরীক্ষায় প্রোগ্রামিং থেকে দুই ধরনের প্রশ্ন সবচেয়ে বেশি আসে: (১) হাতে-কলমে কোডের Output Tracing (লুপ, প্রি/পোস্ট ইনক্রিমেন্ট ++i vs i++, পয়েন্টার ও রিকার্সন) এবং (২) Object-Oriented Programming (OOP)-এর ৪টি মূল স্তম্ভ — Encapsulation (ডেটা ও মেথডকে ক্লাসের ভেতরে সুরক্ষিত রাখা), Inheritance (প্যারেন্ট ক্লাসের বৈশিষ্ট্য চাইল্ডে নেওয়া), Polymorphism (একই মেথডের ভিন্ন রূপ — Overloading হলো Compile-time আর Overriding হলো Run-time!), এবং Abstraction (জটিলতা লুকিয়ে কেবল প্রয়োজনীয় ইন্টারফেস দেখানো)।",
+      "formulas": [
+        { "name": "Pre vs Post Increment", "eq": "++i → আগে মান ১ বাড়বে, তারপর ব্যবহার হবে\ni++ → আগে বর্তমান মান ব্যবহার হবে, তারপর ১ বাড়বে" },
+        { "name": "C Pointer Operators", "eq": "&x = Address of x\n*p = Value at address stored in p\n*(arr + i) == arr[i]" },
+        { "name": "Polymorphism Types", "eq": "Compile-time (Static): Method Overloading, Operator Overloading\nRun-time (Dynamic): Method Overriding (virtual function)" },
+        { "name": "Access Modifiers", "eq": "private: শুধু নিজের ক্লাস\nprotected: নিজের ক্লাস + সাবক্লাস\npublic: সব জায়গা থেকে অ্যাক্সেসযোগ্য" },
+        { "name": "Abstract Class vs Interface", "eq": "Abstract Class: abstract + concrete উভয় মেথড, constructor থাকে\nInterface: Multiple inheritance সাপোর্ট করে (Java)" }
+      ],
+      "setterTraps": [
+        "BUET / BIBM Trap #1 (Static Variable in C): ফাংশনের ভেতরে 'static int x = 0;' মাত্র একবার ইনিশিয়ালাইজ হয় এবং ফাংশন শেষ হলেও মান মুছে যায় না — পরের কলে আগের মান থেকেই বাড়ে!",
+        "BUET Trap #2 (Overloading vs Overriding): শুধু Return Type বদলালে Method Overloading হয় না (Parameters বদলাতে হবে)! Overriding-এ Method signature হুবহু এক থাকতে হবে।",
+        "Bank IT Trap #3 (Recursion Base Case): Base case ছাড়া recursion চালালে Stack Overflow Error হয় (কারণ প্রতিটি কল Call Stack-এ জমা হয়)!"
+      ],
+      "uncommonFramework": "কোনো কোডের Output Tracing কমন না পড়লে ভেরিয়েবলগুলোর জন্য একটি ছোট Trace Table আঁকুন (Iteration | i | sum | output)। প্রতিটি লাইন ধরে ভেরিয়েবলের নতুন মান লিখুন — এতে ৯৯% ক্ষেত্রে কোনো ভুল হবে না!",
+      "mcqs": [
+        { "q": "In C, if int x = 5; int y = x++ + ++x; (or step-by-step: int a = 5; int b = a++; int c = ++a;), what are the values of b and c?", "options": ["b = 5, c = 7", "b = 6, c = 7", "b = 5, c = 6", "b = 6, c = 6"], "ans": 0, "examTag": "BB AP / BUET CSE", "exp": "Step 1: a = 5\nStep 2: b = a++ → b gets 5, then a becomes 6\nStep 3: c = ++a → a becomes 7 first, then c gets 7\nAnswer: b = 5, c = 7." },
+        { "q": "Which OOP concept allows a subclass to provide a specific implementation of a method already defined in its superclass (Runtime Polymorphism)?", "options": ["Method Overloading", "Method Overriding", "Encapsulation", "Constructor Chaining"], "ans": 1, "examTag": "Combined Bank IT / BIBM", "exp": "Method Overriding achieves runtime (dynamic) polymorphism; Method Overloading achieves compile-time (static) polymorphism." },
+        { "q": "What is the output of a C function with `static int count = 0; count++; printf(\"%d \", count);` when called 3 times?", "options": ["1 1 1", "0 1 2", "1 2 3", "3 3 3"], "ans": 2, "examTag": "BUET CSE / BCC", "exp": "A static local variable retains its value between function calls:\nCall 1 → count = 1\nCall 2 → count = 2\nCall 3 → count = 3." },
+        { "q": "Which keyword in Java prevents a class from being inherited (subclassed)?", "options": ["static", "private", "final", "abstract"], "ans": 2, "examTag": "Bank Officer IT", "exp": "In Java, `final` class cannot be extended, `final` method cannot be overridden, and `final` variable is a constant." },
+        { "q": "In C, if `int arr[] = {10, 20, 30, 40}; int *p = arr;`, what is the value of `*(p + 2)`?", "options": ["10", "12", "20", "30"], "ans": 3, "examTag": "BUET / BB AP", "exp": "Pointer arithmetic advances by sizeof(int):\np points to arr[0] = 10\np + 1 points to arr[1] = 20\np + 2 points to arr[2] = 30\nSo *(p + 2) = 30." },
+        { "q": "Which data area in memory stores local variables and function call return addresses?", "options": ["Heap", "Stack", "Data Segment", "Register File"], "ans": 1, "examTag": "BB AP / BTCL IT", "exp": "The Call Stack (LIFO) stores local variables, parameters, and return addresses; dynamically allocated memory (malloc/new) lives in the Heap." },
+        { "q": "In C/C++, what is the size of `char` and typical size of `int` on a 64-bit LP64/LLP64 system?", "options": ["1 byte and 4 bytes", "2 bytes and 2 bytes", "1 byte and 1 byte", "4 bytes and 8 bytes"], "ans": 0, "examTag": "Bank IT / Govt IT", "exp": "In standard modern C/C++, sizeof(char) is always 1 byte, and sizeof(int) is 4 bytes (32 bits)." },
+        { "q": "What happens if a recursive function lacks a terminating base condition?", "options": ["Compilation error", "Returns 0 automatically", "Stack Overflow runtime error", "Heap memory leak"], "ans": 2, "examTag": "BIBM / BUET", "exp": "Infinite recursive calls keep pushing activation frames onto the Call Stack until stack memory is exhausted → Stack Overflow." }
+      ],
+      "written": [
+        {
+          "title": "BUET / BB AP Written — C Output Tracing with Recursion & Loop",
+          "question": "Trace the exact output of the following C code:\nint fun(int n) {\n    if (n <= 1) return 1;\n    return n * fun(n - 2);\n}\nint main() {\n    printf(\"%d\", fun(5));\n}",
+          "solution": "Step-by-Step Recursion Trace:\n\nCall 1: fun(5)\n  n = 5 (not <= 1)\n  returns 5 * fun(3)\n\nCall 2: fun(3)\n  n = 3 (not <= 1)\n  returns 3 * fun(1)\n\nCall 3: fun(1)\n  n = 1 (<= 1, Base Case!)\n  returns 1\n\nUnwinding the Stack:\n  fun(3) = 3 * 1 = 3\n  fun(5) = 5 * 3 = 15\n\nFinal Output: 15"
+        },
+        {
+          "title": "Bank IT Written — Write a Function to Check Prime Number & Reverse String",
+          "question": "Write a clean C/Java/Python function `isPrime(int n)` with O(√n) complexity.",
+          "solution": "Optimal O(√n) Prime Check (C / Java Style):\n\nbool isPrime(int n) {\n    if (n <= 1) return false;\n    if (n == 2) return true;\n    if (n % 2 == 0) return false;\n    for (int i = 3; i * i <= n; i += 2) {\n        if (n % i == 0) return false;\n    }\n    return true;\n}\n\nWhy O(√n)?\nIf n = a × b, at least one factor must be ≤ √n.\nChecking only odd divisors up to √n makes it super fast and impresses BUET/BIBM examiners!"
+        }
+      ]
+    },
+    {
+      "id": "dsa-complexity",
+      "title": "2. Data Structures, Tree Traversals & Sorting Complexity (Big-O)",
+      "textbook": "CLRS Ch. 2, 6, 7, 10, 12, 22 • Seymour Lipschutz",
+      "basicsBn": "ডেটা স্ট্রাকচারে Stack (LIFO) এবং Queue (FIFO) হলো মৌলিক লিনিয়ার স্ট্রাকচার। Binary Search Tree (BST)-এর সবচেয়ে গুরুত্বপূর্ণ বৈশিষ্ট্য: এর Inorder Traversal (Left → Root → Right) করলে ডেটা সর্বদা ছোট থেকে বড় (Sorted Order) সাজানো পাওয়া যায়! অ্যালগরিদমের সময় জটিলতায় (Time Complexity) Merge Sort সব ক্ষেত্রেই O(n log n), Quick Sort গড় ক্ষেত্রে O(n log n) কিন্তু Worst-case-এ O(n²), আর Hash Table-এ গড় সার্চ সময় O(1)।",
+      "formulas": [
+        { "name": "Binary Tree Traversals", "eq": "Preorder:  Root → Left → Right\nInorder:   Left → Root → Right  (Sorted in BST!)\nPostorder: Left → Right → Root" },
+        { "name": "Sorting Worst-Case Complexities", "eq": "Bubble / Insertion / Selection: O(n²)\nMerge Sort / Heap Sort: O(n log n)\nQuick Sort: Avg O(n log n), Worst O(n²)" },
+        { "name": "Searching Complexities", "eq": "Linear Search: O(n)\nBinary Search (Sorted Array): O(log n)\nHash Table Lookup: Avg O(1), Worst O(n)" },
+        { "name": "Graph Traversals & Shortest Path", "eq": "BFS → uses Queue (Shortest path in unweighted graph)\nDFS → uses Stack / Recursion\nDijkstra → Weighted non-negative graph\nBellman-Ford → Handles negative edge weights" },
+        { "name": "Minimum Spanning Tree (MST)", "eq": "Prim's & Kruskal's Algorithm\nFor V vertices, an MST always has exactly (V - 1) edges!" }
+      ],
+      "setterTraps": [
+        "BUET Trap #1 (BFS vs DFS Data Structure): BFS-এ Queue আর DFS-এ Stack ব্যবহৃত হয় — উল্টাপাল্টা করবেন না!",
+        "BIBM Trap #2 (Dijkstra & Negative Weights): Dijkstra অ্যালগরিদম Negative Edge Weight-এ কাজ করে না — তখন Bellman-Ford ব্যবহার করতে হয়!",
+        "Bank IT Trap #3 (BST Inorder): যেকোনো Binary Search Tree-এর Inorder Traversal সর্বদা Ascending Sorted Order দেয়!"
+      ],
+      "uncommonFramework": "কোনো DSA অ্যালগরিদম প্রশ্ন কমন না পড়লে: (১) ইনপুট ও ডেটা স্ট্রাকচার লিখুন, (২) ছোট উদাহরণ (৪–৫টি সংখ্যা) দিয়ে ড্রাই-রান দেখান, (৩) পরিষ্কার Pseudocode লিখুন, এবং (৪) শেষে Time Complexity ও Space Complexity উল্লেখ করুন — BUET-এ পূর্ণ নম্বর নিশ্চিত!",
+      "mcqs": [
+        { "q": "Which traversal of a Binary Search Tree (BST) always yields elements in ascending sorted order?", "options": ["Preorder", "Inorder", "Postorder", "Level-order"], "ans": 1, "examTag": "BB AP / BUET CSE", "exp": "In a BST, Left < Root < Right. Visiting Left → Root → Right (Inorder) produces strictly ascending sorted order." },
+        { "q": "Which data structure is used internally by Breadth-First Search (BFS) on a graph?", "options": ["Stack", "Queue", "Priority Queue only", "Linked Tree"], "ans": 1, "examTag": "Bank Officer IT / BCC", "exp": "BFS explores level by level using a FIFO Queue; DFS explores depth-first using a LIFO Stack." },
+        { "q": "A Minimum Spanning Tree (MST) of a connected undirected graph with 12 vertices must have exactly how many edges?", "options": ["10", "11", "12", "24"], "ans": 1, "examTag": "BUET CSE / BB AP", "exp": "Any spanning tree of a connected graph with V vertices always has exactly (V - 1) edges.\nHere V = 12 → Edges = 12 - 1 = 11." },
+        { "q": "Which sorting algorithm has guaranteed O(n log n) time complexity even in the WORST case?", "options": ["Quick Sort", "Insertion Sort", "Merge Sort", "Bubble Sort"], "ans": 2, "examTag": "Combined Bank IT", "exp": "Merge Sort always divides the array into two halves and merges in linear time → Best = Avg = Worst = O(n log n). Quick Sort degrades to O(n²) on already sorted input with poor pivot." },
+        { "q": "Converting the infix expression `A + B * C` into Postfix (Reverse Polish) notation yields:", "options": ["AB+C*", "ABC*+", "+A*BC", "A*BC+"], "ans": 1, "examTag": "BUET / Govt IT", "exp": "Multiplication (*) has higher precedence than addition (+):\nStep 1: B * C → BC*\nStep 2: A + (BC*) → ABC*+." },
+        { "q": "Which shortest-path algorithm works correctly even when a graph contains negative edge weights (without negative cycles)?", "options": ["Dijkstra's Algorithm", "Bellman-Ford Algorithm", "Prim's Algorithm", "BFS"], "ans": 1, "examTag": "BUET CSE / BB AP", "exp": "Dijkstra fails on negative edge weights because greedy relaxation assumes distances never decrease later. Bellman-Ford relaxes all edges (V - 1) times and handles negative weights." },
+        { "q": "What is the maximum number of nodes in a binary tree of height h (where root is at height 0)?", "options": ["2^h", "2^(h+1) - 1", "2^h - 1", "h²"], "ans": 1, "examTag": "BIBM / BUET", "exp": "Level 0 has 1 node, level 1 has 2, ..., level h has 2^h.\nTotal = 1 + 2 + 4 + ... + 2^h = 2^(h+1) - 1.\n(For h = 2: 2³ - 1 = 7 nodes)." },
+        { "q": "A Circular Queue implemented using an array of size N eliminates which problem of a linear array queue?", "options": ["Underflow", "False Overflow (wasted front space after dequeue)", "Sorting delay", "Stack overflow"], "ans": 1, "examTag": "Bank IT", "exp": "In a linear array queue, once rear reaches N-1, new inserts fail even if front slots are empty. Circular Queue wraps around using (rear + 1) % N." }
+      ],
+      "written": [
+        {
+          "title": "BUET / BB AP Written — Binary Tree Construction & Postfix Evaluation",
+          "question": "Evaluate the Postfix expression: `6 2 3 + - 3 8 2 / + *` using a Stack step-by-step.",
+          "solution": "Scan Left to Right using Stack:\n\n1. Push 6        → Stack: [6]\n2. Push 2        → Stack: [6, 2]\n3. Push 3        → Stack: [6, 2, 3]\n4. Op '+'        → Pop 3, 2 → 2 + 3 = 5  → Stack: [6, 5]\n5. Op '-'        → Pop 5, 6 → 6 - 5 = 1  → Stack: [1]\n6. Push 3        → Stack: [1, 3]\n7. Push 8        → Stack: [1, 3, 8]\n8. Push 2        → Stack: [1, 3, 8, 2]\n9. Op '/'        → Pop 2, 8 → 8 / 2 = 4  → Stack: [1, 3, 4]\n10. Op '+'       → Pop 4, 3 → 3 + 4 = 7  → Stack: [1, 7]\n11. Op '*'       → Pop 7, 1 → 1 * 7 = 7  → Stack: [7]\n\nFinal Result = 7"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "id": "en-grammar-literature-bank",
+  "name": "English Wizard (Grammar), Literature & Bank/BCS Written",
+  "group": "BCS & General",
+  "textbookRef": "Cliffs TOEFL • Wren & Martin • Raymond Murphy • Edward Albert (History of English Literature)",
+  "examWeight": "BCS Preli: 35 (Written: 200!) • BB / Bank: 20 Preli + 100 Written • NSI/IBA: 25 • 9th–20th: 20",
+  "topics": [
+    {
+      "id": "en-grammar-master",
+      "title": "1. High-Yield English Grammar (SVA, Conditionals, Voice, Narration, Preposition & Correction)",
+      "textbook": "Cliffs TOEFL (Gold Standard for BCS, Bank & IBA!)",
+      "basicsBn": "বিসিএস, বাংলাদেশ ব্যাংক, IBA ও NSI-এর ইংরেজি গ্রামার প্রশ্নের ৮০% আসে মাত্র ৭টি রুল থেকে: (১) Subject-Verb Agreement (Neither...nor, As well as, The number of vs A number of), (২) 4 Types of Conditionals, (৩) Subjunctive Verbs (insist/suggest/demand + that + base verb!), (৪) Voice & Narration, (৫) Appropriate Prepositions, (৬) Parallelism ও Dangling Modifier (IBA/Bank-এর প্রিয়!), (৭) Idioms & Phrases।",
+      "formulas": [
+        { "name": "Subject-Verb Agreement (Top 4 Traps)", "eq": "1. A number of + Plural Noun + PLURAL Verb\n   The number of + Plural Noun + SINGULAR Verb\n2. A + along with / as well as / together with + B → Verb follows FIRST subject (A)!\n3. Neither A nor B / Either A or B → Verb follows NEARER subject (B)!\n4. Each / Every / One of the + Plural Noun → SINGULAR Verb!" },
+        { "name": "3 Conditionals (Guaranteed 1-2 Marks!)", "eq": "1st: If + Present Simple → will + V1\n2nd: If + Past Simple (were) → would/could + V1\n3rd: If + Past Perfect (had + V3) → would have + V3\n(Inverted 3rd: Had I known, I would have helped!)" },
+        { "name": "Subjunctive Mood (Cliffs TOEFL Favorite)", "eq": "suggest / insist / demand / recommend / it is imperative + THAT + Subject + BASE VERB (V1 without s/es/ed!)\nExample: The doctor insisted that he TAKE (not takes) rest." },
+        { "name": "Causative Verbs (Have / Get / Make / Let)", "eq": "Make / Let + Person + V1 (bare infinitive)\nHave + Person + V1  |  Have + Thing + V3\nGet + Person + to V1 | Get + Thing + V3" },
+        { "name": "High-Yield Appropriate Prepositions", "eq": "Abide BY (rule) | Accompanied BY (person) | Accused OF | Acquainted WITH\nAdept AT/IN | Averse TO | Comprise (NO 'of' in active!) | Consist OF\nDeprived OF | Insist ON | Prefer X TO Y | Senior/Junior/Inferior TO" }
+      ],
+      "setterTraps": [
+        "BB / IBA Trap #1 (Comprise vs Consist of): Active voice-এ 'comprise'-এর পর কখনো 'of' বসে না! (Right: The committee comprises five members. / consists of five members.)",
+        "BCS / Bank Trap #2 (Look forward to / With a view to): এগুলোর শেষে 'to' থাকলেও পরের Verb-এ অবশ্যই V+ing বসবে! (Right: I look forward to hearing from you.)",
+        "IBA Trap #3 (Scarcely / Hardly / No sooner): No sooner had... THAN; Hardly/Scarcely had... WHEN (কখনো than নয়)!"
+      ],
+      "uncommonFramework": "English Written Focus Writing / Essay কমন না পড়লে 5-Paragraph Blueprint ফলো করুন:\n(1) Hook + Context + Thesis Statement\n(2) Core Causes / Historical Background\n(3) Socio-Economic Impact (quote 1-2 data points or Constitution Art. 25/27)\n(4) Policy Challenges & Solutions (4–5 actionable recommendations)\n(5) Crisp Balanced Conclusion!",
+      "mcqs": [
+        { "q": "The number of applicants for Bangladesh Bank jobs ___ increasing every year.", "options": ["are", "is", "were", "have been"], "ans": 1, "examTag": "BB AD / BCS / IBA", "exp": "'The number of + plural noun' takes a SINGULAR verb ('is').\nConversely, 'A number of + plural noun' means 'many' and takes a PLURAL verb." },
+        { "q": "The manager, along with his three assistants, ___ attending the BIBM seminar today.", "options": ["are", "is", "were", "have"], "ans": 1, "examTag": "Combined Bank / BCS", "exp": "Phrases like 'along with', 'as well as', 'together with' do NOT make a singular subject plural. The verb agrees with the first subject ('The manager' → 'is')." },
+        { "q": "Had I known about the traffic jam earlier, I ___ the metro rail.", "options": ["would take", "will take", "would have taken", "took"], "ans": 2, "examTag": "38th & 45th BCS / BB", "exp": "Inverted 3rd Conditional: Had + Subject + V3 → Subject + would have + V3." },
+        { "q": "The board demanded that the auditor ___ the final report immediately.", "options": ["submits", "submitted", "submit", "will submit"], "ans": 2, "examTag": "IBA / BB AD / NSI", "exp": "Subjunctive rule (Cliffs TOEFL): After demand/insist/suggest + that, always use the bare base form ('submit', never 'submits')." },
+        { "q": "I am looking forward to ___ you at the conference next week.", "options": ["meet", "meeting", "met", "have met"], "ans": 1, "examTag": "BCS / Bank / 11th–17th", "exp": "Phrases ending in preposition 'to' (look forward to, with a view to, accustomed to, addicted to) are always followed by Gerund (V + ing)." },
+        { "q": "No sooner had the train left the station ___ it began to rain heavily.", "options": ["when", "then", "than", "before"], "ans": 2, "examTag": "BCS / NSI / Bank", "exp": "Correlative pair: No sooner ... THAN (not 'then' or 'when'). Hardly/Scarcely ... WHEN." },
+        { "q": "Choose the correct Passive Voice of: `Who taught you English?`", "options": ["By whom were you taught English?", "Who were you taught English by?", "By whom was you taught English?", "Both A and B are grammatically acceptable (A is standard BCS answer)"], "ans": 0, "examTag": "35th & 43rd BCS", "exp": "Standard BPSC / textbook passive for 'Who + V2 + Obj1 + Obj2': By whom + were + you + taught + English?" },
+        { "q": "She is senior ___ me by three years, yet she prefers tea ___ coffee.", "options": ["than, than", "to, to", "from, over", "to, than"], "ans": 1, "examTag": "Bank / 11th–17th / BCS", "exp": "Latin comparatives (senior, junior, superior, inferior, prior) and 'prefer' always take 'TO', never 'than'." }
+      ],
+      "written": [
+        {
+          "title": "BB AD & BCS Written — Universal Focus Writing Template (Uncommon Topic Strategy)",
+          "question": "Write a structured 200-word Focus Writing outline on any unseen economic/policy topic (Example: 'Energy Transition and Power Grid Modernization in Bangladesh').",
+          "solution": "1. Introduction (Context + Core Thesis):\n   Reliable and clean energy is the lifeblood of industrial growth and post-LDC competitiveness in Bangladesh. Modernizing the national power grid while transitioning toward renewables has become an urgent economic imperative.\n\n2. Current Reality & Key Challenges:\n   - Heavy dependence on imported LNG/fuel exposes the economy to global price volatility.\n   - Peak-hour transmission losses, distribution bottlenecks, and capacity-payment burdens strain fiscal space.\n\n3. Actionable Policy Way Forward (4 Pillars):\n   (a) Expand solar rooftop microgrids and utility-scale renewable generation.\n   (b) Upgrade PGCB 400 kV transmission substations with Smart Grid & SCADA automation.\n   (c) Improve distribution power factor and curb non-technical system losses.\n   (d) Strengthen regional cross-border hydro-power trading (Nepal/Bhutan).\n\n4. Conclusion:\n   A pragmatic blend of grid efficiency, transparent energy governance, and renewable investment will secure sustainable growth."
+        }
+      ]
+    },
+    {
+      "id": "en-literature-core",
+      "title": "2. English Essence — Literature Periods, Shakespeare, Romantics & Literary Terms (BCS 15 Marks)",
+      "textbook": "Edward Albert • An ABC of English Literature (Dr. M. Mofizar Rahman)",
+      "basicsBn": "বিসিএস প্রিলিমিনারিতে English Literature থেকে সরাসরি ১৫ নম্বর থাকে! সবচেয়ে বেশি প্রশ্ন আসে: (১) Literary Periods (Elizabethan, Romantic, Victorian, Modern), (২) William Shakespeare (২–৩ নম্বর নিশ্চিত — Tragedies, Comedies, Famous Quotes!), (৩) Romantic Poets (Wordsworth, Coleridge, Shelley, Keats, Byron), (৪) Victorian & Modern Writers (Tennyson, Dickens, Eliot, Shaw, Yeats, Orwell), এবং (৫) Figures of Speech (Simile, Metaphor, Personification, Oxymoron, Irony)।",
+      "formulas": [
+        { "name": "Major Literary Periods (Exact Years)", "eq": "Elizabethan Age: 1558–1603 (Golden Age — Shakespeare, Marlowe)\nNeoclassical / Augustan: 1660–1798 (Pope, Swift, Defoe)\nRomantic Period: 1798–1832 (Lyrical Ballads 1798 — Wordsworth, Coleridge, Keats, Shelley)\nVictorian Period: 1832–1901 (Tennyson, Browning, Charles Dickens)\nModern Period: 1901–1939 (T.S. Eliot, W.B. Yeats, G.B. Shaw, Virginia Woolf)" },
+        { "name": "Shakespeare Quick Formula (37 Plays, 154 Sonnets)", "eq": "4 Great Tragedies (H-O-K-M): Hamlet, Othello, King Lear, Macbeth\nTop Comedies: The Tempest, Twelfth Night, Merchant of Venice, As You Like It\nFamous Quotes: 'To be, or not to be' (Hamlet) | 'All the world's a stage' (As You Like It)" },
+        { "name": "Top Figures of Speech", "eq": "Simile: Explicit comparison using 'like / as' (brave as a lion)\nMetaphor: Implicit comparison WITHOUT like/as (Life is a walking shadow)\nOxymoron: Two opposite words side-by-side (open secret, bitter sweet)\nPersonification: Human traits to non-human things (The wind whispered)" }
+      ],
+      "setterTraps": [
+        "BPSC Trap #1 (Lyrical Ballads 1798): Romantic Period শুরু হয় ১৭৯৮ সালে Wordsworth ও Coleridge-এর যৌথ কাব্যগ্রন্থ 'Lyrical Ballads' প্রকাশের মাধ্যমে!",
+        "BCS Trap #2 (Poet of Nature vs Beauty vs Skylark): Wordsworth = Poet of Nature; John Keats = Poet of Beauty (Sensuousness); P.B. Shelley = Revolutionary Poet ('If Winter comes, can Spring be far behind?'); Coleridge = Poet of Supernaturalism ('Water, water, everywhere...').",
+        "BCS Trap #3 (Father of English Poetry vs Novel): Geoffrey Chaucer = Father of English Poetry; Henry Fielding = Father of English Novel (Tom Jones)."
+      ],
+      "uncommonFramework": "English Literature মনে রাখার সেরা নিয়ম: যুগের নাম দিয়ে ৪–৫ জন করে লেখক গ্রুপ করুন (যেমন: 6 Romantic Poets = Blake, Wordsworth, Coleridge, Byron, Shelley, Keats) এবং প্রতিটি লেখকের মাত্র ৩–৪টি মাস্টারপিস + ১টি বিখ্যাত উক্তি রিভিশন দিন!",
+      "mcqs": [
+        { "q": "Who wrote the famous line: `If Winter comes, can Spring be far behind?`", "options": ["William Wordsworth", "John Keats", "P.B. Shelley", "S.T. Coleridge"], "ans": 2, "examTag": "28th, 38th & 44th BCS", "exp": "This iconic closing line is from P.B. Shelley's 'Ode to the West Wind' (Romantic Period)." },
+        { "q": "The Romantic Period in English Literature (1798–1832) began with the publication of:", "options": ["Paradise Lost", "Lyrical Ballads", "The Waste Land", "Canterbury Tales"], "ans": 1, "examTag": "35th & 43rd BCS", "exp": "'Lyrical Ballads' (1798) by William Wordsworth and Samuel Taylor Coleridge inaugurated the Romantic movement." },
+        { "q": "In which play of William Shakespeare does the soliloquy `To be, or not to be: that is the question` appear?", "options": ["Macbeth", "Othello", "Hamlet", "King Lear"], "ans": 2, "examTag": "BCS / NSI / Bank", "exp": "Spoken by Prince Hamlet in Act 3, Scene 1 of 'Hamlet'." },
+        { "q": "The phrase `bitter sweet` or `open secret` is an example of which literary device?", "options": ["Simile", "Metaphor", "Oxymoron", "Alliteration"], "ans": 2, "examTag": "37th & 45th BCS", "exp": "An Oxymoron places two contradictory terms directly side by side for poetic effect." },
+        { "q": "Who is known as the `Poet of Beauty` and wrote `A thing of beauty is a joy for ever`?", "options": ["John Keats", "Lord Byron", "Robert Browning", "Alfred Tennyson"], "ans": 0, "examTag": "36th & 42nd BCS", "exp": "John Keats wrote this opening line in his poem 'Endymion'." },
+        { "q": "Who wrote the dystopian political classics `1984` and `Animal Farm`?", "options": ["George Bernard Shaw", "George Orwell", "T.S. Eliot", "Charles Dickens"], "ans": 1, "examTag": "39th & 45th BCS", "exp": "George Orwell (Eric Arthur Blair) authored both 'Animal Farm' (1945) and 'Nineteen Eighty-Four' (1949)." }
+      ],
+      "written": [
+        {
+          "title": "BCS English Written — Translation Practice (Editorial Style EN → BN)",
+          "question": "Translate into fluent Bangla: 'Education is not merely the acquisition of degrees; it is the cultivation of critical thinking, ethical responsibility, and lifelong adaptability.'",
+          "solution": "Model Bangla Translation:\nশিক্ষা কেবল সনদ বা ডিগ্রি অর্জন নয়; এটি হলো সূক্ষ্ম বিশ্লেষণী চিন্তাশক্তি, নৈতিক দায়বদ্ধতা এবং আজীবন পরিবর্তনের সাথে খাপ খাইয়ে নেওয়ার সক্ষমতার বিকাশ সাধন।\n\nTranslation Tip:\nঅক্ষরে-অক্ষরে অনুবাদ না করে ভাবানুবাদ করুন (acquisition = অর্জন, cultivation = বিকাশ সাধন, adaptability = খাপ খাইয়ে নেওয়ার সক্ষমতা)!"
+        }
+      ]
+    }
+  ]
+}

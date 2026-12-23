@@ -1,0 +1,75 @@
+{
+  "id": "science-banking-gk",
+  "name": "সাধারণ বিজ্ঞান (General Science) & Banking/Financial Knowledge",
+  "group": "BCS & General",
+  "textbookRef": "NCTB অষ্টম ও নবম-দশম শ্রেণির সাধারণ বিজ্ঞান • Bangladesh Bank Monetary Policy & Banking Basics",
+  "examWeight": "General Science: BCS Preli 15 (Written 60) + NSI + 9th–20th Grade • Banking GK: BB AD/SO 20 Marks",
+  "topics": [
+    {
+      "id": "general-science-core",
+      "title": "1. সাধারণ বিজ্ঞান — ভৌত, রসায়ন, জীববিজ্ঞান ও মানবদেহ (প্রায় সব জবেই কমন!)",
+      "textbook": "NCTB Class 8–10 General Science (Direct Exam Source!)",
+      "basicsBn": "বিসিএস (১৫ নম্বর প্রিলি + ৬০ লিখিত), এনএসআই, অডিটর এবং ৯ম–২০তম গ্রেডের প্রায় প্রতিটি পরীক্ষায় সাধারণ বিজ্ঞান থেকে প্রশ্ন আসে! সবচেয়ে কমন অংশগুলো হলো: (১) ভিটামিন ও অভাবজনিত রোগ, (২) রক্তের গ্রুপ ও মানবদেহ (হৃৎপিণ্ড, হরমোন, স্নায়ুতন্ত্র), (৩) এসিড-ক্ষার-pH ও দৈনন্দিন রসায়ন, (৪) আলো, শব্দ, বিদ্যুৎ ও SI একক, (৫) ভাইরাস বনাম ব্যাকটেরিয়াজনিত রোগ ও উদ্ভিদবিজ্ঞান।",
+      "formulas": [
+        { "name": "ভিটামিন ও অভাবজনিত রোগ (Guaranteed MCQ!)", "eq": "পানিতে দ্রবণীয়: ভিটামিন B-কমপ্লেক্স ও C (শরীরে জমা থাকে না!)\nচর্বিতে দ্রবণীয়: A, D, E, K\nভিটামিন A → রাতকানা | B1 → বেরিবেরি | C → স্কার্ভি\nভিটামিন D → রিকেটস (শিশু) ও অস্টিওম্যালাসিয়া | K → রক্ত জমাট না বাঁধা" },
+        { "name": "মানবদেহ ও রক্তের মূল তথ্য", "eq": "রক্তের pH: 7.35 – 7.45 (সামান্য ক্ষারীয়)\nসর্বজনীন দাতা (Universal Donor): O- (O negative)\nসর্বজনীন গ্রহীতা (Universal Recipient): AB+\nস্বাভাবিক রক্তচাপ: 120/80 mmHg | নাড়ির স্পন্দন: ~72/min\nইনসুলিন নিঃসৃত হয়: অগ্ন্যাশয়ের (Pancreas) আইলেটস অব ল্যাঙ্গারহ্যান্স থেকে (অভাবে ডায়াবেটিস!)" },
+        { "name": "দৈনন্দিন এসিড ও পদার্থবিজ্ঞানের একক", "eq": "লেবু/কমলা: সাইট্রিক এসিড | তেঁতুল: টারটারিক | আপেল: ম্যালিক | দুধ/দই: ল্যাকটিক\nপাকস্থলীতে: HCl | ভিনেগার: ৪–১০% অ্যাসিটিক এসিড\nSI একক: বল = নিউটন, কাজ/শক্তি = জুল, ক্ষমতা = ওয়াট, চাপ = প্যাসকেল, রোধ = ওহম, কম্পাঙ্ক = হার্জ" },
+        { "name": "আলো, শব্দ ও তরঙ্গ", "eq": "শূন্য মাধ্যমে আলোর বেগ: 3 × 10⁸ m/s (শব্দ শূন্য মাধ্যমে চলতে পারে না!)\nশব্দের বেগ সর্বোচ্চ: কঠিন মাধ্যমে (ইস্পাত) > তরল > বায়বীয়\nমৌলিক রঙ (আলো): লাল, সবুজ, নীল (RGB) | দৃশ্যমান আলোর তরঙ্গদৈর্ঘ্য সবচেয়ে বেশি: লাল, কম: বেগুনি" }
+      ],
+      "setterTraps": [
+        "Science Trap #1 (রক্তের pH): মানব রক্তের pH 7.4 (সামান্য ক্ষারীয় — অম্লীয় নয়!)। pH < 7 অম্লীয়, pH = 7 নিরপেক্ষ, pH > 7 ক্ষারীয়।",
+        "BCS Trap #2 (শব্দ বনাম আলো): শব্দ হলো অনুদৈর্ঘ্য (Longitudinal) ও যান্ত্রিক তরঙ্গ — তাই শূন্য মাধ্যমে (চাঁদে) চলে না! আলো হলো অনুপ্রস্থ (Transverse) তড়িৎচুম্বকীয় তরঙ্গ।",
+        "Science Trap #3 (বৈদ্যুতিক বাল্ব ও ফিউজ): বাল্বের ফিলামেন্ট = টাংস্টেন (উচ্চ গলনাঙ্ক); ইলেকট্রিক হিটার = নাইক্রোম; ফিউজ তার = টিন ও সীসার সংকর (নিম্ন গলনাঙ্ক)!"
+      ],
+      "uncommonFramework": "সাধারণ বিজ্ঞান লিখিত প্রশ্নে (BCS 60 Marks) সবসময় মূল বৈজ্ঞানিক নীতি + ১টি সমীকরণ বা রাসায়নিক সংকেত (যেমন: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂) + দৈনন্দিন জীবনে ২টি প্রয়োগ লিখলেই পূর্ণ নম্বর পাওয়া যায়!",
+      "mcqs": [
+        { "q": "কোন ভিটামিনের অভাবে রক্ত জমাট বাঁধতে দেরি হয়?", "options": ["ভিটামিন A", "ভিটামিন C", "ভিটামিন D", "ভিটামিন K"], "ans": 3, "examTag": "BCS / NSI / 9th–20th", "exp": "ভিটামিন K যকৃতে প্রোথ্রম্বিন তৈরিতে সাহায্য করে যা রক্ত জমাট বাঁধার জন্য অপরিহার্য।" },
+        { "q": "মানবদেহের কোন অঙ্গ থেকে ‘ইনসুলিন’ হরমোন নিঃসৃত হয়?", "options": ["যকৃত (Liver)", "অগ্ন্যাশয় (Pancreas)", "পিটুইটারি গ্রন্থি", "বৃক্ক (Kidney)"], "ans": 1, "examTag": "35th, 41st BCS & Bank", "exp": "অগ্ন্যাশয়ের বিটা কোষ (Islets of Langerhans) থেকে ইনসুলিন নিঃসৃত হয়, যা রক্তে গ্লুকোজের মাত্রা নিয়ন্ত্রণ করে।" },
+        { "q": "শব্দের বেগ নিচের কোন মাধ্যমে সবচেয়ে বেশি?", "options": ["শূন্য মাধ্যম", "বায়ু", "পানি", "কঠিন (ইস্পাত/লোহা)"], "ans": 3, "examTag": "BCS / NSI / 14th–20th", "exp": "কঠিন মাধ্যমে অণুগুলো খুব ঘনসন্নিবিষ্ট থাকায় শব্দের বেগ সর্বোচ্চ (ইস্পাতে ~5000+ m/s, পানিতে ~1480 m/s, বায়ুতে ~332 m/s, শূন্যে 0)।" },
+        { "q": "নিচের কোন ভিটামিনগুলো পানিতে দ্রবণীয়?", "options": ["A ও D", "B-কমপ্লেক্স ও C", "E ও K", "A, D, E ও K"], "ans": 1, "examTag": "BCS / Non-Cadre", "exp": "পানিতে দ্রবণীয় = B ও C (তাই শাকসবজি কেটে ধুলে ভিটামিন C ধুয়ে যায়)। চর্বিতে দ্রবণীয় = A, D, E, K।" },
+        { "q": "মানুষের রক্তের স্বাভাবিক pH মান কত?", "options": ["5.5", "6.8", "7.4", "8.5"], "ans": 2, "examTag": "38th & 45th BCS", "exp": "মানব রক্তের pH 7.35–7.45 (গড়ে 7.4 — সামান্য ক্ষারীয়)।" },
+        { "q": "বৈদ্যুতিক হিটার বা ইস্ত্রির কয়েল তৈরিতে কোন সংকর ধাতু ব্যবহৃত হয়?", "options": ["টাংস্টেন", "নাইক্রোম", "টিন ও সীসা", "পিতল"], "ans": 1, "examTag": "BCS / EEE / 11th–17th", "exp": "হিটারের কয়েল = নাইক্রোম (উচ্চ রোধ ও উচ্চ গলনাঙ্ক); বাল্বের ফিলামেন্ট = টাংস্টেন; ফিউজ তার = টিন + সীসা।" },
+        { "q": "ডায়োড/সোলার সেলে ব্যবহৃত প্রধান অর্ধপরিবাহী (Semiconductor) উপাদান কোনটি?", "options": ["তামা", "সিলিকন", "লোহা", "পারদ"], "ans": 1, "examTag": "BCS / BUET / Bank", "exp": "সিলিকন (Si) ও জার্মেনিয়াম (Ge) প্রধান সেমিকন্ডাক্টর, যা মাইক্রোচিপ ও সোলার সেলের মূল উপাদান।" }
+      ],
+      "written": [
+        {
+          "title": "BCS Written General Science — ভাইরাস ও ব্যাকটেরিয়ার মধ্যে পার্থক্য",
+          "question": "ভাইরাস ও ব্যাকটেরিয়ার মধ্যে ৪টি প্রধান পার্থক্য এবং দুটি করে রোগের নাম লিখুন।",
+          "solution": "১. কোষীয় গঠন:\n   - ব্যাকটেরিয়া: এককোষী আদি কোষযুক্ত (Prokaryotic) জীব।\n   - ভাইরাস: অকোষীয় (Acellular) — কেবল প্রোটিন আবরণ ও DNA/RNA নিয়ে গঠিত।\n\n২. বংশবৃদ্ধি:\n   - ব্যাকটেরিয়া: স্বাধীনভাবে দ্বি-বিভাজন প্রক্রিয়ায় বংশবৃদ্ধি করতে পারে।\n   - ভাইরাস: জীবিত পোষক কোষ (Host cell) ছাড়া বংশবৃদ্ধি করতে পারে না।\n\n৩. অ্যান্টিবায়োটিকের কার্যকারিতা:\n   - ব্যাকটেরিয়াজনিত রোগে অ্যান্টিবায়োটিক কাজ করে; ভাইরাসজনিত রোগে অ্যান্টিবায়োটিক কাজ করে না!\n\n৪. উদাহরণ (রোগ):\n   - ভাইরাসজনিত: ডেঙ্গু, কোভিড-১৯, এইডস (HIV), জলাতঙ্ক, হেপাটাইটিস।\n   - ব্যাকটেরিয়াজনিত: যক্ষ্মা (TB), টাইফয়েড, কলেরা, টিটেনাস।"
+        }
+      ]
+    },
+    {
+      "id": "banking-finance-core",
+      "title": "2. Banking & Financial Knowledge (Bangladesh Bank, Monetary Policy, Basel-III & LC — English)",
+      "textbook": "Bangladesh Bank Monetary Policy Statement (MPS) • BIBM Banking Fundamentals",
+      "basicsBn": "বাংলাদেশ ব্যাংক (AD/AP), সমন্বিত ব্যাংক (SO/Officer) ও প্রাইভেট ব্যাংকের পরীক্ষায় Banking & Financial GK প্রায় সবসময় ইংরেজিতে আসে। কেন্দ্রীয় ব্যাংকের কাজ (মুদ্রানীতি, Repo/Reverse Repo, CRR, SLR), শিডিউলড বনাম নন-শিডিউলড ব্যাংক, আন্তর্জাতিক বাণিজ্য অর্থায়ন (LC, Bill of Lading, SWIFT), খেলাপি ঋণ (NPL), এবং Basel-III ফ্রেমওয়ার্ক আয়ত্ত করলে ব্যাংক GK-তে ৯০%+ প্রশ্ন কমন পাবেন!",
+      "formulas": [
+        { "name": "Bangladesh Bank Key Facts", "eq": "Established: 16 December 1971 (Bangladesh Bank Order 1972 — PO 127)\nFunctions: Issues currency (except 1, 2, 5 Taka notes/coins issued by Finance Ministry!), Banker to Govt, Lender of Last Resort, Monetary Policy & Forex Reserve custodian" },
+        { "name": "Monetary Policy Tools (BB Control)", "eq": "Repo Rate: Rate at which BB lends short-term money to commercial banks (↑ Repo → ↓ Inflation)\nCRR (Cash Reserve Ratio): Mandatory cash kept by banks with BB\nSLR (Statutory Liquidity Ratio): Liquid assets (cash/gold/govt securities) kept by banks" },
+        { "name": "Trade Finance & Payment Systems", "eq": "LC (Letter of Credit): Bank guarantee to exporter on behalf of importer\nSWIFT: Society for Worldwide Interbank Financial Telecommunication (HQ: Belgium)\nRTGS: Real Time Gross Settlement | BEFTN: Bangladesh Electronic Funds Transfer Network | NPSB: National Payment Switch Bangladesh" },
+        { "name": "Basel-III & Banking Ratios", "eq": "CRAR / CAR = Capital / Risk-Weighted Assets (Minimum 10% + 2.5% CCB = 12.5% in BD)\nNPL (Non-Performing Loan): Defaulted/classified loan\nCAMELS Rating: Capital, Asset Quality, Management, Earnings, Liquidity, Sensitivity" }
+      ],
+      "setterTraps": [
+        "BB AD Trap #1 (Who Signs 1, 2, 5 Taka Notes?): ১, ২ ও ৫ টাকার নোট/কয়েন হলো সরকারি মুদ্রা — এতে অর্থ সচিব (Finance Secretary) স্বাক্ষর করেন! ১০ টাকা থেকে ১০০০ টাকার ব্যাংক নোটে বাংলাদেশ ব্যাংকের গভর্নর স্বাক্ষর করেন!",
+        "Bank SO Trap #2 (Inflation Control): মুদ্রাস্ফীতি কমাতে কেন্দ্রীয় ব্যাংক সংকোচনমূলক মুদ্রানীতি (Contractionary Monetary Policy) নেয় → অর্থাৎ Repo Rate ও CRR বাড়িয়ে দেয় (কমায় না!)।",
+        "BIBM Trap #3 (Lender of Last Resort): বাণিজ্যিক ব্যাংক তারল্য সংকটে পড়লে শেষ ভরসাস্থল (Lender of Last Resort) হিসেবে ঋণ দেয় কেন্দ্রীয় ব্যাংক (Bangladesh Bank)!"
+      ],
+      "uncommonFramework": "Bank Written-এ যেকোনো অর্থনৈতিক প্রশ্ন (যেমন: Inflation, Banking Reform, Remittance, Cashless Bangladesh) লিখতে গেলে অবশ্যই ৪টি ব্যাংকিং টার্ম যুক্ত করুন: Monetary Policy (Repo/CRR), NPL Governance, Financial Inclusion (MFS/Agent Banking), এবং Foreign Exchange Reserve Stability!",
+      "mcqs": [
+        { "q": "In Bangladesh, who signs the 2-Taka and 5-Taka government currency notes?", "options": ["Governor of Bangladesh Bank", "Finance Secretary (Ministry of Finance)", "Chairman of NBR", "Prime Minister"], "ans": 1, "examTag": "BB AD / Combined Bank / BCS", "exp": "1, 2, and 5 Taka notes/coins are Government Currency signed by the Finance Secretary; 10 to 1000 Taka are Bank Notes signed by the Bangladesh Bank Governor." },
+        { "q": "To curb high inflation, a central bank typically adopts a Contractionary Monetary Policy by:", "options": ["Lowering the Repo Rate", "Raising the Repo Rate and CRR", "Printing unlimited money", "Eliminating SLR"], "ans": 1, "examTag": "BB AD / BIBM / BCS", "exp": "Raising Repo Rate and CRR makes borrowing costlier and reduces excess money supply in the market, cooling demand-pull inflation." },
+        { "q": "What does the acronym `SWIFT` stand for in international banking?", "options": ["Standard Wire International Finance Transfer", "Society for Worldwide Interbank Financial Telecommunication", "Secure World Interbank Fund Transfer", "System for World International Financial Trade"], "ans": 1, "examTag": "Combined Bank SO / BB AP", "exp": "SWIFT (HQ: La Hulpe, Belgium) is the global secure messaging network used by banks for cross-border financial transactions." },
+        { "q": "In bank supervisory evaluation, what does the `A` in `CAMELS` rating stand for?", "options": ["Accounting", "Asset Quality", "Audit", "Autonomy"], "ans": 1, "examTag": "BB AD / Private Bank", "exp": "CAMELS = Capital adequacy, Asset quality, Management, Earnings, Liquidity, Sensitivity to market risk." },
+        { "q": "Which payment network in Bangladesh enables instant high-value interbank fund settlements in real time?", "options": ["BEFTN", "RTGS", "MICR", "ATM"], "ans": 1, "examTag": "Bank Officer / BB AP", "exp": "RTGS (Real Time Gross Settlement) settles high-value interbank transfers individually in real time; BEFTN settles batch electronic transfers." }
+      ],
+      "written": [
+        {
+          "title": "BB AD / Combined Bank Written — Role of Monetary Policy vs Fiscal Policy",
+          "question": "Distinguish between Monetary Policy and Fiscal Policy with their key instruments in Bangladesh.",
+          "solution": "1. Authority:\n   - Monetary Policy: Formulated by Bangladesh Bank (Central Bank).\n   - Fiscal Policy: Formulated by the Government (Ministry of Finance — National Budget).\n\n2. Key Instruments:\n   - Monetary Policy: Repo Rate, Reverse Repo Rate, CRR, SLR, Open Market Operations (OMO), Exchange Rate management.\n   - Fiscal Policy: Direct/Indirect Taxes (Income Tax, VAT, Customs Duty), Public Expenditure, Subsidies, Government Borrowing.\n\n3. Core Synergy:\n   Price stability and sustainable GDP growth require tight coordination — e.g., when Bangladesh Bank raises interest rates to curb inflation, the Finance Ministry must simultaneously cut unnecessary tariff barriers and monitor supply chains."
+        }
+      ]
+    }
+  ]
+}

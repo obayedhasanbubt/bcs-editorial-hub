@@ -47,7 +47,7 @@
           <span>🏛</span> Exam Tracks &amp; Patterns <span class="badge">7</span>
         </button>
         <button class="nav-item" data-view="subject-care">
-          <span>📖</span> Subject Care (EEE/BCS/IT) <span class="badge" id="navSubjectCount">5</span>
+          <span>📖</span> Subject Care (EEE/BCS/IT) <span class="badge" id="navSubjectCount">15</span>
         </button>
         <button class="nav-item" data-view="job-solution">
           <span>💼</span> Job Solution Banks <span class="badge" id="navBankCount">6</span>
@@ -155,8 +155,8 @@
         <div class="page-container">
           <div class="page-header-row">
             <div>
-              <h2>📚 BCS Word Master (10th–Recent BCS &amp; Editorial Vocabulary)</h2>
-              <p class="muted bn-text">প্রতিটি শব্দের বাংলা অর্থ, বাংলা উচ্চারণ + অডিও (🔊), Synonym, Antonym, বিসিএস রেফারেন্স ও উদাহরণ।</p>
+              <h2>📚 Complete Vocabulary Master (BCS • Oxford C1/C2 • Cambridge IELTS • IBA/BB)</h2>
+              <p class="muted bn-text">প্রতিটি শব্দের বাংলা অর্থ, বাংলা উচ্চারণ + অডিও (🔊), Synonym, Antonym, পরীক্ষার উৎস ও উদাহরণ।</p>
             </div>
             <div class="row-gap">
               <div class="quick-lookup-box">
@@ -169,10 +169,14 @@
 
           <div class="row-gap" style="margin-bottom:16px; justify-content:space-between;">
             <div class="chip-group" id="vocabModeTabs">
-              <button class="chip active" data-vmode="all">📚 All BCS &amp; Editorial Words (<span id="allDictCount">0</span>)</button>
-              <button class="chip" data-vmode="saved">⭐ My Saved Word Bank (<span id="savedDictCount">0</span>)</button>
+              <button class="chip active" data-vmode="all">📚 All Words (<span id="allDictCount">0</span>)</button>
+              <button class="chip" data-vmode="bcs">🏛 BCS</button>
+              <button class="chip" data-vmode="ielts">🎓 IELTS / Cambridge</button>
+              <button class="chip" data-vmode="oxford">📘 Oxford C1/C2</button>
+              <button class="chip" data-vmode="bank">🏦 Bank / IBA / GRE</button>
+              <button class="chip" data-vmode="saved">⭐ My Saved (<span id="savedDictCount">0</span>)</button>
             </div>
-            <input type="text" id="vocabSearchInput" class="text-input" style="max-width:300px;" placeholder="Search word, বাংলা অর্থ, or 38th/45th BCS..." />
+            <input type="text" id="vocabSearchInput" class="text-input" style="max-width:280px;" placeholder="Search word, বাংলা অর্থ, IELTS, Oxford..." />
           </div>
 
           <div id="flashcardStage" class="flashcard-stage hidden"></div>

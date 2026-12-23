@@ -1,0 +1,75 @@
+{
+  "id": "it-dbms-networks",
+  "name": "DBMS & SQL + Computer Networks & Cyber Security",
+  "group": "IT & CSE Core",
+  "textbookRef": "Database System Concepts (Silberschatz) • Computer Networking (Kurose & Ross) • Data Communications (Forouzan)",
+  "examWeight": "BB AP & Combined Bank Officer (IT): 35–40% (SQL + Subnetting are GUARANTEED Written Questions!)",
+  "topics": [
+    {
+      "id": "dbms-sql-norm",
+      "title": "1. DBMS, SQL Queries (Joins & Subqueries), Normalization (1NF–BCNF) & ACID",
+      "textbook": "Silberschatz Ch. 3, 7, 14",
+      "basicsBn": "Bank IT লিখিত পরীক্ষায় SQL Query প্রায় ১০০% নিশ্চিত আসে। মূল নিয়ম: SELECT → FROM → JOIN → WHERE (রৌ ফিল্টার) → GROUP BY → HAVING (গ্রুপ ফিল্টার) → ORDER BY। Normalization করা হয় ডেটা রিডানড্যান্সি (ডুপ্লিকেসি) ও Update/Insert/Delete Anomaly দূর করতে: 1NF = প্রতিটি সেলে অ্যাটমিক (একক) মান, 2NF = Partial Dependency দূর করা, 3NF = Transitive Dependency দূর করা। আর ব্যাংকিং ট্রানজ্যাকশনের প্রাণ হলো ACID প্রপার্টি!",
+      "formulas": [
+        { "name": "SQL Execution Order", "eq": "FROM → JOIN → WHERE → GROUP BY → HAVING → SELECT → DISTINCT → ORDER BY → LIMIT" },
+        { "name": "SQL Command Categories", "eq": "DDL: CREATE, ALTER, DROP, TRUNCATE (Auto-commit!)\nDML: SELECT, INSERT, UPDATE, DELETE\nDCL: GRANT, REVOKE\nTCL: COMMIT, ROLLBACK, SAVEPOINT" },
+        { "name": "Normalization Rules", "eq": "1NF: Atomic values (no repeating groups)\n2NF: 1NF + No Partial Dependency on composite key\n3NF: 2NF + No Transitive Dependency (A → B → C)\nBCNF: Every determinant is a Candidate Key" },
+        { "name": "ACID Transaction Properties", "eq": "A = Atomicity (All or Nothing)\nC = Consistency (Valid DB state)\nI = Isolation (Concurrent tx don't interfere)\nD = Durability (Committed data survives crash)" }
+      ],
+      "setterTraps": [
+        "BUET / BIBM Trap #1 (DELETE vs TRUNCATE vs DROP): DELETE হলো DML (WHERE ক্লজ দেওয়া যায়, Rollback করা যায়); TRUNCATE হলো DDL (পুরো টেবিলের সব রৌ দ্রুত মুছে দেয়, WHERE দেওয়া যায় না); DROP টেবিলের স্ট্রাকচারসহ পুরোটা মুছে দেয়!",
+        "Bank IT Trap #2 (2nd Highest Salary SQL): ব্যাংক IT পরীক্ষায় '2nd highest salary' প্রায় প্রতি বছর আসে — `SELECT MAX(salary) FROM emp WHERE salary < (SELECT MAX(salary) FROM emp);` মুখস্থ রাখুন!",
+        "DBMS Trap #3 (Primary Key vs Unique Key): টেবিলে Primary Key মাত্র ১টি থাকে এবং NULL হতে পারে না; Unique Key একাধিক থাকতে পারে এবং সাধারণত NULL অনুমোদন করে।"
+      ],
+      "uncommonFramework": "যেকোনো SQL Written প্রশ্ন পেলে আগে টেবিলের Primary Key ও Foreign Key চিহ্নিত করুন → দুটি টেবিল থাকলে INNER/LEFT JOIN লিখুন → অ্যাগ্রিগেট (SUM/COUNT/AVG) থাকলে GROUP BY দিন → অ্যাগ্রিগেটের শর্ত হলে WHERE-এর বদলে HAVING দিন!",
+      "mcqs": [
+        { "q": "Which SQL query correctly returns the SECOND highest salary from table `Employee(id, name, salary)`?", "options": ["SELECT MAX(salary) FROM Employee;", "SELECT MAX(salary) FROM Employee WHERE salary < (SELECT MAX(salary) FROM Employee);", "SELECT MIN(salary) FROM Employee;", "SELECT salary FROM Employee GROUP BY salary;"], "ans": 1, "examTag": "BB AP / Combined Bank IT", "exp": "The inner subquery finds the maximum salary, and the outer query finds the maximum salary strictly less than that — which is guaranteed to be the 2nd highest even with duplicates!" },
+        { "q": "Which SQL command is a DDL command that removes all rows from a table without logging individual row deletions and cannot use a WHERE clause?", "options": ["DELETE", "TRUNCATE", "REMOVE", "ROLLBACK"], "ans": 1, "examTag": "BIBM / BUET CSE", "exp": "TRUNCATE is a DDL command that deallocates data pages quickly without a WHERE clause. DELETE is DML and supports WHERE." },
+        { "q": "A relation in 2NF with NO transitive dependency between non-key attributes is guaranteed to be in:", "options": ["1NF", "2NF only", "3NF", "4NF"], "ans": 2, "examTag": "BB AP / BCS ICT", "exp": "Definition of 3NF: Relation is in 2NF AND no non-prime attribute is transitively dependent on a candidate key." },
+        { "q": "In database transactions, ensuring that a fund transfer either completes BOTH debit and credit or rolls back completely represents which ACID property?", "options": ["Atomicity", "Consistency", "Isolation", "Durability"], "ans": 0, "examTag": "Bank Officer IT / BB AP", "exp": "Atomicity enforces the 'all-or-nothing' rule: if credit fails after debit, the entire transaction is rolled back." },
+        { "q": "Which JOIN returns ALL rows from the left table and matched rows from the right table (filling NULL where no match exists)?", "options": ["INNER JOIN", "LEFT OUTER JOIN", "RIGHT OUTER JOIN", "CROSS JOIN"], "ans": 1, "examTag": "Bank IT / BIBM", "exp": "LEFT OUTER JOIN preserves every record from the left table regardless of whether a matching record exists in the right table." },
+        { "q": "In SQL, `WHERE` vs `HAVING`: which statement is TRUE?", "options": ["WHERE filters groups; HAVING filters rows", "WHERE filters rows before GROUP BY; HAVING filters groups after GROUP BY", "Both are identical", "HAVING cannot use COUNT()"], "ans": 1, "examTag": "BUET CSE / BB AP", "exp": "WHERE operates on raw rows before aggregation; HAVING operates on aggregated groups after GROUP BY." }
+      ],
+      "written": [
+        {
+          "title": "BB AP / Combined Bank IT Classic Written — Multi-Table SQL Queries",
+          "question": "Given tables:\n  Department(dept_id, dept_name)\n  Employee(emp_id, emp_name, dept_id, salary)\nWrite SQL queries to:\n(a) Show each department name and its average salary for departments having average salary > 50,000.\n(b) Find employees earning more than the overall average salary.",
+          "solution": "(a) Department-wise Average Salary > 50,000:\n\nSELECT d.dept_name, AVG(e.salary) AS avg_salary\nFROM Department d\nINNER JOIN Employee e ON d.dept_id = e.dept_id\nGROUP BY d.dept_id, d.dept_name\nHAVING AVG(e.salary) > 50000\nORDER BY avg_salary DESC;\n\n(b) Employees Earning Above Overall Average:\n\nSELECT emp_name, salary\nFROM Employee\nWHERE salary > (SELECT AVG(salary) FROM Employee);"
+        }
+      ]
+    },
+    {
+      "id": "networks-subnetting-security",
+      "title": "2. OSI / TCP-IP Model, IPv4 CIDR Subnetting Math & Cyber Security",
+      "textbook": "Kurose & Ross Ch. 1–4, 8 • Behrouz Forouzan",
+      "basicsBn": "নেটওয়ার্কিংয়ে OSI মডেলের ৭টি স্তর (Physical → Data Link → Network → Transport → Session → Presentation → Application) এবং প্রতিটি স্তরের ডিভাইস ও প্রটোকল মুখস্থ রাখা বাধ্যতামূলক। Bank IT ও BUET-এ IPv4 Subnetting (CIDR যেমন /26, /27, /28) থেকে নিখুঁত অঙ্ক আসে। সিকিউরিটিতে Symmetric Encryption (AES/DES — একই কী) বনাম Asymmetric Encryption (RSA — পাবলিক ও প্রাইভেট কী), এবং SQL Injection / DDoS / Phishing-এর পার্থক্য অত্যন্ত গুরুত্বপূর্ণ।",
+      "formulas": [
+        { "name": "OSI 7 Layers (Bottom to Top)", "eq": "L1 Physical (Hub/Cable, Bits)\nL2 Data Link (Switch/Bridge, Frames, MAC)\nL3 Network (Router, Packets, IP/ICMP)\nL4 Transport (TCP/UDP, Segments, Ports)\nL5 Session | L6 Presentation (SSL/TLS) | L7 Application (HTTP/DNS/SMTP)" },
+        { "name": "IPv4 CIDR Subnetting Formulas", "eq": "Host Bits h = 32 - Prefix\nTotal IPs per Subnet = 2^h\nUsable Hosts per Subnet = 2^h - 2\nBlock Size (Jump) = 256 - Last Non-Zero Mask Octet" },
+        { "name": "Well-Known TCP/UDP Ports", "eq": "FTP: 20/21 | SSH: 22 | Telnet: 23 | SMTP: 25 | DNS: 53\nHTTP: 80 | POP3: 110 | IMAP: 143 | HTTPS: 443 | RDP: 3389" },
+        { "name": "Private IPv4 Ranges (RFC 1918)", "eq": "Class A: 10.0.0.0 – 10.255.255.255 (/8)\nClass B: 172.16.0.0 – 172.31.255.255 (/12)\nClass C: 192.168.0.0 – 192.168.255.255 (/16)" }
+      ],
+      "setterTraps": [
+        "BUET Trap #1 (Switch vs Router): Layer-2 Switch MAC অ্যাড্রেস দেখে ফ্রেম ফরওয়ার্ড করে (Broadcast Domain ভাগ করে না, Collision Domain ভাগ করে); Router IP দেখে প্যাকেট রাউট করে এবং Broadcast Domain ভাগ করে!",
+        "Bank IT Trap #2 (TCP vs UDP): TCP = Connection-oriented, Reliable (3-way handshake: SYN → SYN-ACK → ACK); UDP = Connectionless, Fast (DNS, VoIP, Video Streaming)।",
+        "Security Trap #3 (Hashing vs Encryption): Hashing (SHA-256, bcrypt) একমুখী (One-way — ডিক্রিপ্ট করা যায় না, পাসওয়ার্ড স্টোরে ব্যবহৃত); Encryption (AES, RSA) দ্বিমুখী (কী দিয়ে ডিক্রিপ্ট করা যায়)!"
+      ],
+      "uncommonFramework": "যেকোনো IPv4 Subnetting অঙ্ক ৪ লাইনে শেষ করুন:\n১) Host bits h = 32 - CIDR\n২) Block Size = 2^h (বা 256 - subnet octet)\n৩) Network ID = Block Size-এর গুণিতক যা IP-এর ঠিক নিচে\n৪) Broadcast ID = Next Network ID - 1; Usable Range = (Net+1) থেকে (Broadcast-1)!",
+      "mcqs": [
+        { "q": "What is the subnet mask and number of usable host IP addresses for a `/27` IPv4 network?", "options": ["255.255.255.192 and 62 hosts", "255.255.255.224 and 30 hosts", "255.255.255.240 and 14 hosts", "255.255.255.128 and 126 hosts"], "ans": 1, "examTag": "BB AP / BUET CSE", "exp": "Step 1: /27 means 24 + 3 = 27 network bits.\nStep 2: 3 bits in 4th octet = 128 + 64 + 32 = 224 → Mask = 255.255.255.224.\nStep 3: Host bits h = 32 - 27 = 5.\nStep 4: Usable hosts = 2⁵ - 2 = 32 - 2 = 30." },
+        { "q": "Which standard TCP port numbers are used by SSH, HTTP, and HTTPS respectively?", "options": ["21, 80, 443", "22, 80, 443", "23, 8080, 443", "25, 53, 80"], "ans": 1, "examTag": "Bank IT / BCS ICT", "exp": "SSH = 22 (secure shell), HTTP = 80, HTTPS = 443. (FTP = 21, Telnet = 23, SMTP = 25, DNS = 53)." },
+        { "q": "The TCP 3-way handshake sequence to establish a reliable connection is:", "options": ["ACK → SYN → FIN", "SYN → SYN-ACK → ACK", "SYN → ACK → FIN", "REQ → RES → ACK"], "ans": 1, "examTag": "BUET / BTCL IT", "exp": "Client sends SYN → Server replies SYN-ACK → Client confirms with ACK." },
+        { "q": "Which of the following is an Asymmetric (Public-Key) cryptographic algorithm?", "options": ["AES", "DES", "RSA", "SHA-256"], "ans": 2, "examTag": "BB AP / Cyber Security", "exp": "RSA uses a Public/Private key pair (Asymmetric). AES and DES are Symmetric; SHA-256 is a one-way cryptographic Hash function." },
+        { "q": "What is the network address of the host IP `192.168.10.75/26`?", "options": ["192.168.10.0", "192.168.10.64", "192.168.10.128", "192.168.10.32"], "ans": 1, "examTag": "BUET CSE / BB AP", "exp": "Step 1: /26 → h = 32 - 26 = 6 → Block size = 2⁶ = 64.\nStep 2: Subnets are .0, .64, .128, .192.\nStep 3: 75 falls between 64 and 127.\nAnswer: Network Address = 192.168.10.64." },
+        { "q": "Which security attack injects malicious SQL statements via unvalidated user input fields?", "options": ["DDoS", "SQL Injection", "ARP Spoofing", "Man-in-the-Middle"], "ans": 1, "examTag": "Bank Officer IT / BCS ICT", "exp": "SQL Injection manipulates backend SQL queries; prevented using Parameterized Queries (Prepared Statements)." }
+      ],
+      "written": [
+        {
+          "title": "BUET / BB AP Guaranteed Written — Complete IPv4 Subnetting Breakdown",
+          "question": "Given the IP address `192.168.1.100/27`, find:\n(a) Subnet Mask\n(b) Network Address\n(c) Broadcast Address\n(d) First & Last Usable Host IP\n(e) Total Usable Hosts",
+          "solution": "Given IP: 192.168.1.100/27\n\nStep 1 (Subnet Mask):\n  /27 = 24 + 3 bits in the 4th octet.\n  4th octet = 11100000₂ = 128 + 64 + 32 = 224.\n  Subnet Mask = 255.255.255.224\n\nStep 2 (Block Size / Subnet Jump):\n  Host bits h = 32 - 27 = 5\n  Block Size = 2⁵ = 32  (or 256 - 224 = 32)\n  Subnet ranges: 0–31, 32–63, 64–95, 96–127, ...\n\nStep 3 (Locate 100):\n  100 lies in the block 96 to 127.\n\nStep 4 (Final Values):\n  (a) Subnet Mask       = 255.255.255.224\n  (b) Network Address   = 192.168.1.96\n  (c) Broadcast Address = 192.168.1.127\n  (d) Usable Host Range = 192.168.1.97 to 192.168.1.126\n  (e) Usable Hosts      = 2⁵ - 2 = 30 hosts"
+        }
+      ]
+    }
+  ]
+}

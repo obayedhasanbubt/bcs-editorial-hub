@@ -909,9 +909,19 @@ function renderCurrentAffairs() {
 function renderVocabBank() {
   const grid = $('#vocabBankGrid');
   const savedSet = new Set((state.userState.vocabBank || []).map(v => v.word.toLowerCase()));
-  const sourceList = state.vocabTabMode === 'saved'
+  let sourceList = state.vocabTabMode === 'saved'
     ? (state.userState.vocabBank || [])
     : Object.values(state.dictionary || {});
+
+  if (state.vocabTabMode === 'bcs') {
+    sourceList = sourceList.filter(v => /bcs|editorial/i.test(v.bcsRef || ''));
+  } else if (state.vocabTabMode === 'ielts') {
+    sourceList = sourceList.filter(v => /ielts|cambridge/i.test(v.bcsRef || ''));
+  } else if (state.vocabTabMode === 'oxford') {
+    sourceList = sourceList.filter(v => /oxford/i.test(v.bcsRef || ''));
+  } else if (state.vocabTabMode === 'bank') {
+    sourceList = sourceList.filter(v => /bank|bb|iba|gre|economist|tbs/i.test(v.bcsRef || ''));
+  }
 
   const q = state.vocabSearchQuery.toLowerCase();
   const filtered = sourceList.filter(v => {
