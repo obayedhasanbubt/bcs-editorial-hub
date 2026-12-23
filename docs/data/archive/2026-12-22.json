@@ -1,0 +1,493 @@
+[
+  {
+    "id": "dhaka-tribune-df028adca4",
+    "date": "2026-12-22",
+    "newspaperId": "dhaka-tribune",
+    "newspaper": "Dhaka Tribune",
+    "shortName": "Dhaka Tribune",
+    "region": "BD English",
+    "language": "en",
+    "section": "Editorial & Op-Ed",
+    "accent": "#b91c1c",
+    "paywall": false,
+    "title": "Cybersecurity needs to be fortified before the next attack - Dhaka Tribune",
+    "author": "Editorial Desk",
+    "publishedAt": "Tue, 22 Dec 2026 04:29:32 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSDZFcjdyZEV3RFhxWFVXbkYzT1lxNWllUkxVTFBYMnVfZTJQVGcwSWNyQ2NoMVFDUDh3QzVNczdzUUllWEUxWTk4cU1xNHM0SGNLWmxWVWNQWnYtRW9uWVpuUlVoQ1lrYkhlVE9QcURKdlpFZG5wTGRmMkRUeDRpSXdWRzJHb3g0T0REQXNhQTRMQWtZVk1SbHJKNnZhaWZlY0HSAacBQVVfeXFMTlk1UDU0MnNQc0R2RmRYTjJKaEpZc2RIMm5WVDZDa1BQbHY2czZwaTdpcjhqTG9qUURXZlVWYm04WDVjWHNEM21TTHptcFBVYld6dTZETWhVV3BqZ3hDbXJHNzRZSXExVlcxUkJQSkw3eVNwZGYxNENjRVFOTDN4cWdrSDhWcHJJamFfcmNCQXdDY3hmSVNSejFER0xoZnhSbzN0SFZwcEE?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Cybersecurity needs to be fortified before the next attack Dhaka Tribune",
+        "bn": "ঢাকা ট্রিবিউন পরবর্তী হামলার আগে সাইবার নিরাপত্তা জোরদার করতে হবে"
+      }
+    ],
+    "bcsTags": [
+      "Science & ICT",
+      "Bangladesh Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Cybersecurity needs to be fortified before the next attack Dhaka Tribune"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (Dhaka Tribune): \"Cybersecurity needs to be fortified before the next attack - Dhaka Tribune\" — এই সম্পাদকীয়টি বিসিএস-এর Science & ICT, Bangladesh Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "Cybersecurity needs to be fortified before the next attack - Dhaka Tribune."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "Cybersecurity needs to be fortified before the next attack Dhaka Tribune"
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Cybersecurity needs to be fortified before the next attack - Dhaka Tribune\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Dhaka Tribune highlighting urgent reforms related to Science & ICT."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Cybersecurity needs to be fortified before the next attack - Dhaka Tribune\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Cybersecurity needs to be fortified before the next attack Dhaka Tribune",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "financial-express-f5cf7a71b9",
+    "date": "2026-12-22",
+    "newspaperId": "financial-express",
+    "newspaper": "The Financial Express",
+    "shortName": "Financial Express",
+    "region": "BD English",
+    "language": "en",
+    "section": "Views & Editorial",
+    "accent": "#0369a1",
+    "paywall": false,
+    "title": "Bangladesh's banks need a broader health check - The Financial Express",
+    "author": "Editorial Desk",
+    "publishedAt": "Mon, 21 Dec 2026 18:04:09 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVjlRTVJObFNMOVdCTVNZOVZFQzdTRzBHWVpBbkNpZ2ttOUtPSEUzM0NxR2NrcVJhcnZZYVJMaFRFRnRkQ1RFbkV4bkFkLVRvNDhXQzhRYTFac0ZZbE1MSzlpMnZNbUdiejV2aXpUODV4RDFPMWZVa3p6N1A0WHQtQzlkMEN6U3V4dzZXYzVsbE9XX0hXTFd2Z0EyYjFXSFdSMUpMS0k0Q2U4dUVTR2J2NtIBvAFBVV95cUxOMlRzNllzMEhZSFRiQVh6QzBOWGxNQzk4eUhsWWJVaG5iQlBQcUROblM1bEZQc1dtWDZEbDZKQUZmTEFWMHg5czJlTllJTXl0QmtRVEs2Q0hjRzlYOFBsM3pQSjFSUFJjRVRMOHBXSDY4Wm1BZ1ZWUHo5RzdfVFNhUVJCazgtNHUwUlBoZ2pZcWFqdlJKSm9Da3UyQWQtVFFJMVR0cXpWU1RTaTJNZHVROEMzRDhSblFqTXJMNw?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Bangladesh's banks need a broader health check The Financial Express",
+        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+      }
+    ],
+    "bcsTags": [
+      "Economy & Banking",
+      "Society & Education",
+      "Bangladesh Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Bangladesh's banks need a broader health check The Financial Express"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Financial Express): \"Bangladesh's banks need a broader health check - The Financial Express\" — এই সম্পাদকীয়টি বিসিএস-এর Economy & Banking, Society & Education, Bangladesh Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Bangladesh's banks need a broader health check - The Financial Express\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Financial Express highlighting urgent reforms related to Economy & Banking."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Bangladesh's banks need a broader health check - The Financial Express\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Bangladesh's banks need a broader health check The Financial Express",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "guardian-opinion-8df13be10b",
+    "date": "2026-12-22",
+    "newspaperId": "guardian-opinion",
+    "newspaper": "The Guardian (UK)",
+    "shortName": "The Guardian",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinion & Editorial",
+    "accent": "#052962",
+    "paywall": false,
+    "title": "As a former BBC boss, take it from me: a move from London won’t solve its problems | Roger Mosey",
+    "author": "Roger Mosey",
+    "publishedAt": "Tue, 22 Dec 2026 16:00:07 GMT",
+    "sourceUrl": "https://www.theguardian.com/commentisfree/2026/dec/22/bbc-news-uk-move-london-broadcaster-director-general",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Of course the BBC should reflect the UK’s regions. But to be more representative, it could try a director general who’s not a white man",
+        "bn": "অবশ্যই বিবিসিকে যুক্তরাজ্যের অঞ্চলগুলি প্রতিফলিত করা উচিত। তবে আরও প্রতিনিধিত্ব করার জন্য, এটি একজন মহাপরিচালককে চেষ্টা করতে পারে যিনি একজন সাদা মানুষ নন"
+      },
+      {
+        "original": "Roger Mosey is a former head of TV news at the BBC",
+        "bn": "রজার মোসি বিবিসির টিভি সংবাদের প্রাক্তন প্রধান"
+      },
+      {
+        "original": "The mayor of the West Midlands, Richard Parker, says he will fight “tooth and nail” to get the BBC based in Birmingham. In Greater Manchester, the corporation’s substantial presence in Salford makes it the location that others must beat; and we have no word yet on whether mayor Sadiq Khan will chain himself to Broadcasting House to stop the director general and his team leaving London. But the government’s white paper, published on 16 December , says that is what will happen: the BBC will be “required” to base its HQ outside London – so that it is “closer to audiences everywhere and delivers better for all of us”.",
+        "bn": "ওয়েস্ট মিডল্যান্ডসের মেয়র রিচার্ড পার্কার বলেছেন যে তিনি বার্মিংহামে অবস্থিত বিবিসি পেতে \"দাঁত ও পেরেকের\" লড়াই করবেন। গ্রেটার ম্যানচেস্টারে, স্যালফোর্ডে কর্পোরেশনের উল্লেখযোগ্য উপস্থিতি এটিকে এমন অবস্থানে পরিণত করে যা অন্যদের অবশ্যই হারাতে হবে; এবং মেয়র সাদিক খান মহাপরিচালক এবং তার দলকে লন্ডন ত্যাগ করতে বাধা দেওয়ার জন্য ব্রডকাস্টিং হাউসে নিজেকে চেইন করবেন কিনা সে বিষয়ে আমাদের এখনও কোনও কথা নেই। কিন্তু 16 ডিসেম্বর প্রকাশিত সরকারের শ্বেতপত্রে বলা হয়েছে যে এটিই ঘটবে: বিবিসিকে লন্ডনের বাইরে তার সদর দপ্তর স্থাপন করার জন্য \"প্রয়োজনীয়\" হবে - যাতে এটি \"সর্বত্র দর্শকদের কাছাকাছি থাকে এবং আমাদের সবার জন্য আরও ভাল বিতরণ করে\"।"
+      },
+      {
+        "original": "As the BBC’s director of sport in the 2000s, I was responsible for preparing the move of my department to Salford; and I grew up across the Pennines in Bradford, so I have faith in the north of England. I believe the government is right to want the BBC to reflect better the nations and regions of the UK. But in a white paper that shows all the signs of being compiled in a rush, with an unproven funding mechanism and a torrent of half-formed ideas, this is one of the least attractive proposals.",
+        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Of course the BBC should reflect the UK’s regions.",
+      "But to be more representative, it could try a director general who’s not a white man Roger Mosey is a former head of TV news at the BBC The mayor of the West Midlands, Richard Parker, says he will fight “tooth and nail” to get the BBC based in Birmingham.",
+      "In Greater Manchester, the corporation’s substantial presence in Salford makes it the location that others must beat; and we have no word yet on whether mayor Sadiq Khan will chain himself to Broadcasting House to stop the director general and his team leaving London."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Guardian (UK)): \"As a former BBC boss, take it from me: a move from London won’t solve its problems | Roger Mosey\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "But in a white paper that shows all the signs of being compiled in a rush, with an unproven funding mechanism and a torrent of half-formed ideas, this is one of the least attractive proposals."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"As a former BBC boss, take it from me: a move from London won’t solve its problems | Roger Mosey\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Guardian (UK) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"As a former BBC boss, take it from me: a move from London won’t solve its problems | Roger Mosey\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Of course the BBC should reflect the UK’s regions. But to be more representative, it could try a director general who’s not a white man",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "guardian-opinion-bc6ff9d95c",
+    "date": "2026-12-22",
+    "newspaperId": "guardian-opinion",
+    "newspaper": "The Guardian (UK)",
+    "shortName": "The Guardian",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinion & Editorial",
+    "accent": "#052962",
+    "paywall": false,
+    "title": "Poultry farms keep offering me a tour and then chickening out. We know what they don’t want me to see, don’t we? | George Monbiot",
+    "author": "George Monbiot",
+    "publishedAt": "Tue, 22 Dec 2026 12:00:04 GMT",
+    "sourceUrl": "https://www.theguardian.com/commentisfree/2026/dec/22/tour-poultry-farm-chicken-sustainable-environment",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "If their methods are so sustainable, what do they have to hide from journalists like me? ‘What you can’t see, don’t eat’ – that seems apt advice to me",
+        "bn": "তাদের পদ্ধতি যদি এতই টেকসই হয়, তাহলে আমার মতো সাংবাদিকদের থেকে তাদের লুকানোর কী আছে? 'আপনি যা দেখতে পাচ্ছেন না, খাবেন না' - এটি আমার কাছে উপযুক্ত পরামর্শ বলে মনে হয়"
+      },
+      {
+        "original": "It was as surprising as it was welcome. On 28 July, the head of poultry at the National Farmers’ Union (NFU), Will Raw, wrote to the Guardian , objecting to an article of mine about industrial chicken farms. He said it was unfair of me to describe the massive steel barns in which tens of thousands of birds are kept as “factories”, insisting that “British poultry farmers are continuing to support sustainability”. Then came the surprise: “If Mr Monbiot wants to be part of the solution, he should come out with me and visit one of our farms, where he will see that British poultry farmers remain fully committed to playing their part.”",
+        "bn": "এটা যেমন আশ্চর্যজনক ছিল, তেমনি স্বাগত জানানো হয়েছিল। 28 জুলাই, ন্যাশনাল ফার্মার্স ইউনিয়ন (NFU) এর পোল্ট্রি প্রধান, উইল র, গার্ডিয়ানকে লিখেছেন, শিল্প মুরগির খামার সম্পর্কে আমার একটি নিবন্ধে আপত্তি জানিয়ে। তিনি বলেছিলেন যে বিশাল স্টিলের শস্যাগারগুলিকে বর্ণনা করা আমার পক্ষে অন্যায় ছিল যেখানে হাজার হাজার পাখিকে \"কারখানা\" হিসাবে রাখা হয়, জোর দিয়ে যে \"ব্রিটিশ পোল্ট্রি খামারিরা স্থায়িত্ব সমর্থন করে চলেছে\"। তারপরে অবাক হয়ে গেল: \"যদি মিঃ মনবিওট সমাধানের অংশ হতে চান, তবে তার উচিত আমার সাথে বের হওয়া এবং আমাদের একটি খামার পরিদর্শন করা, যেখানে তিনি দেখতে পাবেন যে ব্রিটিশ পোল্ট্রি খামারিরা তাদের ভূমিকা পালন করতে সম্পূর্ণভাবে প্রতিশ্রুতিবদ্ধ।\""
+      },
+      {
+        "original": "Yes! I want to be part of the solution! I’ve been hoping to visit a chicken factory for years. Livestock farmers often complain that people know nothing about their business: if only we understood how our food is produced, we would be more sympathetic. I believe it’s the other way round: if we understood what’s really involved in providing us with meat, milk and eggs, we might want nothing more to do with it. Try to test their proposition, and what do you get? Told to sod off.",
+        "bn": "হ্যাঁ! আমি সমাধানের অংশ হতে চাই! আমি কয়েক বছর ধরে একটি মুরগির কারখানা দেখার আশা করছি। প্রাণিসম্পদ কৃষকরা প্রায়ই অভিযোগ করে যে লোকেরা তাদের ব্যবসা সম্পর্কে কিছুই জানে না: যদি আমরা বুঝতে পারি যে আমাদের খাদ্য কীভাবে উত্পাদিত হয় তবে আমরা আরও সহানুভূতিশীল হব। আমি বিশ্বাস করি এটি অন্যভাবে: যদি আমরা বুঝতে পারি যে আমাদের মাংস, দুধ এবং ডিম সরবরাহ করার সাথে আসলে কী জড়িত, আমরা এর সাথে আর কিছু করতে চাই না। তাদের প্রস্তাব পরীক্ষা করার চেষ্টা করুন, এবং আপনি কি পেতে? বন্ধ করতে বলেছে।"
+      },
+      {
+        "original": "George Monbiot is a Guardian columnist",
+        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+      }
+    ],
+    "bcsTags": [
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "If their methods are so sustainable, what do they have to hide from journalists like me?",
+      "‘What you can’t see, don’t eat’ – that seems apt advice to me It was as surprising as it was welcome.",
+      "On 28 July, the head of poultry at the National Farmers’ Union (NFU), Will Raw, wrote to the Guardian , objecting to an article of mine about industrial chicken farms."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Guardian (UK)): \"Poultry farms keep offering me a tour and then chickening out. We know what they don’t want me to see, don’t we? | George Monbiot\" — এই সম্পাদকীয়টি বিসিএস-এর International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "On 28 July, the head of poultry at the National Farmers’ Union (NFU), Will Raw, wrote to the Guardian , objecting to an article of mine about industrial chicken farms."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "He said it was unfair of me to describe the massive steel barns in which tens of thousands of birds are kept as “factories”, insisting that “British poultry farmers are continuing to support sustainability”."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "Livestock farmers often complain that people know nothing about their business: if only we understood how our food is produced, we would be more sympathetic."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "I believe it’s the other way round: if we understood what’s really involved in providing us with meat, milk and eggs, we might want nothing more to do with it."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Poultry farms keep offering me a tour and then chickening out. We know what they don’t want me to see, don’t we? | George Monbiot\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Guardian (UK) highlighting urgent reforms related to International Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Poultry farms keep offering me a tour and then chickening out. We know what they don’t want me to see, don’t we? | George Monbiot\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "If their methods are so sustainable, what do they have to hide from journalists like me? ‘What you can’t see, don’t eat’ – that seems apt advice to me",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "seed-tbs-inflation-2026",
+    "date": "2026-12-22",
+    "newspaperId": "tbs-thoughts",
+    "newspaper": "The Business Standard",
+    "shortName": "TBS",
+    "region": "BD English",
+    "language": "en",
+    "section": "Thoughts & Economy",
+    "accent": "#0f766e",
+    "paywall": false,
+    "title": "Taming Food Inflation: Why Monetary Tightening Alone Cannot Fix Broken Supply Chains",
+    "author": "TBS Policy Desk",
+    "publishedAt": "2026-12-22T08:00:00+06:00",
+    "sourceUrl": "https://www.tbsnews.net/thoughts",
+    "readingMinutes": 3,
+    "isLiveFetched": false,
+    "isDeepAiAnalyzed": true,
+    "bcsTags": [
+      "Economy & Banking",
+      "Bangladesh Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "paragraphs": [
+      {
+        "original": "Raising policy interest rates is the textbook monetary response to inflation, yet kitchen-market prices across Bangladesh often defy conventional theory. When middlemen syndicates, inadequate cold-storage facilities, and highway extortion inflate farm-to-fork transport costs, contractionary monetary policy has limited efficacy on perishable food items.",
+        "bn": "মুদ্রাস্ফীতি নিয়ন্ত্রণে নীতি সুদহার বৃদ্ধি একটি প্রচলিত মুদ্রানীতিগত পদক্ষেপ, তবুও বাংলাদেশের কাঁচাবাজারের দর প্রায়ই প্রচলিত অর্থনৈতিক তত্ত্ব মানে না। যখন মধ্যস্বত্বভোগী সিন্ডিকেট, অপর্যাপ্ত হিমাগার সুবিধা এবং মহাসড়কে চাঁদাবাজি কৃষকের মাঠ থেকে ভোক্তার পাত পর্যন্ত পরিবহন ব্যয় বাড়িয়ে দেয়, তখন সংকোচনমূলক মুদ্রানীতি পচনশীল খাদ্যপণ্যের দামে সীমিত প্রভাব ফেলে।"
+      },
+      {
+        "original": "A durable solution demands synchronized fiscal and market governance: real-time agricultural production data, competitive wholesale hubs, zero tolerance for transport extortion, and timely tariff adjustments before seasonal shortages strike.",
+        "bn": "একটি টেকসই সমাধানের জন্য সমন্বিত রাজস্ব ও বাজার সুশাসন প্রয়োজন: সঠিক ও তাৎক্ষণিক কৃষি উৎপাদন তথ্য, প্রতিযোগিতামূলক পাইকারি বাজার, পরিবহন চাঁদাবাজির বিরুদ্ধে শূন্য সহনশীলতা এবং মৌসুমি সংকট শুরুর আগেই সময়মতো শুল্ক সমন্বয়।"
+      }
+    ],
+    "summaryBn": [
+      "শুধু সুদহার বাড়িয়ে (সংকোচনমূলক মুদ্রানীতি) বাংলাদেশের খাদ্য মুদ্রাস্ফীতি পুরোপুরি কমানো যায় না।",
+      "মধ্যস্বত্বভোগী সিন্ডিকেট, হিমাগারের অভাব ও পরিবহন চাঁদাবাজি বাজারদর বাড়ার প্রধান সরবরাহ-সংক্রান্ত (Supply-side) কারণ।",
+      "সঠিক কৃষি ডেটা, বাজার মনিটরিং এবং সময়মতো আমদানি শুল্ক সমন্বয় করাই স্থায়ী সমাধান।"
+    ],
+    "summaryEn": [
+      "Contractionary monetary policy (higher policy rates) alone cannot tame supply-driven food inflation.",
+      "Cold-storage shortages, market syndicates, and transport extortion distort farm-to-table pricing.",
+      "Coordinated fiscal tariff adjustments, accurate crop data, and competitive wholesale markets are needed."
+    ],
+    "vocabulary": [
+      {
+        "word": "efficacy",
+        "pos": "noun",
+        "bn": "কার্যকারিতা / ফলপ্রসূতা",
+        "en": "The ability to achieve a desired outcome.",
+        "synonyms": [
+          "effectiveness",
+          "potency",
+          "efficiency"
+        ],
+        "antonyms": [
+          "inefficacy",
+          "futility"
+        ],
+        "example": "The efficacy of market monitoring depends on accurate supply data."
+      },
+      {
+        "word": "fiscal",
+        "pos": "adjective",
+        "bn": "রাজস্ব ও সরকারি ব্যয় সংক্রান্ত",
+        "en": "Relating to government taxation, tariffs, and public budget.",
+        "synonyms": [
+          "budgetary",
+          "financial"
+        ],
+        "antonyms": [
+          "non-financial"
+        ],
+        "example": "Synchronized fiscal and monetary policies stabilize consumer prices."
+      }
+    ],
+    "dataFacts": [
+      {
+        "label": "Two Types of Inflation",
+        "value": "Demand-Pull Inflation (চাহিদাজনিত) vs Cost-Push / Supply-Side Inflation (ব্যয়বৃদ্ধিজনিত)।"
+      },
+      {
+        "label": "Key Policy Tools",
+        "value": "Monetary Policy (Bangladesh Bank: Repo Rate, CRR) vs Fiscal Policy (Ministry of Finance: VAT, Import Duty, Subsidy)."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Bank Job & BCS Focus Writing",
+        "prompt": "Causes of Persistent Food Inflation in Bangladesh and the Limits of Monetary Policy."
+      }
+    ],
+    "translationPractice": {
+      "source": "A durable solution demands synchronized fiscal and market governance: real-time agricultural production data, competitive wholesale hubs, and timely tariff adjustments.",
+      "modelBn": "একটি টেকসই সমাধানের জন্য সমন্বিত রাজস্ব ও বাজার সুশাসন প্রয়োজন: তাৎক্ষণিক কৃষি উৎপাদন তথ্য, প্রতিযোগিতামূলক পাইকারি কেন্দ্র এবং সময়মতো শুল্ক সমন্বয়।"
+    }
+  },
+  {
+    "id": "seed-econ-ai-2026",
+    "date": "2026-12-22",
+    "newspaperId": "economist-leaders",
+    "newspaper": "The Economist",
+    "shortName": "The Economist",
+    "region": "World English",
+    "language": "en",
+    "section": "Leaders (Editorials)",
+    "accent": "#e3120b",
+    "paywall": true,
+    "title": "AI and the Global Workforce: Preparing Developing Economies for the Automation Paradigm Shift",
+    "author": "The Economist Leaders (Summary Digest)",
+    "publishedAt": "2026-12-22T09:00:00Z",
+    "sourceUrl": "https://www.economist.com/leaders",
+    "readingMinutes": 2,
+    "isLiveFetched": false,
+    "isDeepAiAnalyzed": true,
+    "bcsTags": [
+      "Science & ICT",
+      "Economy & Banking",
+      "Society & Education"
+    ],
+    "bcsRelevanceScore": "High",
+    "paragraphs": [
+      {
+        "original": "[Paywalled Source — Legal Study Digest] Artificial intelligence is rapidly reshaping white-collar outsourcing, software services, and industrial productivity worldwide. For labor-abundant economies hoping to capture a demographic dividend, routine clerical and basic coding jobs face unprecedented automation pressure.",
+        "bn": "[পেওয়ালযুক্ত উৎস — লিগ্যাল স্টাডি সারসংক্ষেপ] কৃত্রিম বুদ্ধিমত্তা (AI) বিশ্বজুড়ে দ্রুত আউটসোর্সিং, সফটওয়্যার সেবা এবং শিল্প উৎপাদনশীলতার ধরন বদলে দিচ্ছে। যেসব শ্রমঘন অর্থনীতি জনমিতিক লভ্যাংশ (Demographic Dividend) কাজে লাগাতে চায়, তাদের সাধারণ দাপ্তরিক ও প্রাথমিক কোডিং চাকরিতে নজিরবিহীন অটোমেশন চাপ তৈরি হয়েছে।"
+      },
+      {
+        "original": "Countries that modernize university curricula, expand broadband access, and train workers to collaborate with AI tools rather than compete against them will emerge as winners of the Fourth Industrial Revolution.",
+        "bn": "যেসব দেশ বিশ্ববিদ্যালয়ের পাঠ্যক্রম আধুনিকায়ন করবে, দ্রুতগতির ইন্টারনেট প্রসারিত করবে এবং কর্মীদের AI-এর প্রতিদ্বন্দ্বী নয় বরং সহযোগী হিসেবে কাজ করার প্রশিক্ষণ দেবে, তারাই চতুর্থ শিল্প বিপ্লবের বিজয়ী হিসেবে আবির্ভূত হবে।"
+      }
+    ],
+    "summaryBn": [
+      "কৃত্রিম বুদ্ধিমত্তা (AI) বিশ্বব্যাপী আউটসোর্সিং ও রুটিন অফিস জবগুলোতে বড় পরিবর্তন আনছে।",
+      "বাংলাদেশের মতো তরুণ জনগোষ্ঠী-সমৃদ্ধ (Demographic Dividend) দেশের জন্য শুধু সাধারণ ডিগ্রি নয়, AI-সহায়ক দক্ষতা (Upskilling) জরুরি।",
+      "চতুর্থ শিল্প বিপ্লব (4IR) মোকাবিলায় বিশ্ববিদ্যালয়ের কারিকুলাম সংস্কার ও ডিজিটাল অবকাঠামো গড়ে তুলতে হবে।"
+    ],
+    "summaryEn": [
+      "AI automation is reshaping global outsourcing and white-collar service exports.",
+      "Developing nations must upskill youth to reap their demographic dividend instead of losing routine jobs.",
+      "Curriculum reform and AI-literacy are decisive for winning in the 4IR era."
+    ],
+    "vocabulary": [
+      {
+        "word": "paradigm",
+        "pos": "noun",
+        "bn": "দৃষ্টান্ত / মৌলিক ধারা বা কাঠামো",
+        "en": "A fundamental model or pattern of how things work.",
+        "synonyms": [
+          "framework",
+          "model",
+          "archetype"
+        ],
+        "antonyms": [
+          "anomaly",
+          "exception"
+        ],
+        "example": "AI represents a new paradigm in public service delivery."
+      },
+      {
+        "word": "unprecedented",
+        "pos": "adjective",
+        "bn": "নজিরবিহীন / অভূতপূর্ব",
+        "en": "Never happened or existed before.",
+        "synonyms": [
+          "unparalleled",
+          "extraordinary",
+          "novel"
+        ],
+        "antonyms": [
+          "commonplace",
+          "routine"
+        ],
+        "example": "Generative tools are transforming labor markets at an unprecedented pace."
+      }
+    ],
+    "dataFacts": [
+      {
+        "label": "Demographic Dividend",
+        "value": "Occurs when working-age population (15–64) outnumbers dependents; Bangladesh’s window runs roughly until the late 2030s."
+      },
+      {
+        "label": "4IR Core Pillars",
+        "value": "AI, IoT, Robotics, Quantum Computing, Big Data, Cloud Computing."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "BCS English Essay (50 Marks)",
+        "prompt": "Artificial Intelligence and the Future of Employment in Bangladesh: Threat or Opportunity?"
+      },
+      {
+        "type": "Science & ICT Written",
+        "prompt": "How can Bangladesh leverage AI and Fourth Industrial Revolution technologies in public administration?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Countries that modernize university curricula and train workers to collaborate with AI tools will emerge as winners of the Fourth Industrial Revolution.",
+      "modelBn": "যেসব দেশ বিশ্ববিদ্যালয়ের পাঠ্যক্রম আধুনিকায়ন করবে এবং কর্মীদের কৃত্রিম বুদ্ধিমত্তা (AI) প্রযুক্তির সাথে সমন্বয় করে কাজ করার প্রশিক্ষণ দেবে, তারাই চতুর্থ শিল্প বিপ্লবের বিজয়ী হিসেবে আবির্ভূত হবে।"
+    }
+  }
+]

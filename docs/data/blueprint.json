@@ -1,0 +1,126 @@
+{
+  "overview": {
+    "headline": "কেন ১০ম থেকে সাম্প্রতিক (৪৫তম–৪৭তম+) বিসিএস পর্যন্ত পত্রিকা পড়া গেম-চেঞ্জার?",
+    "subtitle": "বিসিএস-এ প্রিলি, লিখিত (৯০০ নম্বর) এবং ভাইভা (২০০ নম্বর)—মোট ১১০০ নম্বরের মধ্যে সরাসরি ৩৫০+ নম্বর পত্রিকার সম্পাদকীয়, অনুবাদ, ডেটা ও সমসাময়িক বিশ্লেষণ থেকে প্রভাবিত হয়।",
+    "directImpactStats": [
+      {
+        "stage": "Written English (200)",
+        "newspaperShare": "115+ Marks",
+        "details": "Essay (50) + Translation (50) + Letter to Editor (20) + Comprehension/Summary directly mirror Daily Star / Guardian editorials."
+      },
+      {
+        "stage": "Written Bangla (200)",
+        "newspaperShare": "70+ Marks",
+        "details": "প্রবন্ধ (৪০) + সম্পাদকীয়/কাল্পনিক সংলাপ/প্রতিবেদন + ভাবসম্প্রসারণ প্রথম আলো ও বণিক বার্তার কলাম স্টাইল অনুসরণ করে।"
+      },
+      {
+        "stage": "BD & Intl. Affairs (300)",
+        "newspaperShare": "140+ Marks",
+        "details": "সমসাময়িক অর্থনীতি, বাজেট, এলডিসি, ভূ-রাজনীতি, জলবায়ু কূটনীতি ও জাতিসংঘ ইস্যুতে আধুনিক ডেটা ও আর্গুমেন্ট পত্রিকা থেকেই আসে।"
+      },
+      {
+        "stage": "Preli (200) & Viva (200)",
+        "newspaperShare": "30–40 Preli + 60% Viva",
+        "details": "সাম্প্রতিক সূচক, রিপোর্ট, সম্মেলন, ভোকাবুলারি এবং ভাইভা বোর্ডের ৯০% সিচুয়েশনাল/মতামতধর্মী প্রশ্ন আসে দৈনিক পত্রিকা থেকে।"
+      }
+    ]
+  },
+  "eras": [
+    {
+      "era": "১০ম – ২৯তম বিসিএস (Classic Era)",
+      "trend": "তথ্য ও স্থির সাধারণ জ্ঞান নির্ভর, তবে অনুবাদ ও রচনায় দৈনিক পত্রিকার প্রভাব শুরু",
+      "howQuestionsCame": [
+        "ইংরেজি ও বাংলা রচনায় তৎকালীন জাতীয় সমস্যা (জনসংখ্যা, বন্যা, দারিদ্র্য বিমোচন, মুক্তিযুদ্ধ ও গণতন্ত্র) সম্পাদকীয় থেকে আসত।",
+        "প্রিলিতে আন্তর্জাতিক সম্মেলন, জাতিসংঘের মহাসচিব, সার্ক (SAARC) ও বিশ্বব্যাংকের রিপোর্ট সরাসরি পত্রিকার প্রথম ও আন্তর্জাতিক পাতা থেকে আসত।",
+        "English Synonym/Antonym ও Idioms-এর বড় অংশ আসত ইংরেজি দৈনিকের সম্পাদকীয় ভাষা থেকে।"
+      ],
+      "recurringTopics": [
+        "SAARC & Regional Peace",
+        "Poverty Alleviation & Microcredit",
+        "Flood & Disaster Management",
+        "Liberation War & Constitution"
+      ]
+    },
+    {
+      "era": "৩০তম – ৩৯তম বিসিএস (Transition to Analytical Era)",
+      "trend": "সিলেবাস আধুনিকায়ন (৩৫তম বিসিএস থেকে ২০০ নম্বরের প্রিলি ও বিশ্লেষণধর্মী লিখিত)",
+      "howQuestionsCame": [
+        "৩৫তম বিসিএস থেকে ইংরেজি লিখিত পরীক্ষায় সরাসরি \"Letter to the Editor (20 Marks)\" এবং সম্পাদকীয় মানের দীর্ঘ অনুবাদ (২৫+২৫=৫০) বাধ্যতামূলকভাবে গুরুত্ব পায়।",
+        "বাংলাদেশ ও আন্তর্জাতিক বিষয়ক লিখিত প্রশ্নে রোহিঙ্গা সংকট, সমুদ্রসীমা বিজয় (ITLOS/PCA), সুনীল অর্থনীতি (Blue Economy), পদ্মা সেতু ও এসডিজি (SDG) নিয়ে পত্রিকার কলামভিত্তিক বিশ্লেষণ চাওয়া শুরু হয়।",
+        "The Daily Star ও Prothom Alo-এর অর্থনৈতিক ও পরিবেশগত ডেটা ব্যবহারকারীরা লিখিত পরীক্ষায় গড়ের চেয়ে ২০–৪০ নম্বর বেশি পেতে থাকেন।"
+      ],
+      "recurringTopics": [
+        "Rohingya Crisis & Diplomacy",
+        "Blue Economy & Maritime Victory",
+        "SDGs & Vision 2021",
+        "Climate Change & Paris Agreement (COP21)"
+      ]
+    },
+    {
+      "era": "৪০তম – ৪৭তম+ বিসিএস (Modern Policy & Global Geopolitics Era)",
+      "trend": "মুখস্থবিদ্যা কমে গিয়ে গভীর নীতি-বিশ্লেষণ, ডেটা-ড্রিভেন আর্গুমেন্ট ও ক্রস-কাটিং ইস্যু",
+      "howQuestionsCame": [
+        "Translation (EN→BN & BN→EN): সাম্প্রতিক বিসিএসগুলোতে সরাসরি The Daily Star, TBS বা The Guardian-এর সমসাময়িক অর্থনীতি, প্রযুক্তি ও সমাজ-বিষয়ক সম্পাদকীয়ের আদলে অনুবাদ এসেছে।",
+        "Focus Writing & Essay (50 Marks): ৪র্থ শিল্প বিপ্লব (4IR), এলডিসি উত্তরণ (LDC Graduation), মুদ্রাস্ফীতি ও ব্যাংক খাত, জলবায়ু অর্থায়ন (Loss & Damage), ইন্দো-প্যাসিফিক কৌশল এবং কৃত্রিম বুদ্ধিমত্তা (AI)-এর মতো হট এডিটোরিয়াল টপিক।",
+        "Preli Current Affairs + English Vocab: অর্থনৈতিক সমীক্ষা, গ্লোবাল ইনডেক্স (HDI, CPI, Global Hunger Index), COP সম্মেলন, BRICS সম্প্রসারণ এবং উচ্চমানের সম্পাদকীয় শব্দভান্ডার (যেমন: pragmatic, resilience, exacerbate, impunity, mitigate)।",
+        "Viva Voce: বোর্ডে সরাসরি প্রশ্ন করা হয়—“আজকের পত্রিকার প্রধান সম্পাদকীয় কী ছিল? বাংলাদেশের অর্থনীতি/কূটনীতি নিয়ে আপনার মতামত কী?”"
+      ],
+      "recurringTopics": [
+        "LDC Graduation & Export Diversification",
+        "Inflation, Reserves & Banking Reform",
+        "Indo-Pacific, Bay of Bengal & BIMSTEC",
+        "AI, 4IR & Demographic Dividend",
+        "Climate Justice & COP Summits"
+      ]
+    }
+  ],
+  "exactMappingExamples": [
+    {
+      "examArea": "English Written: Letter to the Editor (20 Marks)",
+      "newspaperSource": "The Daily Star / Dhaka Tribune Editorial",
+      "examplePattern": "Air pollution in Dhaka, traffic congestion, food adulteration, cyberbullying, or banking reform — পত্রিকার সম্পাদকীয়র কাঠামো (Problem → Data → Impact → 4-5 Policy Solutions) হুবহু কাজে লাগে।"
+    },
+    {
+      "examArea": "English Written: Translation (25+25 = 50 Marks)",
+      "newspaperSource": "Daily Star Op-Ed ↔ Prothom Alo Opinion",
+      "examplePattern": "জটিল বাক্য (Complex/Compound sentences), সরকারি/অর্থনৈতিক পরিভাষা (fiscal deficit, structural reform, sovereign debt, demographic dividend) পত্রিকা নিয়মিত না পড়লে অনুবাদে নম্বর ওঠে না।"
+    },
+    {
+      "examArea": "English Preli & Bank Job Vocabulary",
+      "newspaperSource": "The Daily Star + The Guardian + The Economist",
+      "examplePattern": "প্রায় প্রতি বিসিএস ও বাংলাদেশ ব্যাংক/সমন্বিত ব্যাংক পরীক্ষায় Synonym, Antonym ও Appropriate Preposition-এর ৬০%+ শব্দ দৈনিক সম্পাদকীয়তে বারবার ব্যবহৃত হওয়া শব্দ (যেমন: ameliorate, precarious, hegemony, paradigm, complacency)।"
+    },
+    {
+      "examArea": "Bangladesh & International Affairs Written (300 Marks)",
+      "newspaperSource": "Bonik Barta + TBS + Al Jazeera + The Guardian",
+      "examplePattern": "উত্তরের ভেতর সাম্প্রতিক পরিসংখ্যান (যেমন: GDP, Remittance, RMG Share, UN Resolution, COP Treaty) ও কলামিস্টদের ভারসাম্যপূর্ণ যুক্তি দিলে নম্বর অন্যদের তুলনায় ১৫–২৫% বেড়ে যায়।"
+    },
+    {
+      "examArea": "Bangla Written: প্রবন্ধ (৪০ নম্বর) ও গ্রন্থ/প্রতিবেদন",
+      "newspaperSource": "প্রথম আলো (মতামত) + বণিক বার্তা (সম্পাদকীয়)",
+      "examplePattern": "প্রমিত বাংলা গদ্য, বিশ্লেষণধর্মী উপশিরোনাম (Sub-headings) এবং প্রাসঙ্গিক তথ্য-উপাত্ত শেখার সেরা মাধ্যম হলো প্রথম আলো ও বণিক বার্তার সম্পাদকীয় পাতা।"
+    }
+  ],
+  "dailyRoutine60Min": [
+    {
+      "time": "০–২০ মিনিট",
+      "task": "১টি BD English Editorial (The Daily Star / TBS)",
+      "goal": "Bilingual Mode-এ পড়ে ৫টি নতুন Vocabulary (Synonym/Antonym সহ) Word Bank-এ সেভ করুন।"
+    },
+    {
+      "time": "২০–৩৫ মিনিট",
+      "task": "১টি BD Bangla Editorial (প্রথম আলো / বণিক বার্তা)",
+      "goal": "বাংলাদেশ বিষয়াবলির ডেটা, পরিসংখ্যান ও প্রমিত বাংলা পরিভাষা নোট করুন।"
+    },
+    {
+      "time": "৩৫–৫০ মিনিট",
+      "task": "১টি World English Editorial (The Guardian / Al Jazeera / Economist)",
+      "goal": "আন্তর্জাতিক বিষয়াবলি, ভূ-রাজনীতি ও জলবায়ু ইস্যুর মূল ৩টি পয়েন্ট বুঝে নিন।"
+    },
+    {
+      "time": "৫০–৬০ মিনিট",
+      "task": "Active Practice (Translation + Flashcard Revision)",
+      "goal": "প্রতিদিন অন্তত ১টি প্যারাগ্রাফ নিজে বাংলা/ইংরেজিতে অনুবাদ করুন এবং সেভ করা শব্দের Flashcard Quiz দিন।"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "bcs-editorial-hub",
+  "version": "1.0.0",
+  "description": "Free Personal BCS & Job Prep Daily Editorial Study Hub (Bangla, BD English & World English)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

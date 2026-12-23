@@ -1,0 +1,8 @@
+# Local private user state & secrets (never commit to GitHub!)
+data/user-state.json
+.env
+.env.local
+node_modules/
+.DS_Store
+Thumbs.db
+*.log

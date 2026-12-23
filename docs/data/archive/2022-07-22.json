@@ -1,0 +1,187 @@
+[
+  {
+    "id": "daily-star-editorial-a9dc318f5d",
+    "date": "2022-07-22",
+    "newspaperId": "daily-star-editorial",
+    "newspaper": "The Daily Star",
+    "shortName": "Daily Star",
+    "region": "BD English",
+    "language": "en",
+    "section": "Editorial & Opinion",
+    "accent": "#1d4ed8",
+    "paywall": false,
+    "title": "Need 1 week to assess situation",
+    "author": "Editorial Desk",
+    "publishedAt": "Fri, 22 Jul 22 18:00:00 +0600",
+    "sourceUrl": "https://www.thedailystar.net/news/bangladesh/news/need-1-week-assess-situation-3076976",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Admitting that the Power Division could not impose schedule-wise power cuts across the country, State Minister for Power, Energy and Mineral Resources Nasrul Hamid yesterday sought one week’s time to address the issue.",
+        "bn": ""
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Admitting that the Power Division could not impose schedule-wise power cuts across the country, State Minister for Power, Energy and Mineral Resources Nasrul Hamid yesterday sought one week’s time to address the issue."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Daily Star): \"Need 1 week to assess situation\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "Admitting that the Power Division could not impose schedule-wise power cuts across the country, State Minister for Power, Energy and Mineral Resources Nasrul Hamid yesterday sought one week’s time to address the issue."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Need 1 week to assess situation\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Daily Star highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Need 1 week to assess situation\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Admitting that the Power Division could not impose schedule-wise power cuts across the country, State Minister for Power, Energy and Mineral Resources Nasrul Hamid yesterday sought one week’s time to address the issue.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "daily-star-editorial-b7950859eb",
+    "date": "2022-07-22",
+    "newspaperId": "daily-star-editorial",
+    "newspaper": "The Daily Star",
+    "shortName": "Daily Star",
+    "region": "BD English",
+    "language": "en",
+    "section": "Editorial & Opinion",
+    "accent": "#1d4ed8",
+    "paywall": false,
+    "title": "Rohingya genocide case to proceed",
+    "author": "Editorial Desk",
+    "publishedAt": "Fri, 22 Jul 22 18:00:00 +0600",
+    "sourceUrl": "https://www.thedailystar.net/rohingya-influx/news/rohingya-genocide-case-proceed-3076971",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "The World Court yesterday rejected Myanmar’s objections to a genocide case over its treatment of the Muslim Rohingya minority, paving the way for the case to be heard in full.",
+        "bn": ""
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "The World Court yesterday rejected Myanmar’s objections to a genocide case over its treatment of the Muslim Rohingya minority, paving the way for the case to be heard in full."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Daily Star): \"Rohingya genocide case to proceed\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Rohingya genocide case to proceed\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Daily Star highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Rohingya genocide case to proceed\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "The World Court yesterday rejected Myanmar’s objections to a genocide case over its treatment of the Muslim Rohingya minority, paving the way for the case to be heard in full.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "daily-star-editorial-f58c76bf38",
+    "date": "2022-07-22",
+    "newspaperId": "daily-star-editorial",
+    "newspaper": "The Daily Star",
+    "shortName": "Daily Star",
+    "region": "BD English",
+    "language": "en",
+    "section": "Editorial & Opinion",
+    "accent": "#1d4ed8",
+    "paywall": false,
+    "title": "CU admin identifies 2 molesters",
+    "author": "Editorial Desk",
+    "publishedAt": "Fri, 22 Jul 22 18:00:00 +0600",
+    "sourceUrl": "https://www.thedailystar.net/youth/education/campus/news/cu-admin-identifies-2-molesters-3076956",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "The administration of Chittagong University yesterday claimed to have identified two persons who sexually assaulted a female student on the campus on Sunday night.",
+        "bn": ""
+      }
+    ],
+    "bcsTags": [
+      "Governance & Law",
+      "Society & Education"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "The administration of Chittagong University yesterday claimed to have identified two persons who sexually assaulted a female student on the campus on Sunday night."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Daily Star): \"CU admin identifies 2 molesters\" — এই সম্পাদকীয়টি বিসিএস-এর Governance & Law, Society & Education অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "The administration of Chittagong University yesterday claimed to have identified two persons who sexually assaulted a female student on the campus on Sunday night."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"CU admin identifies 2 molesters\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Daily Star highlighting urgent reforms related to Governance & Law."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"CU admin identifies 2 molesters\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "The administration of Chittagong University yesterday claimed to have identified two persons who sexually assaulted a female student on the campus on Sunday night.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  }
+]

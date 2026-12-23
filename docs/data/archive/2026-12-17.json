@@ -1,0 +1,188 @@
+[
+  {
+    "id": "economist-leaders-f8a86eb04c",
+    "date": "2026-12-17",
+    "newspaperId": "economist-leaders",
+    "newspaper": "The Economist",
+    "shortName": "The Economist",
+    "region": "World English",
+    "language": "en",
+    "section": "Leaders (Editorials)",
+    "accent": "#e3120b",
+    "paywall": true,
+    "title": "A rare chance to rescue Haiti from rule by gangsters",
+    "author": "Editorial Desk",
+    "publishedAt": "Thu, 17 Dec 2026 15:02:40 +0000",
+    "sourceUrl": "https://www.economist.com/leaders/2026/12/17/a-rare-chance-to-rescue-haiti-from-rule-by-gangsters",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "The country—and its backers—must seize it",
+        "bn": ""
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "The country—and its backers—must seize it"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Economist): \"A rare chance to rescue Haiti from rule by gangsters\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "The country—and its backers—must seize it"
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"A rare chance to rescue Haiti from rule by gangsters\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Economist highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"A rare chance to rescue Haiti from rule by gangsters\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "The country—and its backers—must seize it",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "economist-leaders-9196ed2449",
+    "date": "2026-12-17",
+    "newspaperId": "economist-leaders",
+    "newspaper": "The Economist",
+    "shortName": "The Economist",
+    "region": "World English",
+    "language": "en",
+    "section": "Leaders (Editorials)",
+    "accent": "#e3120b",
+    "paywall": true,
+    "title": "Donald Trump’s schools scheme involves lots of cash, little thought",
+    "author": "Editorial Desk",
+    "publishedAt": "Thu, 17 Dec 2026 15:02:40 +0000",
+    "sourceUrl": "https://www.economist.com/leaders/2026/12/17/donald-trumps-schools-scheme-involves-lots-of-cash-little-thought",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Better-designed school choice might actually work",
+        "bn": ""
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Better-designed school choice might actually work"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Economist): \"Donald Trump’s schools scheme involves lots of cash, little thought\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Donald Trump’s schools scheme involves lots of cash, little thought\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Economist highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Donald Trump’s schools scheme involves lots of cash, little thought\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Better-designed school choice might actually work",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "economist-leaders-c2d96d90f3",
+    "date": "2026-12-17",
+    "newspaperId": "economist-leaders",
+    "newspaper": "The Economist",
+    "shortName": "The Economist",
+    "region": "World English",
+    "language": "en",
+    "section": "Leaders (Editorials)",
+    "accent": "#e3120b",
+    "paywall": true,
+    "title": "Dog owners want to ban fireworks. Maybe it’s time to ban dogs?",
+    "author": "Editorial Desk",
+    "publishedAt": "Thu, 17 Dec 2026 15:02:40 +0000",
+    "sourceUrl": "https://www.economist.com/leaders/2026/12/17/dog-owners-want-to-ban-fireworks-maybe-its-time-to-ban-dogs",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Animal-lovers demand a crackdown on things that cause noise, mess and injury. Very well",
+        "bn": ""
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Animal-lovers demand a crackdown on things that cause noise, mess and injury."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Economist): \"Dog owners want to ban fireworks. Maybe it’s time to ban dogs?\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Dog owners want to ban fireworks. Maybe it’s time to ban dogs?\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Economist highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Dog owners want to ban fireworks. Maybe it’s time to ban dogs?\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Animal-lovers demand a crackdown on things that cause noise, mess and injury. Very well",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  }
+]

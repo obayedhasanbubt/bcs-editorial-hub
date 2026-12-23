@@ -1,0 +1,64 @@
+[
+  {
+    "id": "tbs-thoughts-f6e174cad8",
+    "date": "2026-11-24",
+    "newspaperId": "tbs-thoughts",
+    "newspaper": "The Business Standard",
+    "shortName": "TBS",
+    "region": "BD English",
+    "language": "en",
+    "section": "Thoughts & Economy",
+    "accent": "#0f766e",
+    "paywall": false,
+    "title": "NEIR could be a goldmine for Bangladesh’s digital policymaking - The Business Standard",
+    "author": "Editorial Desk",
+    "publishedAt": "Tue, 24 Nov 2026 16:45:27 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYklPN1BHYVlrUmpBY1dVbW9aOG14cDhlRTlPZS12N1RhMUQ4YzR5LWNpMXBmNUo1cWxha1gyZWt2T1JEdEw3YzNrc3pOYXVZcFZxNkE5b1pHTUxhYVdzQU03MjJ1c0c0S2twcnR1ekg2Tlh0ZDNYdTdEeUJQWHl2c2RwX25jdUhIbUIzSWs1QW42b2sxeVB2STJXc1c?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "NEIR could be a goldmine for Bangladesh’s digital policymaking The Business Standard",
+        "bn": ""
+      }
+    ],
+    "bcsTags": [
+      "Science & ICT",
+      "Bangladesh Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "NEIR could be a goldmine for Bangladesh’s digital policymaking The Business Standard"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Business Standard): \"NEIR could be a goldmine for Bangladesh’s digital policymaking - The Business Standard\" — এই সম্পাদকীয়টি বিসিএস-এর Science & ICT, Bangladesh Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"NEIR could be a goldmine for Bangladesh’s digital policymaking - The Business Standard\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Business Standard highlighting urgent reforms related to Science & ICT."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"NEIR could be a goldmine for Bangladesh’s digital policymaking - The Business Standard\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "NEIR could be a goldmine for Bangladesh’s digital policymaking The Business Standard",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  }
+]

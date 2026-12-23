@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BCS Editorial Hub — 24/7 Free Daily Newspaper Study Companion</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,700;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Top Header -->
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-logo">BE</div>
+      <div>
+        <div class="brand-title">BCS Editorial Hub</div>
+        <div class="brand-sub" id="modeSubtitle">24/7 Free Daily BD &amp; World Newspaper Study Studio</div>
+      </div>
+    </div>
+
+    <div class="topbar-search">
+      <input type="text" id="globalSearch" placeholder="Search editorials, topics, facts, or vocabulary..." />
+    </div>
+
+    <div class="topbar-actions">
+      <button class="btn btn-primary" id="btnSyncLive" title="Sync latest live editorials">
+        <span id="syncIcon">↻</span> <span id="syncLabel">Sync Live RSS</span>
+      </button>
+      <button class="btn btn-outline" id="btnOpenSettings" title="Free Gemini AI Setup &amp; Backup">
+        ⚙ Free AI &amp; Backup
+      </button>
+      <button class="btn btn-icon" id="btnThemeToggle" title="Toggle Dark/Light Reading Mode">🌙</button>
+    </div>
+  </header>
+
+  <!-- Main App Shell -->
+  <div class="app-shell">
+    <!-- Left Sidebar -->
+    <aside class="sidebar">
+      <nav class="nav-menu">
+        <button class="nav-item active" data-view="editorials">
+          <span>📰</span> Daily Editorials
+        </button>
+        <button class="nav-item" data-view="vocab">
+          <span>🗂</span> Word Bank &amp; Flashcards <span class="badge" id="navVocabCount">0</span>
+        </button>
+        <button class="nav-item" data-view="blueprint">
+          <span>🎯</span> BCS Blueprint (10th–Recent)
+        </button>
+        <button class="nav-item" data-view="bookmarks">
+          <span>🔖</span> Saved for Revision <span class="badge" id="navBookmarkCount">0</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-divider"></div>
+
+      <!-- Date-wise Archive -->
+      <div class="sidebar-section" id="sidebarDateSection">
+        <div class="sidebar-heading">📅 Date-wise Archive</div>
+        <div class="date-list" id="dateList"></div>
+      </div>
+
+      <!-- Region Filter -->
+      <div class="sidebar-section" id="sidebarFilterSection">
+        <div class="sidebar-heading">🌍 Newspaper Edition</div>
+        <div class="chip-group" id="regionFilter">
+          <button class="chip active" data-region="all">All</button>
+          <button class="chip" data-region="BD English">BD English</button>
+          <button class="chip" data-region="BD Bangla">BD বাংলা</button>
+          <button class="chip" data-region="World English">World Famous</button>
+        </div>
+
+        <div class="sidebar-heading" style="margin-top:14px;">🏷 BCS Syllabus Tag</div>
+        <select id="categoryFilter" class="select-input">
+          <option value="all">All BCS Categories</option>
+        </select>
+      </div>
+
+      <!-- Free Cost & Auto Sync Indicator -->
+      <div class="free-badge-box">
+        <div class="free-badge-title">💸 ৳0 24/7 Auto-Sync Mode</div>
+        <div class="free-badge-desc" id="syncStatusBox">Auto-updated twice daily (7 AM &amp; 10 PM BD) via GitHub Actions + Free Bangla Translator.</div>
+      </div>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="main-area">
+      <!-- VIEW 1: DAILY EDITORIALS -->
+      <section class="view-section active" id="view-editorials">
+        <div class="editorial-grid">
+          <!-- Article List Column -->
+          <div class="feed-column">
+            <div class="feed-header">
+              <div>
+                <h2 id="feedHeading">Daily Editorials</h2>
+                <p id="feedSubheading" class="muted">Loading archive...</p>
+              </div>
+            </div>
+            <div class="article-list" id="articleList"></div>
+          </div>
+
+          <!-- Article Reader + Study Companion -->
+          <div class="reader-column" id="readerColumn">
+            <div class="empty-state">Select an editorial to start studying.</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- VIEW 2: VOCABULARY BANK & FLASHCARDS -->
+      <section class="view-section" id="view-vocab">
+        <div class="page-container">
+          <div class="page-header-row">
+            <div>
+              <h2>🗂 Personal BCS Vocabulary Bank &amp; Flashcards</h2>
+              <p class="muted">Click any English word while reading an editorial to add it here with Bangla meaning, Synonyms &amp; Antonyms.</p>
+            </div>
+            <div class="row-gap">
+              <div class="quick-lookup-box">
+                <input type="text" id="quickWordInput" placeholder="Lookup any English word (e.g. pragmatic)..." />
+                <button class="btn btn-primary" id="btnQuickLookup">Lookup</button>
+              </div>
+              <button class="btn btn-accent" id="btnStartQuiz">⚡ Flashcard Practice</button>
+            </div>
+          </div>
+
+          <!-- Interactive Flashcard Area -->
+          <div id="flashcardStage" class="flashcard-stage hidden"></div>
+
+          <!-- Word Bank Cards -->
+          <div class="vocab-grid" id="vocabBankGrid"></div>
+        </div>
+      </section>
+
+      <!-- VIEW 3: BCS 10TH TO RECENT NEWSPAPER BLUEPRINT -->
+      <section class="view-section" id="view-blueprint">
+        <div class="page-container" id="blueprintContainer"></div>
+      </section>
+
+      <!-- VIEW 4: BOOKMARKS & REVISION NOTES -->
+      <section class="view-section" id="view-bookmarks">
+        <div class="page-container">
+          <h2>🔖 Saved Editorials &amp; Revision Notes</h2>
+          <p class="muted">Your personally bookmarked editorials across all dates for rapid pre-exam revision.</p>
+          <div class="bookmark-grid" id="bookmarksGrid"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Floating Click-Any-Word Dictionary Popover -->
+  <div class="word-popover hidden" id="wordPopover">
+    <div class="popover-header">
+      <div>
+        <span class="popover-word" id="popWord">word</span>
+        <span class="popover-pos" id="popPos">adj</span>
+        <span class="popover-phonetic" id="popPhonetic"></span>
+      </div>
+      <button class="close-btn" id="btnClosePopover">✕</button>
+    </div>
+    <div id="popBody" class="popover-body"></div>
+    <div class="popover-footer">
+      <span class="popover-source" id="popSource"></span>
+      <button class="btn btn-sm btn-primary" id="btnSavePopWord">+ Save to Word Bank</button>
+    </div>
+  </div>
+
+  <!-- Settings Modal (Free Gemini AI Key + Backup + Sources Overview) -->
+  <div class="modal-backdrop hidden" id="settingsModal">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3>⚙ 100% Free Setup, Backup &amp; Sources</h3>
+        <button class="close-btn" id="btnCloseSettings">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="info-callout">
+          <strong>Zero Cost Architecture:</strong> Daily Auto-Sync (GitHub Actions), Instant Word Lookup, and Paragraph-by-Paragraph Bangla Translation work <strong>completely free without any API key</strong>.
+        </div>
+
+        <label class="form-label" for="geminiKeyInput">Optional: Free Google Gemini API Key (Deep AI Study Notes directly in Browser)</label>
+        <p class="muted small">Get a 100% free key at <strong>aistudio.google.com</strong> (no credit card). Stored privately in your browser only — never uploaded to GitHub.</p>
+        <div class="row-gap" style="margin-top:8px;">
+          <input type="password" id="geminiKeyInput" class="text-input" placeholder="Paste AIza... free Gemini key (optional)" />
+          <button class="btn btn-primary" id="btnSaveSettings">Save Key</button>
+        </div>
+        <div id="settingsStatus" class="small muted" style="margin-top:6px;"></div>
+
+        <div style="margin-top:18px; padding-top:14px; border-top:1px solid var(--border);">
+          <label class="form-label">💾 Backup / Transfer Your Study Data (Word Bank, Bookmarks &amp; Notes)</label>
+          <div class="row-gap" style="margin-top:8px;">
+            <button class="btn btn-outline btn-sm" id="btnExportBackup">⬇ Export Study Backup (.json)</button>
+            <label class="btn btn-outline btn-sm" style="cursor:pointer;">
+              ⬆ Import Backup (.json)
+              <input type="file" id="importBackupInput" accept=".json" class="hidden" />
+            </label>
+          </div>
+        </div>
+
+        <h4 style="margin-top:20px; margin-bottom:8px;">Connected Newspapers (BD Bangla, BD English &amp; World)</h4>
+        <div class="sources-table-wrap" id="sourcesListContainer"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast hidden" id="toast"></div>
+
+  <script src="./app.js"></script>
+</body>
+</html>

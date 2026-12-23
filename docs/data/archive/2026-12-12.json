@@ -1,0 +1,67 @@
+[
+  {
+    "id": "tbs-thoughts-e8384ad94c",
+    "date": "2026-12-12",
+    "newspaperId": "tbs-thoughts",
+    "newspaper": "The Business Standard",
+    "shortName": "TBS",
+    "region": "BD English",
+    "language": "en",
+    "section": "Thoughts & Economy",
+    "accent": "#0f766e",
+    "paywall": false,
+    "title": "Why public-private collaboration is the key to successful LDC graduation - The Business Standard",
+    "author": "Editorial Desk",
+    "publishedAt": "Fri, 11 Dec 2026 19:50:53 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeDJsYUhPYzFsdXNscUNPZWszWDZQZlZCaUQ5VE9qYWl3S2dmX0tkaEhCVTFxSlkydHlYR3ZjTHB1Z3NXaG1ZU2duS0pTd1VKNXBEaVV3TVEzcS05NGVrRDQ5ZldlV2pwMkxGWV9GaVNqV3RjbXpTLUZmNlNmRXRHbVY0NDhHWXJERXUwVUE4eExRZUw2V25DWVRmNGNTY2FFck1aYjdn?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Why public-private collaboration is the key to successful LDC graduation The Business Standard",
+        "bn": ""
+      }
+    ],
+    "bcsTags": [
+      "Economy & Banking"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "Why public-private collaboration is the key to successful LDC graduation The Business Standard"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Business Standard): \"Why public-private collaboration is the key to successful LDC graduation - The Business Standard\" — এই সম্পাদকীয়টি বিসিএস-এর Economy & Banking অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "Why public-private collaboration is the key to successful LDC graduation - The Business Standard."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "Why public-private collaboration is the key to successful LDC graduation The Business Standard"
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Why public-private collaboration is the key to successful LDC graduation - The Business Standard\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Business Standard highlighting urgent reforms related to Economy & Banking."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Why public-private collaboration is the key to successful LDC graduation - The Business Standard\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Why public-private collaboration is the key to successful LDC graduation The Business Standard",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  }
+]
