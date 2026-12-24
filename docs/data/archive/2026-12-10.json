@@ -1,0 +1,61 @@
+[
+  {
+    "id": "kaler-kantho-bn-693eec7470",
+    "date": "2026-12-10",
+    "newspaperId": "kaler-kantho-bn",
+    "newspaper": "Kaler Kantho (কালের কণ্ঠ)",
+    "shortName": "কালের কণ্ঠ",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "মতামত ও উপ-সম্পাদকীয়",
+    "accent": "#be123c",
+    "paywall": false,
+    "title": "প্রয়োজনীয় উদ্যোগ নিন",
+    "author": "Editorial Desk",
+    "publishedAt": "Thu, 10 Dec 2026 08:00:00 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9oRlNNOVVFVGpzV1liM3dxSU5FZ0JtNEpjRXhQWUx5WmN3YnlINmZtM0FHWUd4X1VzaGY1T3hYSVppeXJjbUZxX3czbHcxZlhSQUVfNGlXRzY0OVBkZ1d0VWdHblN3LWVCc29Zdk5kcTdIc0dobTlCUnpR?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "প্রয়োজনীয় উদ্যোগ নিন কালের কণ্ঠ",
+        "bn": "প্রয়োজনীয় উদ্যোগ নিন কালের কণ্ঠ"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Kaler Kantho (কালের কণ্ঠ): প্রয়োজনীয় উদ্যোগ নিন",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "প্রয়োজনীয় উদ্যোগ নিন কালের কণ্ঠ"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"প্রয়োজনীয় উদ্যোগ নিন\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Kaler Kantho (কালের কণ্ঠ) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"প্রয়োজনীয় উদ্যোগ নিন\"?"
+      }
+    ],
+    "translationPractice": null
+  }
+]

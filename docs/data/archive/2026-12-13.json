@@ -1,5 +1,66 @@
 [
   {
+    "id": "daily-sun-bd-456036833b",
+    "date": "2026-12-13",
+    "newspaperId": "daily-sun-bd",
+    "newspaper": "Daily Sun",
+    "shortName": "Daily Sun",
+    "region": "BD English",
+    "language": "en",
+    "section": "Editorial & Opinion",
+    "accent": "#d97706",
+    "paywall": false,
+    "title": "The Election Commission (EC) expects observers will play a vital role in local government elections. Do you agree? - www.daily-sun.com",
+    "author": "Editorial Desk",
+    "publishedAt": "Sun, 13 Dec 2026 09:01:14 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1wLVVQaVJORWFCbHBuZW9JR0hYaGRGTW44aExJcmlMcmM2ZzZ3cU4ta2NWSjBTZmwxeEZoLV8xSmZiTF8wWGxHTExsWGV0M1h0UmRUMg?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "The Election Commission (EC) expects observers will play a vital role in local government elections. Do you agree? www.daily-sun.com",
+        "bn": ""
+      }
+    ],
+    "bcsTags": [
+      "Governance & Law"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "The Election Commission (EC) expects observers will play a vital role in local government elections."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (Daily Sun): \"The Election Commission (EC) expects observers will play a vital role in local government elections. Do you agree? - www.daily-sun.com\" — এই সম্পাদকীয়টি বিসিএস-এর Governance & Law অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"The Election Commission (EC) expects observers will play a vital role in local government elections. Do you agree? - www.daily-sun.com\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Daily Sun highlighting urgent reforms related to Governance & Law."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"The Election Commission (EC) expects observers will play a vital role in local government elections. Do you agree? - www.daily-sun.com\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "The Election Commission (EC) expects observers will play a vital role in local government elections. Do you agree? www.daily-sun.com",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
     "id": "daily-sun-bd-11cacac7d8",
     "date": "2026-12-13",
     "newspaperId": "daily-sun-bd",

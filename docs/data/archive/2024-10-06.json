@@ -1,0 +1,61 @@
+[
+  {
+    "id": "bonik-barta-c8d01413f2",
+    "date": "2024-10-06",
+    "newspaperId": "bonik-barta",
+    "newspaper": "Bonik Barta (বণিক বার্তা)",
+    "shortName": "বণিক বার্তা",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও অভিমত",
+    "accent": "#9a3412",
+    "paywall": false,
+    "title": "সম্পাদকীয়",
+    "author": "Editorial Desk",
+    "publishedAt": "Sun, 06 Oct 2024 18:25:46 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9RRFJpdWZEU3lNZ0dHR0pnQ18tNTlFQUdZMUJxd1gwd2R5bkVZcFB1ZTBBTFFhMkxTNjl6bDN1SEhaN1dqTGdR?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "সম্পাদকীয় Daily Bonik Barta",
+        "bn": "সম্পাদকীয় Daily Bonik Barta"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Bonik Barta (বণিক বার্তা): সম্পাদকীয়",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "সম্পাদকীয় Daily Bonik Barta"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"সম্পাদকীয়\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Bonik Barta (বণিক বার্তা) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"সম্পাদকীয়\"?"
+      }
+    ],
+    "translationPractice": null
+  }
+]
