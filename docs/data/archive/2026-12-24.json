@@ -1,5 +1,1486 @@
 [
   {
+    "id": "new-age-bd-4650996fde",
+    "date": "2026-12-24",
+    "newspaperId": "new-age-bd",
+    "newspaper": "New Age Bangladesh",
+    "shortName": "New Age",
+    "region": "BD English",
+    "language": "en",
+    "section": "Editorial & Opinion",
+    "accent": "#334155",
+    "paywall": false,
+    "title": "New Age | The Outspoken Daily",
+    "author": "Editorial Desk",
+    "publishedAt": "Thu, 24 Dec 2026 17:57:58 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ZZFpTNG94OWRjQl9ibkt4dW1jZ1FyOHlaMnFlOE5WZldWSXdqWUNlelZlSHQ5aGFhQ1lOUmFDUnYyZm5mZWd5SnR4RGpWWjZoV0FZ?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "New Age | The Outspoken Daily New Age BD",
+        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "New Age | The Outspoken Daily New Age BD"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (New Age Bangladesh): \"New Age | The Outspoken Daily\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"New Age | The Outspoken Daily\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of New Age Bangladesh highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"New Age | The Outspoken Daily\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "New Age | The Outspoken Daily New Age BD",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "ittefaq-bn-59b330e390",
+    "date": "2026-12-24",
+    "newspaperId": "ittefaq-bn",
+    "newspaper": "The Daily Ittefaq (ইত্তেফাক)",
+    "shortName": "ইত্তেফাক",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও মতামত",
+    "accent": "#15803d",
+    "paywall": false,
+    "title": "বিটিভিকে হতে হবে জনগণের মুখপাত্র: প্রধানমন্ত্রী",
+    "author": "Editorial Desk",
+    "publishedAt": "Thu, 24 Dec 2026 15:40:25 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMivARBVV95cUxPdDNHQ1NFcUczejhqbzZEQlZyNEY4OUQzVTU1bF9KZWpCYzZGeFg3bDdRRVlUcTZEd1BBeGl3SnJHV1F0UXdmck9KOG1NR1NZbnMxbGM0YTFERi1Ic1djTTRuRVJBNFdrWnRObkl1aXlmU2hYMVR0TlIxcGRiWkZXOEZ6dkFxRHBSUUtyek5YSjRjeGZOODZRV0R0b2pkMm5PTU1uR3czbzBYcm84RUJ4RGpPM0lsN21UVEotNE9OVlFfVHJTR2E4Y0ltX2l3WFA1MmRBOTJfay1hNHoyd2dDYm8yLWgxcklxZDNsQTlWUzZsbjRpZ0JXNUtpdUIybFpJS2p5cXAxVU1ZMFFmRnNTeEktRlZScFViX0g4d1VuaDAtM0VyMW5TQl9ETkRRT2hqMGZsYl9PYTB3U3NYTlZ5elQ3RVVjYktzUV9GV1kwZm5OWkdRY05EVGFwaDhraTNyYkhLUXctbDFmNTlFVHJnejVXM21hRFhJNFRHaXU1YThSRnhQRW1WczM1QXluNFVPdV80QVZCNzNnRmhsai1qeHNhakVFaFdJOEVaaU5HX0pBR0NrRWRhTmk3cDFFSEtZU0tZMFNtRUNXTTZsOVlhWEJGNFVWZ3N5ODZldVdWNmpxR0tNQXB2X1Z6c2tsR2gxakpTZmVBNm95ZHVPM0k4QlZDMXd6bEtNeGx2NnFPdnoydHZ1ekdWNXV1bVlGN1p4OFRiWXFScW1FQ1NrUS1CRW5Oc1llOGg5TVYtUdIBwgRBVV95cUxNS0tRZG80NTA0ejBjVG1JVlhQQmlDNlZvdjZhMl9GblJzYWdpeEdKNHVPdkYwd1ExQWpWYjcwOHZDZzRIM2tNUUZBNng3YWtjbU53ZDc0dzdyQzJlaW1GdERrOUFHQmNDU2VjeExmRk1pb1d4SkNYM2x4SUlfOTlWMV9RZFFwOTRBVnRNZDIzanJ5OE90ZDRsMjN2dmI0YnBZYWpQRDY2bmdLN1NBMXJIUXQ0dlNsWDZ0WGUydGpEc3FzTHh5d3RYQW5pRUJBMnR5bUtyU3JYMHhhRDA2ZXpTaXlhZXU5S19Ub3dSbm1zOVlqRkhpejhZRjdKSUlhNVNrM0NCM1VhU1dyLWhZNktTSlZOU0NUZTBoUTZOZERURVlycmlIMmtudC1uTWhqbnotdmt5V213V0cxRHUtY0xFaUs5NVh5RllBQ2RpUGpUbDBGWVBHdkE0NEZDOHMyWVVTRno1Y0RZal9kclkxT2lJTDFOdmFUQjZfMDBqb2pSQ2duVmp5SThqbmxGS3FCb3hxcVp3VDRQbnJmZ0pHNUJYWl9vbjYxR01iVFRKT0dFYlRvQ2Vld1NnbEI4S1FIOHlGTU1LUDlLS1VoeWxsNnYtY05weGY5ODBFTFdkUWpiUmdWX2Y1YWd6cmpDeE1xMW1yMHd1Z05PazJGajRIbjZ6NUFjNTQzWXhQZHFQUzd3MGpsbXpFM3Y0UEFWMGQxQ2V2TXVPcHdfcmtGY3RBb0tjcUJMMXZFVkYyN0Rwelh3T3dhQQ?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "বিটিভিকে হতে হবে জনগণের মুখপাত্র: প্রধানমন্ত্রী The Daily Ittefaq",
+        "bn": "বিটিভিকে হতে হবে জনগণের মুখপাত্র: প্রধানমন্ত্রী The Daily Ittefaq"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from The Daily Ittefaq (ইত্তেফাক): বিটিভিকে হতে হবে জনগণের মুখপাত্র: প্রধানমন্ত্রী",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "বিটিভিকে হতে হবে জনগণের মুখপাত্র: প্রধানমন্ত্রী The Daily Ittefaq"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"বিটিভিকে হতে হবে জনগণের মুখপাত্র: প্রধানমন্ত্রী\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Daily Ittefaq (ইত্তেফাক) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"বিটিভিকে হতে হবে জনগণের মুখপাত্র: প্রধানমন্ত্রী\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "jugantor-bn-2165b4997f",
+    "date": "2026-12-24",
+    "newspaperId": "jugantor-bn",
+    "newspaper": "Jugantor (যুগান্তর)",
+    "shortName": "যুগান্তর",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও উপ-সম্পাদকীয়",
+    "accent": "#0284c7",
+    "paywall": false,
+    "title": "২০২৬-১২-২৪ | যুগান্তর ইপেপার",
+    "author": "Editorial Desk",
+    "publishedAt": "Thu, 24 Dec 2026 07:02:35 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5IcUIyQi14enBEbG1TSW5jdV9GS1pKYXRGTlZoZVQwWkFFazNQSXpRR09fZ2t0Nm5CcTEtOEhHVjZ3X3VKUDdrTVBQUmdWb3lYRUNxZGR1eU5jNmF1Vy1IZ09SNmR5NHN3cnZGMHNCT1VuaGZ1R09YTUh3?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "২০২৬-১২-২৪ | যুগান্তর ইপেপার Jugantor",
+        "bn": "২০২৬-১২-২৪ | যুগান্তর ইপেপার Jugantor"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Jugantor (যুগান্তর): ২০২৬-১২-২৪ | যুগান্তর ইপেপার",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "২০২৬-১২-২৪ | যুগান্তর ইপেপার Jugantor"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"২০২৬-১২-২৪ | যুগান্তর ইপেপার\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Jugantor (যুগান্তর) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"২০২৬-১২-২৪ | যুগান্তর ইপেপার\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "inqilab-bn-35d45c0257",
+    "date": "2026-12-24",
+    "newspaperId": "inqilab-bn",
+    "newspaper": "Daily Inqilab (দৈনিক ইনকিলাব)",
+    "shortName": "ইনকিলাব",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও মতামত",
+    "accent": "#0f766e",
+    "paywall": false,
+    "title": "নদী বাঁচাতে জরুরি পদক্ষেপ নিতে হবে",
+    "author": "Editorial Desk",
+    "publishedAt": "Thu, 24 Dec 2026 18:12:28 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5BT1dzeU1kaGlpc0Y3MmNJNnJBWU9YLWVlaDVqU0NmQ1d2aGo4WTNZclpxbk9wUUlRYmZPVVN5S21TdkJxTHp4d2dzdTBGT0xRdUFrTTNEN1RUWXB1a2c?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "নদী বাঁচাতে জরুরি পদক্ষেপ নিতে হবে দৈনিক ইনকিলাব",
+        "bn": "নদী বাঁচাতে জরুরি পদক্ষেপ নিতে হবে দৈনিক ইনকিলাব"
+      }
+    ],
+    "bcsTags": [
+      "Environment & Climate"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "Core theme from Daily Inqilab (দৈনিক ইনকিলাব): নদী বাঁচাতে জরুরি পদক্ষেপ নিতে হবে",
+      "Relevant for BCS Environment & Climate preparation."
+    ],
+    "summaryBn": [
+      "নদী বাঁচাতে জরুরি পদক্ষেপ নিতে হবে দৈনিক ইনকিলাব"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"নদী বাঁচাতে জরুরি পদক্ষেপ নিতে হবে\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Daily Inqilab (দৈনিক ইনকিলাব) highlighting urgent reforms related to Environment & Climate."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"নদী বাঁচাতে জরুরি পদক্ষেপ নিতে হবে\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "manabzamin-bn-c3e1cb4188",
+    "date": "2026-12-24",
+    "newspaperId": "manabzamin-bn",
+    "newspaper": "Manab Zamin (মানবজমিন)",
+    "shortName": "মানবজমিন",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "মতামত ও সম্পাদকীয়",
+    "accent": "#b91c1c",
+    "paywall": false,
+    "title": "আদালতের দ্বারস্থ মাধুরী দীক্ষিত",
+    "author": "Editorial Desk",
+    "publishedAt": "Thu, 24 Dec 2026 18:35:11 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiogNBVV95cUxORzVHSWI1Qm14ZkhfcDBtd3RmMFlVQlY1bEM5Z0pTN3hIVVFxOHhjQjhVZkltZnRtS2d6aEFYSGczV3M5bmdzc3g4SWRYTzVOT01lUGV1T2NJTk44V1VOREFiRlVuYjNlRzJGMUl5YllCb2UwRUhTVk1HYkozbDlVLVJQSEVFazliSXdLNUtvVmg4UVZJR3JldDI4SldKeTBOcVlucTJSakVETkl3Z3Y2dXdScG0xTmlSTlhpeE9kaHVUN0NkZ1hsRThzWUJaWEJvZXVtdmZsZTF3V3h2VlhDd2I5cjdxbHhHZ2lHUkYxT2JMTTFyZExESllBNVhsTUpJdFhyWEFZS2ZnTWZFNDBBVGdNRXFfVXhhaUZoSWlFQzZ5Qy1zT0pDOURWSk5jc0RURFd0dlV6YWtnb3VUWmdXVDltMi1hWGpqdHlHZDFxNzhXLU9Oa3BCNTRHdngwSVdCMHUzcGxMQWdUVTNlcThpUWxMcGdVa21tMDdoRWpNS3dWRHVNaWlISWRxRUJWdG5FUDQzeE9PN0dmZ01hMmVTVDFB?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "আদালতের দ্বারস্থ মাধুরী দীক্ষিত Manab Zamin",
+        "bn": "আদালতের দ্বারস্থ মাধুরী দীক্ষিত Manab Zamin"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Manab Zamin (মানবজমিন): আদালতের দ্বারস্থ মাধুরী দীক্ষিত",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "আদালতের দ্বারস্থ মাধুরী দীক্ষিত Manab Zamin"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"আদালতের দ্বারস্থ মাধুরী দীক্ষিত\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Manab Zamin (মানবজমিন) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"আদালতের দ্বারস্থ মাধুরী দীক্ষিত\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "manabzamin-bn-b5c723d763",
+    "date": "2026-12-24",
+    "newspaperId": "manabzamin-bn",
+    "newspaper": "Manab Zamin (মানবজমিন)",
+    "shortName": "মানবজমিন",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "মতামত ও সম্পাদকীয়",
+    "accent": "#b91c1c",
+    "paywall": false,
+    "title": "শুভ বড়দিন আজ",
+    "author": "Editorial Desk",
+    "publishedAt": "Thu, 24 Dec 2026 18:33:45 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBQMS15V0k5bzJoT1E1dVBXR2JmMGVrV2UzdGtkSjVraXBOY3BZWUt1bWZVcGxPRDFaTTJpVXhlMjNocU5JOVNEMW51Rk0?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "শুভ বড়দিন আজ Manab Zamin",
+        "bn": "শুভ বড়দিন আজ Manab Zamin"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Manab Zamin (মানবজমিন): শুভ বড়দিন আজ",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "শুভ বড়দিন আজ"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"শুভ বড়দিন আজ\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Manab Zamin (মানবজমিন) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"শুভ বড়দিন আজ\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "manabzamin-bn-7813733a18",
+    "date": "2026-12-24",
+    "newspaperId": "manabzamin-bn",
+    "newspaper": "Manab Zamin (মানবজমিন)",
+    "shortName": "মানবজমিন",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "মতামত ও সম্পাদকীয়",
+    "accent": "#b91c1c",
+    "paywall": false,
+    "title": "বরগুনা রণক্ষেত্র",
+    "author": "Editorial Desk",
+    "publishedAt": "Thu, 24 Dec 2026 18:35:02 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1yak5qZThCeGlYa0dIOW5VcFR5YjFXbkFtSFhwdlkwR3Z1SjJnd3BQOE1lX3ZKWjA5RVVnQndyQmJsMzdYS1lLMS0wU0k?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "বরগুনা রণক্ষেত্র Manab Zamin",
+        "bn": "বরগুনা রণক্ষেত্র Manab Zamin"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Manab Zamin (মানবজমিন): বরগুনা রণক্ষেত্র",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "বরগুনা রণক্ষেত্র Manab Zamin"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"বরগুনা রণক্ষেত্র\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Manab Zamin (মানবজমিন) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"বরগুনা রণক্ষেত্র\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "the-hindu-editorial-96e3875888",
+    "date": "2026-12-24",
+    "newspaperId": "the-hindu-editorial",
+    "newspaper": "The Hindu (Editorial)",
+    "shortName": "The Hindu",
+    "region": "World English",
+    "language": "en",
+    "section": "Editorial",
+    "accent": "#1e3a8a",
+    "paywall": true,
+    "title": "Lebanon on the brink: On the protests by Hezbollah",
+    "author": "Editorial Desk",
+    "publishedAt": "Fri, 25 Dec 2026 00:50:30 +0530",
+    "sourceUrl": "https://www.thehindu.com/opinion/editorial/lebanon-on-the-brink-on-the-protests-by-hezbollah/article71852946.ece",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Hezbollah is unlikely to give up arms if the Israeli occupation continues",
+        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Hezbollah is unlikely to give up arms if the Israeli occupation continues"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Hindu (Editorial)): \"Lebanon on the brink: On the protests by Hezbollah\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "Hezbollah is unlikely to give up arms if the Israeli occupation continues"
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Lebanon on the brink: On the protests by Hezbollah\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Hindu (Editorial) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Lebanon on the brink: On the protests by Hezbollah\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Hezbollah is unlikely to give up arms if the Israeli occupation continues",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "the-hindu-editorial-d18bc21090",
+    "date": "2026-12-24",
+    "newspaperId": "the-hindu-editorial",
+    "newspaper": "The Hindu (Editorial)",
+    "shortName": "The Hindu",
+    "region": "World English",
+    "language": "en",
+    "section": "Editorial",
+    "accent": "#1e3a8a",
+    "paywall": true,
+    "title": "Silent killer: On the Odisha asphyxiation deaths",
+    "author": "Editorial Desk",
+    "publishedAt": "Fri, 25 Dec 2026 00:53:15 +0530",
+    "sourceUrl": "https://www.thehindu.com/opinion/editorial/silent-killer-on-the-odisha-asphyxiation-deaths/article71853150.ece",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Odisha asphyxiation deaths are a reminder that ignorance can be fatal",
+        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Odisha asphyxiation deaths are a reminder that ignorance can be fatal"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Hindu (Editorial)): \"Silent killer: On the Odisha asphyxiation deaths\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Silent killer: On the Odisha asphyxiation deaths\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Hindu (Editorial) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Silent killer: On the Odisha asphyxiation deaths\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Odisha asphyxiation deaths are a reminder that ignorance can be fatal",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "prothom-alo-bn-f60150d465",
+    "date": "2026-12-24",
+    "newspaperId": "prothom-alo-bn",
+    "newspaper": "Prothom Alo (প্রথম আলো)",
+    "shortName": "প্রথম আলো",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "মতামত ও সম্পাদকীয়",
+    "accent": "#dc2626",
+    "paywall": false,
+    "title": "দেশে যেভাবে গৃহযুদ্ধের ক্ষেত্র তৈরির চেষ্টা চলছে",
+    "author": "Editorial Desk",
+    "publishedAt": "Thu, 24 Dec 2026 04:27:53 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1tQnJyMi1lLWFZV0MyWnFLdDZXcEQ3UU5GZ3BBRTA0OXJRMGZWSW9teXNnSUhUb2piWEZQR2Z5RGNsM2xVOTNiRmg0WHJIMGtpOU9WcEhjQWFPWkNVeGR1NWxR0gFvQVVfeXFMUExlajNSTXdTNnZsSGtGYURycDBlNThOWGM3RW85c0x4d1dLcGpVRWJpOEYyLUdzN19BdmxWUl9aQWpKNFk4RXVvZ1FXUEhYcU5CQi04QXNXbnJWVFZyUWVaWnc3UWFBWGVvTmNQekpz?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "দেশে যেভাবে গৃহযুদ্ধের ক্ষেত্র তৈরির চেষ্টা চলছে প্রথম আলো",
+        "bn": "দেশে যেভাবে গৃহযুদ্ধের ক্ষেত্র তৈরির চেষ্টা চলছে প্রথম আলো"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Prothom Alo (প্রথম আলো): দেশে যেভাবে গৃহযুদ্ধের ক্ষেত্র তৈরির চেষ্টা চলছে",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "দেশে যেভাবে গৃহযুদ্ধের ক্ষেত্র তৈরির চেষ্টা চলছে প্রথম আলো"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"দেশে যেভাবে গৃহযুদ্ধের ক্ষেত্র তৈরির চেষ্টা চলছে\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Prothom Alo (প্রথম আলো) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"দেশে যেভাবে গৃহযুদ্ধের ক্ষেত্র তৈরির চেষ্টা চলছে\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "prothom-alo-bn-8135713c69",
+    "date": "2026-12-24",
+    "newspaperId": "prothom-alo-bn",
+    "newspaper": "Prothom Alo (প্রথম আলো)",
+    "shortName": "প্রথম আলো",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "মতামত ও সম্পাদকীয়",
+    "accent": "#dc2626",
+    "paywall": false,
+    "title": "পশ্চিমে উগ্র ডানপন্থীরা যেভাবে বড়দিনও ছিনতাই করছে",
+    "author": "Editorial Desk",
+    "publishedAt": "Thu, 24 Dec 2026 02:00:00 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5lMXNUeE5VUlp5OWtpR1d4amFuTEtKeUJKdWdMT2w1QnNpQTc5M3gtaHRsTjNVaHRGNTBHUzhoMHdTQWF6Z1U4eDc2R21zVnlwdjM4amtEbHM4T2VtcHdURXRn0gFvQVVfeXFMUEIzUG1kcnNmdktCMS1BZE5ReEE4dTBNcXc1YWRfc2xmajlpUjlzZHFUdEpTV0Y3MVRRYVcyd3poaG9ZWUVrTXBNTnNrWGNQcmp3UGE3bVo0OFRtamc1ZkVidWVSaC1PdlU3ZXZpTWdr?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "পশ্চিমে উগ্র ডানপন্থীরা যেভাবে বড়দিনও ছিনতাই করছে প্রথম আলো",
+        "bn": "পশ্চিমে উগ্র ডানপন্থীরা যেভাবে বড়দিনও ছিনতাই করছে প্রথম আলো"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Prothom Alo (প্রথম আলো): পশ্চিমে উগ্র ডানপন্থীরা যেভাবে বড়দিনও ছিনতাই করছে",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "পশ্চিমে উগ্র ডানপন্থীরা যেভাবে বড়দিনও ছিনতাই করছে প্রথম আলো"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"পশ্চিমে উগ্র ডানপন্থীরা যেভাবে বড়দিনও ছিনতাই করছে\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Prothom Alo (প্রথম আলো) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"পশ্চিমে উগ্র ডানপন্থীরা যেভাবে বড়দিনও ছিনতাই করছে\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "bangla-tribune-bn-22e2c431b4",
+    "date": "2026-12-24",
+    "newspaperId": "bangla-tribune-bn",
+    "newspaper": "Bangla Tribune (বাংলা ট্রিবিউন)",
+    "shortName": "বাংলা ট্রিবিউন",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "কলাম ও মতামত",
+    "accent": "#c2410c",
+    "paywall": false,
+    "title": "আমাদের শিক্ষাব্যবস্থা কি কর্মজীবনের জন্য প্রস্তুত?",
+    "author": "Editorial Desk",
+    "publishedAt": "Thu, 24 Dec 2026 06:00:00 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMijgRBVV95cUxPMFRieFltSGxwWE1iQWlKYVotaUhFRXRHQ3h4dXowblZrTThpc2ZMcUxlUFNBOWpZM3JBZ2c2eDA2U0o3dzc5ZkpMd05ZZWdZRUN3ZnhDNUpKQmt3NXR0aC0tWnI5YlREYjFKd2ktQ2N5djBtOHVpNjIzMm55STRwWVpXRjhGS3FaN0pQdC01WjYyYUZmd2Z6ekI2LUIzTjdEaVJNZ0lPQVJxSUpGeGVHWFRnd2U0VzYtdmlsX1A2Nl9EZzdmUVBkYlFVYU1GbXYtc00yQUpJSlZNNEFJdlZXeGFITVJta0FiUXRYVnNYMFFmM0hIdGpXX0RqUnNuMDJ3WTVNMVFaZ1RDY050eUNDSEU2b0kwS1ZpVlRGTXNLdHF6NHQ5ekVQb3BOOFdHS0lEZVFPYi1UeUJIc1c0cU5TYWtwMi03ZzVHUUo3TklWMDRTVHcwYVNIRU5nZW0xTDFWNHZxbnZ6cDhmVWttMW1UUGJWRm1VNWtPRW1qbUNnX1RoMTU3TG1TQXZMcm9VTlVVd0V5dENaclF2SWpiZ2xReS1KaXVPcktTOGY4LWJiVVU5Y3F1c2s4RGtiUGNRcUNqOGk1WExQWEV6eHdaX2JlOFJaME1MaVdmeld5YnBwSFdqX3FnVWdUN3VJUnVHeDBRNU9mdVRFSEJjZGQ5LUNmTnVnUTkxODRydUR4NV9n0gGTBEFVX3lxTFBOS1dUWUZIZjZqN1lxU1hqT3JPQlhvaWNhYTdoWGRlNHJMb3RmSVpGLWFuU2hMZ05ad1N5cDVpal91TnNfbzkxdkF5UVBmZGswQTVDMndOLWxoVl9BalFObnQzbW1uUUNjUmVsdDdtOEJyVi1FRWl0R05EdEkxdWxCLWVpejRyUzFDamloNU1ubXlIRlFidEgxM1lyencwN0E0d0xOeUFGaW5ITjlmelJoOFI0VzhCUTViQk1odG43ay1OLVF4bDBwcU9aNmxPNVVlWUFSYWZQblA4S0xaSmxmdW1XNDA3S09FdWNnYW82Z0RhYWRsSUlDcnNjRm9Xb3lkM2QxT0JYQ2p4NmJSNUw3aGE5ZnpwRnFoYzh1N0o2QWpNcm0yQXRFSUM0Y1VwaUI3QUdjVjFOQnJVTmd2SDJxUThFamp1bU5sTU1xSENnSm1EQjhHNGIyWnNIVEQycDU2TUI1UlhLWEFkWFVsSTMyazBuYzVOZ1pHalhFSVc0Qm9iNGpuV0Vra2FvcWkydFZkUVFSRGtBWkl0eWZlTmdjNVg2cTd2SWhaT2E1QTJjUVFrWDZqVG5US1VxcE51amtCWVZoMDB5cTJONEI1aDZzWHg4S1lKVk9vek9sYWk1cFdrcDI5dDZCRlNHU19pRWJseEFDWnpaenNwNnNfUGJjbENDcDI5Y2trUjJCeFdzT0Yzbw?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "আমাদের শিক্ষাব্যবস্থা কি কর্মজীবনের জন্য প্রস্তুত? Bangla Tribune",
+        "bn": "আমাদের শিক্ষাব্যবস্থা কি কর্মজীবনের জন্য প্রস্তুত? Bangla Tribune"
+      }
+    ],
+    "bcsTags": [
+      "Society & Education"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "Core theme from Bangla Tribune (বাংলা ট্রিবিউন): আমাদের শিক্ষাব্যবস্থা কি কর্মজীবনের জন্য প্রস্তুত?",
+      "Relevant for BCS Society & Education preparation."
+    ],
+    "summaryBn": [
+      "আমাদের শিক্ষাব্যবস্থা কি কর্মজীবনের জন্য প্রস্তুত?"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"আমাদের শিক্ষাব্যবস্থা কি কর্মজীবনের জন্য প্রস্তুত?\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Bangla Tribune (বাংলা ট্রিবিউন) highlighting urgent reforms related to Society & Education."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"আমাদের শিক্ষাব্যবস্থা কি কর্মজীবনের জন্য প্রস্তুত?\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "guardian-opinion-28742388d3",
+    "date": "2026-12-24",
+    "newspaperId": "guardian-opinion",
+    "newspaper": "The Guardian (UK)",
+    "shortName": "The Guardian",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinion & Editorial",
+    "accent": "#052962",
+    "paywall": false,
+    "title": "The best year: A diva so great they called her ‘the fourth pyramid’ played Cairo in 1959 – I would love to have been there | Mona Eltahawy",
+    "author": "Mona Eltahawy",
+    "publishedAt": "Thu, 24 Dec 2026 07:00:58 GMT",
+    "sourceUrl": "https://www.theguardian.com/commentisfree/2026/dec/24/the-best-year-umm-kulthum-cairo-1959",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "My father turned down the chance to see Arab music’s eternal star Umm Kalthoum. My ragged, bruised, 59-year-old heart yearns for such a chance",
+        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+      },
+      {
+        "original": "It is February 1959 in Cairo. A year that might have linked my family to an icon of Egyptian history and legend, if only a conversation between my father and his neighbour had gone differently. And so I must travel back in time to correct a monumental mistake.",
+        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+      },
+      {
+        "original": "My father, Tareef, is 16. His high school friend and neighbour, Mumtaz, has just knocked on his door.",
+        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "My father turned down the chance to see Arab music’s eternal star Umm Kalthoum.",
+      "My ragged, bruised, 59-year-old heart yearns for such a chance It is February 1959 in Cairo.",
+      "A year that might have linked my family to an icon of Egyptian history and legend, if only a conversation between my father and his neighbour had gone differently."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Guardian (UK)): \"The best year: A diva so great they called her ‘the fourth pyramid’ played Cairo in 1959 – I would love to have been there | Mona Eltahawy\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "The best year: A diva so great they called her ‘the fourth pyramid’ played Cairo in 1959 – I would love to have been there | Mona Eltahawy."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "My ragged, bruised, 59-year-old heart yearns for such a chance It is February 1959 in Cairo."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"The best year: A diva so great they called her ‘the fourth pyramid’ played Cairo in 1959 – I would love to have been there | Mona Eltahawy\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Guardian (UK) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"The best year: A diva so great they called her ‘the fourth pyramid’ played Cairo in 1959 – I would love to have been there | Mona Eltahawy\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "My father turned down the chance to see Arab music’s eternal star Umm Kalthoum. My ragged, bruised, 59-year-old heart yearns for such a chance",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "guardian-opinion-d28e12159d",
+    "date": "2026-12-24",
+    "newspaperId": "guardian-opinion",
+    "newspaper": "The Guardian (UK)",
+    "shortName": "The Guardian",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinion & Editorial",
+    "accent": "#052962",
+    "paywall": false,
+    "title": "Who runs Britain? Andy Burnham assisted by Tigger, two chatterboxes and a suck-up | Emma Brockes",
+    "author": "Emma Brockes",
+    "publishedAt": "Thu, 24 Dec 2026 10:00:06 GMT",
+    "sourceUrl": "https://www.theguardian.com/commentisfree/2026/dec/24/who-runs-britain-andy-burnham-lucy-powell-cabinet",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Lucy Powell reveals a UK cabinet exhibiting all the characters one might find in a lively school classroom – and I find I like them more",
+        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+      },
+      {
+        "original": "Very occasionally, life gives us an opportunity to think of politicians as regular people and to preserve against cynicism – the very idea! It is probably wise to enjoy these moments at face value when they come. So, just in time for Christmas, let’s turn to the education secretary, Lucy Powell, and her interview on a careers podcast this week, in which she talks us through the various personalities in government in a way that makes them seem not only human, but almost like people with whom we might identify.",
+        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+      },
+      {
+        "original": "The degree to which it is useful to identify with the people who lead us is another question, but before we get to that, let’s look at the evidence. Speaking on Jimmy’s Jobs of the Future, a podcast hosted by former Downing Street special adviser Jimmy McLoughlin, Powell cast her mind back to Keir Starmer’s cabinet meetings and the crowd control necessary to keep order. Top line, as noted in the Times: Lisa Nandy and Ed Miliband having to be stopped from sitting next to each other for … chatting too much.",
+        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+      }
+    ],
+    "bcsTags": [
+      "Society & Education"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "Lucy Powell reveals a UK cabinet exhibiting all the characters one might find in a lively school classroom – and I find I like them more Very occasionally, life gives us an opportunity to think of politicians as regular people and to preserve against cynicism – the very idea!",
+      "It is probably wise to enjoy these moments at face value when they come.",
+      "So, just in time for Christmas, let’s turn to the education secretary, Lucy Powell, and her interview on a careers podcast this week, in which she talks us through the various personalities in government in a way that makes them seem not only human, but almost like people with whom we might identify."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Guardian (UK)): \"Who runs Britain? Andy Burnham assisted by Tigger, two chatterboxes and a suck-up | Emma Brockes\" — এই সম্পাদকীয়টি বিসিএস-এর Society & Education অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Who runs Britain? Andy Burnham assisted by Tigger, two chatterboxes and a suck-up | Emma Brockes\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Guardian (UK) highlighting urgent reforms related to Society & Education."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Who runs Britain? Andy Burnham assisted by Tigger, two chatterboxes and a suck-up | Emma Brockes\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Lucy Powell reveals a UK cabinet exhibiting all the characters one might find in a lively school classroom – and I find I like them more",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "bbc-world-34ca74228d",
+    "date": "2026-12-24",
+    "newspaperId": "bbc-world",
+    "newspaper": "BBC News World",
+    "shortName": "BBC World",
+    "region": "World English",
+    "language": "en",
+    "section": "World & Analysis",
+    "accent": "#991b1b",
+    "paywall": false,
+    "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+    "author": "Editorial Desk",
+    "publishedAt": "Thu, 24 Dec 2026 15:31:12 GMT",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
+        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (BBC News World): \"At least 19 people killed in suicide bombing at Pakistan funeral\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "At least 19 people killed in suicide bombing at Pakistan funeral."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"At least 19 people killed in suicide bombing at Pakistan funeral\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of BBC News World highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"At least 19 people killed in suicide bombing at Pakistan funeral\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "bbc-world-f8ad72762d",
+    "date": "2026-12-24",
+    "newspaperId": "bbc-world",
+    "newspaper": "BBC News World",
+    "shortName": "BBC World",
+    "region": "World English",
+    "language": "en",
+    "section": "World & Analysis",
+    "accent": "#991b1b",
+    "paywall": false,
+    "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+    "author": "Editorial Desk",
+    "publishedAt": "Thu, 24 Dec 2026 12:52:12 GMT",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+      }
+    ],
+    "bcsTags": [
+      "International Affairs",
+      "Science & ICT"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (BBC News World): \"Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare\" — এই সম্পাদকীয়টি বিসিএস-এর International Affairs, Science & ICT অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of BBC News World highlighting urgent reforms related to International Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "bbc-world-6ac82e5920",
+    "date": "2026-12-24",
+    "newspaperId": "bbc-world",
+    "newspaper": "BBC News World",
+    "shortName": "BBC World",
+    "region": "World English",
+    "language": "en",
+    "section": "World & Analysis",
+    "accent": "#991b1b",
+    "paywall": false,
+    "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+    "author": "Editorial Desk",
+    "publishedAt": "Thu, 24 Dec 2026 17:14:35 GMT",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
+        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+      }
+    ],
+    "bcsTags": [
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\"."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (BBC News World): \"Zelensky and Putin say truce largely holding as Ukraine and allies call for extension\" — এই সম্পাদকীয়টি বিসিএস-এর International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\"."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Zelensky and Putin say truce largely holding as Ukraine and allies call for extension\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of BBC News World highlighting urgent reforms related to International Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Zelensky and Putin say truce largely holding as Ukraine and allies call for extension\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "kaler-kantho-bn-abe01f2a5e",
+    "date": "2026-12-24",
+    "newspaperId": "kaler-kantho-bn",
+    "newspaper": "Kaler Kantho (কালের কণ্ঠ)",
+    "shortName": "কালের কণ্ঠ",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "মতামত ও উপ-সম্পাদকীয়",
+    "accent": "#be123c",
+    "paywall": false,
+    "title": "দ্রুত চিকিৎসা নিতে হবে",
+    "author": "Editorial Desk",
+    "publishedAt": "Thu, 24 Dec 2026 18:00:00 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE16Tk1Md1hRdlZtRkJtRjd1WVFSTkpHdWFPckhQQ2ZQRmducDRsQ0lXMV9uOGtKWkw3Z2tma1MzbXE3UVJ5UlVhZHZfSDViQmVLZGIySjIyeDl6SjVTdGVPVmx2alpsZjBUamRwMUMwQWhzUFUxLVg0Szd3?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "দ্রুত চিকিৎসা নিতে হবে কালের কণ্ঠ",
+        "bn": "দ্রুত চিকিৎসা নিতে হবে কালের কণ্ঠ"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Kaler Kantho (কালের কণ্ঠ): দ্রুত চিকিৎসা নিতে হবে",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "দ্রুত চিকিৎসা নিতে হবে কালের কণ্ঠ"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"দ্রুত চিকিৎসা নিতে হবে\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Kaler Kantho (কালের কণ্ঠ) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"দ্রুত চিকিৎসা নিতে হবে\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "nyt-opinion-a68cfe3b9c",
+    "date": "2026-12-24",
+    "newspaperId": "nyt-opinion",
+    "newspaper": "The New York Times",
+    "shortName": "NYT Opinion",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinion & Editorials",
+    "accent": "#111827",
+    "paywall": true,
+    "title": "Grand Theft Auto: A New Holiday Tradition for the Family",
+    "author": "Simon Parkin",
+    "publishedAt": "Thu, 24 Dec 2026 19:13:34 +0000",
+    "sourceUrl": "https://www.nytimes.com/2026/12/24/opinion/grand-theft-auto-christmas-family.html",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "A video game prompts players to do more than just steal cars.",
+        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "A video game prompts players to do more than just steal cars."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The New York Times): \"Grand Theft Auto: A New Holiday Tradition for the Family\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Grand Theft Auto: A New Holiday Tradition for the Family\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The New York Times highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Grand Theft Auto: A New Holiday Tradition for the Family\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "A video game prompts players to do more than just steal cars.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "nyt-opinion-e295f3639a",
+    "date": "2026-12-24",
+    "newspaperId": "nyt-opinion",
+    "newspaper": "The New York Times",
+    "shortName": "NYT Opinion",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinion & Editorials",
+    "accent": "#111827",
+    "paywall": true,
+    "title": "This Is the Only Christmas Playlist I Need",
+    "author": "Esau McCaulley",
+    "publishedAt": "Thu, 24 Dec 2026 16:00:05 +0000",
+    "sourceUrl": "https://www.nytimes.com/2026/12/24/opinion/christmas-playlist-music-record-store-family.html",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "For me, Christmas is defined by the music I heard growing up, working in my grandfather’s record store.",
+        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "For me, Christmas is defined by the music I heard growing up, working in my grandfather’s record store."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The New York Times): \"This Is the Only Christmas Playlist I Need\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"This Is the Only Christmas Playlist I Need\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The New York Times highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"This Is the Only Christmas Playlist I Need\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "For me, Christmas is defined by the music I heard growing up, working in my grandfather’s record store.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "nyt-opinion-d0b337e1fe",
+    "date": "2026-12-24",
+    "newspaperId": "nyt-opinion",
+    "newspaper": "The New York Times",
+    "shortName": "NYT Opinion",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinion & Editorials",
+    "accent": "#111827",
+    "paywall": true,
+    "title": "Eastwood’s Life and Legacy Beyond the Movie Myths",
+    "author": "Editorial Desk",
+    "publishedAt": "Thu, 24 Dec 2026 18:04:07 +0000",
+    "sourceUrl": "https://www.nytimes.com/2026/12/24/opinion/eastwood-legacy.html",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Readers share their appreciation of the life and career of Clint Eastwood, who died on Tuesday. Also: Migrants and the Santa Claus spirit.",
+        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Readers share their appreciation of the life and career of Clint Eastwood, who died on Tuesday.",
+      "Also: Migrants and the Santa Claus spirit."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The New York Times): \"Eastwood’s Life and Legacy Beyond the Movie Myths\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Eastwood’s Life and Legacy Beyond the Movie Myths\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The New York Times highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Eastwood’s Life and Legacy Beyond the Movie Myths\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Readers share their appreciation of the life and career of Clint Eastwood, who died on Tuesday. Also: Migrants and the Santa Claus spirit.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "al-jazeera-59c2f2c7ec",
+    "date": "2026-12-24",
+    "newspaperId": "al-jazeera",
+    "newspaper": "Al Jazeera English",
+    "shortName": "Al Jazeera",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinions & Global Affairs",
+    "accent": "#d97706",
+    "paywall": false,
+    "title": "Kishan hits 82 as India beat Sri Lanka by 30 runs to seal T20 series 2-0",
+    "author": "Editorial Desk",
+    "publishedAt": "Thu, 24 Dec 2026 17:56:22 +0000",
+    "sourceUrl": "https://www.aljazeera.com/sports/2026/12/24/india-beat-sri-lanka-by-30-runs-to-seal-t20-series-2-0?traffic_source=rss",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Sri Lanka stumble in pursuit of India's 191-8 in second T20, as Tharindu and Kishan hit fifties respectively.",
+        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+      }
+    ],
+    "bcsTags": [
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "Sri Lanka stumble in pursuit of India's 191-8 in second T20, as Tharindu and Kishan hit fifties respectively."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (Al Jazeera English): \"Kishan hits 82 as India beat Sri Lanka by 30 runs to seal T20 series 2-0\" — এই সম্পাদকীয়টি বিসিএস-এর International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "Kishan hits 82 as India beat Sri Lanka by 30 runs to seal T20 series 2-0."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Kishan hits 82 as India beat Sri Lanka by 30 runs to seal T20 series 2-0\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Al Jazeera English highlighting urgent reforms related to International Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Kishan hits 82 as India beat Sri Lanka by 30 runs to seal T20 series 2-0\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Sri Lanka stumble in pursuit of India's 191-8 in second T20, as Tharindu and Kishan hit fifties respectively.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "al-jazeera-f2f4c42742",
+    "date": "2026-12-24",
+    "newspaperId": "al-jazeera",
+    "newspaper": "Al Jazeera English",
+    "shortName": "Al Jazeera",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinions & Global Affairs",
+    "accent": "#d97706",
+    "paywall": false,
+    "title": "Raging storm leaves more than 250,000 US homes powerless before Christmas",
+    "author": "Editorial Desk",
+    "publishedAt": "Thu, 24 Dec 2026 20:24:59 +0000",
+    "sourceUrl": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas?traffic_source=rss",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Massive cross-country winter storm has hammered US power grid, grounding flights and snarling holiday travel nationwide.",
+        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Massive cross-country winter storm has hammered US power grid, grounding flights and snarling holiday travel nationwide."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (Al Jazeera English): \"Raging storm leaves more than 250,000 US homes powerless before Christmas\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "Massive cross-country winter storm has hammered US power grid, grounding flights and snarling holiday travel nationwide."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Raging storm leaves more than 250,000 US homes powerless before Christmas\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Al Jazeera English highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Raging storm leaves more than 250,000 US homes powerless before Christmas\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Massive cross-country winter storm has hammered US power grid, grounding flights and snarling holiday travel nationwide.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "al-jazeera-eadb72379a",
+    "date": "2026-12-24",
+    "newspaperId": "al-jazeera",
+    "newspaper": "Al Jazeera English",
+    "shortName": "Al Jazeera",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinions & Global Affairs",
+    "accent": "#d97706",
+    "paywall": false,
+    "title": "Jerusalem Daily: Palestinians mark a muted Christmas Eve",
+    "author": "Editorial Desk",
+    "publishedAt": "Thu, 24 Dec 2026 20:30:39 +0000",
+    "sourceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve?traffic_source=rss",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Palestinians mark a muted Christmas Eve under occupation.",
+        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+      }
+    ],
+    "bcsTags": [
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "Palestinians mark a muted Christmas Eve under occupation."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (Al Jazeera English): \"Jerusalem Daily: Palestinians mark a muted Christmas Eve\" — এই সম্পাদকীয়টি বিসিএস-এর International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "Palestinians mark a muted Christmas Eve under occupation."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Jerusalem Daily: Palestinians mark a muted Christmas Eve\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Al Jazeera English highlighting urgent reforms related to International Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Jerusalem Daily: Palestinians mark a muted Christmas Eve\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Palestinians mark a muted Christmas Eve under occupation.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
     "id": "ittefaq-bn-510ddef826",
     "date": "2026-12-24",
     "newspaperId": "ittefaq-bn",

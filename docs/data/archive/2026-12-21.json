@@ -1,5 +1,67 @@
 [
   {
+    "id": "new-age-bd-63a2825e24",
+    "date": "2026-12-21",
+    "newspaperId": "new-age-bd",
+    "newspaper": "New Age Bangladesh",
+    "shortName": "New Age",
+    "region": "BD English",
+    "language": "en",
+    "section": "Editorial & Opinion",
+    "accent": "#334155",
+    "paywall": false,
+    "title": "Editorial",
+    "author": "Editorial Desk",
+    "publishedAt": "Mon, 21 Dec 2026 22:17:12 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE15ZmR6Tk14QzJkT3VaYlhCeE1qclZMbmFFakxvV3BqSk1RTk93VzFVOEU2Rnk2c1J3cEtiZU1GMEJzc1N6VmNzMFpBUEJnNW53U25yQjlFdkhNaEFBUDJCRGRFdjhyRXF5cG9YOXpabnZoQWg3R0E?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Editorial New Age BD",
+        "bn": ""
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Editorial"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (New Age Bangladesh): \"Editorial\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Editorial\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of New Age Bangladesh highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Editorial\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Editorial New Age BD",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
     "id": "naya-diganta-bn-6c69a1e9ab",
     "date": "2026-12-21",
     "newspaperId": "naya-diganta-bn",

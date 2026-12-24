@@ -1,5 +1,64 @@
 [
   {
+    "id": "kaler-kantho-bn-a671b0f00d",
+    "date": "2026-12-22",
+    "newspaperId": "kaler-kantho-bn",
+    "newspaper": "Kaler Kantho (কালের কণ্ঠ)",
+    "shortName": "কালের কণ্ঠ",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "মতামত ও উপ-সম্পাদকীয়",
+    "accent": "#be123c",
+    "paywall": false,
+    "title": "কার্যকর পদক্ষেপ নেওয়া জরুরি",
+    "author": "Editorial Desk",
+    "publishedAt": "Tue, 22 Dec 2026 18:00:00 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNb3BfZ0xPQ2xEYWlsV2R6bUxBQndlY2NvQjI5eDNWY3RVLVdmZ0V4SmViUV9QcE9ZWXpCakdFdTZWVlFFMFBlT29XZWlPM2pxYW12eXRhNlFnMEI3Z3ZwMU05cHhINUI2UmhzOHdfZUhRZmZTQWpYb19JeVU0S25xLXl5ekc?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "কার্যকর পদক্ষেপ নেওয়া জরুরি কালের কণ্ঠ",
+        "bn": "কার্যকর পদক্ষেপ নেওয়া জরুরি কালের কণ্ঠ"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Kaler Kantho (কালের কণ্ঠ): কার্যকর পদক্ষেপ নেওয়া জরুরি",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "কার্যকর পদক্ষেপ নেওয়া জরুরি কালের কণ্ঠ"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"কার্যকর পদক্ষেপ নেওয়া জরুরি\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Kaler Kantho (কালের কণ্ঠ) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"কার্যকর পদক্ষেপ নেওয়া জরুরি\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
     "id": "new-age-bd-c589aa6539",
     "date": "2026-12-22",
     "newspaperId": "new-age-bd",

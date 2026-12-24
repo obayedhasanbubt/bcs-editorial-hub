@@ -1,0 +1,63 @@
+[
+  {
+    "id": "financial-express-1b4d593181",
+    "date": "2026-12-14",
+    "newspaperId": "financial-express",
+    "newspaper": "The Financial Express",
+    "shortName": "Financial Express",
+    "region": "BD English",
+    "language": "en",
+    "section": "Views & Editorial",
+    "accent": "#0369a1",
+    "paywall": false,
+    "title": "Bankrupt NBFIs How long must depositors wait?",
+    "author": "Editorial Desk",
+    "publishedAt": "Mon, 14 Dec 2026 18:01:50 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcHkyTWU2OWYwRENPRTRCSWRsU0M3dy01N1NXbDlWQVRkQ25SQ3VwRkdLdE5RWHY2dk9iU2k3VkFVbjJLSEF6NVhtMGhXaFlUbEgtb0Z1V2NYZ0Q4SmZiYjJUakwtUHRFZ1NyQ1BLTzBKOHJOMl9lNVZqSENhSERPbU1PdmdEWktPS2RtSnoxUC1MMkl0WTRiVGRjbVk1OTFES0ZuLWQxTW14UdIBtgFBVV95cUxPWUI5TTFLek5GUXh2ZjBEeWd6U2J2V2U3YUp2M3czLXpRd0JaLVhkUWE0LWJMcWZ5YnpjQ0VEZkREX0lKUVVjZHR2V1BXM1NrQmRTb1djWkNLQ0NydHlPSmRRcFdTcnFYRGUxa0F0Q3FabFkzNVFzZUlJSnJqZmtrcnNlVW1fMnpHc05nOGFTdkhkU0toOXhacXE1UExNVXBoVVQ5Y1FVcDBLdFRROEg4VWZvOWxsZw?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Bankrupt NBFIs How long must depositors wait? The Financial Express",
+        "bn": ""
+      }
+    ],
+    "bcsTags": [
+      "Economy & Banking"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "Bankrupt NBFIs How long must depositors wait?"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Financial Express): \"Bankrupt NBFIs How long must depositors wait?\" — এই সম্পাদকীয়টি বিসিএস-এর Economy & Banking অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Bankrupt NBFIs How long must depositors wait?\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Financial Express highlighting urgent reforms related to Economy & Banking."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Bankrupt NBFIs How long must depositors wait?\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Bankrupt NBFIs How long must depositors wait? The Financial Express",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  }
+]
