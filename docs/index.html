@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./styles.css?v=20261226v16" />
+  <link rel="stylesheet" href="./styles.css?v=20261226v17" />
 </head>
 <body>
   <!-- Top Header -->
@@ -59,7 +59,7 @@
         </button>
 
         <div class="sidebar-group-label" style="margin-top:10px;">🎓 Study Hub &amp; Books</div>
-        <button class="nav-item" data-view="subject-care">
+        <button class="nav-item active" data-view="subject-care">
           <span>📖</span> Subject Care <span class="badge" id="navSubjectCount">24</span>
         </button>
         <button class="nav-item" data-view="job-solution">
@@ -70,7 +70,7 @@
         </button>
 
         <div class="sidebar-group-label" style="margin-top:10px;">📰 Daily Editorial &amp; English</div>
-        <button class="nav-item active" data-view="editorials">
+        <button class="nav-item" data-view="editorials">
           <span>📰</span> Daily Editorials
         </button>
         <button class="nav-item" data-view="current-affairs">
@@ -93,13 +93,13 @@
       <div class="sidebar-divider"></div>
 
       <!-- Date-wise Archive -->
-      <div class="sidebar-section" id="sidebarDateSection">
+      <div class="sidebar-section hidden" id="sidebarDateSection">
         <div class="sidebar-heading">📅 Date-wise Archive</div>
         <div class="date-list" id="dateList"></div>
       </div>
 
       <!-- Region & Newspaper Filter -->
-      <div class="sidebar-section" id="sidebarFilterSection">
+      <div class="sidebar-section hidden" id="sidebarFilterSection">
         <div class="sidebar-heading">🌍 Newspaper Edition</div>
         <div class="chip-group" id="regionFilter">
           <button class="chip active" data-region="all">All</button>
@@ -126,7 +126,7 @@
       <div id="globalNoticeBanner" class="global-notice-banner hidden"></div>
 
       <!-- VIEW 1: DAILY EDITORIALS -->
-      <section class="view-section active" id="view-editorials">
+      <section class="view-section" id="view-editorials">
         <div class="editorial-grid">
           <div class="feed-column">
             <div class="feed-header">
@@ -246,7 +246,7 @@
       </section>
 
       <!-- VIEW 8: SUBJECT CARE (PER-SUBJECT, PER-TOPIC 4-IN-1 STUDY CAPSULE) -->
-      <section class="view-section" id="view-subject-care">
+      <section class="view-section active" id="view-subject-care">
         <div class="page-container" id="subjectCareContainer">
           <div class="empty-state">Loading Subject Care Hub...</div>
         </div>
@@ -375,9 +375,9 @@
   <!-- Toast Notification -->
   <div class="toast hidden" id="toast"></div>
 
-  <script src="./app.js?v=20261226v16"></script>
-  <script src="./cloud-platform.js?v=20261226v16"></script>
-  <script src="./study-hub.js?v=20261226v16"></script>
-  <script src="./smart-search.js?v=20261226v16"></script>
+  <script src="./app.js?v=20261226v17"></script>
+  <script src="./cloud-platform.js?v=20261226v17"></script>
+  <script src="./study-hub.js?v=20261226v17"></script>
+  <script src="./smart-search.js?v=20261226v17"></script>
 </body>
 </html>

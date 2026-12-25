@@ -64,7 +64,7 @@ const state = {
   spellingBank: [],
   currentAffairs: { updatedAt: null, count: 0, items: [] },
   userState: { ...DEFAULT_USER_STATE, hasGeminiKey: false },
-  activeView: 'editorials',
+  activeView: 'subject-care',
   selectedArticleId: null,
   activeStudyTab: 'summary',
   bilingualMode: true,
@@ -366,11 +366,11 @@ async function init() {
     if (!loadedViaApi) {
       state.isStaticMode = true;
       const [manifestRes, bpRes, dictRes, spellRes, caRes] = await Promise.all([
-        fetch('./data/manifest.json?v=20261226v16', { cache: 'no-cache' }),
-        fetch('./data/blueprint.json?v=20261226v16', { cache: 'no-cache' }),
-        fetch('./data/dictionary.json?v=20261226v16', { cache: 'no-cache' }),
-        fetch('./data/spelling.json?v=20261226v16', { cache: 'no-cache' }),
-        fetch('./data/current-affairs.json?v=20261226v16', { cache: 'no-cache' })
+        fetch('./data/manifest.json?v=20261226v17', { cache: 'no-cache' }),
+        fetch('./data/blueprint.json?v=20261226v17', { cache: 'no-cache' }),
+        fetch('./data/dictionary.json?v=20261226v17', { cache: 'no-cache' }),
+        fetch('./data/spelling.json?v=20261226v17', { cache: 'no-cache' }),
+        fetch('./data/current-affairs.json?v=20261226v17', { cache: 'no-cache' })
       ]);
       const manifest = await manifestRes.json();
       state.blueprint = await bpRes.json();
@@ -1624,7 +1624,7 @@ window.addEventListener('DOMContentLoaded', () => {
     if (!savedView) {
       try { savedView = sessionStorage.getItem('bcs_hub_active_view') || ''; } catch {}
     }
-    if (savedView && savedView !== 'editorials') {
+    if (savedView && savedView !== 'subject-care') {
       const btn = document.querySelector(`.nav-item[data-view="${savedView}"]`);
       if (btn) btn.click();
     }
