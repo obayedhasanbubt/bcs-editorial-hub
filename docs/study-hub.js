@@ -79,7 +79,7 @@
 
   async function ensureCatalogLoaded() {
     if (hub.catalog) return hub.catalog;
-    const res = await fetch('./data/study/catalog.json?v=20261225v6', { cache: 'no-cache' });
+    const res = await fetch('./data/study/catalog.json?v=20261225v7', { cache: 'no-cache' });
     hub.catalog = await res.json();
     updateBadges();
     return hub.catalog;
@@ -87,7 +87,7 @@
 
   async function ensureBanksLoaded() {
     if (hub.banksData) return hub.banksData;
-    const res = await fetch('./data/study/job-solution-banks.json?v=20261225v6', { cache: 'no-cache' });
+    const res = await fetch('./data/study/job-solution-banks.json?v=20261225v7', { cache: 'no-cache' });
     hub.banksData = await res.json();
     updateBadges();
     return hub.banksData;
@@ -95,7 +95,7 @@
 
   async function loadSubjectData(subjectObj) {
     if (hub.loadedSubjects[subjectObj.id]) return hub.loadedSubjects[subjectObj.id];
-    const res = await fetch(`./data/study/${subjectObj.file}?v=20261225v6`, { cache: 'no-cache' });
+    const res = await fetch(`./data/study/${subjectObj.file}?v=20261225v7`, { cache: 'no-cache' });
     const data = await res.json();
     hub.loadedSubjects[subjectObj.id] = data;
     return data;
@@ -391,7 +391,7 @@
           return `
             <div class="mcq-card">
               <div class="card-meta-top">
-                <span class="bcs-tag">Q${i + 1} • ${esc(m.examTag || 'EEE')}</span>
+                <span class="bcs-tag">Q${i + 1} • ${esc(m.examTag || m.tag || 'BCS / Exam')}</span>
                 ${showAns ? '<span class="small muted">✓ Verified Solution</span>' : '<span class="small muted">Click an option</span>'}
               </div>
               <div class="mcq-question">${esc(m.q)}</div>
