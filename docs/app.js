@@ -366,11 +366,11 @@ async function init() {
     if (!loadedViaApi) {
       state.isStaticMode = true;
       const [manifestRes, bpRes, dictRes, spellRes, caRes] = await Promise.all([
-        fetch('./data/manifest.json?v=20261226v15', { cache: 'no-cache' }),
-        fetch('./data/blueprint.json?v=20261226v15', { cache: 'no-cache' }),
-        fetch('./data/dictionary.json?v=20261226v15', { cache: 'no-cache' }),
-        fetch('./data/spelling.json?v=20261226v15', { cache: 'no-cache' }),
-        fetch('./data/current-affairs.json?v=20261226v15', { cache: 'no-cache' })
+        fetch('./data/manifest.json?v=20261226v16', { cache: 'no-cache' }),
+        fetch('./data/blueprint.json?v=20261226v16', { cache: 'no-cache' }),
+        fetch('./data/dictionary.json?v=20261226v16', { cache: 'no-cache' }),
+        fetch('./data/spelling.json?v=20261226v16', { cache: 'no-cache' }),
+        fetch('./data/current-affairs.json?v=20261226v16', { cache: 'no-cache' })
       ]);
       const manifest = await manifestRes.json();
       state.blueprint = await bpRes.json();
@@ -931,7 +931,11 @@ function renderVocabBank() {
   });
 
   if (filtered.length === 0) {
-    grid.innerHTML = `<div class="empty-state">No words found matching "${escapeHtml(state.vocabSearchQuery)}". Try quick lookup above!</div>`;
+    if (state.vocabSearchQuery.trim().length >= 2 && window.BCSLiveDict?.renderLiveVocabInGrid) {
+      window.BCSLiveDict.renderLiveVocabInGrid(state.vocabSearchQuery.trim(), grid);
+    } else {
+      grid.innerHTML = `<div class="empty-state">No words found matching "${escapeHtml(state.vocabSearchQuery)}".</div>`;
+    }
     return;
   }
 
@@ -1579,6 +1583,20 @@ $('#btnQuickLookup').addEventListener('click', () => {
   openWordPopover(w, window.innerWidth / 2 - 150, 140);
 });
 $('#quickWordInput').addEventListener('keydown', (e) => { if (e.key === 'Enter') $('#btnQuickLookup').click(); });
+
+window.BCSApp = {
+  getState: () => state,
+  switchView,
+  saveVocabEntry,
+  speakWord,
+  openWordPopover,
+  openArticleById: (id) => {
+    state.selectedArticleId = id;
+    switchView('editorials');
+    renderFeed();
+    renderReader();
+  }
+};
 
 init();
 
