@@ -2,18 +2,35 @@
 
 (function () {
   const PROGRESS_KEY = 'bcs_hub_study_progress_v1';
+  const NAV_STATE_KEY = 'bcs_hub_study_nav_v1';
 
+  function loadNavState() {
+    try { return JSON.parse(sessionStorage.getItem(NAV_STATE_KEY) || '{}'); } catch { return {}; }
+  }
+  function saveNavState() {
+    try {
+      sessionStorage.setItem(NAV_STATE_KEY, JSON.stringify({
+        activeGroup: hub.activeGroup,
+        activeSubjectId: hub.activeSubjectId,
+        activeTopicIdx: hub.activeTopicIdx,
+        activeTopicTab: hub.activeTopicTab,
+        activeBankId: hub.activeBankId
+      }));
+    } catch {}
+  }
+
+  const savedNav = loadNavState();
   const hub = {
     catalog: null,
     banksData: null,
     loadedSubjects: {},
-    activeGroup: 'all',
-    activeSubjectId: null,
-    activeTopicIdx: 0,
-    activeTopicTab: 'guide',
+    activeGroup: savedNav.activeGroup || 'all',
+    activeSubjectId: savedNav.activeSubjectId || null,
+    activeTopicIdx: Number(savedNav.activeTopicIdx || 0),
+    activeTopicTab: savedNav.activeTopicTab || 'guide',
     topicMcqMode: 'read', // 'read' (option-ei answer!) or 'practice'
     topicPracticeAnswers: {},
-    activeBankId: 'eee-power-tech',
+    activeBankId: savedNav.activeBankId || 'eee-power-tech',
     bankMode: 'read', // 'read' or 'omr'
     bankSearch: '',
     omrAnswers: {},
@@ -79,7 +96,7 @@
 
   async function ensureCatalogLoaded() {
     if (hub.catalog) return hub.catalog;
-    const res = await fetch('./data/study/catalog.json?v=20261226v14', { cache: 'no-cache' });
+    const res = await fetch('./data/study/catalog.json?v=20261226v15', { cache: 'no-cache' });
     hub.catalog = await res.json();
     updateBadges();
     return hub.catalog;
@@ -87,7 +104,7 @@
 
   async function ensureBanksLoaded() {
     if (hub.banksData) return hub.banksData;
-    const res = await fetch('./data/study/job-solution-banks.json?v=20261226v14', { cache: 'no-cache' });
+    const res = await fetch('./data/study/job-solution-banks.json?v=20261226v15', { cache: 'no-cache' });
     hub.banksData = await res.json();
     updateBadges();
     return hub.banksData;
@@ -95,7 +112,7 @@
 
   async function loadSubjectData(subjectObj) {
     if (hub.loadedSubjects[subjectObj.id]) return hub.loadedSubjects[subjectObj.id];
-    const res = await fetch(`./data/study/${subjectObj.file}?v=20261226v14`, { cache: 'no-cache' });
+    const res = await fetch(`./data/study/${subjectObj.file}?v=20261226v15`, { cache: 'no-cache' });
     const data = await res.json();
     hub.loadedSubjects[subjectObj.id] = data;
     return data;
@@ -205,6 +222,7 @@
     el.querySelectorAll('#subjGroupChips .chip').forEach(ch => {
       ch.addEventListener('click', () => {
         hub.activeGroup = ch.dataset.grp;
+        saveNavState();
         renderSubjectCare();
       });
     });
@@ -215,6 +233,7 @@
         hub.activeTopicIdx = 0;
         hub.activeTopicTab = 'guide';
         hub.topicPracticeAnswers = {};
+        saveNavState();
         renderSubjectCare();
       });
     });
@@ -264,6 +283,7 @@
 
     el.querySelector('#btnBackSubjects').addEventListener('click', () => {
       hub.activeSubjectId = null;
+      saveNavState();
       renderSubjectCare();
     });
 
@@ -281,6 +301,7 @@
       btn.addEventListener('click', () => {
         hub.activeTopicIdx = Number(btn.dataset.tidx);
         hub.topicPracticeAnswers = {};
+        saveNavState();
         renderSubjectCare();
       });
     });
@@ -288,6 +309,7 @@
     el.querySelectorAll('.study-tab').forEach(tab => {
       tab.addEventListener('click', () => {
         hub.activeTopicTab = tab.dataset.ttab;
+        saveNavState();
         renderSubjectCare();
       });
     });
@@ -602,6 +624,7 @@
         hub.bankMode = 'read';
         hub.omrAnswers = {};
         hub.omrSubmitted = false;
+        saveNavState();
         renderJobSolution();
       });
     });

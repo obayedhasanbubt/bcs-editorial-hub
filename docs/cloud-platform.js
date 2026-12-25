@@ -1103,11 +1103,11 @@
   // ==================== VIEW 12: CUSTOM MODEL TEST BUILDER & DAILY CHALLENGE ====================
   async function ensureExamSources() {
     if (!cloud.allCatalog) {
-      const res = await fetch('./data/study/catalog.json?v=20261226v14', { cache: 'no-cache' });
+      const res = await fetch('./data/study/catalog.json?v=20261226v15', { cache: 'no-cache' });
       cloud.allCatalog = await res.json();
     }
     if (!cloud.allBanks) {
-      const res = await fetch('./data/study/job-solution-banks.json?v=20261226v14', { cache: 'no-cache' });
+      const res = await fetch('./data/study/job-solution-banks.json?v=20261226v15', { cache: 'no-cache' });
       cloud.allBanks = await res.json();
     }
   }
@@ -1131,7 +1131,7 @@
 
     await Promise.all(subjects.map(async (s) => {
       try {
-        const res = await fetch(`./data/study/${s.file}?v=20261226v14`, { cache: 'no-cache' });
+        const res = await fetch(`./data/study/${s.file}?v=20261226v15`, { cache: 'no-cache' });
         const data = await res.json();
         (data.topics || []).forEach(t => {
           const tMcqs = t.mcqs || [];
@@ -2185,7 +2185,10 @@
       cloud.session = saved;
       cloud.user = saved.user || null;
       const ok = await refreshSessionIfNeeded();
-      if (ok) await loadProfileAndData();
+      if (ok) {
+        await loadProfileAndData();
+        refreshCurrentView();
+      }
     }
     updateAuthUI();
     await loadPublicNotices();

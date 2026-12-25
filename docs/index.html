@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./styles.css?v=20261226v14" />
+  <link rel="stylesheet" href="./styles.css?v=20261226v15" />
 </head>
 <body>
   <!-- Top Header -->
@@ -23,7 +23,7 @@
     </div>
 
     <div class="topbar-search">
-      <input type="search" id="globalSearch" name="editorial_search_box" autocomplete="off" spellcheck="false" placeholder="Search editorials, newspapers, BCS words, or current affairs..." />
+      <input type="search" id="globalSearch" name="bcs_hub_filter_q" autocomplete="off" readonly spellcheck="false" placeholder="Search editorials, newspapers, BCS words, or current affairs..." />
     </div>
 
     <div class="topbar-actions">
@@ -328,7 +328,7 @@
         <label class="form-label" for="geminiKeyInput">Optional: Free Google Gemini API Key (Deep AI Study Notes directly in Browser)</label>
         <p class="muted small">Get a 100% free key at <strong>aistudio.google.com</strong> (no credit card). Stored privately in your browser only.</p>
         <div class="row-gap" style="margin-top:8px;">
-          <input type="password" id="geminiKeyInput" class="text-input" placeholder="Paste AIza... free Gemini key (optional)" />
+          <input type="text" id="geminiKeyInput" class="text-input" autocomplete="off" placeholder="Paste AIza... free Gemini key (optional)" />
           <button class="btn btn-primary" id="btnSaveSettings">Save Key</button>
         </div>
         <div id="settingsStatus" class="small muted" style="margin-top:6px;"></div>
@@ -375,8 +375,8 @@
   <!-- Toast Notification -->
   <div class="toast hidden" id="toast"></div>
 
-  <script src="./app.js?v=20261226v14"></script>
-  <script src="./cloud-platform.js?v=20261226v14"></script>
-  <script src="./study-hub.js?v=20261226v14"></script>
+  <script src="./app.js?v=20261226v15"></script>
+  <script src="./cloud-platform.js?v=20261226v15"></script>
+  <script src="./study-hub.js?v=20261226v15"></script>
 </body>
 </html>

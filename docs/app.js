@@ -366,11 +366,11 @@ async function init() {
     if (!loadedViaApi) {
       state.isStaticMode = true;
       const [manifestRes, bpRes, dictRes, spellRes, caRes] = await Promise.all([
-        fetch('./data/manifest.json?v=20261226v14', { cache: 'no-cache' }),
-        fetch('./data/blueprint.json?v=20261226v14', { cache: 'no-cache' }),
-        fetch('./data/dictionary.json?v=20261226v14', { cache: 'no-cache' }),
-        fetch('./data/spelling.json?v=20261226v14', { cache: 'no-cache' }),
-        fetch('./data/current-affairs.json?v=20261226v14', { cache: 'no-cache' })
+        fetch('./data/manifest.json?v=20261226v15', { cache: 'no-cache' }),
+        fetch('./data/blueprint.json?v=20261226v15', { cache: 'no-cache' }),
+        fetch('./data/dictionary.json?v=20261226v15', { cache: 'no-cache' }),
+        fetch('./data/spelling.json?v=20261226v15', { cache: 'no-cache' }),
+        fetch('./data/current-affairs.json?v=20261226v15', { cache: 'no-cache' })
       ]);
       const manifest = await manifestRes.json();
       state.blueprint = await bpRes.json();
@@ -1342,6 +1342,12 @@ function openSettingsModal() {
 
 function switchView(viewName) {
   state.activeView = viewName;
+  try {
+    sessionStorage.setItem('bcs_hub_active_view', viewName);
+    if (window.location.hash !== `#${viewName}`) {
+      history.replaceState(null, '', `#${viewName}`);
+    }
+  } catch {}
   $$('.view-section').forEach(s => s.classList.remove('active'));
   const targetSec = $(`#view-${viewName}`);
   if (targetSec) targetSec.classList.add('active');
@@ -1575,3 +1581,34 @@ $('#btnQuickLookup').addEventListener('click', () => {
 $('#quickWordInput').addEventListener('keydown', (e) => { if (e.key === 'Enter') $('#btnQuickLookup').click(); });
 
 init();
+
+// Prevent browser password-manager autofill into search box
+(function protectSearchBox() {
+  const gs = $('#globalSearch');
+  if (!gs) return;
+  gs.value = '';
+  const unlock = () => { if (gs.hasAttribute('readonly')) gs.removeAttribute('readonly'); };
+  gs.addEventListener('pointerdown', unlock);
+  gs.addEventListener('focus', unlock);
+  setTimeout(() => {
+    if (gs.hasAttribute('readonly') && gs.value) {
+      gs.value = '';
+      state.searchQuery = '';
+    }
+  }, 400);
+})();
+
+// Restore last active view on page refresh (so Refresh stays on the exact page!)
+window.addEventListener('DOMContentLoaded', () => {
+  setTimeout(() => {
+    const fromHash = (window.location.hash || '').replace(/^#/, '').trim();
+    let savedView = fromHash;
+    if (!savedView) {
+      try { savedView = sessionStorage.getItem('bcs_hub_active_view') || ''; } catch {}
+    }
+    if (savedView && savedView !== 'editorials') {
+      const btn = document.querySelector(`.nav-item[data-view="${savedView}"]`);
+      if (btn) btn.click();
+    }
+  }, 30);
+});
