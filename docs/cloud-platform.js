@@ -25,6 +25,7 @@
     customExam: {
       selectedSubjects: ['bn-grammar', 'bn-literature', 'en-grammar', 'gk-bd-constitution'],
       count: 20,
+      difficulty: 'all', // 'all' | 'easy' | 'medium' | 'hard'
       negMark: 0.5,
       timeMin: 15,
       active: false,
@@ -105,6 +106,50 @@
   function getInitials(name) {
     const parts = String(name || 'U').trim().split(/\s+/);
     return ((parts[0]?.[0] || '') + (parts[1]?.[0] || '')).toUpperCase() || 'U';
+  }
+
+  function getShortDisplayName(name) {
+    const parts = String(name || 'User').trim().split(/\s+/);
+    if (parts.length > 1 && /^(md\.?|mohammad|muhammad|dr\.?|engr\.?|mr\.?|ms\.?|mrs\.?)$/i.test(parts[0])) {
+      return parts[1];
+    }
+    return parts[0] || 'User';
+  }
+
+  function classifyDifficulty(m, idxInTopic, totalInTopic) {
+    if (m.difficulty && ['easy', 'medium', 'hard'].includes(String(m.difficulty).toLowerCase())) {
+      return String(m.difficulty).toLowerCase();
+    }
+    const qText = String(m.q || '');
+    const tag = String(m.examTag || m.tag || '');
+    let score = 0;
+
+    const ratio = totalInTopic > 1 ? idxInTopic / (totalInTopic - 1) : 0.5;
+    if (ratio >= 0.68) score += 2;
+    else if (ratio <= 0.30) score -= 2;
+
+    if (qText.length >= 105) score += 2;
+    else if (qText.length <= 55) score -= 1;
+
+    if (/নয়|নয়|ব্যতিক্রম|অশুদ্ধ|ভুল|কোনটি সঠিক|কোনটি অশুদ্ধ|except|not\b|incorrect|trap|tricky|calculate|determine|find the|output|complexity/i.test(qText)) {
+      score += 2;
+    }
+    if (/BUET|IBA|GRE|Hard|Trap|Written|45th|46th|44th|BB AD|BB AP/i.test(tag)) {
+      score += 1;
+    }
+    if (/Basic|NCTB|Primary|14th|16th|17th|9th–20th/i.test(tag)) {
+      score -= 1;
+    }
+
+    if (score >= 2) return 'hard';
+    if (score <= -1) return 'easy';
+    return 'medium';
+  }
+
+  function diffBadgeHtml(diff) {
+    if (diff === 'easy') return '<span class="diff-pill diff-easy">🟢 Easy</span>';
+    if (diff === 'hard') return '<span class="diff-pill diff-hard">🔴 Hard</span>';
+    return '<span class="diff-pill diff-medium">🟡 Medium</span>';
   }
 
   // ==================== LOW-LEVEL SUPABASE REST & AUTH CLIENT ====================
@@ -718,7 +763,7 @@
         slot.innerHTML = `
           <button class="account-pill" id="btnTopbarProfile" title="My Profile & Exam Dashboard">
             <span class="avatar-dot">${esc(getInitials(cloud.profile.full_name))}</span>
-            <span class="account-pill-name">${esc(cloud.profile.full_name.split(' ')[0])}</span>
+            <span class="account-pill-name">${esc(getShortDisplayName(cloud.profile.full_name))}</span>
             ${cloud.profile.study_streak > 0 ? `<span class="streak-mini">🔥${cloud.profile.study_streak}</span>` : ''}
           </button>
         `;
@@ -1058,11 +1103,11 @@
   // ==================== VIEW 12: CUSTOM MODEL TEST BUILDER & DAILY CHALLENGE ====================
   async function ensureExamSources() {
     if (!cloud.allCatalog) {
-      const res = await fetch('./data/study/catalog.json?v=20261226v12', { cache: 'no-cache' });
+      const res = await fetch('./data/study/catalog.json?v=20261226v13', { cache: 'no-cache' });
       cloud.allCatalog = await res.json();
     }
     if (!cloud.allBanks) {
-      const res = await fetch('./data/study/job-solution-banks.json?v=20261226v12', { cache: 'no-cache' });
+      const res = await fetch('./data/study/job-solution-banks.json?v=20261226v13', { cache: 'no-cache' });
       cloud.allBanks = await res.json();
     }
   }
@@ -1086,15 +1131,17 @@
 
     await Promise.all(subjects.map(async (s) => {
       try {
-        const res = await fetch(`./data/study/${s.file}?v=20261226v12`, { cache: 'no-cache' });
+        const res = await fetch(`./data/study/${s.file}?v=20261226v13`, { cache: 'no-cache' });
         const data = await res.json();
         (data.topics || []).forEach(t => {
-          (t.mcqs || []).forEach(m => {
+          const tMcqs = t.mcqs || [];
+          tMcqs.forEach((m, mi) => {
             const key = hashQuestion(m.q);
             if (!seen.has(key)) {
               seen.add(key);
               pool.push({
                 ...m,
+                difficulty: classifyDifficulty(m, mi, tMcqs.length),
                 tag: m.examTag || m.tag || s.name,
                 subjectName: s.name.split('(')[0].trim()
               });
@@ -1113,8 +1160,8 @@
     }
   }
 
-  async function startCustomExam({ title, category, subjectIds, count, negMark, timeMin, dailySeed = null }) {
-    if (!requireAuth(() => startCustomExam({ title, category, subjectIds, count, negMark, timeMin, dailySeed }), 'লাইভ পরীক্ষা দিতে ও রেজাল্ট সেভ করতে অনুগ্রহ করে ফ্রি লগইন করুন!')) {
+  async function startCustomExam({ title, category, subjectIds, count, difficulty = 'all', negMark, timeMin, dailySeed = null }) {
+    if (!requireAuth(() => startCustomExam({ title, category, subjectIds, count, difficulty, negMark, timeMin, dailySeed }), 'লাইভ পরীক্ষা দিতে ও রেজাল্ট সেভ করতে অনুগ্রহ করে ফ্রি লগইন করুন!')) {
       return;
     }
     toast('⏳ প্রশ্নপত্র তৈরি হচ্ছে...');
@@ -1123,7 +1170,17 @@
       toast('অন্তত একটি সাবজেক্ট সিলেক্ট করুন।');
       return;
     }
-    const picked = shuffleArray(pool, dailySeed).slice(0, Math.min(count, pool.length));
+    let picked;
+    if (difficulty && difficulty !== 'all') {
+      const exact = shuffleArray(pool.filter(q => q.difficulty === difficulty), dailySeed);
+      const fallbackOrder = difficulty === 'medium'
+        ? pool.filter(q => q.difficulty !== 'medium')
+        : [...pool.filter(q => q.difficulty === 'medium'), ...pool.filter(q => q.difficulty !== difficulty && q.difficulty !== 'medium')];
+      const merged = [...exact, ...shuffleArray(fallbackOrder, dailySeed)];
+      picked = merged.slice(0, Math.min(count, merged.length));
+    } else {
+      picked = shuffleArray(pool, dailySeed).slice(0, Math.min(count, pool.length));
+    }
     stopCustomTimer();
     cloud.customExam.active = true;
     cloud.customExam.submitted = false;
@@ -1230,7 +1287,10 @@
           return `
             <div class="mcq-card">
               <div class="card-meta-top">
-                <span class="bcs-tag">Q${idx + 1} • ${esc(q.subjectName || q.tag || 'Exam')}</span>
+                <div class="row-gap">
+                  <span class="bcs-tag">Q${idx + 1} • ${esc(q.subjectName || q.tag || 'Exam')}</span>
+                  ${diffBadgeHtml(q.difficulty)}
+                </div>
                 <button class="report-btn-inline" data-rep-idx="${idx}" title="Report issue in this question">🚩 Report</button>
               </div>
               <div class="mcq-question">${esc(q.q)}</div>
@@ -1354,11 +1414,20 @@
           }).join('')}
         </div>
 
-        <div class="form-grid-3" style="margin-top:16px;">
+        <div class="form-grid-4" style="margin-top:16px;">
           <div>
             <label class="form-label">প্রশ্ন সংখ্যা (Questions)</label>
             <select id="ceCount" class="select-input">
               ${[10, 20, 30, 50, 100].map(n => `<option value="${n}" ${ce.count === n ? 'selected' : ''}>${n} Questions</option>`).join('')}
+            </select>
+          </div>
+          <div>
+            <label class="form-label">কঠিনত্ব (Difficulty Level)</label>
+            <select id="ceDiff" class="select-input">
+              <option value="all" ${ce.difficulty === 'all' ? 'selected' : ''}>🎯 All Mixed (সব স্তর)</option>
+              <option value="easy" ${ce.difficulty === 'easy' ? 'selected' : ''}>🟢 Easy (বেসিক ও ফাউন্ডেশন)</option>
+              <option value="medium" ${ce.difficulty === 'medium' ? 'selected' : ''}>🟡 Medium (BCS / স্ট্যান্ডার্ড)</option>
+              <option value="hard" ${ce.difficulty === 'hard' ? 'selected' : ''}>🔴 Hard (কঠিন ও ট্র্যাপ প্রশ্ন)</option>
             </select>
           </div>
           <div>
@@ -1420,6 +1489,7 @@
       });
     });
     el.querySelector('#ceCount')?.addEventListener('change', e => { ce.count = Number(e.target.value); });
+    el.querySelector('#ceDiff')?.addEventListener('change', e => { ce.difficulty = e.target.value; });
     el.querySelector('#ceNeg')?.addEventListener('change', e => { ce.negMark = Number(e.target.value); });
     el.querySelector('#ceTime')?.addEventListener('change', e => { ce.timeMin = Number(e.target.value); });
 
@@ -1433,11 +1503,14 @@
     });
     el.querySelector('#btnLaunchCustomExam')?.addEventListener('click', () => {
       if (!ce.selectedSubjects.length) { toast('অন্তত ১টি সাবজেক্ট সিলেক্ট করুন।'); return; }
+      const diffLabelMap = { all: 'Mixed', easy: 'Easy', medium: 'Medium', hard: 'Hard' };
+      const diffLbl = diffLabelMap[ce.difficulty] || 'Mixed';
       startCustomExam({
-        title: `Custom Model Test (${ce.selectedSubjects.length} Subjects, ${ce.count} Q)`,
+        title: `Custom Model Test (${ce.selectedSubjects.length} Subj • ${diffLbl} • ${ce.count} Q)`,
         category: 'custom-model-test',
         subjectIds: ce.selectedSubjects,
         count: ce.count,
+        difficulty: ce.difficulty,
         negMark: ce.negMark,
         timeMin: ce.timeMin
       });
