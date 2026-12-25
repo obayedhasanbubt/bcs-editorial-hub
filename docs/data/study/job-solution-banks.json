@@ -11824,6 +11824,2094 @@
           "ans": 1,
           "tag": "37th & 46th BCS",
           "exp": "1901 সালে প্রথম সাহিত্যে নোবেল পান ফরাসি কবি Sully Prudhomme; 1907 সালে প্রথম ইংরেজ/ব্রিটিশ Rudyard Kipling; আর 1913 সালে প্রথম এশীয়/অ-ইউরোপীয় রবীন্দ্রনাথ ঠাকুর!"
+        },
+        {
+          "q": "Which of the following sentences is grammatically correct regarding uncountable nouns?",
+          "options": [
+            "He gave me many advices and some informations.",
+            "The sceneries of Sylhet are very charming.",
+            "He gave me a piece of advice and some information.",
+            "I bought two breads and a soap from the market."
+          ],
+          "ans": 2,
+          "tag": "35th & 43rd BCS",
+          "exp": "Advice, information, scenery, bread, and soap are uncountable nouns; they never take \"a/an\" or \"-s/-es\". Correct partitive form: \"a piece of advice and some information\"."
+        },
+        {
+          "q": "What kind of noun is \"cattle\"?",
+          "options": [
+            "Proper Noun",
+            "Common Noun",
+            "Collective Noun",
+            "Material Noun"
+          ],
+          "ans": 2,
+          "tag": "10th & 38th BCS",
+          "exp": "Cattle is a Collective Noun (representing a group of cows/bulls) that is always plural in use and takes a plural verb without adding \"-s\" (e.g., The cattle are grazing)."
+        },
+        {
+          "q": "\"Nazrul is the Shelley of Bangladesh.\" Here \"Shelley\" is used as a—",
+          "options": [
+            "Proper Noun",
+            "Common Noun",
+            "Collective Noun",
+            "Abstract Noun"
+          ],
+          "ans": 1,
+          "tag": "36th & 44th BCS",
+          "exp": "When a Proper Noun is preceded by an article (\"the Shelley\") to compare qualities, it becomes a Common Noun."
+        },
+        {
+          "q": "Choose the correct article: \"He is ___ European, whereas his friend is ___ M.A. and ___ honest man.\"",
+          "options": [
+            "a, an, an",
+            "an, a, an",
+            "a, a, a",
+            "an, an, an"
+          ],
+          "ans": 0,
+          "tag": "37th BCS & BB AD",
+          "exp": "\"European\" begins with a consonant \"yu\" sound → \"a European\"; \"M.A.\" begins with a vowel \"em\" sound → \"an M.A.\"; \"honest\" has a silent \"h\" → \"an honest man\"."
+        },
+        {
+          "q": "There is ___ milk in the glass; it is not enough to make tea.",
+          "options": [
+            "a little",
+            "the little",
+            "little",
+            "few"
+          ],
+          "ans": 2,
+          "tag": "39th & 45th BCS",
+          "exp": "\"Milk\" is uncountable (so \"few\" is wrong), and \"not enough\" indicates a negative meaning (almost none) → \"little\" is correct."
+        },
+        {
+          "q": "The number of Covid-19 patients ___ decreasing, while a number of doctors ___ still working overtime.",
+          "options": [
+            "are, is",
+            "are, are",
+            "is, is",
+            "is, are"
+          ],
+          "ans": 3,
+          "tag": "42nd BCS & Bank",
+          "exp": "\"The number of + plural noun\" takes a singular verb (\"is\"), whereas \"A number of + plural noun\" (= many) takes a plural verb (\"are\")."
+        },
+        {
+          "q": "Many a man ___ tried to climb Mount Everest, but only ___ have succeeded.",
+          "options": [
+            "has, a few",
+            "have, few",
+            "has, few",
+            "have, a few"
+          ],
+          "ans": 0,
+          "tag": "40th BCS & IBA",
+          "exp": "\"Many a + singular noun\" always takes a singular verb (\"has\"), and \"only\" must be followed by \"a few\" (not bare \"few\")."
+        },
+        {
+          "q": "What is the singular form of \"criteria\" and \"phenomena\"?",
+          "options": [
+            "criterium, phenomenum",
+            "criterion, phenomenon",
+            "criterias, phenomenas",
+            "criteris, phenomenis"
+          ],
+          "ans": 1,
+          "tag": "38th & 44th BCS",
+          "exp": "Greek nouns ending in \"-on\" change to \"-a\" in the plural: criterion → criteria, phenomenon → phenomena."
+        },
+        {
+          "q": "Which of the following is the plural form of \"alumnus\" (male former student)?",
+          "options": [
+            "alumnuses",
+            "alumnae",
+            "alumni",
+            "alumna"
+          ],
+          "ans": 2,
+          "tag": "41st BCS & BB AD",
+          "exp": "Latin masculine singular \"alumnus\" becomes \"alumni\" in the plural. (Female singular \"alumna\" becomes \"alumnae\".)"
+        },
+        {
+          "q": "Identify the correct plural forms of \"commander-in-chief\", \"passer-by\", and \"spoonful\":",
+          "options": [
+            "commander-in-chiefs, passer-bys, spoonsful",
+            "commanders-in-chiefs, passers-by, spoonsful",
+            "commander-in-chief, passers-bys, spoonfuls",
+            "commanders-in-chief, passers-by, spoonfuls"
+          ],
+          "ans": 3,
+          "tag": "36th & 45th BCS",
+          "exp": "Compound nouns pluralize their principal head word (\"commanders-in-chief\", \"passers-by\"), while \"-ful\" compounds take \"-s\" at the end (\"spoonfuls\", \"handfuls\")."
+        },
+        {
+          "q": "Which of the following nouns is ALWAYS plural in form and usage?",
+          "options": [
+            "Scissors",
+            "News",
+            "Innings",
+            "Gallows"
+          ],
+          "ans": 0,
+          "tag": "35th & 43rd BCS",
+          "exp": "\"Scissors\" (a two-part tool) is always plural (\"These scissors are sharp\"). News, innings, and gallows end in \"-s\" but are singular."
+        },
+        {
+          "q": "What is the feminine gender of \"drone\", \"gander\", and \"earl\" respectively?",
+          "options": [
+            "queen, duck, duchess",
+            "bee, goose, countess",
+            "wasp, goose, marchioness",
+            "bee, duck, countess"
+          ],
+          "ans": 1,
+          "tag": "37th, 40th & 46th BCS",
+          "exp": "Drone (male bee) → bee; gander → goose; earl → countess. (Drake → duck; duke → duchess; marquis → marchioness.)"
+        },
+        {
+          "q": "Which of the following words is of Common Gender?",
+          "options": [
+            "Vixen",
+            "Spinster",
+            "Sovereign",
+            "Testatrix"
+          ],
+          "ans": 2,
+          "tag": "39th & 44th BCS",
+          "exp": "\"Sovereign\" (like monarch, spouse, orphan, infant, cousin, parent) refers to either male or female, making it Common Gender. Vixen, spinster, and testatrix are Feminine."
+        },
+        {
+          "q": "Choose the correct sentence regarding Pronoun Order and Case:",
+          "options": [
+            "I, you and he are good friends.",
+            "Let this secret remain between you and I.",
+            "Let he and I solve the problem.",
+            "You, he and I will attend the seminar, but I, you and he must apologize for the mistake."
+          ],
+          "ans": 3,
+          "tag": "38th BCS & Bank",
+          "exp": "Normal/positive statements follow the 2-3-1 pronoun order (\"You, he and I\"), while confessing a mistake/guilt follows 1-2-3 (\"I, you and he\"). After \"between\" and \"let\", objective case (\"you and me\", \"him and me\") is required."
+        },
+        {
+          "q": "I really appreciate ___ me with the project yesterday.",
+          "options": [
+            "his helping",
+            "him helping",
+            "he helping",
+            "himself helping"
+          ],
+          "ans": 0,
+          "tag": "Cliffs TOEFL & IBA",
+          "exp": "A Gerund (\"helping\") functions as a noun and must be preceded by a Possessive Determiner (\"his\"), not an objective pronoun (\"him\")."
+        },
+        {
+          "q": "One should be careful about ___ duties and responsibilities.",
+          "options": [
+            "his",
+            "her",
+            "their",
+            "one’s"
+          ],
+          "ans": 3,
+          "tag": "37th & 44th BCS",
+          "exp": "When indefinite \"One\" is the subject, its possessive must be \"one’s\" (and reflexive \"oneself\"), never \"his\" or \"their\"."
+        },
+        {
+          "q": "He is the only one of the students who ___ won the gold medal.",
+          "options": [
+            "have",
+            "has",
+            "are",
+            "were"
+          ],
+          "ans": 1,
+          "tag": "41st BCS & BB AD",
+          "exp": "With \"the only one of + plural noun + who\", the antecedent of \"who\" is \"the only one\" (singular), so the verb must be singular (\"has\"). Without \"only\", it takes a plural verb."
+        },
+        {
+          "q": "This is the best documentary ___ I have ever watched, and he is the man ___ I think directed it.",
+          "options": [
+            "which, whom",
+            "that, who",
+            "that, whom",
+            "which, who"
+          ],
+          "ans": 1,
+          "tag": "43rd BCS & IBA",
+          "exp": "After a superlative (\"the best\"), relative pronoun \"that\" is mandatory. In the second clause, removing the parenthetical \"I think\" leaves \"___ directed it\", needing the subject \"who\"."
+        },
+        {
+          "q": "\"A rolling stone gathers no moss.\" Here \"rolling\" is a—",
+          "options": [
+            "Gerund",
+            "Verbal Noun",
+            "Present Participle",
+            "Past Participle"
+          ],
+          "ans": 2,
+          "tag": "11th & 37th BCS",
+          "exp": "\"Rolling\" modifies the noun \"stone\" (= a stone which is rolling), functioning as an adjective — hence it is a Present Participle."
+        },
+        {
+          "q": "\"Reading is an excellent habit.\" Here \"Reading\" is a—",
+          "options": [
+            "Present Participle",
+            "Gerund",
+            "Infinitive",
+            "Finite Verb"
+          ],
+          "ans": 1,
+          "tag": "38th & 44th BCS",
+          "exp": "\"Reading\" functions as the subject (noun) of the verb \"is\", making it a Gerund."
+        },
+        {
+          "q": "The rose smells ___ and honey tastes ___.",
+          "options": [
+            "sweet, sweet",
+            "sweetly, sweetly",
+            "sweetly, sweet",
+            "sweet, sweetly"
+          ],
+          "ans": 0,
+          "tag": "36th & 42nd BCS",
+          "exp": "\"Smell\" and \"taste\" are Linking Verbs here describing qualities of the subject, so they must be followed by adjectives (\"sweet\"), not adverbs (\"sweetly\")."
+        },
+        {
+          "q": "He went to Dhaka with a view to ___ a new business, and he couldn’t help ___ excited.",
+          "options": [
+            "start, feel",
+            "starting, feeling",
+            "start, feeling",
+            "starting, to feel"
+          ],
+          "ans": 1,
+          "tag": "39th BCS & BB AD",
+          "exp": "Both \"with a view to\" and \"couldn’t help\" strictly require a Gerund (V-ing): \"starting\" and \"feeling\"."
+        },
+        {
+          "q": "I had the carpenter ___ the broken chair, and then I got my brother ___ it.",
+          "options": [
+            "repair, to paint",
+            "to repair, paint",
+            "repaired, painted",
+            "repair, paint"
+          ],
+          "ans": 0,
+          "tag": "Cliffs TOEFL & IBA",
+          "exp": "Causative active formulas: \"have + person + V1 (bare infinitive)\" → \"repair\"; \"get + person + to + V1 (full infinitive)\" → \"to paint\"."
+        },
+        {
+          "q": "The doctor insisted that the patient ___ smoking immediately and ___ examined weekly.",
+          "options": [
+            "stops, is",
+            "stopped, was",
+            "stop, be",
+            "would stop, be"
+          ],
+          "ans": 2,
+          "tag": "41st BCS & IBA",
+          "exp": "\"Insist that\" triggers the Subjunctive Mood: base verb (\"stop\") in active and \"be + V3\" (\"be examined\") in passive, regardless of subject or tense."
+        },
+        {
+          "q": "It is imperative that every candidate ___ the instructions carefully and ___ late.",
+          "options": [
+            "reads, is not",
+            "read, does not be",
+            "reading, not be",
+            "read, not be"
+          ],
+          "ans": 3,
+          "tag": "Cliffs TOEFL & Bank",
+          "exp": "\"It is imperative that\" requires Subjunctive Mood: base verb (\"read\") and negative subjunctive \"not + base verb\" (\"not be\")."
+        },
+        {
+          "q": "No sooner had we reached the airport ___ the plane ___ off.",
+          "options": [
+            "when, took",
+            "then, took",
+            "than, took",
+            "than, had taken"
+          ],
+          "ans": 2,
+          "tag": "35th & 45th BCS",
+          "exp": "The exact correlative sequence is \"No sooner had + S + V3 ... than + S + V2 (Past Indefinite)\" → \"than ... took\"."
+        },
+        {
+          "q": "It is high time we ___ our lifestyle to combat climate change.",
+          "options": [
+            "changed",
+            "change",
+            "have changed",
+            "should change"
+          ],
+          "ans": 0,
+          "tag": "37th & 43rd BCS",
+          "exp": "\"It is high time + Subject\" is always followed by the Past Indefinite (V2) → \"changed\" (expressing an urgent present need)."
+        },
+        {
+          "q": "He talks as if he ___ everything, though yesterday he acted as if he ___ nothing.",
+          "options": [
+            "knows, knew",
+            "knew, had known",
+            "had known, knew",
+            "knows, had known"
+          ],
+          "ans": 1,
+          "tag": "38th & 46th BCS",
+          "exp": "Present tense + \"as if\" takes Past Indefinite (\"knew\"), while Past tense (\"acted\") + \"as if\" takes Past Perfect (\"had known\")."
+        },
+        {
+          "q": "Many years have passed since I ___ him, and it was ten years since we ___ each other.",
+          "options": [
+            "had met, saw",
+            "met, saw",
+            "have met, had seen",
+            "met, had seen"
+          ],
+          "ans": 3,
+          "tag": "40th BCS & Bank",
+          "exp": "Sequence rule with \"since\": Present Perfect + since + Past Indefinite (\"met\"); Past Indefinite + since + Past Perfect (\"had seen\")."
+        },
+        {
+          "q": "___ I known about your arrival, I ___ to the station to receive you.",
+          "options": [
+            "Had, would have gone",
+            "If had, would go",
+            "Were, would have gone",
+            "Had, would go"
+          ],
+          "ans": 0,
+          "tag": "39th & 44th BCS",
+          "exp": "Inverted 3rd Conditional omits \"if\": \"Had + S + V3, S + would have + V3\" → \"Had I known ..., I would have gone\"."
+        },
+        {
+          "q": "Had I the wings of a bird, I ___ across the ocean.",
+          "options": [
+            "would have flown",
+            "will fly",
+            "would fly",
+            "flew"
+          ],
+          "ans": 2,
+          "tag": "36th & 42nd BCS",
+          "exp": "Here \"Had\" is the main verb (Past Indefinite = \"If I had the wings\"), NOT an auxiliary with V3 — so it is a 2nd Conditional requiring \"would fly\"."
+        },
+        {
+          "q": "He ___ live in a village, but now he is used to ___ in a bustling city.",
+          "options": [
+            "used to, live",
+            "is used to, living",
+            "was used to, live",
+            "used to, living"
+          ],
+          "ans": 3,
+          "tag": "41st BCS & BB AD",
+          "exp": "\"used to + V1\" expresses a past habit (\"used to live\"), whereas \"be used to + V-ing\" expresses present familiarity/habituation (\"is used to living\")."
+        },
+        {
+          "q": "I would rather you ___ home before dark, and you had better ___ an umbrella.",
+          "options": [
+            "go, to take",
+            "went, take",
+            "went, to take",
+            "go, take"
+          ],
+          "ans": 1,
+          "tag": "Cliffs TOEFL & IBA",
+          "exp": "\"Would rather + second subject (you)\" takes V2 (\"went\") for present/future preference, and \"had better\" takes bare infinitive (\"take\")."
+        },
+        {
+          "q": "Choose the grammatically correct sentence using \"lie/lay\" and \"hang\":",
+          "options": [
+            "He laid on the bed after the criminal was hung.",
+            "He lay on the bed after the murderer was hanged.",
+            "The hen lay two eggs and she hanged the picture.",
+            "The river has overflown its banks after heavy rain."
+          ],
+          "ans": 1,
+          "tag": "37th, 43rd & 45th BCS",
+          "exp": "Intransitive \"lie\" (recline) has past tense \"lay\"; execution uses \"hanged\" (whereas objects use \"hung\"; and river uses \"overflowed\")."
+        },
+        {
+          "q": "In the sentence \"We elected him chairman\", the verb \"elected\" is a—",
+          "options": [
+            "Cognate Verb",
+            "Linking Verb",
+            "Factitive Verb",
+            "Reflexive Verb"
+          ],
+          "ans": 2,
+          "tag": "38th BCS & Bank",
+          "exp": "A Factitive Verb (elect, make, appoint, name, call) takes an object (\"him\") plus an object complement (\"chairman\") to complete its meaning."
+        },
+        {
+          "q": "Choose the correct sentence using the Order of Adjectives (OSASCOMP):",
+          "options": [
+            "She bought a beautiful small old round wooden table.",
+            "She bought a wooden round old beautiful small table.",
+            "She bought an old beautiful small wooden round table.",
+            "She bought a small beautiful wooden old round table."
+          ],
+          "ans": 0,
+          "tag": "IBA & Bank AD",
+          "exp": "Follow OSASCOMP: Opinion (beautiful) → Size (small) → Age (old) → Shape (round) → Material (wooden) + Noun (table)."
+        },
+        {
+          "q": "Which of the following \"-ly\" words is an Adjective rather than an Adverb?",
+          "options": [
+            "Quickly",
+            "Miserly",
+            "Carefully",
+            "Fluently"
+          ],
+          "ans": 1,
+          "tag": "36th & 43rd BCS",
+          "exp": "Noun + ly forms an Adjective: miser + ly = \"miserly\" (like friendly, lively, cowardly, elderly, scholarly). Quickly, carefully, and fluently are Adverbs."
+        },
+        {
+          "q": "He is ___ me by five years, and I prefer coffee ___ tea.",
+          "options": [
+            "more senior than, than",
+            "senior than, to",
+            "senior to, to",
+            "senior to, than"
+          ],
+          "ans": 2,
+          "tag": "35th & 44th BCS",
+          "exp": "Latin comparatives (senior, junior, superior, inferior, prior) and \"prefer\" always take \"to\" (never \"than\" or \"more\")."
+        },
+        {
+          "q": "Identify the grammatically correct sentence regarding \"enough\" and \"hard/hardly\":",
+          "options": [
+            "He is enough tall to reach the shelf and works hardly.",
+            "He has money enough and hardly works not.",
+            "He is enough strong and arrives lately every day.",
+            "He is tall enough to reach the shelf and works hard."
+          ],
+          "ans": 3,
+          "tag": "38th BCS & BB AD",
+          "exp": "\"Enough\" follows adjectives (\"tall enough\") and precedes nouns (\"enough money\"); \"hard\" means diligently, whereas \"hardly\" means almost not."
+        },
+        {
+          "q": "Never ___ such a breathtaking sunset before, and seldom ___ so peacefully.",
+          "options": [
+            "have I seen, does he sleep",
+            "I have seen, he sleeps",
+            "did I saw, does he sleep",
+            "have I seen, he does sleep"
+          ],
+          "ans": 0,
+          "tag": "40th BCS & IBA",
+          "exp": "Opening a clause with negative adverbs (\"Never\", \"Seldom\") triggers Negative Inversion: Auxiliary + Subject + Main Verb (\"have I seen\", \"does he sleep\")."
+        },
+        {
+          "q": "Little ___ that the committee had already selected him for the award.",
+          "options": [
+            "he knew",
+            "did he knew",
+            "did he know",
+            "he did know"
+          ],
+          "ans": 2,
+          "tag": "42nd BCS & Bank",
+          "exp": "Negative adverb \"Little\" at the start triggers inversion with \"did + Subject + V1 (base form)\" → \"Little did he know\"."
+        },
+        {
+          "q": "Study diligently lest you ___ fail in the final examination.",
+          "options": [
+            "will",
+            "should",
+            "should not",
+            "might not"
+          ],
+          "ans": 1,
+          "tag": "37th & 45th BCS",
+          "exp": "\"Lest\" is inherently negative and is always followed by \"Subject + should/might + V1\" without \"not\"."
+        },
+        {
+          "q": "Choose the correct sentence using Correlative Conjunctions:",
+          "options": [
+            "Although he was ill, but he attended the meeting.",
+            "Both Karim as well as Rahim were invited between 5 p.m. to 7 p.m.",
+            "Unless you do not hurry, you will miss the train.",
+            "Not only did he finish the project on time, but he also exceeded expectations."
+          ],
+          "ans": 3,
+          "tag": "39th & 46th BCS",
+          "exp": "Option D correctly uses Negative Inversion with \"Not only...but also\". \"Although...but\", \"both...as well as\", \"between...to\", and \"unless...not\" are all errors."
+        },
+        {
+          "q": "Which of the following sentences is FREE from a redundant preposition error?",
+          "options": [
+            "Let us discuss about the budget in detail.",
+            "The delegation comprises of ten senior officials.",
+            "She closely resembles her maternal grandmother.",
+            "The police are investigating into the cybercrime."
+          ],
+          "ans": 2,
+          "tag": "41st BCS & IBA",
+          "exp": "\"Resemble\", \"discuss\", \"comprise\" (active), and \"investigate\" are direct transitive verbs that take NO preposition. Only option C is correct."
+        },
+        {
+          "q": "He died ___ cholera, whereas his grandfather died ___ overeating and his uncle died ___ the country.",
+          "options": [
+            "of, from, for",
+            "from, of, by",
+            "by, of, for",
+            "of, by, in"
+          ],
+          "ans": 0,
+          "tag": "35th & 42nd BCS",
+          "exp": "Exact distinctions: \"die of\" a disease (cholera), \"die from\" an indirect cause like overeating/wounds, and \"die for\" a noble cause/country."
+        },
+        {
+          "q": "She found it difficult to ___ the sudden increase in workload.",
+          "options": [
+            "cope up with",
+            "cope with",
+            "cope in with",
+            "cope to"
+          ],
+          "ans": 1,
+          "tag": "36th & 44th BCS",
+          "exp": "The standard English idiom is \"cope with\" (to deal successfully with a difficult situation); \"cope up with\" is grammatically incorrect."
+        },
+        {
+          "q": "Early rising is conducive ___ health, while excessive screen time is detrimental ___ eyesight.",
+          "options": [
+            "for, for",
+            "of, to",
+            "with, against",
+            "to, to"
+          ],
+          "ans": 3,
+          "tag": "38th BCS & BB AD",
+          "exp": "Both \"conducive to\" (helpful/favorable) and \"detrimental to\" (harmful) strictly take the preposition \"to\"."
+        },
+        {
+          "q": "His refusal to answer the question was tantamount ___ an admission of guilt, and he is impervious ___ criticism.",
+          "options": [
+            "to, to",
+            "with, against",
+            "of, from",
+            "for, to"
+          ],
+          "ans": 0,
+          "tag": "43rd BCS & IBA",
+          "exp": "Both \"tantamount to\" (equivalent to) and \"impervious to\" (unaffected by) take the preposition \"to\"."
+        },
+        {
+          "q": "A miser cannot part ___ his money, though he may easily part ___ his friends.",
+          "options": [
+            "from, with",
+            "of, from",
+            "with, from",
+            "with, of"
+          ],
+          "ans": 2,
+          "tag": "37th & 45th BCS",
+          "exp": "\"Part with\" is used for giving up a thing/possession (money), whereas \"part from\" is used for separating from a person (friends)."
+        },
+        {
+          "q": "We are sanguine ___ our success, and the new manager is well versed ___ international trade law.",
+          "options": [
+            "about, on",
+            "of, in",
+            "for, at",
+            "in, of"
+          ],
+          "ans": 1,
+          "tag": "40th BCS & Bank",
+          "exp": "Standard appropriate prepositions: \"sanguine of\" (optimistic about) and \"versed in\" (skilled/knowledgeable in)."
+        },
+        {
+          "q": "The workers decided to ___ the strike after management agreed to ___ their demands.",
+          "options": [
+            "call on, look down upon",
+            "call in, look after",
+            "call for, look up",
+            "call off, look into"
+          ],
+          "ans": 3,
+          "tag": "39th & 44th BCS",
+          "exp": "\"Call off\" means cancel/withdraw (a strike), and \"look into\" means investigate/examine carefully."
+        },
+        {
+          "q": "The ambitious plan ___ for lack of funding, so she had to ___ her savings.",
+          "options": [
+            "fell through, fall back upon",
+            "fell out, fall off",
+            "broke out, break into",
+            "gave in, give away"
+          ],
+          "ans": 0,
+          "tag": "41st BCS & BB AD",
+          "exp": "\"Fall through\" means fail/miscarry, and \"fall back upon\" means rely on as a reserve/last resort."
+        },
+        {
+          "q": "I cannot ___ his arrogance any longer, and his constant stress will soon ___ his health.",
+          "options": [
+            "put off, turn down",
+            "put out, take after",
+            "put up with, tell upon",
+            "do away with, set in"
+          ],
+          "ans": 2,
+          "tag": "42nd & 46th BCS",
+          "exp": "\"Put up with\" means tolerate patiently, and \"tell upon\" means have an adverse/harmful effect on health."
+        },
+        {
+          "q": "“A woman **with a veil over her body** approached the doctor.” The bold-faced phrase is a/an—",
+          "options": [
+            "Noun Phrase",
+            "Adjective Phrase",
+            "Adverbial Phrase",
+            "Prepositional Phrase"
+          ],
+          "ans": 1,
+          "tag": "40th BCS",
+          "exp": "The phrase \"with a veil over her body\" modifies the preceding noun \"woman\" (telling us which woman), so it functions as an Adjective Phrase."
+        },
+        {
+          "q": "“He worked **with all sincerity**.” The bold-faced phrase is a/an—",
+          "options": [
+            "Noun Phrase",
+            "Adjective Phrase",
+            "Adverbial Phrase",
+            "Prepositional Phrase"
+          ],
+          "ans": 2,
+          "tag": "37th BCS",
+          "exp": "Ask the verb \"worked\": How did he work? Answer: \"with all sincerity\". A phrase modifying a verb (manner) is an Adverbial Phrase."
+        },
+        {
+          "q": "“He stood **in front of** me.” The bold-faced part is a—",
+          "options": [
+            "Prepositional Phrase",
+            "Adjective Phrase",
+            "Adverbial Phrase",
+            "Conjunctional Phrase"
+          ],
+          "ans": 0,
+          "tag": "38th BCS",
+          "exp": "\"in front of\" both begins and ends with a preposition and functions as a single preposition linking \"stood\" and \"me\", making it a Prepositional Phrase."
+        },
+        {
+          "q": "“**To win a prize** is my ambition.” The bold-faced part of the sentence is a/an—",
+          "options": [
+            "Adjective Phrase",
+            "Noun Phrase",
+            "Adverbial Phrase",
+            "Conjunctional Phrase"
+          ],
+          "ans": 1,
+          "tag": "41st BCS",
+          "exp": "\"To win a prize\" acts as the Subject of the verb \"is\" (can be replaced with \"It\": \"It is my ambition\"), so it is a Noun Phrase."
+        },
+        {
+          "q": "What is the meaning of the idiom “Achilles’ heel”?",
+          "options": [
+            "A strong point",
+            "A fatal weak point",
+            "A brave warrior",
+            "A permanent solution"
+          ],
+          "ans": 1,
+          "tag": "37th BCS",
+          "exp": "\"Achilles’ heel\" refers to a small but fatal weakness or vulnerable spot in spite of overall strength."
+        },
+        {
+          "q": "The idiom “by and large” means—",
+          "options": [
+            "Very large",
+            "Mostly / On the whole",
+            "Everywhere",
+            "Far away"
+          ],
+          "ans": 1,
+          "tag": "41st BCS",
+          "exp": "\"By and large\" means \"on the whole\", \"mostly\", or \"generally\"."
+        },
+        {
+          "q": "What does “cul-de-sac” mean?",
+          "options": [
+            "Selection",
+            "Dead end",
+            "Error",
+            "Bubble"
+          ],
+          "ans": 1,
+          "tag": "37th BCS",
+          "exp": "\"Cul-de-sac\" (French) means a dead-end street or a situation/impasse with no way out."
+        },
+        {
+          "q": "The phrase “sine die” means—",
+          "options": [
+            "Half-heartedly",
+            "Doubtfully",
+            "Fixed",
+            "Uncertain / Indefinitely"
+          ],
+          "ans": 3,
+          "tag": "37th & 42nd BCS",
+          "exp": "Latin \"sine die\" literally means \"without a day\", i.e., indefinitely or without setting a future date (e.g., adjourned sine die)."
+        },
+        {
+          "q": "“Sine qua non” means—",
+          "options": [
+            "Without a date",
+            "An indispensable condition",
+            "At first sight",
+            "By the very fact"
+          ],
+          "ans": 1,
+          "tag": "43rd BCS",
+          "exp": "\"Sine qua non\" is a Latin phrase meaning an absolute, essential, or indispensable condition."
+        },
+        {
+          "q": "What is the meaning of “white elephant”?",
+          "options": [
+            "An elephant of white color",
+            "A very rare and useful gift",
+            "A very costly or troublesome possession",
+            "A black marketer"
+          ],
+          "ans": 2,
+          "tag": "35th & 45th BCS",
+          "exp": "A \"white elephant\" is a very expensive, burdensome possession that brings little or no practical value."
+        },
+        {
+          "q": "“Pass the buck” means—",
+          "options": [
+            "To spend money recklessly",
+            "To pass the blame or responsibility to someone else",
+            "To earn extra money",
+            "To complete a task quickly"
+          ],
+          "ans": 1,
+          "tag": "41st BCS",
+          "exp": "\"Pass the buck\" means to shift responsibility or blame onto another person instead of accepting it oneself."
+        },
+        {
+          "q": "The idiom “sit on the fence” means—",
+          "options": [
+            "To sit idly on a wall",
+            "To remain neutral in a dispute",
+            "To watch carefully",
+            "To take a brave stand"
+          ],
+          "ans": 1,
+          "tag": "43rd BCS",
+          "exp": "\"Sit on the fence\" means to avoid taking a side or to remain neutral/undecided in a debate or conflict."
+        },
+        {
+          "q": "“Maiden speech” means—",
+          "options": [
+            "Last speech",
+            "Early speech",
+            "First speech",
+            "Late speech"
+          ],
+          "ans": 2,
+          "tag": "34th & 43rd BCS",
+          "exp": "\"Maiden speech\" refers to a person’s very first public or parliamentary speech."
+        },
+        {
+          "q": "What does “gift of the gab” mean?",
+          "options": [
+            "A valuable present",
+            "Fluency and eloquence in speaking",
+            "A hidden talent for music",
+            "Generosity toward the poor"
+          ],
+          "ans": 1,
+          "tag": "40th BCS",
+          "exp": "\"Gift of the gab\" means the natural ability to speak fluently, persuasively, and easily."
+        },
+        {
+          "q": "In banking and finance, a “Bear market” indicates—",
+          "options": [
+            "Rapidly rising share prices",
+            "Falling share prices and pessimism",
+            "Stable exchange rates",
+            "High government subsidies"
+          ],
+          "ans": 1,
+          "tag": "BB AD & IBA",
+          "exp": "A \"Bear market\" denotes declining share prices (pessimism), whereas a \"Bull market\" denotes rising share prices (optimism)."
+        },
+        {
+          "q": "What is the meaning of “Pyrrhic victory”?",
+          "options": [
+            "An easy and decisive win",
+            "A victory won at too heavy a cost",
+            "A victory achieved by trickery",
+            "A draw in a battle"
+          ],
+          "ans": 1,
+          "tag": "IBA & Bank Job",
+          "exp": "Named after King Pyrrhus of Epirus, a \"Pyrrhic victory\" is a win that inflicts such devastating losses on the victor that it is tantamount to defeat."
+        },
+        {
+          "q": "What does the Latin phrase “in camera” mean?",
+          "options": [
+            "In front of photographers",
+            "In open court",
+            "In private / behind closed doors",
+            "In complete agreement"
+          ],
+          "ans": 2,
+          "tag": "40th BCS & Bank",
+          "exp": "\"In camera\" (Latin: in a chamber) means in private, especially a judicial proceeding held behind closed doors without the public/press."
+        },
+        {
+          "q": "“Under the weather” means—",
+          "options": [
+            "Enjoying rainy weather",
+            "Feeling slightly ill or unwell",
+            "Working outdoors",
+            "Facing a severe storm"
+          ],
+          "ans": 1,
+          "tag": "44th BCS",
+          "exp": "\"Under the weather\" is an idiom meaning feeling slightly sick, unwell, or out of sorts."
+        },
+        {
+          "q": "“Strike **while the iron is hot**.” The bold-faced clause is an example of—",
+          "options": [
+            "Noun Clause",
+            "Adjective Clause",
+            "Adverbial Clause",
+            "Principal Clause"
+          ],
+          "ans": 2,
+          "tag": "38th BCS",
+          "exp": "\"while the iron is hot\" modifies the verb \"Strike\" by telling WHEN to strike, so it is an Adverbial Clause of Time."
+        },
+        {
+          "q": "“This is the book **I lost**.” Here “I lost” is a/an—",
+          "options": [
+            "Noun Clause",
+            "Adverbial Clause",
+            "Adjective Clause",
+            "Coordinate Clause"
+          ],
+          "ans": 2,
+          "tag": "37th BCS",
+          "exp": "Here the relative pronoun \"that/which\" is omitted (\"the book [that] I lost\"). The clause modifies the antecedent noun \"book\", making it an Adjective Clause."
+        },
+        {
+          "q": "“I know **where he lives**.” The bold-faced part is a/an—",
+          "options": [
+            "Adverbial Clause",
+            "Adjective Clause",
+            "Noun Clause",
+            "Principal Clause"
+          ],
+          "ans": 2,
+          "tag": "37th & 43rd BCS",
+          "exp": "\"where he lives\" acts as the Object of the transitive verb \"know\" and can be replaced by \"it\" (\"I know it\"), so it is a Noun Clause."
+        },
+        {
+          "q": "“There is no mother **but loves her child**.” Here “but loves her child” is a/an—",
+          "options": [
+            "Noun Clause",
+            "Adjective Clause",
+            "Adverbial Clause",
+            "Co-ordinate Clause"
+          ],
+          "ans": 1,
+          "tag": "39th BCS",
+          "exp": "Here \"but\" acts as a negative relative pronoun meaning \"who does not\", modifying the antecedent noun \"mother\". Hence it is an Adjective Clause."
+        },
+        {
+          "q": "Identify the correct passive form of: “Who will do the work?”",
+          "options": [
+            "Who will be done the work?",
+            "By whom will the work be done?",
+            "By whom the work will be done?",
+            "Whom will the work be done by?"
+          ],
+          "ans": 1,
+          "tag": "35th & 42nd BCS",
+          "exp": "In interrogative passive with \"Who\", \"By whom\" is followed immediately by the auxiliary verb \"will\" before the subject: \"By whom will the work be done?\""
+        },
+        {
+          "q": "Choose the correct passive form of: “Panic seized the writer.”",
+          "options": [
+            "The writer was seized by panic.",
+            "The writer was seized with panic.",
+            "The writer was seized from panic.",
+            "The writer had been seized by panic."
+          ],
+          "ans": 1,
+          "tag": "39th BCS",
+          "exp": "The verb \"seize\" (in the sense of sudden emotion like panic/fear) takes the preposition \"with\" in passive voice: \"The writer was seized with panic.\""
+        },
+        {
+          "q": "What is the passive voice of “He made me laugh”?",
+          "options": [
+            "I was made laugh by him.",
+            "I was made to laugh by him.",
+            "I was being made to laugh by him.",
+            "He was made to laugh by me."
+          ],
+          "ans": 1,
+          "tag": "40th BCS",
+          "exp": "Verbs like \"make, see, hear, watch\" take a bare infinitive in active voice, but MUST take a to-infinitive in passive voice: \"I was made to laugh by him.\""
+        },
+        {
+          "q": "Choose the correct passive form of: “Honey tastes sweet.”",
+          "options": [
+            "Honey is tasted sweet by us.",
+            "Honey is sweet when it is tasted.",
+            "Sweet is tasted by honey.",
+            "Honey was sweet when tasted."
+          ],
+          "ans": 1,
+          "tag": "36th & 43rd BCS",
+          "exp": "\"Honey tastes sweet\" is a quasi-passive sentence with a complement. Its standard passive transformation is \"Honey is sweet when it is tasted.\""
+        },
+        {
+          "q": "What is the correct passive form of: “This jar contains milk.”?",
+          "options": [
+            "Milk is contained by this jar.",
+            "Milk is contained with this jar.",
+            "Milk is contained in this jar.",
+            "Milk was contained in this jar."
+          ],
+          "ans": 2,
+          "tag": "Bank & BCS",
+          "exp": "The verb \"contain\" takes the preposition \"in\" (not \"by\") in passive voice: \"Milk is contained in this jar.\""
+        },
+        {
+          "q": "Transform into Simple Sentence: “Move or you will die.”",
+          "options": [
+            "In case of your failure to move, you will die.",
+            "If you do not move, you will die.",
+            "Unless you move, you will die.",
+            "Move and you will not die."
+          ],
+          "ans": 0,
+          "tag": "36th & 41st BCS",
+          "exp": "A Simple sentence has only ONE finite verb. \"In case of your failure to move, you will die\" (or \"Without moving, you will die\") has only one finite verb (\"will die\"). Options B and C are Complex; D is Compound."
+        },
+        {
+          "q": "Transform into Compound Sentence: “Though he is poor, he is honest.”",
+          "options": [
+            "In spite of his poverty, he is honest.",
+            "He is poor and honest.",
+            "He is poor but honest.",
+            "Because he is poor, he is honest."
+          ],
+          "ans": 2,
+          "tag": "BCS & NSI",
+          "exp": "A concessive Complex sentence (\"Though/Although\") transforms into a Compound sentence using the coordinating conjunction \"but\": \"He is poor but (he is) honest.\""
+        },
+        {
+          "q": "Choose the correct sentence using the Degree of Comparison:",
+          "options": [
+            "The climate of Dhaka is better than Khulna.",
+            "The climate of Dhaka is better than that of Khulna.",
+            "The climate of Dhaka is better than those of Khulna.",
+            "The climate of Dhaka is more better than Khulna."
+          ],
+          "ans": 1,
+          "tag": "41st BCS & IBA",
+          "exp": "We must compare like with like (climate with climate, not climate with city). Since \"climate\" is singular, \"that of\" is required."
+        },
+        {
+          "q": "Which of the following sentences is grammatically correct?",
+          "options": [
+            "Death is more preferable than dishonor.",
+            "Death is preferable than dishonor.",
+            "Death is preferable to dishonor.",
+            "Death is most preferable to dishonor."
+          ],
+          "ans": 2,
+          "tag": "38th BCS & Bank",
+          "exp": "Latin comparatives (\"preferable, senior, junior, superior, inferior, prior\") never take \"more\" and are always followed by \"to\", never \"than\"."
+        },
+        {
+          "q": "Change into Indirect Speech: He said to me, “Where did you go yesterday?”",
+          "options": [
+            "He asked me where did I go the previous day.",
+            "He asked me where I had gone the previous day.",
+            "He asked me that where I went yesterday.",
+            "He asked me where had I gone the previous day."
+          ],
+          "ans": 1,
+          "tag": "40th & 44th BCS",
+          "exp": "In indirect interrogative speech: (1) Past Indefinite backshifts to Past Perfect (\"had gone\"), (2) \"yesterday\" becomes \"the previous day\", and (3) assertive Subject+Verb order is used with NO inversion."
+        },
+        {
+          "q": "Change into Indirect Speech: The teacher said, “The sun rises in the east.”",
+          "options": [
+            "The teacher said that the sun rose in the east.",
+            "The teacher said that the sun had risen in the east.",
+            "The teacher said that the sun rises in the east.",
+            "The teacher told that the sun was rising in the east."
+          ],
+          "ans": 2,
+          "tag": "BCS Classic",
+          "exp": "Universal truths and scientific facts do NOT undergo tense backshift even when the reporting verb is in the past tense."
+        },
+        {
+          "q": "Add the correct Tag Question: “I am right, ______?”",
+          "options": [
+            "amn’t I",
+            "am I not",
+            "aren’t I",
+            "isn’t I"
+          ],
+          "ans": 2,
+          "tag": "35th & 42nd BCS",
+          "exp": "The standard negative tag question for \"I am\" is always \"aren’t I?\" (whereas for \"I am not\", it is \"am I?\")."
+        },
+        {
+          "q": "Add the correct Tag Question: “He hardly comes here, ______?”",
+          "options": [
+            "doesn’t he",
+            "does he",
+            "did he",
+            "isn’t he"
+          ],
+          "ans": 1,
+          "tag": "39th BCS & Bank",
+          "exp": "\"Hardly\" is a semi-negative adverb making the statement negative in meaning, so it requires a POSITIVE tag: \"does he?\""
+        },
+        {
+          "q": "Add the correct Tag Question: “Nobody phoned, ______?”",
+          "options": [
+            "didn’t they",
+            "did he",
+            "did they",
+            "didn’t he"
+          ],
+          "ans": 2,
+          "tag": "41st BCS & Bank",
+          "exp": "\"Nobody\" is negative (requiring a positive tag) and takes the plural pronoun \"they\" in tag questions: \"did they?\""
+        },
+        {
+          "q": "Choose the correct sentence:",
+          "options": [
+            "The number of students are increasing every year.",
+            "A number of students is absent today.",
+            "The number of students is increasing every year.",
+            "A number of student are absent today."
+          ],
+          "ans": 2,
+          "tag": "37th & 44th BCS",
+          "exp": "\"The number of + Plural Noun\" takes a SINGULAR verb (\"is\"), whereas \"A number of + Plural Noun\" takes a PLURAL verb (\"are\")."
+        },
+        {
+          "q": "Neither the manager nor the employees ______ willing to compromise.",
+          "options": [
+            "is",
+            "was",
+            "were",
+            "has been"
+          ],
+          "ans": 2,
+          "tag": "35th & 43rd BCS",
+          "exp": "With \"neither...nor\", the verb agrees with the nearest subject (\"employees\" — plural), so \"were\" is correct."
+        },
+        {
+          "q": "The headmaster, along with all the teachers, ______ present at the seminar.",
+          "options": [
+            "were",
+            "are",
+            "was",
+            "have been"
+          ],
+          "ans": 2,
+          "tag": "38th BCS & Bank",
+          "exp": "Additive phrases like \"along with, together with, as well as\" do NOT make a singular subject plural; the verb agrees with the first subject (\"The headmaster\" — singular: \"was\")."
+        },
+        {
+          "q": "He is one of the boys who ______ selected for the national team.",
+          "options": [
+            "has been",
+            "have been",
+            "was",
+            "is"
+          ],
+          "ans": 1,
+          "tag": "41st BCS & IBA",
+          "exp": "In \"one of the + Plural Noun + who/that\", the relative pronoun \"who\" refers to the plural antecedent \"boys\", requiring a plural verb (\"have been\")."
+        },
+        {
+          "q": "She is the only one of the candidates who ______ fluent in French.",
+          "options": [
+            "are",
+            "were",
+            "is",
+            "have been"
+          ],
+          "ans": 2,
+          "tag": "IBA & BB AD",
+          "exp": "Because of \"the only\", the antecedent of \"who\" is singular (\"the only one\"), so the singular verb \"is\" is required."
+        },
+        {
+          "q": "Identify the sentence with correct Parallel Structure:",
+          "options": [
+            "She enjoys swimming, cycling, and to hike.",
+            "She enjoys swimming, cycling, and hiking.",
+            "She enjoys to swim, cycling, and hiking.",
+            "She enjoys swimming, to cycle, and hiking."
+          ],
+          "ans": 1,
+          "tag": "IBA & BCS",
+          "exp": "All items in a coordinate series must share the same grammatical form — here all three are gerunds: \"swimming, cycling, and hiking\"."
+        },
+        {
+          "q": "Choose the correct sentence regarding Embedded Questions:",
+          "options": [
+            "Tell me where does he live.",
+            "Tell me where is he living.",
+            "Tell me where he lives.",
+            "Tell me where did he lived."
+          ],
+          "ans": 2,
+          "tag": "39th BCS & TOEFL",
+          "exp": "An embedded question inside a statement follows normal assertive word order (WH-word + Subject + Verb) with NO auxiliary inversion."
+        },
+        {
+          "q": "The doctor insisted that the patient ______ complete bed rest.",
+          "options": [
+            "takes",
+            "took",
+            "take",
+            "is taking"
+          ],
+          "ans": 2,
+          "tag": "44th BCS & IBA",
+          "exp": "After mandative subjunctive verbs like \"insist, suggest, demand, recommend + that\", the base form of the verb (V1: \"take\") is used regardless of subject person or tense."
+        },
+        {
+          "q": "It is high time we ______ our bad habits.",
+          "options": [
+            "change",
+            "changed",
+            "have changed",
+            "will change"
+          ],
+          "ans": 1,
+          "tag": "36th & 42nd BCS",
+          "exp": "\"It is high time + Subject\" is always followed by the Past Indefinite tense (V2: \"changed\") to express urgent present necessity."
+        },
+        {
+          "q": "Walk carefully lest you ______ fall.",
+          "options": [
+            "should not",
+            "might not",
+            "should",
+            "will"
+          ],
+          "ans": 2,
+          "tag": "38th & 44th BCS",
+          "exp": "\"Lest\" means \"for fear that / so that...not\" and is already negative, so it is always followed by affirmative \"should\" (or \"might\") + V1."
+        },
+        {
+          "q": "Choose the grammatically correct sentence:",
+          "options": [
+            "The reason he failed is because he was lazy.",
+            "The reason he failed is that he was lazy.",
+            "The reason why he failed is because he was lazy.",
+            "The reason for his failure is due to his laziness."
+          ],
+          "ans": 1,
+          "tag": "IBA & Bank Job",
+          "exp": "\"The reason ... is because\" and \"reason ... is due to\" are redundant. Standard English strictly requires \"The reason ... is that\"."
+        },
+        {
+          "q": "Which sentence is free from error?",
+          "options": [
+            "Despite of his illness, he attended the meeting.",
+            "In spite his illness, he attended the meeting.",
+            "Despite his illness, he attended the meeting.",
+            "Although his illness, he attended the meeting."
+          ],
+          "ans": 2,
+          "tag": "37th BCS & Bank",
+          "exp": "\"Despite\" is NEVER followed by \"of\" (unlike \"in spite of\"), and takes a noun phrase (\"his illness\"), whereas \"although\" requires a full clause."
+        },
+        {
+          "q": "Which of the following sentences is correct?",
+          "options": [
+            "The jury was divided in their opinions.",
+            "The jury were divided in their opinions.",
+            "The jury were divided in its opinions.",
+            "The jury has divided in their opinions."
+          ],
+          "ans": 1,
+          "tag": "38th BCS",
+          "exp": "When a collective noun (\"jury\") acts as divided individuals, both the verb (\"were\") and the pronoun (\"their\") must be plural."
+        },
+        {
+          "q": "Select the correct sentence:",
+          "options": [
+            "The murderer was hung at dawn.",
+            "The murderer was hanged at dawn.",
+            "He hanged the photo on the wall.",
+            "He lied on the sofa for an hour."
+          ],
+          "ans": 1,
+          "tag": "37th BCS & Bank",
+          "exp": "For capital punishment/execution, the past participle is \"hanged\" (\"hang–hanged–hanged\"); for suspending objects, it is \"hung\" (\"hang–hung–hung\"). And reclining is \"lie–lay–lain\"."
+        },
+        {
+          "q": "What is the adjective form of the word \"sea\"?",
+          "options": [
+            "Seaman",
+            "Marine",
+            "Seaside",
+            "Season"
+          ],
+          "ans": 1,
+          "tag": "35th & 43rd BCS",
+          "exp": "\"Marine\" (from Latin \"mare\") is the classical/Latinate adjective form of \"sea\" (also \"maritime\")."
+        },
+        {
+          "q": "What is the verb form of the word \"able\"?",
+          "options": [
+            "Ability",
+            "Ably",
+            "Enable",
+            "Ableize"
+          ],
+          "ans": 2,
+          "tag": "36th & 41st BCS",
+          "exp": "Adding the verb-forming prefix \"en-\" to the adjective \"able\" forms the verb \"enable\" (to make able)."
+        },
+        {
+          "q": "Which of the following is the adjective form of \"heart\"?",
+          "options": [
+            "Hearten",
+            "Heartily",
+            "Hearty",
+            "Hearteningly"
+          ],
+          "ans": 2,
+          "tag": "37th & 44th BCS",
+          "exp": "\"Hearty\" (and Latinate \"cardiac\") is the adjective form of \"heart\". \"Hearten\" is a verb and \"heartily\" is an adverb."
+        },
+        {
+          "q": "The adjective related to \"dog\" is—",
+          "options": [
+            "Feline",
+            "Bovine",
+            "Canine",
+            "Equine"
+          ],
+          "ans": 2,
+          "tag": "38th BCS & BB AD",
+          "exp": "Canine = dog (Latin canis); Feline = cat; Bovine = cow/cattle; Equine = horse."
+        },
+        {
+          "q": "Which word is an adjective (NOT an adverb) despite ending in \"-ly\"?",
+          "options": [
+            "Quickly",
+            "Cowardly",
+            "Carefully",
+            "Fluently"
+          ],
+          "ans": 1,
+          "tag": "39th & 45th BCS",
+          "exp": "Noun + ly forms an adjective. \"Coward\" (noun) + ly = \"cowardly\" (adjective). Its adverbial phrase is \"in a cowardly manner\"."
+        },
+        {
+          "q": "What is the noun form of the adjective \"broad\"?",
+          "options": [
+            "Broaden",
+            "Broadly",
+            "Breadth",
+            "Broadnessly"
+          ],
+          "ans": 2,
+          "tag": "40th & 46th BCS",
+          "exp": "The standard irregular noun form of \"broad\" is \"breadth\" (just as wide → width, deep → depth, strong → strength, long → length)."
+        },
+        {
+          "q": "Which prefix correctly forms the negative of \"legible\" and \"relevant\"?",
+          "options": [
+            "in- and un-",
+            "il- and ir-",
+            "im- and dis-",
+            "non- and mis-"
+          ],
+          "ans": 1,
+          "tag": "42nd BCS & Bank",
+          "exp": "Negative prefix assimilation: \"il-\" precedes \"l\" (illegible, illegal) and \"ir-\" precedes \"r\" (irrelevant, irregular)."
+        },
+        {
+          "q": "The Latin root \"loq / loc\" (as in loquacious, eloquent, soliloquy) means—",
+          "options": [
+            "To see",
+            "To write",
+            "To speak",
+            "To carry"
+          ],
+          "ans": 2,
+          "tag": "IBA & BB AD",
+          "exp": "The Latin root \"loq/loc\" means \"to speak\" — loquacious (talkative), eloquent (fluent in speech), soliloquy (speaking alone)."
+        },
+        {
+          "q": "A judge must remain completely ___ so that neither party feels discriminated against.",
+          "options": [
+            "uninterested",
+            "disinterested",
+            "interesting",
+            "interested"
+          ],
+          "ans": 1,
+          "tag": "36th & 45th BCS",
+          "exp": "\"Disinterested\" means impartial, unbiased, and free from self-interest — the exact quality required of a judge. \"Uninterested\" means bored/indifferent."
+        },
+        {
+          "q": "Choose the correct sentence using \"stationary\" and \"stationery\":",
+          "options": [
+            "He bought notebooks from a stationary shop.",
+            "The train remained stationery at the platform.",
+            "The stationery shop stood beside a stationary bus.",
+            "She sells pencils and other stationary items."
+          ],
+          "ans": 2,
+          "tag": "37th & 43rd BCS",
+          "exp": "\"Stationery\" (with e, like envelope) means writing materials/paper goods; \"stationary\" (with a, like at rest) means motionless/fixed."
+        },
+        {
+          "q": "The detective tried hard to ___ a confession regarding the ___ arms trade.",
+          "options": [
+            "illicit, elicit",
+            "elicit, illicit",
+            "elicit, elicit",
+            "illicit, illicit"
+          ],
+          "ans": 1,
+          "tag": "BB AD & NSI",
+          "exp": "\"Elicit\" (verb) means to draw out information/response; \"illicit\" (adjective) means illegal or unlawful."
+        },
+        {
+          "q": "Which word means \"occurring once every two years\"?",
+          "options": [
+            "Biannual",
+            "Semiannual",
+            "Biennial",
+            "Centennial"
+          ],
+          "ans": 2,
+          "tag": "41st BCS & Bank",
+          "exp": "\"Biennial\" means happening every two years. \"Biannual\" / \"Semiannual\" means happening twice a year."
+        },
+        {
+          "q": "A government run by the wealthy class is called—",
+          "options": [
+            "Theocracy",
+            "Plutocracy",
+            "Bureaucracy",
+            "Oligarchy"
+          ],
+          "ans": 1,
+          "tag": "38th & 44th BCS",
+          "exp": "Plutocracy (Greek ploutos = wealth + kratos = rule) means government by the wealthy. Theocracy = religious rule; Bureaucracy = officials; Oligarchy = a few."
+        },
+        {
+          "q": "The murder of one’s own wife is known as—",
+          "options": [
+            "Patricide",
+            "Fratricide",
+            "Uxoricide",
+            "Regicide"
+          ],
+          "ans": 2,
+          "tag": "40th BCS & NSI",
+          "exp": "Uxoricide (Latin uxor = wife + cide = killing) is the killing of one’s wife. Patricide = father; Fratricide = brother; Regicide = king."
+        },
+        {
+          "q": "A \"Panacea\" refers to—",
+          "options": [
+            "A cure for all diseases",
+            "A fear of closed spaces",
+            "A lover of books",
+            "A speech delivered without preparation"
+          ],
+          "ans": 0,
+          "tag": "35th, 39th & 46th BCS",
+          "exp": "\"Panacea\" (Greek pan = all + akos = remedy) means a universal cure-all for every disease or difficulty."
+        },
+        {
+          "q": "One who knows everything is called—",
+          "options": [
+            "Omnipotent",
+            "Omnipresent",
+            "Omniscient",
+            "Omnivorous"
+          ],
+          "ans": 2,
+          "tag": "36th & 42nd BCS",
+          "exp": "Omniscient (omni = all + sciens = knowing) means all-knowing. Omnipotent = all-powerful; Omnipresent = everywhere; Omnivorous = eating both plants and meat."
+        },
+        {
+          "q": "CLAUSTROPHOBIA is an irrational fear of—",
+          "options": [
+            "Heights",
+            "Foreigners",
+            "Water",
+            "Confined or closed spaces"
+          ],
+          "ans": 3,
+          "tag": "43rd BCS & Bank",
+          "exp": "Claustrophobia is the fear of enclosed/confined spaces. Acrophobia = heights; Xenophobia = foreigners; Hydrophobia = water."
+        },
+        {
+          "q": "Choose the best analogy pair: ARCHITECT : BLUEPRINT :: ?",
+          "options": [
+            "Teacher : Classroom",
+            "Composer : Score",
+            "Doctor : Medicine",
+            "Carpenter : Wood"
+          ],
+          "ans": 1,
+          "tag": "IBA & BB AD",
+          "exp": "Bridge: An ARCHITECT creates a BLUEPRINT as a detailed plan to be executed; similarly, a COMPOSER creates a musical SCORE to be performed."
+        },
+        {
+          "q": "Identify the correctly spelled word:",
+          "options": [
+            "Accomodate",
+            "Acommodate",
+            "Accommodate",
+            "Acomodate"
+          ],
+          "ans": 2,
+          "tag": "35th, 38th & 44th BCS",
+          "exp": "Accommodate has TWO c’s and TWO m’s (a-c-c-o-m-m-o-d-a-t-e)."
+        },
+        {
+          "q": "Which of the following is the correct spelling?",
+          "options": [
+            "Indispensible",
+            "Indispencable",
+            "Indispensable",
+            "Indespensable"
+          ],
+          "ans": 2,
+          "tag": "36th & 43rd BCS",
+          "exp": "The correct spelling is \"indispensable\" (ends in -able, NOT -ible)."
+        },
+        {
+          "q": "Choose the correctly spelled word:",
+          "options": [
+            "Burocracy",
+            "Beurocracy",
+            "Bureaucracy",
+            "Bureacracy"
+          ],
+          "ans": 2,
+          "tag": "37th & 45th BCS",
+          "exp": "Bureaucracy derives from French \"bureau\" (b-u-r-e-a-u) + \"-cracy\"."
+        },
+        {
+          "q": "Find the correctly spelled word:",
+          "options": [
+            "Supercede",
+            "Supersede",
+            "Superseed",
+            "Suppersede"
+          ],
+          "ans": 1,
+          "tag": "40th BCS & BB AD",
+          "exp": "\"Supersede\" is the ONLY word in standard English that ends in \"-sede\"."
+        },
+        {
+          "q": "Which spelling is completely correct?",
+          "options": [
+            "Maintanance",
+            "Maintainance",
+            "Maintenance",
+            "Maintenence"
+          ],
+          "ans": 2,
+          "tag": "38th & 42nd BCS",
+          "exp": "Although the verb is \"maintain\", the noun shifts spelling to \"maintenance\" (main-ten-ance)."
+        },
+        {
+          "q": "Select the correctly spelled word:",
+          "options": [
+            "Lieutenant",
+            "Leutenant",
+            "Lieutinent",
+            "Leftenant"
+          ],
+          "ans": 0,
+          "tag": "35th & 41st BCS",
+          "exp": "Remember the mnemonic: LIE + U + TEN + ANT = Lieutenant."
+        },
+        {
+          "q": "Which of the following words is spelled correctly?",
+          "options": [
+            "Millenium",
+            "Milennium",
+            "Millennium",
+            "Milenium"
+          ],
+          "ans": 2,
+          "tag": "39th & 46th BCS",
+          "exp": "Millennium (a period of 1,000 years) has TWO l’s and TWO n’s."
+        },
+        {
+          "q": "Which of the following is spelled correctly?",
+          "options": [
+            "Mischievious",
+            "Mischevous",
+            "Mischievous",
+            "Mischeivous"
+          ],
+          "ans": 2,
+          "tag": "41st BCS & Bank",
+          "exp": "Mischievous has only 3 syllables (mis-chiev-ous) — there is NO \"i\" after \"v\"."
+        },
+        {
+          "q": "What is the synonym of \"EPHEMERAL\"?",
+          "options": [
+            "Permanent",
+            "Transient",
+            "Perpetual",
+            "Eternal"
+          ],
+          "ans": 1,
+          "tag": "36th & 44th BCS",
+          "exp": "\"Ephemeral\" means lasting for a very short time — synonymous with \"transient\" / \"fleeting\". The other three are antonyms."
+        },
+        {
+          "q": "Choose the synonym of \"CLANDESTINE\":",
+          "options": [
+            "Overt",
+            "Public",
+            "Surreptitious",
+            "Candid"
+          ],
+          "ans": 2,
+          "tag": "38th & 45th BCS",
+          "exp": "\"Clandestine\" means kept secret or done illicitly, synonymous with \"surreptitious\", \"covert\", or \"furtive\"."
+        },
+        {
+          "q": "What is the antonym of \"GARRULOUS\"?",
+          "options": [
+            "Loquacious",
+            "Verbose",
+            "Talkative",
+            "Taciturn"
+          ],
+          "ans": 3,
+          "tag": "37th BCS & IBA",
+          "exp": "\"Garrulous\" means excessively talkative (syn: loquacious, verbose). Its exact antonym is \"taciturn\" (quiet/reticent)."
+        },
+        {
+          "q": "What is the antonym of \"EXACERBATE\"?",
+          "options": [
+            "Aggravate",
+            "Intensify",
+            "Alleviate",
+            "Worsen"
+          ],
+          "ans": 2,
+          "tag": "40th & 46th BCS",
+          "exp": "\"Exacerbate\" means to make a problem or pain worse. Its antonym is \"alleviate\" / \"mitigate\" (to relieve or lessen)."
+        },
+        {
+          "q": "Choose the synonym of \"PRAGMATIC\":",
+          "options": [
+            "Quixotic",
+            "Practical",
+            "Idealistic",
+            "Impractical"
+          ],
+          "ans": 1,
+          "tag": "42nd BCS & BB AD",
+          "exp": "\"Pragmatic\" means dealing with things sensibly and realistically — synonymous with \"practical\". \"Quixotic\" is its antonym."
+        },
+        {
+          "q": "What is the antonym of \"ZENITH\"?",
+          "options": [
+            "Apex",
+            "Pinnacle",
+            "Acme",
+            "Nadir"
+          ],
+          "ans": 3,
+          "tag": "39th BCS & Bank",
+          "exp": "\"Zenith\" means the highest point (syn: apex, pinnacle, acme). Its exact opposite is \"nadir\" (the lowest point)."
+        },
+        {
+          "q": "The word \"PARSIMONIOUS\" is closest in meaning to—",
+          "options": [
+            "Generous",
+            "Munificent",
+            "Stingy",
+            "Extravagant"
+          ],
+          "ans": 2,
+          "tag": "43rd BCS & IBA",
+          "exp": "\"Parsimonious\" means extremely unwilling to spend money — synonymous with \"stingy\" / \"miserly\"."
+        },
+        {
+          "q": "Choose the synonym of \"METICULOUS\":",
+          "options": [
+            "Careless",
+            "Slovenly",
+            "Scrupulous",
+            "Hasty"
+          ],
+          "ans": 2,
+          "tag": "35th & 44th BCS",
+          "exp": "\"Meticulous\" means showing great attention to detail — synonymous with \"scrupulous\", \"thorough\", and \"fastidious\"."
+        },
+        {
+          "q": "What is the antonym of \"OBFUSCATE\"?",
+          "options": [
+            "Confuse",
+            "Muddle",
+            "Obscure",
+            "Elucidate"
+          ],
+          "ans": 3,
+          "tag": "BB AD & IBA",
+          "exp": "\"Obfuscate\" means to make obscure or unclear. Its direct antonym is \"elucidate\" (to make lucid/clear)."
+        },
+        {
+          "q": "What is the opening sentence that states the main idea of a paragraph called?",
+          "options": [
+            "Thesis sentence",
+            "Topic sentence",
+            "Concluding sentence",
+            "Transition sentence"
+          ],
+          "ans": 1,
+          "tag": "36th & 43rd BCS",
+          "exp": "The Topic Sentence (usually the first sentence) introduces the main topic and controlling idea of a paragraph. A Thesis Statement belongs to an Essay."
+        },
+        {
+          "q": "How many paragraphs should a standard \"Paragraph\" writing consist of?",
+          "options": [
+            "At least three paragraphs",
+            "Two paragraphs",
+            "Strictly one single paragraph",
+            "Four paragraphs with subheadings"
+          ],
+          "ans": 2,
+          "tag": "38th & 44th BCS",
+          "exp": "By definition, a paragraph is a single unified block of sentences developing one central idea — it must NEVER be split into multiple paragraphs."
+        },
+        {
+          "q": "Which of the following parts is present in a Formal/Business Letter but ABSENT in a Personal Letter?",
+          "options": [
+            "Heading",
+            "Salutation",
+            "Inside Address",
+            "Subscription"
+          ],
+          "ans": 2,
+          "tag": "37th & 45th BCS",
+          "exp": "An Inside Address (recipient’s designation and address inside the letter) and Subject line belong exclusively to formal/business letters, not personal letters."
+        },
+        {
+          "q": "When a formal letter begins with \"Dear Sir,\" (recipient’s name unknown), the standard British complimentary close is—",
+          "options": [
+            "Yours sincerely,",
+            "Your’s faithfully,",
+            "Yours faithfully,",
+            "Yours Faithfully,"
+          ],
+          "ans": 2,
+          "tag": "35th, 41st & 46th BCS",
+          "exp": "British standard rule: Unknown name (\"Dear Sir/Madam,\") pairs with \"Yours faithfully,\" — with NO apostrophe in \"Yours\" and lowercase \"f\"."
+        },
+        {
+          "q": "When a formal letter is addressed by name (\"Dear Mr. Rahman,\"), what is the correct subscription?",
+          "options": [
+            "Yours faithfully,",
+            "Yours sincerely,",
+            "Your’s sincerely,",
+            "Yours obediently,"
+          ],
+          "ans": 1,
+          "tag": "39th & 44th BCS",
+          "exp": "When the recipient is addressed by name (\"Dear Mr. Rahman,\"), standard British usage requires \"Yours sincerely,\"."
+        },
+        {
+          "q": "In letter writing, the part containing \"Yours faithfully,\" or \"Yours sincerely,\" is formally called the—",
+          "options": [
+            "Salutation",
+            "Superscription",
+            "Subscription",
+            "Heading"
+          ],
+          "ans": 2,
+          "tag": "36th & 42nd BCS",
+          "exp": "The courteous leave-taking before the signature is called the Subscription (or Complimentary Close). Superscription is the address written on the envelope."
+        },
+        {
+          "q": "What does \"Superscription\" mean in traditional letter writing?",
+          "options": [
+            "The sender’s signature",
+            "The recipient’s address written on the envelope",
+            "A note added after the signature",
+            "The date at the top of the letter"
+          ],
+          "ans": 1,
+          "tag": "40th BCS & Bank",
+          "exp": "Superscription literally means \"written on top/outside\" — referring to the address written on the outside of the envelope."
+        },
+        {
+          "q": "What does \"P.S.\" at the end of a letter stand for?",
+          "options": [
+            "Personal Statement",
+            "Post Scriptum",
+            "Post Service",
+            "Public Summary"
+          ],
+          "ans": 1,
+          "tag": "38th & 43rd BCS",
+          "exp": "P.S. stands for Latin \"Post Scriptum\" (English: Postscript — \"written after\"), used for an afterthought added below the signature."
+        },
+        {
+          "q": "Which of the following is NOT included in a standard official Memo (Memorandum)?",
+          "options": [
+            "TO and FROM fields",
+            "DATE and SUBJECT lines",
+            "Salutation (\"Dear Sir\") and Complimentary Close",
+            "Concise body message"
+          ],
+          "ans": 2,
+          "tag": "BB AD & Combined Bank",
+          "exp": "Official Memos are internal documents featuring TO, FROM, DATE, and SUBJECT headers — they omit inside addresses, salutations, and complimentary closes."
+        },
+        {
+          "q": "The official written record of the proceedings and decisions of a formal meeting is called—",
+          "options": [
+            "Agenda",
+            "Notice",
+            "Minutes",
+            "Press Release"
+          ],
+          "ans": 2,
+          "tag": "41st BCS & Bank",
+          "exp": "Minutes record what was discussed and resolved during a meeting. Agenda is the pre-meeting list of items to be discussed."
+        },
+        {
+          "q": "In an academic essay, the sentence that states the central argument and roadmap of the entire essay is called the—",
+          "options": [
+            "Clincher",
+            "Thesis statement",
+            "Salutation",
+            "Footnote"
+          ],
+          "ans": 1,
+          "tag": "42nd & 45th BCS",
+          "exp": "The Thesis Statement (typically at the end of the introduction) presents the essay’s central claim and guides every body paragraph."
+        },
+        {
+          "q": "What should be the approximate length of a standard Précis compared to the original passage?",
+          "options": [
+            "One-half (1/2)",
+            "One-third (1/3)",
+            "One-fourth (1/4)",
+            "Two-thirds (2/3)"
+          ],
+          "ans": 1,
+          "tag": "35th, 39th & 46th BCS",
+          "exp": "A standard Précis must condense the original passage to approximately one-third (1/3) of its word count while preserving all core ideas."
+        },
+        {
+          "q": "Which of the following is a mandatory rule of Précis writing?",
+          "options": [
+            "Include personal opinions and criticism",
+            "Copy key sentences verbatim from the passage",
+            "Write in Third Person and Indirect Speech with a suitable title",
+            "Use direct quotations and multiple examples"
+          ],
+          "ans": 2,
+          "tag": "37th & 44th BCS",
+          "exp": "A standard Précis MUST have a suitable title, be written in the writer’s own words in Third Person (Indirect Speech), and exclude personal comments, quotes, and examples."
+        },
+        {
+          "q": "Which sentence is punctuated correctly?",
+          "options": [
+            "He studied hard, however, he missed the cut-off.",
+            "He studied hard; however, he missed the cut-off.",
+            "He studied hard: however, he missed the cut-off.",
+            "He studied hard; however he missed the cut-off."
+          ],
+          "ans": 1,
+          "tag": "40th BCS & IBA",
+          "exp": "When a conjunctive adverb (\"however\") joins two independent clauses, it must be preceded by a semicolon (;) and followed by a comma (,)."
+        },
+        {
+          "q": "Choose the sentence with the correct use of the apostrophe:",
+          "options": [
+            "The dog wagged it’s tail happily.",
+            "The boys’ hostel is near the children’s park.",
+            "The childrens’ park is closed today.",
+            "This notebook is your’s, not her’s."
+          ],
+          "ans": 1,
+          "tag": "36th & 43rd BCS",
+          "exp": "Plural nouns ending in -s take only an apostrophe (\"boys’ hostel\"), while irregular plurals without -s take \"’s\" (\"children’s park\"). Possessive pronouns (\"its\", \"yours\", \"hers\") NEVER take apostrophes."
+        },
+        {
+          "q": "Which sentence uses the colon (:) correctly?",
+          "options": [
+            "The three priorities are: health, education, and power.",
+            "She wanted to visit: Sylhet, Khulna, and Rajshahi.",
+            "Bangladesh exports three major items: garments, leather, and pharmaceuticals.",
+            "He bought: a pen, a diary, and a folder."
+          ],
+          "ans": 2,
+          "tag": "BB AD & NSI",
+          "exp": "A colon must follow a complete independent clause (\"Bangladesh exports three major items:\"). Never place a colon immediately after a verb (\"are:\", \"bought:\") or preposition."
+        },
+        {
+          "q": "In paragraph writing, \"Coherence\" specifically refers to—",
+          "options": [
+            "Using as many difficult words as possible",
+            "The logical flow and smooth connection of ideas from sentence to sentence",
+            "Writing at least five separate paragraphs",
+            "Adding decorative quotations at the end"
+          ],
+          "ans": 1,
+          "tag": "41st & 45th BCS",
+          "exp": "Coherence means the ideas in a paragraph are arranged in logical order and flow smoothly so the reader easily follows the argument."
+        },
+        {
+          "q": "Which of the following correctly uses a compound-adjective hyphen?",
+          "options": [
+            "She is a well known economist.",
+            "She is a well-known economist.",
+            "The economist is well-known across Asia.",
+            "He submitted a five pages-report."
+          ],
+          "ans": 1,
+          "tag": "IBA & Bank",
+          "exp": "Hyphenate a compound modifier when it comes BEFORE the noun (\"a well-known economist\"), and drop the hyphen when it comes after a linking verb (\"The economist is well known\")."
+        },
+        {
+          "q": "In the BCS English Written examination (200 marks), how many marks are allocated to Part A and Part B respectively?",
+          "options": [
+            "80 and 120",
+            "100 and 100",
+            "120 and 80",
+            "150 and 50"
+          ],
+          "ans": 1,
+          "tag": "BCS Written Syllabus",
+          "exp": "BCS English Written (200 marks, 4 hours) is evenly split into Part A (100 marks: Comprehension 30, Grammar 30, Summary 20, Letter 20) and Part B (100 marks: Essay 50, Translation 25+25)."
+        },
+        {
+          "q": "How many marks are allocated to Translation (English→Bangla & Bangla→English combined) in BCS English Written?",
+          "options": [
+            "25 marks",
+            "30 marks",
+            "40 marks",
+            "50 marks"
+          ],
+          "ans": 3,
+          "tag": "BCS Written Syllabus",
+          "exp": "In Part B of BCS English Written, Translation carries 50 marks in total: 25 marks for English-to-Bangla and 25 marks for Bangla-to-English."
+        },
+        {
+          "q": "Choose the grammatically CORRECT sentence (eliminating common \"Banglish\" errors):",
+          "options": [
+            "We discussed about the budget deficit in details.",
+            "We discussed the budget deficit in detail.",
+            "We discussed on the budget deficit in detail.",
+            "We discussed over the budget deficit in details."
+          ],
+          "ans": 1,
+          "tag": "36th & 44th BCS",
+          "exp": "\"Discuss\" is a transitive verb and takes NO preposition (\"about/on/over\"). Also, the standard idiomatic phrase is \"in detail\" (singular)."
+        },
+        {
+          "q": "Identify the correct sentence using the phrasal verb \"cope\":",
+          "options": [
+            "Small farmers struggled to cope up with inflation.",
+            "Small farmers struggled to cope with inflation.",
+            "Small farmers struggled to cope up against inflation.",
+            "Small farmers struggled to cope into inflation."
+          ],
+          "ans": 1,
+          "tag": "37th & 45th BCS",
+          "exp": "The standard English idiom is strictly \"cope with\" (NEVER \"cope up with\")."
+        },
+        {
+          "q": "Which of the following sentences is completely free from uncountable-noun errors?",
+          "options": [
+            "The lab ordered new equipments and furnitures.",
+            "He gave me many useful advices and informations.",
+            "The office purchased modern equipment and reliable information systems.",
+            "The sceneries of Bandarban are breathtaking."
+          ],
+          "ans": 2,
+          "tag": "35th & 43rd BCS",
+          "exp": "Equipment, furniture, advice, information, and scenery are uncountable nouns in standard English and never take a plural \"-s\"."
+        },
+        {
+          "q": "Choose the correct sentence free from redundancy (tautology):",
+          "options": [
+            "Please return back the file before 4 PM.",
+            "Could you repeat the question again?",
+            "Please return the file before 4 PM.",
+            "The committee reverted back to the original plan."
+          ],
+          "ans": 2,
+          "tag": "39th BCS & BB AD",
+          "exp": "\"Return\" already means \"give/come back\", \"repeat\" means \"say again\", and \"revert\" means \"go back\" — adding \"back/again\" is redundant."
+        },
+        {
+          "q": "Which sentence is grammatically accurate?",
+          "options": [
+            "Despite of tight policy, inflation stayed high.",
+            "In spite tight policy, inflation stayed high.",
+            "Despite tight monetary policy, inflation stayed high.",
+            "Despite of having tight policy, inflation stayed high."
+          ],
+          "ans": 2,
+          "tag": "38th & 46th BCS",
+          "exp": "\"Despite\" NEVER takes \"of\". Use either \"Despite + noun/gerund\" OR \"In spite of + noun/gerund\"."
+        },
+        {
+          "q": "Choose the correct completion: \"We are looking forward to ___ your policy proposal.\"",
+          "options": [
+            "receive",
+            "receiving",
+            "received",
+            "have receive"
+          ],
+          "ans": 1,
+          "tag": "40th & 44th BCS",
+          "exp": "In \"look forward to\", \"to\" is a preposition and must be followed by a Gerund (V+ing) — \"receiving\"."
+        },
+        {
+          "q": "What is the best editorial English translation of \"মুদ্রাস্ফীতি নিয়ন্ত্রণে কেন্দ্রীয় ব্যাংক নীতি সুদহার বৃদ্ধি করেছে\"?",
+          "options": [
+            "To control inflation, the central bank did increase of policy rate.",
+            "The central bank has hiked the policy interest rate to rein in inflation.",
+            "Central bank increased the policy interest rate for controlling of inflation.",
+            "Policy interest rate was increased by central bank to stop inflation fully."
+          ],
+          "ans": 1,
+          "tag": "BB AD & BCS Written",
+          "exp": "\"The central bank has hiked the policy interest rate to rein in inflation\" uses exact Present Perfect tense and authentic macroeconomic diction (\"hiked\", \"rein in\")."
+        },
+        {
+          "q": "What is the most accurate English translation of \"খেলাপি ঋণ\" in banking reports?",
+          "options": [
+            "Playing loans",
+            "Defaulted credits only",
+            "Non-performing loans (NPLs)",
+            "Unpaid cash grants"
+          ],
+          "ans": 2,
+          "tag": "BB AD & Combined Bank",
+          "exp": "The standard international and Bangladesh Bank terminology for \"খেলাপি ঋণ\" is \"Non-performing loans (NPLs)\"."
+        },
+        {
+          "q": "What is the best Bangla editorial translation of \"Demographic dividend\"?",
+          "options": [
+            "জনসংখ্যার বিস্ফোরণ",
+            "জনসংখ্যার লভ্যাংশ / জনমিতিক সুফল",
+            "জনসংখ্যার ঘনত্ব",
+            "জনসংখ্যা নিয়ন্ত্রণ"
+          ],
+          "ans": 1,
+          "tag": "BCS & Bank Written",
+          "exp": "\"Demographic dividend\" translates to \"জনসংখ্যার লভ্যাংশ\" or \"জনমিতিক সুফল\" — the economic growth potential when the working-age population exceeds dependents."
+        },
+        {
+          "q": "What is the correct standard opening phrase for a formal Letter to the Editor in BCS Written?",
+          "options": [
+            "I want to write something in your famous paper about...",
+            "Through the columns of your esteemed daily, I would like to draw attention to...",
+            "Hey Editor, please publish my complaint in tomorrow’s paper...",
+            "With due respect, I beg to state that I am a regular student..."
+          ],
+          "ans": 1,
+          "tag": "BCS Written Standard",
+          "exp": "\"Through the columns of your esteemed daily, I would like to draw the urgent attention of...\" is the gold-standard formal opening for a Letter to the Editor."
+        },
+        {
+          "q": "In the PESTEL framework for brainstorming unseen BCS/Bank essays, what do the six letters stand for?",
+          "options": [
+            "Public, Energy, Security, Trade, Ethics, Labor",
+            "Political, Economic, Social, Technological, Environmental, Legal",
+            "Policy, Export, Strategy, Tax, Education, Logistics",
+            "Planning, Evaluation, Structure, Thesis, Evidence, Link"
+          ],
+          "ans": 1,
+          "tag": "BCS & IBA Written",
+          "exp": "PESTEL stands for Political, Economic, Social, Technological, Environmental, and Legal — enabling rapid 6-angle analysis of any unseen essay topic."
+        },
+        {
+          "q": "Which of the following is the correct English sentence for \"সে পরীক্ষায় উত্তীর্ণ হয়েছে\"?",
+          "options": [
+            "He has passed away the exam.",
+            "He has passed in the exam.",
+            "He has passed the exam.",
+            "He has been passed away in the exam."
+          ],
+          "ans": 2,
+          "tag": "35th & 42nd BCS",
+          "exp": "\"Pass away\" means \"to die\"! To succeed in an examination, use transitive \"pass the exam\" (no \"away\" or \"in\")."
+        },
+        {
+          "q": "Which sentence correctly avoids a preposition error with \"comprise\", \"emphasize\", and \"enter\"?",
+          "options": [
+            "The committee comprises of five experts.",
+            "The report emphasized on fiscal discipline.",
+            "The delegation entered into the conference hall.",
+            "The committee comprises five experts who emphasized fiscal discipline."
+          ],
+          "ans": 3,
+          "tag": "41st BCS & Bank",
+          "exp": "\"Comprise\" (active), \"emphasize\", and \"enter\" (a physical room/place) are transitive verbs and take NO prepositions (\"of/on/into\"). Note: \"enter into\" is used for agreements/treaties."
+        },
+        {
+          "q": "Which sentence correctly translates \"দুর্নীতির বিরুদ্ধে শূন্য সহনশীলতা আইনের কঠোর প্রয়োগে প্রতিফলিত হতে হবে\"?",
+          "options": [
+            "Zero tolerance of corruption must reflect by strict law.",
+            "Zero tolerance against corruption must be reflected in the strict enforcement of the law.",
+            "Corruption zero tolerance should be reflecting on law strictly.",
+            "Against corruption zero tolerance must apply hard law."
+          ],
+          "ans": 1,
+          "tag": "BCS & NSI Written",
+          "exp": "Passive modal \"must be reflected in\" paired with \"strict enforcement of the law\" delivers grammatically exact, idiomatic editorial English."
+        },
+        {
+          "q": "What is the most effective way to answer Reading Comprehension questions (30 marks) in BCS Written?",
+          "options": [
+            "Copy entire paragraphs verbatim from the passage",
+            "Write single-word answers without verbs",
+            "Paraphrase key facts accurately in your own clear sentences",
+            "Add unrelated outside anecdotes to increase length"
+          ],
+          "ans": 2,
+          "tag": "BCS Written Standard",
+          "exp": "BPSC examiners explicitly reward concise, accurate answers paraphrased in the candidate’s own words while remaining strictly faithful to the passage."
+        },
+        {
+          "q": "Choose the correct sentence avoiding the common \"cousin\" and \"one of\" errors:",
+          "options": [
+            "One of my cousin brother live in Sylhet.",
+            "One of my cousins lives in Sylhet.",
+            "One of my cousin lives in Sylhet.",
+            "One of my cousins live in Sylhet."
+          ],
+          "ans": 1,
+          "tag": "36th & 45th BCS",
+          "exp": "\"Cousin\" is gender-neutral (never \"cousin brother/sister\"), and \"One of + Plural Noun\" always takes a Singular Verb (\"lives\")."
         }
       ]
     },
@@ -13045,6 +15133,2046 @@
           "ans": 1,
           "tag": "IBA / BB AD",
           "exp": "Logic Check ('Although' signals contrast):\n  Positive goal = 'bolster' (strengthen) domestic industry.\n  Negative unintended effect = 'escalate' (drive up) consumer prices."
+        },
+        {
+          "q": "Which of the following sentences is grammatically correct regarding uncountable nouns?",
+          "options": [
+            "He gave me many advices and some informations.",
+            "The sceneries of Sylhet are very charming.",
+            "He gave me a piece of advice and some information.",
+            "I bought two breads and a soap from the market."
+          ],
+          "ans": 2,
+          "tag": "35th & 43rd BCS",
+          "exp": "Advice, information, scenery, bread, and soap are uncountable nouns; they never take \"a/an\" or \"-s/-es\". Correct partitive form: \"a piece of advice and some information\"."
+        },
+        {
+          "q": "What kind of noun is \"cattle\"?",
+          "options": [
+            "Proper Noun",
+            "Common Noun",
+            "Collective Noun",
+            "Material Noun"
+          ],
+          "ans": 2,
+          "tag": "10th & 38th BCS",
+          "exp": "Cattle is a Collective Noun (representing a group of cows/bulls) that is always plural in use and takes a plural verb without adding \"-s\" (e.g., The cattle are grazing)."
+        },
+        {
+          "q": "\"Nazrul is the Shelley of Bangladesh.\" Here \"Shelley\" is used as a—",
+          "options": [
+            "Proper Noun",
+            "Common Noun",
+            "Collective Noun",
+            "Abstract Noun"
+          ],
+          "ans": 1,
+          "tag": "36th & 44th BCS",
+          "exp": "When a Proper Noun is preceded by an article (\"the Shelley\") to compare qualities, it becomes a Common Noun."
+        },
+        {
+          "q": "Choose the correct article: \"He is ___ European, whereas his friend is ___ M.A. and ___ honest man.\"",
+          "options": [
+            "a, an, an",
+            "an, a, an",
+            "a, a, a",
+            "an, an, an"
+          ],
+          "ans": 0,
+          "tag": "37th BCS & BB AD",
+          "exp": "\"European\" begins with a consonant \"yu\" sound → \"a European\"; \"M.A.\" begins with a vowel \"em\" sound → \"an M.A.\"; \"honest\" has a silent \"h\" → \"an honest man\"."
+        },
+        {
+          "q": "There is ___ milk in the glass; it is not enough to make tea.",
+          "options": [
+            "a little",
+            "the little",
+            "little",
+            "few"
+          ],
+          "ans": 2,
+          "tag": "39th & 45th BCS",
+          "exp": "\"Milk\" is uncountable (so \"few\" is wrong), and \"not enough\" indicates a negative meaning (almost none) → \"little\" is correct."
+        },
+        {
+          "q": "The number of Covid-19 patients ___ decreasing, while a number of doctors ___ still working overtime.",
+          "options": [
+            "are, is",
+            "are, are",
+            "is, is",
+            "is, are"
+          ],
+          "ans": 3,
+          "tag": "42nd BCS & Bank",
+          "exp": "\"The number of + plural noun\" takes a singular verb (\"is\"), whereas \"A number of + plural noun\" (= many) takes a plural verb (\"are\")."
+        },
+        {
+          "q": "Many a man ___ tried to climb Mount Everest, but only ___ have succeeded.",
+          "options": [
+            "has, a few",
+            "have, few",
+            "has, few",
+            "have, a few"
+          ],
+          "ans": 0,
+          "tag": "40th BCS & IBA",
+          "exp": "\"Many a + singular noun\" always takes a singular verb (\"has\"), and \"only\" must be followed by \"a few\" (not bare \"few\")."
+        },
+        {
+          "q": "What is the singular form of \"criteria\" and \"phenomena\"?",
+          "options": [
+            "criterium, phenomenum",
+            "criterion, phenomenon",
+            "criterias, phenomenas",
+            "criteris, phenomenis"
+          ],
+          "ans": 1,
+          "tag": "38th & 44th BCS",
+          "exp": "Greek nouns ending in \"-on\" change to \"-a\" in the plural: criterion → criteria, phenomenon → phenomena."
+        },
+        {
+          "q": "Which of the following is the plural form of \"alumnus\" (male former student)?",
+          "options": [
+            "alumnuses",
+            "alumnae",
+            "alumni",
+            "alumna"
+          ],
+          "ans": 2,
+          "tag": "41st BCS & BB AD",
+          "exp": "Latin masculine singular \"alumnus\" becomes \"alumni\" in the plural. (Female singular \"alumna\" becomes \"alumnae\".)"
+        },
+        {
+          "q": "Identify the correct plural forms of \"commander-in-chief\", \"passer-by\", and \"spoonful\":",
+          "options": [
+            "commander-in-chiefs, passer-bys, spoonsful",
+            "commanders-in-chiefs, passers-by, spoonsful",
+            "commander-in-chief, passers-bys, spoonfuls",
+            "commanders-in-chief, passers-by, spoonfuls"
+          ],
+          "ans": 3,
+          "tag": "36th & 45th BCS",
+          "exp": "Compound nouns pluralize their principal head word (\"commanders-in-chief\", \"passers-by\"), while \"-ful\" compounds take \"-s\" at the end (\"spoonfuls\", \"handfuls\")."
+        },
+        {
+          "q": "Which of the following nouns is ALWAYS plural in form and usage?",
+          "options": [
+            "Scissors",
+            "News",
+            "Innings",
+            "Gallows"
+          ],
+          "ans": 0,
+          "tag": "35th & 43rd BCS",
+          "exp": "\"Scissors\" (a two-part tool) is always plural (\"These scissors are sharp\"). News, innings, and gallows end in \"-s\" but are singular."
+        },
+        {
+          "q": "What is the feminine gender of \"drone\", \"gander\", and \"earl\" respectively?",
+          "options": [
+            "queen, duck, duchess",
+            "bee, goose, countess",
+            "wasp, goose, marchioness",
+            "bee, duck, countess"
+          ],
+          "ans": 1,
+          "tag": "37th, 40th & 46th BCS",
+          "exp": "Drone (male bee) → bee; gander → goose; earl → countess. (Drake → duck; duke → duchess; marquis → marchioness.)"
+        },
+        {
+          "q": "Which of the following words is of Common Gender?",
+          "options": [
+            "Vixen",
+            "Spinster",
+            "Sovereign",
+            "Testatrix"
+          ],
+          "ans": 2,
+          "tag": "39th & 44th BCS",
+          "exp": "\"Sovereign\" (like monarch, spouse, orphan, infant, cousin, parent) refers to either male or female, making it Common Gender. Vixen, spinster, and testatrix are Feminine."
+        },
+        {
+          "q": "Choose the correct sentence regarding Pronoun Order and Case:",
+          "options": [
+            "I, you and he are good friends.",
+            "Let this secret remain between you and I.",
+            "Let he and I solve the problem.",
+            "You, he and I will attend the seminar, but I, you and he must apologize for the mistake."
+          ],
+          "ans": 3,
+          "tag": "38th BCS & Bank",
+          "exp": "Normal/positive statements follow the 2-3-1 pronoun order (\"You, he and I\"), while confessing a mistake/guilt follows 1-2-3 (\"I, you and he\"). After \"between\" and \"let\", objective case (\"you and me\", \"him and me\") is required."
+        },
+        {
+          "q": "I really appreciate ___ me with the project yesterday.",
+          "options": [
+            "his helping",
+            "him helping",
+            "he helping",
+            "himself helping"
+          ],
+          "ans": 0,
+          "tag": "Cliffs TOEFL & IBA",
+          "exp": "A Gerund (\"helping\") functions as a noun and must be preceded by a Possessive Determiner (\"his\"), not an objective pronoun (\"him\")."
+        },
+        {
+          "q": "One should be careful about ___ duties and responsibilities.",
+          "options": [
+            "his",
+            "her",
+            "their",
+            "one’s"
+          ],
+          "ans": 3,
+          "tag": "37th & 44th BCS",
+          "exp": "When indefinite \"One\" is the subject, its possessive must be \"one’s\" (and reflexive \"oneself\"), never \"his\" or \"their\"."
+        },
+        {
+          "q": "He is the only one of the students who ___ won the gold medal.",
+          "options": [
+            "have",
+            "has",
+            "are",
+            "were"
+          ],
+          "ans": 1,
+          "tag": "41st BCS & BB AD",
+          "exp": "With \"the only one of + plural noun + who\", the antecedent of \"who\" is \"the only one\" (singular), so the verb must be singular (\"has\"). Without \"only\", it takes a plural verb."
+        },
+        {
+          "q": "This is the best documentary ___ I have ever watched, and he is the man ___ I think directed it.",
+          "options": [
+            "which, whom",
+            "that, who",
+            "that, whom",
+            "which, who"
+          ],
+          "ans": 1,
+          "tag": "43rd BCS & IBA",
+          "exp": "After a superlative (\"the best\"), relative pronoun \"that\" is mandatory. In the second clause, removing the parenthetical \"I think\" leaves \"___ directed it\", needing the subject \"who\"."
+        },
+        {
+          "q": "\"A rolling stone gathers no moss.\" Here \"rolling\" is a—",
+          "options": [
+            "Gerund",
+            "Verbal Noun",
+            "Present Participle",
+            "Past Participle"
+          ],
+          "ans": 2,
+          "tag": "11th & 37th BCS",
+          "exp": "\"Rolling\" modifies the noun \"stone\" (= a stone which is rolling), functioning as an adjective — hence it is a Present Participle."
+        },
+        {
+          "q": "\"Reading is an excellent habit.\" Here \"Reading\" is a—",
+          "options": [
+            "Present Participle",
+            "Gerund",
+            "Infinitive",
+            "Finite Verb"
+          ],
+          "ans": 1,
+          "tag": "38th & 44th BCS",
+          "exp": "\"Reading\" functions as the subject (noun) of the verb \"is\", making it a Gerund."
+        },
+        {
+          "q": "The rose smells ___ and honey tastes ___.",
+          "options": [
+            "sweet, sweet",
+            "sweetly, sweetly",
+            "sweetly, sweet",
+            "sweet, sweetly"
+          ],
+          "ans": 0,
+          "tag": "36th & 42nd BCS",
+          "exp": "\"Smell\" and \"taste\" are Linking Verbs here describing qualities of the subject, so they must be followed by adjectives (\"sweet\"), not adverbs (\"sweetly\")."
+        },
+        {
+          "q": "He went to Dhaka with a view to ___ a new business, and he couldn’t help ___ excited.",
+          "options": [
+            "start, feel",
+            "starting, feeling",
+            "start, feeling",
+            "starting, to feel"
+          ],
+          "ans": 1,
+          "tag": "39th BCS & BB AD",
+          "exp": "Both \"with a view to\" and \"couldn’t help\" strictly require a Gerund (V-ing): \"starting\" and \"feeling\"."
+        },
+        {
+          "q": "I had the carpenter ___ the broken chair, and then I got my brother ___ it.",
+          "options": [
+            "repair, to paint",
+            "to repair, paint",
+            "repaired, painted",
+            "repair, paint"
+          ],
+          "ans": 0,
+          "tag": "Cliffs TOEFL & IBA",
+          "exp": "Causative active formulas: \"have + person + V1 (bare infinitive)\" → \"repair\"; \"get + person + to + V1 (full infinitive)\" → \"to paint\"."
+        },
+        {
+          "q": "The doctor insisted that the patient ___ smoking immediately and ___ examined weekly.",
+          "options": [
+            "stops, is",
+            "stopped, was",
+            "stop, be",
+            "would stop, be"
+          ],
+          "ans": 2,
+          "tag": "41st BCS & IBA",
+          "exp": "\"Insist that\" triggers the Subjunctive Mood: base verb (\"stop\") in active and \"be + V3\" (\"be examined\") in passive, regardless of subject or tense."
+        },
+        {
+          "q": "It is imperative that every candidate ___ the instructions carefully and ___ late.",
+          "options": [
+            "reads, is not",
+            "read, does not be",
+            "reading, not be",
+            "read, not be"
+          ],
+          "ans": 3,
+          "tag": "Cliffs TOEFL & Bank",
+          "exp": "\"It is imperative that\" requires Subjunctive Mood: base verb (\"read\") and negative subjunctive \"not + base verb\" (\"not be\")."
+        },
+        {
+          "q": "No sooner had we reached the airport ___ the plane ___ off.",
+          "options": [
+            "when, took",
+            "then, took",
+            "than, took",
+            "than, had taken"
+          ],
+          "ans": 2,
+          "tag": "35th & 45th BCS",
+          "exp": "The exact correlative sequence is \"No sooner had + S + V3 ... than + S + V2 (Past Indefinite)\" → \"than ... took\"."
+        },
+        {
+          "q": "It is high time we ___ our lifestyle to combat climate change.",
+          "options": [
+            "changed",
+            "change",
+            "have changed",
+            "should change"
+          ],
+          "ans": 0,
+          "tag": "37th & 43rd BCS",
+          "exp": "\"It is high time + Subject\" is always followed by the Past Indefinite (V2) → \"changed\" (expressing an urgent present need)."
+        },
+        {
+          "q": "He talks as if he ___ everything, though yesterday he acted as if he ___ nothing.",
+          "options": [
+            "knows, knew",
+            "knew, had known",
+            "had known, knew",
+            "knows, had known"
+          ],
+          "ans": 1,
+          "tag": "38th & 46th BCS",
+          "exp": "Present tense + \"as if\" takes Past Indefinite (\"knew\"), while Past tense (\"acted\") + \"as if\" takes Past Perfect (\"had known\")."
+        },
+        {
+          "q": "Many years have passed since I ___ him, and it was ten years since we ___ each other.",
+          "options": [
+            "had met, saw",
+            "met, saw",
+            "have met, had seen",
+            "met, had seen"
+          ],
+          "ans": 3,
+          "tag": "40th BCS & Bank",
+          "exp": "Sequence rule with \"since\": Present Perfect + since + Past Indefinite (\"met\"); Past Indefinite + since + Past Perfect (\"had seen\")."
+        },
+        {
+          "q": "___ I known about your arrival, I ___ to the station to receive you.",
+          "options": [
+            "Had, would have gone",
+            "If had, would go",
+            "Were, would have gone",
+            "Had, would go"
+          ],
+          "ans": 0,
+          "tag": "39th & 44th BCS",
+          "exp": "Inverted 3rd Conditional omits \"if\": \"Had + S + V3, S + would have + V3\" → \"Had I known ..., I would have gone\"."
+        },
+        {
+          "q": "Had I the wings of a bird, I ___ across the ocean.",
+          "options": [
+            "would have flown",
+            "will fly",
+            "would fly",
+            "flew"
+          ],
+          "ans": 2,
+          "tag": "36th & 42nd BCS",
+          "exp": "Here \"Had\" is the main verb (Past Indefinite = \"If I had the wings\"), NOT an auxiliary with V3 — so it is a 2nd Conditional requiring \"would fly\"."
+        },
+        {
+          "q": "He ___ live in a village, but now he is used to ___ in a bustling city.",
+          "options": [
+            "used to, live",
+            "is used to, living",
+            "was used to, live",
+            "used to, living"
+          ],
+          "ans": 3,
+          "tag": "41st BCS & BB AD",
+          "exp": "\"used to + V1\" expresses a past habit (\"used to live\"), whereas \"be used to + V-ing\" expresses present familiarity/habituation (\"is used to living\")."
+        },
+        {
+          "q": "I would rather you ___ home before dark, and you had better ___ an umbrella.",
+          "options": [
+            "go, to take",
+            "went, take",
+            "went, to take",
+            "go, take"
+          ],
+          "ans": 1,
+          "tag": "Cliffs TOEFL & IBA",
+          "exp": "\"Would rather + second subject (you)\" takes V2 (\"went\") for present/future preference, and \"had better\" takes bare infinitive (\"take\")."
+        },
+        {
+          "q": "Choose the grammatically correct sentence using \"lie/lay\" and \"hang\":",
+          "options": [
+            "He laid on the bed after the criminal was hung.",
+            "He lay on the bed after the murderer was hanged.",
+            "The hen lay two eggs and she hanged the picture.",
+            "The river has overflown its banks after heavy rain."
+          ],
+          "ans": 1,
+          "tag": "37th, 43rd & 45th BCS",
+          "exp": "Intransitive \"lie\" (recline) has past tense \"lay\"; execution uses \"hanged\" (whereas objects use \"hung\"; and river uses \"overflowed\")."
+        },
+        {
+          "q": "In the sentence \"We elected him chairman\", the verb \"elected\" is a—",
+          "options": [
+            "Cognate Verb",
+            "Linking Verb",
+            "Factitive Verb",
+            "Reflexive Verb"
+          ],
+          "ans": 2,
+          "tag": "38th BCS & Bank",
+          "exp": "A Factitive Verb (elect, make, appoint, name, call) takes an object (\"him\") plus an object complement (\"chairman\") to complete its meaning."
+        },
+        {
+          "q": "Choose the correct sentence using the Order of Adjectives (OSASCOMP):",
+          "options": [
+            "She bought a beautiful small old round wooden table.",
+            "She bought a wooden round old beautiful small table.",
+            "She bought an old beautiful small wooden round table.",
+            "She bought a small beautiful wooden old round table."
+          ],
+          "ans": 0,
+          "tag": "IBA & Bank AD",
+          "exp": "Follow OSASCOMP: Opinion (beautiful) → Size (small) → Age (old) → Shape (round) → Material (wooden) + Noun (table)."
+        },
+        {
+          "q": "Which of the following \"-ly\" words is an Adjective rather than an Adverb?",
+          "options": [
+            "Quickly",
+            "Miserly",
+            "Carefully",
+            "Fluently"
+          ],
+          "ans": 1,
+          "tag": "36th & 43rd BCS",
+          "exp": "Noun + ly forms an Adjective: miser + ly = \"miserly\" (like friendly, lively, cowardly, elderly, scholarly). Quickly, carefully, and fluently are Adverbs."
+        },
+        {
+          "q": "He is ___ me by five years, and I prefer coffee ___ tea.",
+          "options": [
+            "more senior than, than",
+            "senior than, to",
+            "senior to, to",
+            "senior to, than"
+          ],
+          "ans": 2,
+          "tag": "35th & 44th BCS",
+          "exp": "Latin comparatives (senior, junior, superior, inferior, prior) and \"prefer\" always take \"to\" (never \"than\" or \"more\")."
+        },
+        {
+          "q": "Identify the grammatically correct sentence regarding \"enough\" and \"hard/hardly\":",
+          "options": [
+            "He is enough tall to reach the shelf and works hardly.",
+            "He has money enough and hardly works not.",
+            "He is enough strong and arrives lately every day.",
+            "He is tall enough to reach the shelf and works hard."
+          ],
+          "ans": 3,
+          "tag": "38th BCS & BB AD",
+          "exp": "\"Enough\" follows adjectives (\"tall enough\") and precedes nouns (\"enough money\"); \"hard\" means diligently, whereas \"hardly\" means almost not."
+        },
+        {
+          "q": "Never ___ such a breathtaking sunset before, and seldom ___ so peacefully.",
+          "options": [
+            "have I seen, does he sleep",
+            "I have seen, he sleeps",
+            "did I saw, does he sleep",
+            "have I seen, he does sleep"
+          ],
+          "ans": 0,
+          "tag": "40th BCS & IBA",
+          "exp": "Opening a clause with negative adverbs (\"Never\", \"Seldom\") triggers Negative Inversion: Auxiliary + Subject + Main Verb (\"have I seen\", \"does he sleep\")."
+        },
+        {
+          "q": "Little ___ that the committee had already selected him for the award.",
+          "options": [
+            "he knew",
+            "did he knew",
+            "did he know",
+            "he did know"
+          ],
+          "ans": 2,
+          "tag": "42nd BCS & Bank",
+          "exp": "Negative adverb \"Little\" at the start triggers inversion with \"did + Subject + V1 (base form)\" → \"Little did he know\"."
+        },
+        {
+          "q": "Study diligently lest you ___ fail in the final examination.",
+          "options": [
+            "will",
+            "should",
+            "should not",
+            "might not"
+          ],
+          "ans": 1,
+          "tag": "37th & 45th BCS",
+          "exp": "\"Lest\" is inherently negative and is always followed by \"Subject + should/might + V1\" without \"not\"."
+        },
+        {
+          "q": "Choose the correct sentence using Correlative Conjunctions:",
+          "options": [
+            "Although he was ill, but he attended the meeting.",
+            "Both Karim as well as Rahim were invited between 5 p.m. to 7 p.m.",
+            "Unless you do not hurry, you will miss the train.",
+            "Not only did he finish the project on time, but he also exceeded expectations."
+          ],
+          "ans": 3,
+          "tag": "39th & 46th BCS",
+          "exp": "Option D correctly uses Negative Inversion with \"Not only...but also\". \"Although...but\", \"both...as well as\", \"between...to\", and \"unless...not\" are all errors."
+        },
+        {
+          "q": "Which of the following sentences is FREE from a redundant preposition error?",
+          "options": [
+            "Let us discuss about the budget in detail.",
+            "The delegation comprises of ten senior officials.",
+            "She closely resembles her maternal grandmother.",
+            "The police are investigating into the cybercrime."
+          ],
+          "ans": 2,
+          "tag": "41st BCS & IBA",
+          "exp": "\"Resemble\", \"discuss\", \"comprise\" (active), and \"investigate\" are direct transitive verbs that take NO preposition. Only option C is correct."
+        },
+        {
+          "q": "He died ___ cholera, whereas his grandfather died ___ overeating and his uncle died ___ the country.",
+          "options": [
+            "of, from, for",
+            "from, of, by",
+            "by, of, for",
+            "of, by, in"
+          ],
+          "ans": 0,
+          "tag": "35th & 42nd BCS",
+          "exp": "Exact distinctions: \"die of\" a disease (cholera), \"die from\" an indirect cause like overeating/wounds, and \"die for\" a noble cause/country."
+        },
+        {
+          "q": "She found it difficult to ___ the sudden increase in workload.",
+          "options": [
+            "cope up with",
+            "cope with",
+            "cope in with",
+            "cope to"
+          ],
+          "ans": 1,
+          "tag": "36th & 44th BCS",
+          "exp": "The standard English idiom is \"cope with\" (to deal successfully with a difficult situation); \"cope up with\" is grammatically incorrect."
+        },
+        {
+          "q": "Early rising is conducive ___ health, while excessive screen time is detrimental ___ eyesight.",
+          "options": [
+            "for, for",
+            "of, to",
+            "with, against",
+            "to, to"
+          ],
+          "ans": 3,
+          "tag": "38th BCS & BB AD",
+          "exp": "Both \"conducive to\" (helpful/favorable) and \"detrimental to\" (harmful) strictly take the preposition \"to\"."
+        },
+        {
+          "q": "His refusal to answer the question was tantamount ___ an admission of guilt, and he is impervious ___ criticism.",
+          "options": [
+            "to, to",
+            "with, against",
+            "of, from",
+            "for, to"
+          ],
+          "ans": 0,
+          "tag": "43rd BCS & IBA",
+          "exp": "Both \"tantamount to\" (equivalent to) and \"impervious to\" (unaffected by) take the preposition \"to\"."
+        },
+        {
+          "q": "A miser cannot part ___ his money, though he may easily part ___ his friends.",
+          "options": [
+            "from, with",
+            "of, from",
+            "with, from",
+            "with, of"
+          ],
+          "ans": 2,
+          "tag": "37th & 45th BCS",
+          "exp": "\"Part with\" is used for giving up a thing/possession (money), whereas \"part from\" is used for separating from a person (friends)."
+        },
+        {
+          "q": "We are sanguine ___ our success, and the new manager is well versed ___ international trade law.",
+          "options": [
+            "about, on",
+            "of, in",
+            "for, at",
+            "in, of"
+          ],
+          "ans": 1,
+          "tag": "40th BCS & Bank",
+          "exp": "Standard appropriate prepositions: \"sanguine of\" (optimistic about) and \"versed in\" (skilled/knowledgeable in)."
+        },
+        {
+          "q": "The workers decided to ___ the strike after management agreed to ___ their demands.",
+          "options": [
+            "call on, look down upon",
+            "call in, look after",
+            "call for, look up",
+            "call off, look into"
+          ],
+          "ans": 3,
+          "tag": "39th & 44th BCS",
+          "exp": "\"Call off\" means cancel/withdraw (a strike), and \"look into\" means investigate/examine carefully."
+        },
+        {
+          "q": "The ambitious plan ___ for lack of funding, so she had to ___ her savings.",
+          "options": [
+            "fell through, fall back upon",
+            "fell out, fall off",
+            "broke out, break into",
+            "gave in, give away"
+          ],
+          "ans": 0,
+          "tag": "41st BCS & BB AD",
+          "exp": "\"Fall through\" means fail/miscarry, and \"fall back upon\" means rely on as a reserve/last resort."
+        },
+        {
+          "q": "I cannot ___ his arrogance any longer, and his constant stress will soon ___ his health.",
+          "options": [
+            "put off, turn down",
+            "put out, take after",
+            "put up with, tell upon",
+            "do away with, set in"
+          ],
+          "ans": 2,
+          "tag": "42nd & 46th BCS",
+          "exp": "\"Put up with\" means tolerate patiently, and \"tell upon\" means have an adverse/harmful effect on health."
+        },
+        {
+          "q": "“A woman **with a veil over her body** approached the doctor.” The bold-faced phrase is a/an—",
+          "options": [
+            "Noun Phrase",
+            "Adjective Phrase",
+            "Adverbial Phrase",
+            "Prepositional Phrase"
+          ],
+          "ans": 1,
+          "tag": "40th BCS",
+          "exp": "The phrase \"with a veil over her body\" modifies the preceding noun \"woman\" (telling us which woman), so it functions as an Adjective Phrase."
+        },
+        {
+          "q": "“He worked **with all sincerity**.” The bold-faced phrase is a/an—",
+          "options": [
+            "Noun Phrase",
+            "Adjective Phrase",
+            "Adverbial Phrase",
+            "Prepositional Phrase"
+          ],
+          "ans": 2,
+          "tag": "37th BCS",
+          "exp": "Ask the verb \"worked\": How did he work? Answer: \"with all sincerity\". A phrase modifying a verb (manner) is an Adverbial Phrase."
+        },
+        {
+          "q": "“He stood **in front of** me.” The bold-faced part is a—",
+          "options": [
+            "Prepositional Phrase",
+            "Adjective Phrase",
+            "Adverbial Phrase",
+            "Conjunctional Phrase"
+          ],
+          "ans": 0,
+          "tag": "38th BCS",
+          "exp": "\"in front of\" both begins and ends with a preposition and functions as a single preposition linking \"stood\" and \"me\", making it a Prepositional Phrase."
+        },
+        {
+          "q": "“**To win a prize** is my ambition.” The bold-faced part of the sentence is a/an—",
+          "options": [
+            "Adjective Phrase",
+            "Noun Phrase",
+            "Adverbial Phrase",
+            "Conjunctional Phrase"
+          ],
+          "ans": 1,
+          "tag": "41st BCS",
+          "exp": "\"To win a prize\" acts as the Subject of the verb \"is\" (can be replaced with \"It\": \"It is my ambition\"), so it is a Noun Phrase."
+        },
+        {
+          "q": "What is the meaning of the idiom “Achilles’ heel”?",
+          "options": [
+            "A strong point",
+            "A fatal weak point",
+            "A brave warrior",
+            "A permanent solution"
+          ],
+          "ans": 1,
+          "tag": "37th BCS",
+          "exp": "\"Achilles’ heel\" refers to a small but fatal weakness or vulnerable spot in spite of overall strength."
+        },
+        {
+          "q": "The idiom “by and large” means—",
+          "options": [
+            "Very large",
+            "Mostly / On the whole",
+            "Everywhere",
+            "Far away"
+          ],
+          "ans": 1,
+          "tag": "41st BCS",
+          "exp": "\"By and large\" means \"on the whole\", \"mostly\", or \"generally\"."
+        },
+        {
+          "q": "What does “cul-de-sac” mean?",
+          "options": [
+            "Selection",
+            "Dead end",
+            "Error",
+            "Bubble"
+          ],
+          "ans": 1,
+          "tag": "37th BCS",
+          "exp": "\"Cul-de-sac\" (French) means a dead-end street or a situation/impasse with no way out."
+        },
+        {
+          "q": "The phrase “sine die” means—",
+          "options": [
+            "Half-heartedly",
+            "Doubtfully",
+            "Fixed",
+            "Uncertain / Indefinitely"
+          ],
+          "ans": 3,
+          "tag": "37th & 42nd BCS",
+          "exp": "Latin \"sine die\" literally means \"without a day\", i.e., indefinitely or without setting a future date (e.g., adjourned sine die)."
+        },
+        {
+          "q": "“Sine qua non” means—",
+          "options": [
+            "Without a date",
+            "An indispensable condition",
+            "At first sight",
+            "By the very fact"
+          ],
+          "ans": 1,
+          "tag": "43rd BCS",
+          "exp": "\"Sine qua non\" is a Latin phrase meaning an absolute, essential, or indispensable condition."
+        },
+        {
+          "q": "What is the meaning of “white elephant”?",
+          "options": [
+            "An elephant of white color",
+            "A very rare and useful gift",
+            "A very costly or troublesome possession",
+            "A black marketer"
+          ],
+          "ans": 2,
+          "tag": "35th & 45th BCS",
+          "exp": "A \"white elephant\" is a very expensive, burdensome possession that brings little or no practical value."
+        },
+        {
+          "q": "“Pass the buck” means—",
+          "options": [
+            "To spend money recklessly",
+            "To pass the blame or responsibility to someone else",
+            "To earn extra money",
+            "To complete a task quickly"
+          ],
+          "ans": 1,
+          "tag": "41st BCS",
+          "exp": "\"Pass the buck\" means to shift responsibility or blame onto another person instead of accepting it oneself."
+        },
+        {
+          "q": "The idiom “sit on the fence” means—",
+          "options": [
+            "To sit idly on a wall",
+            "To remain neutral in a dispute",
+            "To watch carefully",
+            "To take a brave stand"
+          ],
+          "ans": 1,
+          "tag": "43rd BCS",
+          "exp": "\"Sit on the fence\" means to avoid taking a side or to remain neutral/undecided in a debate or conflict."
+        },
+        {
+          "q": "“Maiden speech” means—",
+          "options": [
+            "Last speech",
+            "Early speech",
+            "First speech",
+            "Late speech"
+          ],
+          "ans": 2,
+          "tag": "34th & 43rd BCS",
+          "exp": "\"Maiden speech\" refers to a person’s very first public or parliamentary speech."
+        },
+        {
+          "q": "What does “gift of the gab” mean?",
+          "options": [
+            "A valuable present",
+            "Fluency and eloquence in speaking",
+            "A hidden talent for music",
+            "Generosity toward the poor"
+          ],
+          "ans": 1,
+          "tag": "40th BCS",
+          "exp": "\"Gift of the gab\" means the natural ability to speak fluently, persuasively, and easily."
+        },
+        {
+          "q": "In banking and finance, a “Bear market” indicates—",
+          "options": [
+            "Rapidly rising share prices",
+            "Falling share prices and pessimism",
+            "Stable exchange rates",
+            "High government subsidies"
+          ],
+          "ans": 1,
+          "tag": "BB AD & IBA",
+          "exp": "A \"Bear market\" denotes declining share prices (pessimism), whereas a \"Bull market\" denotes rising share prices (optimism)."
+        },
+        {
+          "q": "What is the meaning of “Pyrrhic victory”?",
+          "options": [
+            "An easy and decisive win",
+            "A victory won at too heavy a cost",
+            "A victory achieved by trickery",
+            "A draw in a battle"
+          ],
+          "ans": 1,
+          "tag": "IBA & Bank Job",
+          "exp": "Named after King Pyrrhus of Epirus, a \"Pyrrhic victory\" is a win that inflicts such devastating losses on the victor that it is tantamount to defeat."
+        },
+        {
+          "q": "What does the Latin phrase “in camera” mean?",
+          "options": [
+            "In front of photographers",
+            "In open court",
+            "In private / behind closed doors",
+            "In complete agreement"
+          ],
+          "ans": 2,
+          "tag": "40th BCS & Bank",
+          "exp": "\"In camera\" (Latin: in a chamber) means in private, especially a judicial proceeding held behind closed doors without the public/press."
+        },
+        {
+          "q": "“Under the weather” means—",
+          "options": [
+            "Enjoying rainy weather",
+            "Feeling slightly ill or unwell",
+            "Working outdoors",
+            "Facing a severe storm"
+          ],
+          "ans": 1,
+          "tag": "44th BCS",
+          "exp": "\"Under the weather\" is an idiom meaning feeling slightly sick, unwell, or out of sorts."
+        },
+        {
+          "q": "“Strike **while the iron is hot**.” The bold-faced clause is an example of—",
+          "options": [
+            "Noun Clause",
+            "Adjective Clause",
+            "Adverbial Clause",
+            "Principal Clause"
+          ],
+          "ans": 2,
+          "tag": "38th BCS",
+          "exp": "\"while the iron is hot\" modifies the verb \"Strike\" by telling WHEN to strike, so it is an Adverbial Clause of Time."
+        },
+        {
+          "q": "“This is the book **I lost**.” Here “I lost” is a/an—",
+          "options": [
+            "Noun Clause",
+            "Adverbial Clause",
+            "Adjective Clause",
+            "Coordinate Clause"
+          ],
+          "ans": 2,
+          "tag": "37th BCS",
+          "exp": "Here the relative pronoun \"that/which\" is omitted (\"the book [that] I lost\"). The clause modifies the antecedent noun \"book\", making it an Adjective Clause."
+        },
+        {
+          "q": "“I know **where he lives**.” The bold-faced part is a/an—",
+          "options": [
+            "Adverbial Clause",
+            "Adjective Clause",
+            "Noun Clause",
+            "Principal Clause"
+          ],
+          "ans": 2,
+          "tag": "37th & 43rd BCS",
+          "exp": "\"where he lives\" acts as the Object of the transitive verb \"know\" and can be replaced by \"it\" (\"I know it\"), so it is a Noun Clause."
+        },
+        {
+          "q": "“There is no mother **but loves her child**.” Here “but loves her child” is a/an—",
+          "options": [
+            "Noun Clause",
+            "Adjective Clause",
+            "Adverbial Clause",
+            "Co-ordinate Clause"
+          ],
+          "ans": 1,
+          "tag": "39th BCS",
+          "exp": "Here \"but\" acts as a negative relative pronoun meaning \"who does not\", modifying the antecedent noun \"mother\". Hence it is an Adjective Clause."
+        },
+        {
+          "q": "Identify the correct passive form of: “Who will do the work?”",
+          "options": [
+            "Who will be done the work?",
+            "By whom will the work be done?",
+            "By whom the work will be done?",
+            "Whom will the work be done by?"
+          ],
+          "ans": 1,
+          "tag": "35th & 42nd BCS",
+          "exp": "In interrogative passive with \"Who\", \"By whom\" is followed immediately by the auxiliary verb \"will\" before the subject: \"By whom will the work be done?\""
+        },
+        {
+          "q": "Choose the correct passive form of: “Panic seized the writer.”",
+          "options": [
+            "The writer was seized by panic.",
+            "The writer was seized with panic.",
+            "The writer was seized from panic.",
+            "The writer had been seized by panic."
+          ],
+          "ans": 1,
+          "tag": "39th BCS",
+          "exp": "The verb \"seize\" (in the sense of sudden emotion like panic/fear) takes the preposition \"with\" in passive voice: \"The writer was seized with panic.\""
+        },
+        {
+          "q": "What is the passive voice of “He made me laugh”?",
+          "options": [
+            "I was made laugh by him.",
+            "I was made to laugh by him.",
+            "I was being made to laugh by him.",
+            "He was made to laugh by me."
+          ],
+          "ans": 1,
+          "tag": "40th BCS",
+          "exp": "Verbs like \"make, see, hear, watch\" take a bare infinitive in active voice, but MUST take a to-infinitive in passive voice: \"I was made to laugh by him.\""
+        },
+        {
+          "q": "Choose the correct passive form of: “Honey tastes sweet.”",
+          "options": [
+            "Honey is tasted sweet by us.",
+            "Honey is sweet when it is tasted.",
+            "Sweet is tasted by honey.",
+            "Honey was sweet when tasted."
+          ],
+          "ans": 1,
+          "tag": "36th & 43rd BCS",
+          "exp": "\"Honey tastes sweet\" is a quasi-passive sentence with a complement. Its standard passive transformation is \"Honey is sweet when it is tasted.\""
+        },
+        {
+          "q": "What is the correct passive form of: “This jar contains milk.”?",
+          "options": [
+            "Milk is contained by this jar.",
+            "Milk is contained with this jar.",
+            "Milk is contained in this jar.",
+            "Milk was contained in this jar."
+          ],
+          "ans": 2,
+          "tag": "Bank & BCS",
+          "exp": "The verb \"contain\" takes the preposition \"in\" (not \"by\") in passive voice: \"Milk is contained in this jar.\""
+        },
+        {
+          "q": "Transform into Simple Sentence: “Move or you will die.”",
+          "options": [
+            "In case of your failure to move, you will die.",
+            "If you do not move, you will die.",
+            "Unless you move, you will die.",
+            "Move and you will not die."
+          ],
+          "ans": 0,
+          "tag": "36th & 41st BCS",
+          "exp": "A Simple sentence has only ONE finite verb. \"In case of your failure to move, you will die\" (or \"Without moving, you will die\") has only one finite verb (\"will die\"). Options B and C are Complex; D is Compound."
+        },
+        {
+          "q": "Transform into Compound Sentence: “Though he is poor, he is honest.”",
+          "options": [
+            "In spite of his poverty, he is honest.",
+            "He is poor and honest.",
+            "He is poor but honest.",
+            "Because he is poor, he is honest."
+          ],
+          "ans": 2,
+          "tag": "BCS & NSI",
+          "exp": "A concessive Complex sentence (\"Though/Although\") transforms into a Compound sentence using the coordinating conjunction \"but\": \"He is poor but (he is) honest.\""
+        },
+        {
+          "q": "Choose the correct sentence using the Degree of Comparison:",
+          "options": [
+            "The climate of Dhaka is better than Khulna.",
+            "The climate of Dhaka is better than that of Khulna.",
+            "The climate of Dhaka is better than those of Khulna.",
+            "The climate of Dhaka is more better than Khulna."
+          ],
+          "ans": 1,
+          "tag": "41st BCS & IBA",
+          "exp": "We must compare like with like (climate with climate, not climate with city). Since \"climate\" is singular, \"that of\" is required."
+        },
+        {
+          "q": "Which of the following sentences is grammatically correct?",
+          "options": [
+            "Death is more preferable than dishonor.",
+            "Death is preferable than dishonor.",
+            "Death is preferable to dishonor.",
+            "Death is most preferable to dishonor."
+          ],
+          "ans": 2,
+          "tag": "38th BCS & Bank",
+          "exp": "Latin comparatives (\"preferable, senior, junior, superior, inferior, prior\") never take \"more\" and are always followed by \"to\", never \"than\"."
+        },
+        {
+          "q": "Change into Indirect Speech: He said to me, “Where did you go yesterday?”",
+          "options": [
+            "He asked me where did I go the previous day.",
+            "He asked me where I had gone the previous day.",
+            "He asked me that where I went yesterday.",
+            "He asked me where had I gone the previous day."
+          ],
+          "ans": 1,
+          "tag": "40th & 44th BCS",
+          "exp": "In indirect interrogative speech: (1) Past Indefinite backshifts to Past Perfect (\"had gone\"), (2) \"yesterday\" becomes \"the previous day\", and (3) assertive Subject+Verb order is used with NO inversion."
+        },
+        {
+          "q": "Change into Indirect Speech: The teacher said, “The sun rises in the east.”",
+          "options": [
+            "The teacher said that the sun rose in the east.",
+            "The teacher said that the sun had risen in the east.",
+            "The teacher said that the sun rises in the east.",
+            "The teacher told that the sun was rising in the east."
+          ],
+          "ans": 2,
+          "tag": "BCS Classic",
+          "exp": "Universal truths and scientific facts do NOT undergo tense backshift even when the reporting verb is in the past tense."
+        },
+        {
+          "q": "Add the correct Tag Question: “I am right, ______?”",
+          "options": [
+            "amn’t I",
+            "am I not",
+            "aren’t I",
+            "isn’t I"
+          ],
+          "ans": 2,
+          "tag": "35th & 42nd BCS",
+          "exp": "The standard negative tag question for \"I am\" is always \"aren’t I?\" (whereas for \"I am not\", it is \"am I?\")."
+        },
+        {
+          "q": "Add the correct Tag Question: “He hardly comes here, ______?”",
+          "options": [
+            "doesn’t he",
+            "does he",
+            "did he",
+            "isn’t he"
+          ],
+          "ans": 1,
+          "tag": "39th BCS & Bank",
+          "exp": "\"Hardly\" is a semi-negative adverb making the statement negative in meaning, so it requires a POSITIVE tag: \"does he?\""
+        },
+        {
+          "q": "Add the correct Tag Question: “Nobody phoned, ______?”",
+          "options": [
+            "didn’t they",
+            "did he",
+            "did they",
+            "didn’t he"
+          ],
+          "ans": 2,
+          "tag": "41st BCS & Bank",
+          "exp": "\"Nobody\" is negative (requiring a positive tag) and takes the plural pronoun \"they\" in tag questions: \"did they?\""
+        },
+        {
+          "q": "Choose the correct sentence:",
+          "options": [
+            "The number of students are increasing every year.",
+            "A number of students is absent today.",
+            "The number of students is increasing every year.",
+            "A number of student are absent today."
+          ],
+          "ans": 2,
+          "tag": "37th & 44th BCS",
+          "exp": "\"The number of + Plural Noun\" takes a SINGULAR verb (\"is\"), whereas \"A number of + Plural Noun\" takes a PLURAL verb (\"are\")."
+        },
+        {
+          "q": "Neither the manager nor the employees ______ willing to compromise.",
+          "options": [
+            "is",
+            "was",
+            "were",
+            "has been"
+          ],
+          "ans": 2,
+          "tag": "35th & 43rd BCS",
+          "exp": "With \"neither...nor\", the verb agrees with the nearest subject (\"employees\" — plural), so \"were\" is correct."
+        },
+        {
+          "q": "The headmaster, along with all the teachers, ______ present at the seminar.",
+          "options": [
+            "were",
+            "are",
+            "was",
+            "have been"
+          ],
+          "ans": 2,
+          "tag": "38th BCS & Bank",
+          "exp": "Additive phrases like \"along with, together with, as well as\" do NOT make a singular subject plural; the verb agrees with the first subject (\"The headmaster\" — singular: \"was\")."
+        },
+        {
+          "q": "He is one of the boys who ______ selected for the national team.",
+          "options": [
+            "has been",
+            "have been",
+            "was",
+            "is"
+          ],
+          "ans": 1,
+          "tag": "41st BCS & IBA",
+          "exp": "In \"one of the + Plural Noun + who/that\", the relative pronoun \"who\" refers to the plural antecedent \"boys\", requiring a plural verb (\"have been\")."
+        },
+        {
+          "q": "She is the only one of the candidates who ______ fluent in French.",
+          "options": [
+            "are",
+            "were",
+            "is",
+            "have been"
+          ],
+          "ans": 2,
+          "tag": "IBA & BB AD",
+          "exp": "Because of \"the only\", the antecedent of \"who\" is singular (\"the only one\"), so the singular verb \"is\" is required."
+        },
+        {
+          "q": "Identify the sentence with correct Parallel Structure:",
+          "options": [
+            "She enjoys swimming, cycling, and to hike.",
+            "She enjoys swimming, cycling, and hiking.",
+            "She enjoys to swim, cycling, and hiking.",
+            "She enjoys swimming, to cycle, and hiking."
+          ],
+          "ans": 1,
+          "tag": "IBA & BCS",
+          "exp": "All items in a coordinate series must share the same grammatical form — here all three are gerunds: \"swimming, cycling, and hiking\"."
+        },
+        {
+          "q": "Choose the correct sentence regarding Embedded Questions:",
+          "options": [
+            "Tell me where does he live.",
+            "Tell me where is he living.",
+            "Tell me where he lives.",
+            "Tell me where did he lived."
+          ],
+          "ans": 2,
+          "tag": "39th BCS & TOEFL",
+          "exp": "An embedded question inside a statement follows normal assertive word order (WH-word + Subject + Verb) with NO auxiliary inversion."
+        },
+        {
+          "q": "The doctor insisted that the patient ______ complete bed rest.",
+          "options": [
+            "takes",
+            "took",
+            "take",
+            "is taking"
+          ],
+          "ans": 2,
+          "tag": "44th BCS & IBA",
+          "exp": "After mandative subjunctive verbs like \"insist, suggest, demand, recommend + that\", the base form of the verb (V1: \"take\") is used regardless of subject person or tense."
+        },
+        {
+          "q": "It is high time we ______ our bad habits.",
+          "options": [
+            "change",
+            "changed",
+            "have changed",
+            "will change"
+          ],
+          "ans": 1,
+          "tag": "36th & 42nd BCS",
+          "exp": "\"It is high time + Subject\" is always followed by the Past Indefinite tense (V2: \"changed\") to express urgent present necessity."
+        },
+        {
+          "q": "Walk carefully lest you ______ fall.",
+          "options": [
+            "should not",
+            "might not",
+            "should",
+            "will"
+          ],
+          "ans": 2,
+          "tag": "38th & 44th BCS",
+          "exp": "\"Lest\" means \"for fear that / so that...not\" and is already negative, so it is always followed by affirmative \"should\" (or \"might\") + V1."
+        },
+        {
+          "q": "Choose the grammatically correct sentence:",
+          "options": [
+            "The reason he failed is because he was lazy.",
+            "The reason he failed is that he was lazy.",
+            "The reason why he failed is because he was lazy.",
+            "The reason for his failure is due to his laziness."
+          ],
+          "ans": 1,
+          "tag": "IBA & Bank Job",
+          "exp": "\"The reason ... is because\" and \"reason ... is due to\" are redundant. Standard English strictly requires \"The reason ... is that\"."
+        },
+        {
+          "q": "Which sentence is free from error?",
+          "options": [
+            "Despite of his illness, he attended the meeting.",
+            "In spite his illness, he attended the meeting.",
+            "Despite his illness, he attended the meeting.",
+            "Although his illness, he attended the meeting."
+          ],
+          "ans": 2,
+          "tag": "37th BCS & Bank",
+          "exp": "\"Despite\" is NEVER followed by \"of\" (unlike \"in spite of\"), and takes a noun phrase (\"his illness\"), whereas \"although\" requires a full clause."
+        },
+        {
+          "q": "Which of the following sentences is correct?",
+          "options": [
+            "The jury was divided in their opinions.",
+            "The jury were divided in their opinions.",
+            "The jury were divided in its opinions.",
+            "The jury has divided in their opinions."
+          ],
+          "ans": 1,
+          "tag": "38th BCS",
+          "exp": "When a collective noun (\"jury\") acts as divided individuals, both the verb (\"were\") and the pronoun (\"their\") must be plural."
+        },
+        {
+          "q": "Select the correct sentence:",
+          "options": [
+            "The murderer was hung at dawn.",
+            "The murderer was hanged at dawn.",
+            "He hanged the photo on the wall.",
+            "He lied on the sofa for an hour."
+          ],
+          "ans": 1,
+          "tag": "37th BCS & Bank",
+          "exp": "For capital punishment/execution, the past participle is \"hanged\" (\"hang–hanged–hanged\"); for suspending objects, it is \"hung\" (\"hang–hung–hung\"). And reclining is \"lie–lay–lain\"."
+        },
+        {
+          "q": "What is the adjective form of the word \"sea\"?",
+          "options": [
+            "Seaman",
+            "Marine",
+            "Seaside",
+            "Season"
+          ],
+          "ans": 1,
+          "tag": "35th & 43rd BCS",
+          "exp": "\"Marine\" (from Latin \"mare\") is the classical/Latinate adjective form of \"sea\" (also \"maritime\")."
+        },
+        {
+          "q": "What is the verb form of the word \"able\"?",
+          "options": [
+            "Ability",
+            "Ably",
+            "Enable",
+            "Ableize"
+          ],
+          "ans": 2,
+          "tag": "36th & 41st BCS",
+          "exp": "Adding the verb-forming prefix \"en-\" to the adjective \"able\" forms the verb \"enable\" (to make able)."
+        },
+        {
+          "q": "Which of the following is the adjective form of \"heart\"?",
+          "options": [
+            "Hearten",
+            "Heartily",
+            "Hearty",
+            "Hearteningly"
+          ],
+          "ans": 2,
+          "tag": "37th & 44th BCS",
+          "exp": "\"Hearty\" (and Latinate \"cardiac\") is the adjective form of \"heart\". \"Hearten\" is a verb and \"heartily\" is an adverb."
+        },
+        {
+          "q": "The adjective related to \"dog\" is—",
+          "options": [
+            "Feline",
+            "Bovine",
+            "Canine",
+            "Equine"
+          ],
+          "ans": 2,
+          "tag": "38th BCS & BB AD",
+          "exp": "Canine = dog (Latin canis); Feline = cat; Bovine = cow/cattle; Equine = horse."
+        },
+        {
+          "q": "Which word is an adjective (NOT an adverb) despite ending in \"-ly\"?",
+          "options": [
+            "Quickly",
+            "Cowardly",
+            "Carefully",
+            "Fluently"
+          ],
+          "ans": 1,
+          "tag": "39th & 45th BCS",
+          "exp": "Noun + ly forms an adjective. \"Coward\" (noun) + ly = \"cowardly\" (adjective). Its adverbial phrase is \"in a cowardly manner\"."
+        },
+        {
+          "q": "What is the noun form of the adjective \"broad\"?",
+          "options": [
+            "Broaden",
+            "Broadly",
+            "Breadth",
+            "Broadnessly"
+          ],
+          "ans": 2,
+          "tag": "40th & 46th BCS",
+          "exp": "The standard irregular noun form of \"broad\" is \"breadth\" (just as wide → width, deep → depth, strong → strength, long → length)."
+        },
+        {
+          "q": "Which prefix correctly forms the negative of \"legible\" and \"relevant\"?",
+          "options": [
+            "in- and un-",
+            "il- and ir-",
+            "im- and dis-",
+            "non- and mis-"
+          ],
+          "ans": 1,
+          "tag": "42nd BCS & Bank",
+          "exp": "Negative prefix assimilation: \"il-\" precedes \"l\" (illegible, illegal) and \"ir-\" precedes \"r\" (irrelevant, irregular)."
+        },
+        {
+          "q": "The Latin root \"loq / loc\" (as in loquacious, eloquent, soliloquy) means—",
+          "options": [
+            "To see",
+            "To write",
+            "To speak",
+            "To carry"
+          ],
+          "ans": 2,
+          "tag": "IBA & BB AD",
+          "exp": "The Latin root \"loq/loc\" means \"to speak\" — loquacious (talkative), eloquent (fluent in speech), soliloquy (speaking alone)."
+        },
+        {
+          "q": "A judge must remain completely ___ so that neither party feels discriminated against.",
+          "options": [
+            "uninterested",
+            "disinterested",
+            "interesting",
+            "interested"
+          ],
+          "ans": 1,
+          "tag": "36th & 45th BCS",
+          "exp": "\"Disinterested\" means impartial, unbiased, and free from self-interest — the exact quality required of a judge. \"Uninterested\" means bored/indifferent."
+        },
+        {
+          "q": "Choose the correct sentence using \"stationary\" and \"stationery\":",
+          "options": [
+            "He bought notebooks from a stationary shop.",
+            "The train remained stationery at the platform.",
+            "The stationery shop stood beside a stationary bus.",
+            "She sells pencils and other stationary items."
+          ],
+          "ans": 2,
+          "tag": "37th & 43rd BCS",
+          "exp": "\"Stationery\" (with e, like envelope) means writing materials/paper goods; \"stationary\" (with a, like at rest) means motionless/fixed."
+        },
+        {
+          "q": "The detective tried hard to ___ a confession regarding the ___ arms trade.",
+          "options": [
+            "illicit, elicit",
+            "elicit, illicit",
+            "elicit, elicit",
+            "illicit, illicit"
+          ],
+          "ans": 1,
+          "tag": "BB AD & NSI",
+          "exp": "\"Elicit\" (verb) means to draw out information/response; \"illicit\" (adjective) means illegal or unlawful."
+        },
+        {
+          "q": "Which word means \"occurring once every two years\"?",
+          "options": [
+            "Biannual",
+            "Semiannual",
+            "Biennial",
+            "Centennial"
+          ],
+          "ans": 2,
+          "tag": "41st BCS & Bank",
+          "exp": "\"Biennial\" means happening every two years. \"Biannual\" / \"Semiannual\" means happening twice a year."
+        },
+        {
+          "q": "A government run by the wealthy class is called—",
+          "options": [
+            "Theocracy",
+            "Plutocracy",
+            "Bureaucracy",
+            "Oligarchy"
+          ],
+          "ans": 1,
+          "tag": "38th & 44th BCS",
+          "exp": "Plutocracy (Greek ploutos = wealth + kratos = rule) means government by the wealthy. Theocracy = religious rule; Bureaucracy = officials; Oligarchy = a few."
+        },
+        {
+          "q": "The murder of one’s own wife is known as—",
+          "options": [
+            "Patricide",
+            "Fratricide",
+            "Uxoricide",
+            "Regicide"
+          ],
+          "ans": 2,
+          "tag": "40th BCS & NSI",
+          "exp": "Uxoricide (Latin uxor = wife + cide = killing) is the killing of one’s wife. Patricide = father; Fratricide = brother; Regicide = king."
+        },
+        {
+          "q": "A \"Panacea\" refers to—",
+          "options": [
+            "A cure for all diseases",
+            "A fear of closed spaces",
+            "A lover of books",
+            "A speech delivered without preparation"
+          ],
+          "ans": 0,
+          "tag": "35th, 39th & 46th BCS",
+          "exp": "\"Panacea\" (Greek pan = all + akos = remedy) means a universal cure-all for every disease or difficulty."
+        },
+        {
+          "q": "One who knows everything is called—",
+          "options": [
+            "Omnipotent",
+            "Omnipresent",
+            "Omniscient",
+            "Omnivorous"
+          ],
+          "ans": 2,
+          "tag": "36th & 42nd BCS",
+          "exp": "Omniscient (omni = all + sciens = knowing) means all-knowing. Omnipotent = all-powerful; Omnipresent = everywhere; Omnivorous = eating both plants and meat."
+        },
+        {
+          "q": "CLAUSTROPHOBIA is an irrational fear of—",
+          "options": [
+            "Heights",
+            "Foreigners",
+            "Water",
+            "Confined or closed spaces"
+          ],
+          "ans": 3,
+          "tag": "43rd BCS & Bank",
+          "exp": "Claustrophobia is the fear of enclosed/confined spaces. Acrophobia = heights; Xenophobia = foreigners; Hydrophobia = water."
+        },
+        {
+          "q": "Choose the best analogy pair: ARCHITECT : BLUEPRINT :: ?",
+          "options": [
+            "Teacher : Classroom",
+            "Composer : Score",
+            "Doctor : Medicine",
+            "Carpenter : Wood"
+          ],
+          "ans": 1,
+          "tag": "IBA & BB AD",
+          "exp": "Bridge: An ARCHITECT creates a BLUEPRINT as a detailed plan to be executed; similarly, a COMPOSER creates a musical SCORE to be performed."
+        },
+        {
+          "q": "Identify the correctly spelled word:",
+          "options": [
+            "Accomodate",
+            "Acommodate",
+            "Accommodate",
+            "Acomodate"
+          ],
+          "ans": 2,
+          "tag": "35th, 38th & 44th BCS",
+          "exp": "Accommodate has TWO c’s and TWO m’s (a-c-c-o-m-m-o-d-a-t-e)."
+        },
+        {
+          "q": "Which of the following is the correct spelling?",
+          "options": [
+            "Indispensible",
+            "Indispencable",
+            "Indispensable",
+            "Indespensable"
+          ],
+          "ans": 2,
+          "tag": "36th & 43rd BCS",
+          "exp": "The correct spelling is \"indispensable\" (ends in -able, NOT -ible)."
+        },
+        {
+          "q": "Choose the correctly spelled word:",
+          "options": [
+            "Burocracy",
+            "Beurocracy",
+            "Bureaucracy",
+            "Bureacracy"
+          ],
+          "ans": 2,
+          "tag": "37th & 45th BCS",
+          "exp": "Bureaucracy derives from French \"bureau\" (b-u-r-e-a-u) + \"-cracy\"."
+        },
+        {
+          "q": "Find the correctly spelled word:",
+          "options": [
+            "Supercede",
+            "Supersede",
+            "Superseed",
+            "Suppersede"
+          ],
+          "ans": 1,
+          "tag": "40th BCS & BB AD",
+          "exp": "\"Supersede\" is the ONLY word in standard English that ends in \"-sede\"."
+        },
+        {
+          "q": "Which spelling is completely correct?",
+          "options": [
+            "Maintanance",
+            "Maintainance",
+            "Maintenance",
+            "Maintenence"
+          ],
+          "ans": 2,
+          "tag": "38th & 42nd BCS",
+          "exp": "Although the verb is \"maintain\", the noun shifts spelling to \"maintenance\" (main-ten-ance)."
+        },
+        {
+          "q": "Select the correctly spelled word:",
+          "options": [
+            "Lieutenant",
+            "Leutenant",
+            "Lieutinent",
+            "Leftenant"
+          ],
+          "ans": 0,
+          "tag": "35th & 41st BCS",
+          "exp": "Remember the mnemonic: LIE + U + TEN + ANT = Lieutenant."
+        },
+        {
+          "q": "Which of the following words is spelled correctly?",
+          "options": [
+            "Millenium",
+            "Milennium",
+            "Millennium",
+            "Milenium"
+          ],
+          "ans": 2,
+          "tag": "39th & 46th BCS",
+          "exp": "Millennium (a period of 1,000 years) has TWO l’s and TWO n’s."
+        },
+        {
+          "q": "Which of the following is spelled correctly?",
+          "options": [
+            "Mischievious",
+            "Mischevous",
+            "Mischievous",
+            "Mischeivous"
+          ],
+          "ans": 2,
+          "tag": "41st BCS & Bank",
+          "exp": "Mischievous has only 3 syllables (mis-chiev-ous) — there is NO \"i\" after \"v\"."
+        },
+        {
+          "q": "What is the synonym of \"EPHEMERAL\"?",
+          "options": [
+            "Permanent",
+            "Transient",
+            "Perpetual",
+            "Eternal"
+          ],
+          "ans": 1,
+          "tag": "36th & 44th BCS",
+          "exp": "\"Ephemeral\" means lasting for a very short time — synonymous with \"transient\" / \"fleeting\". The other three are antonyms."
+        },
+        {
+          "q": "Choose the synonym of \"CLANDESTINE\":",
+          "options": [
+            "Overt",
+            "Public",
+            "Surreptitious",
+            "Candid"
+          ],
+          "ans": 2,
+          "tag": "38th & 45th BCS",
+          "exp": "\"Clandestine\" means kept secret or done illicitly, synonymous with \"surreptitious\", \"covert\", or \"furtive\"."
+        },
+        {
+          "q": "What is the antonym of \"GARRULOUS\"?",
+          "options": [
+            "Loquacious",
+            "Verbose",
+            "Talkative",
+            "Taciturn"
+          ],
+          "ans": 3,
+          "tag": "37th BCS & IBA",
+          "exp": "\"Garrulous\" means excessively talkative (syn: loquacious, verbose). Its exact antonym is \"taciturn\" (quiet/reticent)."
+        },
+        {
+          "q": "What is the antonym of \"EXACERBATE\"?",
+          "options": [
+            "Aggravate",
+            "Intensify",
+            "Alleviate",
+            "Worsen"
+          ],
+          "ans": 2,
+          "tag": "40th & 46th BCS",
+          "exp": "\"Exacerbate\" means to make a problem or pain worse. Its antonym is \"alleviate\" / \"mitigate\" (to relieve or lessen)."
+        },
+        {
+          "q": "Choose the synonym of \"PRAGMATIC\":",
+          "options": [
+            "Quixotic",
+            "Practical",
+            "Idealistic",
+            "Impractical"
+          ],
+          "ans": 1,
+          "tag": "42nd BCS & BB AD",
+          "exp": "\"Pragmatic\" means dealing with things sensibly and realistically — synonymous with \"practical\". \"Quixotic\" is its antonym."
+        },
+        {
+          "q": "What is the antonym of \"ZENITH\"?",
+          "options": [
+            "Apex",
+            "Pinnacle",
+            "Acme",
+            "Nadir"
+          ],
+          "ans": 3,
+          "tag": "39th BCS & Bank",
+          "exp": "\"Zenith\" means the highest point (syn: apex, pinnacle, acme). Its exact opposite is \"nadir\" (the lowest point)."
+        },
+        {
+          "q": "The word \"PARSIMONIOUS\" is closest in meaning to—",
+          "options": [
+            "Generous",
+            "Munificent",
+            "Stingy",
+            "Extravagant"
+          ],
+          "ans": 2,
+          "tag": "43rd BCS & IBA",
+          "exp": "\"Parsimonious\" means extremely unwilling to spend money — synonymous with \"stingy\" / \"miserly\"."
+        },
+        {
+          "q": "Choose the synonym of \"METICULOUS\":",
+          "options": [
+            "Careless",
+            "Slovenly",
+            "Scrupulous",
+            "Hasty"
+          ],
+          "ans": 2,
+          "tag": "35th & 44th BCS",
+          "exp": "\"Meticulous\" means showing great attention to detail — synonymous with \"scrupulous\", \"thorough\", and \"fastidious\"."
+        },
+        {
+          "q": "What is the antonym of \"OBFUSCATE\"?",
+          "options": [
+            "Confuse",
+            "Muddle",
+            "Obscure",
+            "Elucidate"
+          ],
+          "ans": 3,
+          "tag": "BB AD & IBA",
+          "exp": "\"Obfuscate\" means to make obscure or unclear. Its direct antonym is \"elucidate\" (to make lucid/clear)."
+        },
+        {
+          "q": "What is the opening sentence that states the main idea of a paragraph called?",
+          "options": [
+            "Thesis sentence",
+            "Topic sentence",
+            "Concluding sentence",
+            "Transition sentence"
+          ],
+          "ans": 1,
+          "tag": "36th & 43rd BCS",
+          "exp": "The Topic Sentence (usually the first sentence) introduces the main topic and controlling idea of a paragraph. A Thesis Statement belongs to an Essay."
+        },
+        {
+          "q": "How many paragraphs should a standard \"Paragraph\" writing consist of?",
+          "options": [
+            "At least three paragraphs",
+            "Two paragraphs",
+            "Strictly one single paragraph",
+            "Four paragraphs with subheadings"
+          ],
+          "ans": 2,
+          "tag": "38th & 44th BCS",
+          "exp": "By definition, a paragraph is a single unified block of sentences developing one central idea — it must NEVER be split into multiple paragraphs."
+        },
+        {
+          "q": "Which of the following parts is present in a Formal/Business Letter but ABSENT in a Personal Letter?",
+          "options": [
+            "Heading",
+            "Salutation",
+            "Inside Address",
+            "Subscription"
+          ],
+          "ans": 2,
+          "tag": "37th & 45th BCS",
+          "exp": "An Inside Address (recipient’s designation and address inside the letter) and Subject line belong exclusively to formal/business letters, not personal letters."
+        },
+        {
+          "q": "When a formal letter begins with \"Dear Sir,\" (recipient’s name unknown), the standard British complimentary close is—",
+          "options": [
+            "Yours sincerely,",
+            "Your’s faithfully,",
+            "Yours faithfully,",
+            "Yours Faithfully,"
+          ],
+          "ans": 2,
+          "tag": "35th, 41st & 46th BCS",
+          "exp": "British standard rule: Unknown name (\"Dear Sir/Madam,\") pairs with \"Yours faithfully,\" — with NO apostrophe in \"Yours\" and lowercase \"f\"."
+        },
+        {
+          "q": "When a formal letter is addressed by name (\"Dear Mr. Rahman,\"), what is the correct subscription?",
+          "options": [
+            "Yours faithfully,",
+            "Yours sincerely,",
+            "Your’s sincerely,",
+            "Yours obediently,"
+          ],
+          "ans": 1,
+          "tag": "39th & 44th BCS",
+          "exp": "When the recipient is addressed by name (\"Dear Mr. Rahman,\"), standard British usage requires \"Yours sincerely,\"."
+        },
+        {
+          "q": "In letter writing, the part containing \"Yours faithfully,\" or \"Yours sincerely,\" is formally called the—",
+          "options": [
+            "Salutation",
+            "Superscription",
+            "Subscription",
+            "Heading"
+          ],
+          "ans": 2,
+          "tag": "36th & 42nd BCS",
+          "exp": "The courteous leave-taking before the signature is called the Subscription (or Complimentary Close). Superscription is the address written on the envelope."
+        },
+        {
+          "q": "What does \"Superscription\" mean in traditional letter writing?",
+          "options": [
+            "The sender’s signature",
+            "The recipient’s address written on the envelope",
+            "A note added after the signature",
+            "The date at the top of the letter"
+          ],
+          "ans": 1,
+          "tag": "40th BCS & Bank",
+          "exp": "Superscription literally means \"written on top/outside\" — referring to the address written on the outside of the envelope."
+        },
+        {
+          "q": "What does \"P.S.\" at the end of a letter stand for?",
+          "options": [
+            "Personal Statement",
+            "Post Scriptum",
+            "Post Service",
+            "Public Summary"
+          ],
+          "ans": 1,
+          "tag": "38th & 43rd BCS",
+          "exp": "P.S. stands for Latin \"Post Scriptum\" (English: Postscript — \"written after\"), used for an afterthought added below the signature."
+        },
+        {
+          "q": "Which of the following is NOT included in a standard official Memo (Memorandum)?",
+          "options": [
+            "TO and FROM fields",
+            "DATE and SUBJECT lines",
+            "Salutation (\"Dear Sir\") and Complimentary Close",
+            "Concise body message"
+          ],
+          "ans": 2,
+          "tag": "BB AD & Combined Bank",
+          "exp": "Official Memos are internal documents featuring TO, FROM, DATE, and SUBJECT headers — they omit inside addresses, salutations, and complimentary closes."
+        },
+        {
+          "q": "The official written record of the proceedings and decisions of a formal meeting is called—",
+          "options": [
+            "Agenda",
+            "Notice",
+            "Minutes",
+            "Press Release"
+          ],
+          "ans": 2,
+          "tag": "41st BCS & Bank",
+          "exp": "Minutes record what was discussed and resolved during a meeting. Agenda is the pre-meeting list of items to be discussed."
+        },
+        {
+          "q": "In an academic essay, the sentence that states the central argument and roadmap of the entire essay is called the—",
+          "options": [
+            "Clincher",
+            "Thesis statement",
+            "Salutation",
+            "Footnote"
+          ],
+          "ans": 1,
+          "tag": "42nd & 45th BCS",
+          "exp": "The Thesis Statement (typically at the end of the introduction) presents the essay’s central claim and guides every body paragraph."
+        },
+        {
+          "q": "What should be the approximate length of a standard Précis compared to the original passage?",
+          "options": [
+            "One-half (1/2)",
+            "One-third (1/3)",
+            "One-fourth (1/4)",
+            "Two-thirds (2/3)"
+          ],
+          "ans": 1,
+          "tag": "35th, 39th & 46th BCS",
+          "exp": "A standard Précis must condense the original passage to approximately one-third (1/3) of its word count while preserving all core ideas."
+        },
+        {
+          "q": "Which of the following is a mandatory rule of Précis writing?",
+          "options": [
+            "Include personal opinions and criticism",
+            "Copy key sentences verbatim from the passage",
+            "Write in Third Person and Indirect Speech with a suitable title",
+            "Use direct quotations and multiple examples"
+          ],
+          "ans": 2,
+          "tag": "37th & 44th BCS",
+          "exp": "A standard Précis MUST have a suitable title, be written in the writer’s own words in Third Person (Indirect Speech), and exclude personal comments, quotes, and examples."
+        },
+        {
+          "q": "Which sentence is punctuated correctly?",
+          "options": [
+            "He studied hard, however, he missed the cut-off.",
+            "He studied hard; however, he missed the cut-off.",
+            "He studied hard: however, he missed the cut-off.",
+            "He studied hard; however he missed the cut-off."
+          ],
+          "ans": 1,
+          "tag": "40th BCS & IBA",
+          "exp": "When a conjunctive adverb (\"however\") joins two independent clauses, it must be preceded by a semicolon (;) and followed by a comma (,)."
+        },
+        {
+          "q": "Choose the sentence with the correct use of the apostrophe:",
+          "options": [
+            "The dog wagged it’s tail happily.",
+            "The boys’ hostel is near the children’s park.",
+            "The childrens’ park is closed today.",
+            "This notebook is your’s, not her’s."
+          ],
+          "ans": 1,
+          "tag": "36th & 43rd BCS",
+          "exp": "Plural nouns ending in -s take only an apostrophe (\"boys’ hostel\"), while irregular plurals without -s take \"’s\" (\"children’s park\"). Possessive pronouns (\"its\", \"yours\", \"hers\") NEVER take apostrophes."
+        },
+        {
+          "q": "Which sentence uses the colon (:) correctly?",
+          "options": [
+            "The three priorities are: health, education, and power.",
+            "She wanted to visit: Sylhet, Khulna, and Rajshahi.",
+            "Bangladesh exports three major items: garments, leather, and pharmaceuticals.",
+            "He bought: a pen, a diary, and a folder."
+          ],
+          "ans": 2,
+          "tag": "BB AD & NSI",
+          "exp": "A colon must follow a complete independent clause (\"Bangladesh exports three major items:\"). Never place a colon immediately after a verb (\"are:\", \"bought:\") or preposition."
+        },
+        {
+          "q": "In paragraph writing, \"Coherence\" specifically refers to—",
+          "options": [
+            "Using as many difficult words as possible",
+            "The logical flow and smooth connection of ideas from sentence to sentence",
+            "Writing at least five separate paragraphs",
+            "Adding decorative quotations at the end"
+          ],
+          "ans": 1,
+          "tag": "41st & 45th BCS",
+          "exp": "Coherence means the ideas in a paragraph are arranged in logical order and flow smoothly so the reader easily follows the argument."
+        },
+        {
+          "q": "Which of the following correctly uses a compound-adjective hyphen?",
+          "options": [
+            "She is a well known economist.",
+            "She is a well-known economist.",
+            "The economist is well-known across Asia.",
+            "He submitted a five pages-report."
+          ],
+          "ans": 1,
+          "tag": "IBA & Bank",
+          "exp": "Hyphenate a compound modifier when it comes BEFORE the noun (\"a well-known economist\"), and drop the hyphen when it comes after a linking verb (\"The economist is well known\")."
+        },
+        {
+          "q": "In the BCS English Written examination (200 marks), how many marks are allocated to Part A and Part B respectively?",
+          "options": [
+            "80 and 120",
+            "100 and 100",
+            "120 and 80",
+            "150 and 50"
+          ],
+          "ans": 1,
+          "tag": "BCS Written Syllabus",
+          "exp": "BCS English Written (200 marks, 4 hours) is evenly split into Part A (100 marks: Comprehension 30, Grammar 30, Summary 20, Letter 20) and Part B (100 marks: Essay 50, Translation 25+25)."
+        },
+        {
+          "q": "How many marks are allocated to Translation (English→Bangla & Bangla→English combined) in BCS English Written?",
+          "options": [
+            "25 marks",
+            "30 marks",
+            "40 marks",
+            "50 marks"
+          ],
+          "ans": 3,
+          "tag": "BCS Written Syllabus",
+          "exp": "In Part B of BCS English Written, Translation carries 50 marks in total: 25 marks for English-to-Bangla and 25 marks for Bangla-to-English."
+        },
+        {
+          "q": "Choose the grammatically CORRECT sentence (eliminating common \"Banglish\" errors):",
+          "options": [
+            "We discussed about the budget deficit in details.",
+            "We discussed the budget deficit in detail.",
+            "We discussed on the budget deficit in detail.",
+            "We discussed over the budget deficit in details."
+          ],
+          "ans": 1,
+          "tag": "36th & 44th BCS",
+          "exp": "\"Discuss\" is a transitive verb and takes NO preposition (\"about/on/over\"). Also, the standard idiomatic phrase is \"in detail\" (singular)."
+        },
+        {
+          "q": "Identify the correct sentence using the phrasal verb \"cope\":",
+          "options": [
+            "Small farmers struggled to cope up with inflation.",
+            "Small farmers struggled to cope with inflation.",
+            "Small farmers struggled to cope up against inflation.",
+            "Small farmers struggled to cope into inflation."
+          ],
+          "ans": 1,
+          "tag": "37th & 45th BCS",
+          "exp": "The standard English idiom is strictly \"cope with\" (NEVER \"cope up with\")."
+        },
+        {
+          "q": "Which of the following sentences is completely free from uncountable-noun errors?",
+          "options": [
+            "The lab ordered new equipments and furnitures.",
+            "He gave me many useful advices and informations.",
+            "The office purchased modern equipment and reliable information systems.",
+            "The sceneries of Bandarban are breathtaking."
+          ],
+          "ans": 2,
+          "tag": "35th & 43rd BCS",
+          "exp": "Equipment, furniture, advice, information, and scenery are uncountable nouns in standard English and never take a plural \"-s\"."
+        },
+        {
+          "q": "Choose the correct sentence free from redundancy (tautology):",
+          "options": [
+            "Please return back the file before 4 PM.",
+            "Could you repeat the question again?",
+            "Please return the file before 4 PM.",
+            "The committee reverted back to the original plan."
+          ],
+          "ans": 2,
+          "tag": "39th BCS & BB AD",
+          "exp": "\"Return\" already means \"give/come back\", \"repeat\" means \"say again\", and \"revert\" means \"go back\" — adding \"back/again\" is redundant."
+        },
+        {
+          "q": "Which sentence is grammatically accurate?",
+          "options": [
+            "Despite of tight policy, inflation stayed high.",
+            "In spite tight policy, inflation stayed high.",
+            "Despite tight monetary policy, inflation stayed high.",
+            "Despite of having tight policy, inflation stayed high."
+          ],
+          "ans": 2,
+          "tag": "38th & 46th BCS",
+          "exp": "\"Despite\" NEVER takes \"of\". Use either \"Despite + noun/gerund\" OR \"In spite of + noun/gerund\"."
+        },
+        {
+          "q": "Choose the correct completion: \"We are looking forward to ___ your policy proposal.\"",
+          "options": [
+            "receive",
+            "receiving",
+            "received",
+            "have receive"
+          ],
+          "ans": 1,
+          "tag": "40th & 44th BCS",
+          "exp": "In \"look forward to\", \"to\" is a preposition and must be followed by a Gerund (V+ing) — \"receiving\"."
+        },
+        {
+          "q": "What is the best Bangla editorial translation of \"Demographic dividend\"?",
+          "options": [
+            "জনসংখ্যার বিস্ফোরণ",
+            "জনসংখ্যার লভ্যাংশ / জনমিতিক সুফল",
+            "জনসংখ্যার ঘনত্ব",
+            "জনসংখ্যা নিয়ন্ত্রণ"
+          ],
+          "ans": 1,
+          "tag": "BCS & Bank Written",
+          "exp": "\"Demographic dividend\" translates to \"জনসংখ্যার লভ্যাংশ\" or \"জনমিতিক সুফল\" — the economic growth potential when the working-age population exceeds dependents."
+        },
+        {
+          "q": "What is the correct standard opening phrase for a formal Letter to the Editor in BCS Written?",
+          "options": [
+            "I want to write something in your famous paper about...",
+            "Through the columns of your esteemed daily, I would like to draw attention to...",
+            "Hey Editor, please publish my complaint in tomorrow’s paper...",
+            "With due respect, I beg to state that I am a regular student..."
+          ],
+          "ans": 1,
+          "tag": "BCS Written Standard",
+          "exp": "\"Through the columns of your esteemed daily, I would like to draw the urgent attention of...\" is the gold-standard formal opening for a Letter to the Editor."
+        },
+        {
+          "q": "In the PESTEL framework for brainstorming unseen BCS/Bank essays, what do the six letters stand for?",
+          "options": [
+            "Public, Energy, Security, Trade, Ethics, Labor",
+            "Political, Economic, Social, Technological, Environmental, Legal",
+            "Policy, Export, Strategy, Tax, Education, Logistics",
+            "Planning, Evaluation, Structure, Thesis, Evidence, Link"
+          ],
+          "ans": 1,
+          "tag": "BCS & IBA Written",
+          "exp": "PESTEL stands for Political, Economic, Social, Technological, Environmental, and Legal — enabling rapid 6-angle analysis of any unseen essay topic."
+        },
+        {
+          "q": "Which sentence correctly avoids a preposition error with \"comprise\", \"emphasize\", and \"enter\"?",
+          "options": [
+            "The committee comprises of five experts.",
+            "The report emphasized on fiscal discipline.",
+            "The delegation entered into the conference hall.",
+            "The committee comprises five experts who emphasized fiscal discipline."
+          ],
+          "ans": 3,
+          "tag": "41st BCS & Bank",
+          "exp": "\"Comprise\" (active), \"emphasize\", and \"enter\" (a physical room/place) are transitive verbs and take NO prepositions (\"of/on/into\"). Note: \"enter into\" is used for agreements/treaties."
+        },
+        {
+          "q": "What is the most effective way to answer Reading Comprehension questions (30 marks) in BCS Written?",
+          "options": [
+            "Copy entire paragraphs verbatim from the passage",
+            "Write single-word answers without verbs",
+            "Paraphrase key facts accurately in your own clear sentences",
+            "Add unrelated outside anecdotes to increase length"
+          ],
+          "ans": 2,
+          "tag": "BCS Written Standard",
+          "exp": "BPSC examiners explicitly reward concise, accurate answers paraphrased in the candidate’s own words while remaining strictly faithful to the passage."
+        },
+        {
+          "q": "Choose the correct sentence avoiding the common \"cousin\" and \"one of\" errors:",
+          "options": [
+            "One of my cousin brother live in Sylhet.",
+            "One of my cousins lives in Sylhet.",
+            "One of my cousin lives in Sylhet.",
+            "One of my cousins live in Sylhet."
+          ],
+          "ans": 1,
+          "tag": "36th & 45th BCS",
+          "exp": "\"Cousin\" is gender-neutral (never \"cousin brother/sister\"), and \"One of + Plural Noun\" always takes a Singular Verb (\"lives\")."
         }
       ]
     },
