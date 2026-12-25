@@ -79,7 +79,7 @@
 
   async function ensureCatalogLoaded() {
     if (hub.catalog) return hub.catalog;
-    const res = await fetch('./data/study/catalog.json?v=20261225v10', { cache: 'no-cache' });
+    const res = await fetch('./data/study/catalog.json?v=20261226v11', { cache: 'no-cache' });
     hub.catalog = await res.json();
     updateBadges();
     return hub.catalog;
@@ -87,7 +87,7 @@
 
   async function ensureBanksLoaded() {
     if (hub.banksData) return hub.banksData;
-    const res = await fetch('./data/study/job-solution-banks.json?v=20261225v10', { cache: 'no-cache' });
+    const res = await fetch('./data/study/job-solution-banks.json?v=20261226v11', { cache: 'no-cache' });
     hub.banksData = await res.json();
     updateBadges();
     return hub.banksData;
@@ -95,7 +95,7 @@
 
   async function loadSubjectData(subjectObj) {
     if (hub.loadedSubjects[subjectObj.id]) return hub.loadedSubjects[subjectObj.id];
-    const res = await fetch(`./data/study/${subjectObj.file}?v=20261225v10`, { cache: 'no-cache' });
+    const res = await fetch(`./data/study/${subjectObj.file}?v=20261226v11`, { cache: 'no-cache' });
     const data = await res.json();
     hub.loadedSubjects[subjectObj.id] = data;
     return data;
@@ -273,6 +273,7 @@
       else set.add(topicKey);
       hub.progress.masteredTopics = [...set];
       saveProgress();
+      if (window.BCSCloud?.isLoggedIn()) window.BCSCloud.syncMasteredTopics(hub.progress.masteredTopics);
       renderSubjectCare();
     });
 
@@ -392,7 +393,10 @@
             <div class="mcq-card">
               <div class="card-meta-top">
                 <span class="bcs-tag">Q${i + 1} • ${esc(m.examTag || m.tag || 'BCS / Exam')}</span>
-                ${showAns ? '<span class="small muted">✓ Verified Solution</span>' : '<span class="small muted">Click an option</span>'}
+                <div class="row-gap">
+                  ${showAns ? '<span class="small muted">✓ Verified Solution</span>' : '<span class="small muted">Click an option</span>'}
+                  <button class="report-btn-inline btn-report-topic-mcq" data-ridx="${i}" title="Report issue">🚩</button>
+                </div>
               </div>
               <div class="mcq-question">${esc(m.q)}</div>
               <div class="mcq-options">
@@ -435,7 +439,14 @@
     const rBtn = el.querySelector('#btnTopicMcqRead');
     const pBtn = el.querySelector('#btnTopicMcqPractice');
     if (rBtn) rBtn.addEventListener('click', () => { hub.topicMcqMode = 'read'; renderSubjectCare(); });
-    if (pBtn) pBtn.addEventListener('click', () => { hub.topicMcqMode = 'practice'; hub.topicPracticeAnswers = {}; renderSubjectCare(); });
+    if (pBtn) pBtn.addEventListener('click', () => {
+      if (window.BCSCloud && !window.BCSCloud.requireAuth(() => { hub.topicMcqMode = 'practice'; hub.topicPracticeAnswers = {}; renderSubjectCare(); }, 'টপিক প্র্যাকটিস টেস্ট ও ভুল প্রশ্ন সেভ করতে অনুগ্রহ করে ফ্রি লগইন করুন!')) {
+        return;
+      }
+      hub.topicMcqMode = 'practice';
+      hub.topicPracticeAnswers = {};
+      renderSubjectCare();
+    });
     const resetBtn = el.querySelector('#btnResetTopicPractice');
     if (resetBtn) resetBtn.addEventListener('click', () => { hub.topicPracticeAnswers = {}; renderSubjectCare(); });
 
@@ -445,8 +456,20 @@
         const oi = Number(btn.dataset.oidx);
         hub.topicPracticeAnswers[qi] = oi;
         const qObj = topic.mcqs[qi];
-        if (oi !== qObj.ans) addMistake(qObj, `${subjName} — ${topic.title}`);
+        if (oi !== qObj.ans) {
+          addMistake(qObj, `${subjName} — ${topic.title}`);
+          if (window.BCSCloud?.isLoggedIn()) {
+            window.BCSCloud.saveSingleMistake(qObj, subjName, oi);
+          }
+        }
         renderSubjectCare();
+      });
+    });
+
+    el.querySelectorAll('.btn-report-topic-mcq').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const qObj = topic.mcqs[Number(btn.dataset.ridx)];
+        if (qObj && window.BCSCloud) window.BCSCloud.reportQuestion(`${subjName} — ${topic.title}`, qObj.q);
       });
     });
 
@@ -545,7 +568,10 @@
             <div class="mcq-card">
               <div class="card-meta-top">
                 <span class="bcs-tag">Q${idx + 1} • ${esc(q.tag)}</span>
-                ${hub.bankMode === 'omr' && !hub.omrSubmitted && chosen !== undefined ? '<span class="small" style="color:var(--blue);font-weight:700;">Bubble Filled</span>' : ''}
+                <div class="row-gap">
+                  ${hub.bankMode === 'omr' && !hub.omrSubmitted && chosen !== undefined ? '<span class="small" style="color:var(--blue);font-weight:700;">Bubble Filled</span>' : ''}
+                  <button class="report-btn-inline btn-report-bank-mcq" data-bridx="${idx}" title="Report issue">🚩</button>
+                </div>
               </div>
               <div class="mcq-question">${esc(q.q)}</div>
               <div class="mcq-options">
@@ -587,12 +613,26 @@
     });
 
     el.querySelector('#btnBankOmrMode').addEventListener('click', () => {
-      hub.bankMode = 'omr';
-      hub.omrAnswers = {};
-      hub.omrSubmitted = false;
-      hub.omrTimerSec = Math.max(300, filteredQs.length * 45);
-      startOmrTimer(bank, filteredQs);
-      renderJobSolution();
+      const startFn = () => {
+        hub.bankMode = 'omr';
+        hub.omrAnswers = {};
+        hub.omrSubmitted = false;
+        hub.omrStartTs = Date.now();
+        hub.omrTimerSec = Math.max(300, Math.min(7200, filteredQs.length * 45));
+        startOmrTimer(bank, filteredQs);
+        renderJobSolution();
+      };
+      if (window.BCSCloud && !window.BCSCloud.requireAuth(startFn, 'লাইভ OMR পরীক্ষা দিতে, রেজাল্ট পাবলিশ করতে ও লিডারবোর্ডে যুক্ত হতে ফ্রি লগইন করুন!')) {
+        return;
+      }
+      startFn();
+    });
+
+    el.querySelectorAll('.btn-report-bank-mcq').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const qObj = filteredQs[Number(btn.dataset.bridx)];
+        if (qObj && window.BCSCloud) window.BCSCloud.reportQuestion(bank.name, qObj.q);
+      });
     });
 
     el.querySelector('#bankSearchInput').addEventListener('input', (e) => {
@@ -638,7 +678,7 @@
     }, 1000);
   }
 
-  function submitOmrExam(bank, qs) {
+  async function submitOmrExam(bank, qs) {
     stopOmrTimer();
     hub.omrSubmitted = true;
     qs.forEach((q, idx) => {
@@ -647,11 +687,26 @@
         addMistake(q, bank.name);
       }
     });
+    if (window.BCSCloud?.isLoggedIn()) {
+      const durationSec = Math.round((Date.now() - (hub.omrStartTs || Date.now())) / 1000);
+      window.BCSCloud.saveExamAttempt({
+        category: bank.id,
+        title: bank.name,
+        questions: qs.map(q => ({ ...q, subjectName: q.tag || bank.name })),
+        answers: hub.omrAnswers,
+        negMark: bank.negMark || 0.25,
+        durationSec
+      }).catch(() => {});
+    }
     renderJobSolution();
   }
 
   // ==================== VIEW 10: MISTAKE BANK ====================
   function renderMistakeBank() {
+    if (window.BCSCloud?.renderCloudMistakeBank) {
+      window.BCSCloud.renderCloudMistakeBank();
+      return;
+    }
     const el = document.getElementById('mistakeBankContainer');
     const list = hub.progress.mistakes || [];
     const letters = ['A', 'B', 'C', 'D'];

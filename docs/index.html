@@ -4,12 +4,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="referrer" content="no-referrer" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://api.dictionaryapi.dev https://translate.googleapis.com https://generativelanguage.googleapis.com; object-src 'none'; base-uri 'self'; form-action 'self';" />
-  <title>BCS Editorial Hub — Daily Newspaper, Current Affairs, Vocab &amp; Spelling Studio</title>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://alatbwgudcdzoboutbqy.supabase.co https://api.dictionaryapi.dev https://translate.googleapis.com https://generativelanguage.googleapis.com; object-src 'none'; base-uri 'self'; form-action 'self';" />
+  <title>BCS Editorial &amp; Exam Hub — Study Books, Live Exams, Vocab &amp; Daily Newspapers</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,700;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./styles.css?v=20261225v10" />
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,700;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css?v=20261226v11" />
 </head>
 <body>
   <!-- Top Header -->
@@ -27,11 +27,12 @@
     </div>
 
     <div class="topbar-actions">
-      <button class="btn btn-primary" id="btnSyncLive" title="Refresh latest daily editorials &amp; current affairs">
+      <div id="topbarAccountSlot"></div>
+      <button class="btn btn-outline btn-sm" id="btnSyncLive" title="Refresh latest daily editorials &amp; current affairs">
         <span id="syncIcon">↻</span> <span id="syncLabel">Refresh</span>
       </button>
-      <button class="btn btn-outline" id="btnOpenSettings" title="Settings, Study Backup &amp; Sources">
-        ⚙ Settings &amp; Backup
+      <button class="btn btn-outline btn-sm" id="btnOpenSettings" title="Settings, Study Backup &amp; Sources">
+        ⚙ Settings
       </button>
       <button class="btn btn-icon" id="btnThemeToggle" title="Toggle Dark/Light Reading Mode">🌙</button>
     </div>
@@ -42,18 +43,32 @@
     <!-- Left Sidebar -->
     <aside class="sidebar">
       <nav class="nav-menu">
-        <div class="sidebar-group-label">🎓 Master Job Prep Hub</div>
-        <button class="nav-item" data-view="exam-tracks">
-          <span>🏛</span> Exam Tracks &amp; Patterns <span class="badge">7</span>
+        <div class="sidebar-group-label">🏆 Account &amp; Live Exams</div>
+        <button class="nav-item" data-view="profile">
+          <span>👤</span> My Profile &amp; Stats
         </button>
+        <button class="nav-item" data-view="custom-exam">
+          <span>🎯</span> Custom Model Test <span class="badge">Live</span>
+        </button>
+        <button class="nav-item" data-view="leaderboard">
+          <span>🏆</span> Live Leaderboard
+        </button>
+        <button class="nav-item" data-view="mistake-bank">
+          <span>❌</span> Mistake Bank <span class="badge" id="navMistakeCount">0</span>
+        </button>
+        <button class="nav-item hidden" id="navAdminBtn" data-view="admin">
+          <span>👑</span> Admin Panel <span class="badge">Owner</span>
+        </button>
+
+        <div class="sidebar-group-label" style="margin-top:10px;">🎓 Study Hub &amp; Books</div>
         <button class="nav-item" data-view="subject-care">
           <span>📖</span> Subject Care <span class="badge" id="navSubjectCount">24</span>
         </button>
         <button class="nav-item" data-view="job-solution">
           <span>💼</span> Job Solution Banks <span class="badge" id="navBankCount">6</span>
         </button>
-        <button class="nav-item" data-view="mistake-bank">
-          <span>❌</span> Mistake Bank <span class="badge" id="navMistakeCount">0</span>
+        <button class="nav-item" data-view="exam-tracks">
+          <span>🏛</span> Exam Tracks &amp; Patterns <span class="badge">7</span>
         </button>
 
         <div class="sidebar-group-label" style="margin-top:10px;">📰 Daily Editorial &amp; English</div>
@@ -109,6 +124,9 @@
 
     <!-- Main Content Area -->
     <main class="main-area">
+      <!-- Live Admin Notice Strip -->
+      <div id="globalNoticeBanner" class="global-notice-banner hidden"></div>
+
       <!-- VIEW 1: DAILY EDITORIALS -->
       <section class="view-section active" id="view-editorials">
         <div class="editorial-grid">
@@ -243,10 +261,38 @@
         </div>
       </section>
 
-      <!-- VIEW 10: MISTAKE BANK (AUTO-SAVED WRONG QUESTIONS RE-TEST) -->
+      <!-- VIEW 10: MISTAKE BANK (CLOUD-SYNCED WRONG QUESTIONS RE-TEST) -->
       <section class="view-section" id="view-mistake-bank">
         <div class="page-container" id="mistakeBankContainer">
           <div class="empty-state">Loading Mistake Bank...</div>
+        </div>
+      </section>
+
+      <!-- VIEW 11: USER PROFILE & ANALYTICS DASHBOARD -->
+      <section class="view-section" id="view-profile">
+        <div class="page-container" id="profileContainer">
+          <div class="empty-state">Loading Profile...</div>
+        </div>
+      </section>
+
+      <!-- VIEW 12: CUSTOM MODEL TEST BUILDER & DAILY CHALLENGE -->
+      <section class="view-section" id="view-custom-exam">
+        <div class="page-container" id="customExamContainer">
+          <div class="empty-state">Loading Custom Model Test Builder...</div>
+        </div>
+      </section>
+
+      <!-- VIEW 13: LIVE LEADERBOARD -->
+      <section class="view-section" id="view-leaderboard">
+        <div class="page-container" id="leaderboardContainer">
+          <div class="empty-state">Loading Leaderboard...</div>
+        </div>
+      </section>
+
+      <!-- VIEW 14: OWNER ADMIN PANEL -->
+      <section class="view-section" id="view-admin">
+        <div class="page-container" id="adminContainer">
+          <div class="empty-state">Loading Admin Panel...</div>
         </div>
       </section>
     </main>
@@ -306,10 +352,33 @@
     </div>
   </div>
 
+  <!-- Auth Modal (Login / Sign Up / Forgot Password) -->
+  <div class="modal-backdrop hidden" id="authModal">
+    <div class="modal-card modal-card-sm">
+      <div class="modal-header">
+        <h3>🎓 BCS Editorial &amp; Exam Hub Account</h3>
+        <button class="close-btn" id="btnCloseAuthModal">✕</button>
+      </div>
+      <div class="modal-body" id="authModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Exam Review & Printable Scorecard Modal -->
+  <div class="modal-backdrop hidden" id="examReviewModal">
+    <div class="modal-card modal-card-lg">
+      <div class="modal-header">
+        <h3>📊 Exam Result Review &amp; Scorecard</h3>
+        <button class="close-btn" id="btnCloseReviewModal">✕</button>
+      </div>
+      <div class="modal-body" id="examReviewBody"></div>
+    </div>
+  </div>
+
   <!-- Toast Notification -->
   <div class="toast hidden" id="toast"></div>
 
-  <script src="./app.js?v=20261225v10"></script>
-  <script src="./study-hub.js?v=20261225v10"></script>
+  <script src="./app.js?v=20261226v11"></script>
+  <script src="./cloud-platform.js?v=20261226v11"></script>
+  <script src="./study-hub.js?v=20261226v11"></script>
 </body>
 </html>

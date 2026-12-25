@@ -27,6 +27,13 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: node scripts/daily-sync.js
 
+      - name: Keep Supabase Free DB Awake (Twice-Daily Health Ping)
+        run: |
+          curl -fsS -X POST "https://alatbwgudcdzoboutbqy.supabase.co/rest/v1/rpc/ping_health" \
+            -H "apikey: sb_publishable_AFP0MRdi7nO59PPOtBa1ZQ_7x2qLBx5" \
+            -H "Content-Type: application/json" \
+            -d '{}' || true
+
       - name: Commit and push updated daily archive
         run: |
           git config user.name "BCS Editorial Bot"
