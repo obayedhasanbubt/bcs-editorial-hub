@@ -594,26 +594,13 @@
               <input type="tel" id="suPhone" class="text-input" placeholder="017XXXXXXXX" required />
             </div>
           </div>
-          <div class="form-grid-2">
-            <div class="form-group">
-              <label class="form-label">আপনার লক্ষ্য (Target Exam)</label>
-              <select id="suTarget" class="select-input">
-                <option value="BCS Cadre">BCS Cadre (General / Both)</option>
-                <option value="EEE Power & BCS Tech">EEE Power Sector &amp; BCS Tech</option>
-                <option value="Bangladesh Bank & Bank">Bangladesh Bank &amp; Combined Bank</option>
-                <option value="IT & CSE Govt/Bank">IT &amp; CSE (BB AP / Govt IT)</option>
-                <option value="NSI & IBA Faculty">NSI (AD/FO) &amp; IBA Faculty</option>
-                <option value="9th-20th Grade Govt">৯ম–২০তম গ্রেড সরকারি চাকরি</option>
-              </select>
-            </div>
-            <div class="form-group">
-              <label class="form-label">পাসওয়ার্ড (কমপক্ষে ৬ অক্ষর) *</label>
-              <input type="password" id="suPassword" class="text-input" placeholder="••••••••" minlength="6" required autocomplete="new-password" />
-            </div>
+          <div class="form-group">
+            <label class="form-label">পাসওয়ার্ড (কমপক্ষে ৬ অক্ষর) *</label>
+            <input type="password" id="suPassword" class="text-input" placeholder="••••••••" minlength="6" required autocomplete="new-password" />
           </div>
           <button type="submit" class="btn btn-primary btn-full" id="btnAuthSubmit">ফ্রি অ্যাকাউন্ট তৈরি করুন →</button>
           <p class="small muted bn-text" style="text-align:center;margin-top:8px;">
-            ১০০% ফ্রি! আপনার মোবাইল ও ইমেইল সম্পূর্ণ নিরাপদ ও প্রাইভেট থাকবে।
+            ১০০% ফ্রি! আপনার অ্যাকাউন্টে BCS, Bank, EEE, IT, NSI ও ৯ম–২০তম গ্রেডের সব পরীক্ষা উন্মুক্ত থাকবে।
           </p>
         </form>
       ` : `
@@ -679,7 +666,7 @@
             fullName: body.querySelector('#suName').value,
             email: body.querySelector('#suEmail').value,
             phone: body.querySelector('#suPhone').value,
-            targetExam: body.querySelector('#suTarget').value,
+            targetExam: 'All Govt & Job Exams',
             password: body.querySelector('#suPassword').value
           });
           if (res.needsConfirmation) {
@@ -1071,11 +1058,11 @@
   // ==================== VIEW 12: CUSTOM MODEL TEST BUILDER & DAILY CHALLENGE ====================
   async function ensureExamSources() {
     if (!cloud.allCatalog) {
-      const res = await fetch('./data/study/catalog.json?v=20261226v11', { cache: 'no-cache' });
+      const res = await fetch('./data/study/catalog.json?v=20261226v12', { cache: 'no-cache' });
       cloud.allCatalog = await res.json();
     }
     if (!cloud.allBanks) {
-      const res = await fetch('./data/study/job-solution-banks.json?v=20261226v11', { cache: 'no-cache' });
+      const res = await fetch('./data/study/job-solution-banks.json?v=20261226v12', { cache: 'no-cache' });
       cloud.allBanks = await res.json();
     }
   }
@@ -1099,7 +1086,7 @@
 
     await Promise.all(subjects.map(async (s) => {
       try {
-        const res = await fetch(`./data/study/${s.file}?v=20261226v11`, { cache: 'no-cache' });
+        const res = await fetch(`./data/study/${s.file}?v=20261226v12`, { cache: 'no-cache' });
         const data = await res.json();
         (data.topics || []).forEach(t => {
           (t.mcqs || []).forEach(m => {

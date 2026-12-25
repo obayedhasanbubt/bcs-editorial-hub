@@ -366,11 +366,11 @@ async function init() {
     if (!loadedViaApi) {
       state.isStaticMode = true;
       const [manifestRes, bpRes, dictRes, spellRes, caRes] = await Promise.all([
-        fetch('./data/manifest.json?v=20261226v11', { cache: 'no-cache' }),
-        fetch('./data/blueprint.json?v=20261226v11', { cache: 'no-cache' }),
-        fetch('./data/dictionary.json?v=20261226v11', { cache: 'no-cache' }),
-        fetch('./data/spelling.json?v=20261226v11', { cache: 'no-cache' }),
-        fetch('./data/current-affairs.json?v=20261226v11', { cache: 'no-cache' })
+        fetch('./data/manifest.json?v=20261226v12', { cache: 'no-cache' }),
+        fetch('./data/blueprint.json?v=20261226v12', { cache: 'no-cache' }),
+        fetch('./data/dictionary.json?v=20261226v12', { cache: 'no-cache' }),
+        fetch('./data/spelling.json?v=20261226v12', { cache: 'no-cache' }),
+        fetch('./data/current-affairs.json?v=20261226v12', { cache: 'no-cache' })
       ]);
       const manifest = await manifestRes.json();
       state.blueprint = await bpRes.json();
@@ -1258,6 +1258,24 @@ function renderBlueprint() {
     <div class="stats-4-grid bn-text">
       ${bp.dailyRoutine60Min.map(r => `<div class="stat-card" style="border-top:3px solid var(--primary);"><div class="stat-stage">${escapeHtml(r.time)}</div><div style="font-weight:700;color:var(--navy);margin:6px 0;">${escapeHtml(r.task)}</div><div class="stat-desc">${escapeHtml(r.goal)}</div></div>`).join('')}
     </div>
+    <h3 class="bn-text" style="margin:26px 0 10px;color:var(--navy);">🗞 সংযুক্ত ২৫টি দেশি ও আন্তর্জাতিক পত্রিকা (২৪/৭ অটো-সিঙ্ক)</h3>
+    <div class="card-panel" style="padding:0;overflow:hidden;">
+      <div class="table-scroll">
+        <table class="blueprint-table" style="margin:0;border:none;">
+          <thead><tr><th>Newspaper</th><th>Edition</th><th>Section</th><th>BCS Utility</th></tr></thead>
+          <tbody>
+            ${(state.sources || []).map(s => `
+              <tr>
+                <td><strong>${escapeHtml(s.name)}</strong></td>
+                <td>${escapeHtml(s.region)}</td>
+                <td class="small bn-text">${escapeHtml(s.section)}</td>
+                <td class="small bn-text">${escapeHtml(s.bcsWeight)}</td>
+              </tr>
+            `).join('')}
+          </tbody>
+        </table>
+      </div>
+    </div>
   `;
 }
 
@@ -1450,9 +1468,9 @@ $('#btnThemeToggle').addEventListener('click', () => {
   $('#btnThemeToggle').textContent = next === 'dark' ? '☀️' : '🌙';
 });
 
-$('#btnOpenSettings').addEventListener('click', openSettingsModal);
-$('#btnCloseSettings').addEventListener('click', () => $('#settingsModal').classList.add('hidden'));
-$('#settingsModal').addEventListener('click', (e) => { if (e.target.id === 'settingsModal') $('#settingsModal').classList.add('hidden'); });
+$('#btnOpenSettings')?.addEventListener('click', openSettingsModal);
+$('#btnCloseSettings')?.addEventListener('click', () => $('#settingsModal')?.classList.add('hidden'));
+$('#settingsModal')?.addEventListener('click', (e) => { if (e.target.id === 'settingsModal') $('#settingsModal')?.classList.add('hidden'); });
 
 $('#btnSaveSettings').addEventListener('click', async () => {
   const key = $('#geminiKeyInput').value.trim();
