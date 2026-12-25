@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T21:12:06.953Z",
+  "updatedAt": "2026-12-25T07:31:25.661Z",
   "count": 32,
   "items": [
     {
@@ -18,6 +18,20 @@
       ]
     },
     {
+      "id": "ca-bd-bn-5059c30e8c",
+      "scope": "Bangladesh",
+      "feedName": "বাংলাদেশ সাম্প্রতিক (Current Affairs BD)",
+      "language": "bn",
+      "date": "2026-12-24",
+      "title": "১৫ ব্যাংকে পর্যবেক্ষক বসাল বাংলাদেশ ব্যাংক, কার্যকর রোববার থেকে",
+      "summary": "১৫ ব্যাংকে পর্যবেক্ষক বসাল বাংলাদেশ ব্যাংক, কার্যকর রোববার থেকে The Business Standard",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE12X2wzcWdIZWVOdHh4emhHbjgxVjIyNDhMOUFDbmVocFlUVUFFak5yMXpLVTN2aXNCTk5MVFRQZ2dXdUY2VXEtM1hVMFJpNkVfUDlRbll3M2Fwc0lLRlI3eHhlcUxFeU1welVrWFBB?oc=5",
+      "bcsTags": [
+        "Economy & Banking",
+        "Bangladesh Affairs"
+      ]
+    },
+    {
       "id": "ca-bd-bn-11da254f4a",
       "scope": "Bangladesh",
       "feedName": "বাংলাদেশ সাম্প্রতিক (Current Affairs BD)",
@@ -28,19 +42,6 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBhcWxMS2syclhXOVBfZC1oWkQtRU5CcUFueG1MMmo0SXNNRVV1RjlMTFJJMEx5WVBfUUxpZ1A1UnlEUVF0NUNlVmg3cUt6NVNCajhkeQ?oc=5",
       "bcsTags": [
         "Economy & Banking",
-        "Bangladesh Affairs"
-      ]
-    },
-    {
-      "id": "ca-bd-bn-b46a9d8e31",
-      "scope": "Bangladesh",
-      "feedName": "বাংলাদেশ সাম্প্রতিক (Current Affairs BD)",
-      "language": "bn",
-      "date": "2026-12-24",
-      "title": "চীনের কাছ থেকে জে-১০সিই যুদ্ধবিমান কিনতে চুক্তি করল বাংলাদেশ",
-      "summary": "চীনের কাছ থেকে জে-১০সিই যুদ্ধবিমান কিনতে চুক্তি করল বাংলাদেশ The Business Standard",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5MUHp0czNYOE95SFF3Zm9YUXM2WVVDbHI4NTd5S3BoR0pHNjg5RnlzdmVlMTR1dGpfZEVtMVU0THRhak1oZXRWTHIzX3JxZXJRUmZhV1hFSXF3MzNPaVdZeFpHYUZiWUdwSmNCSG5n?oc=5",
-      "bcsTags": [
         "Bangladesh Affairs"
       ]
     },
@@ -89,6 +90,19 @@
       ]
     },
     {
+      "id": "ca-bd-bn-68df96c816",
+      "scope": "Bangladesh",
+      "feedName": "বাংলাদেশ সাম্প্রতিক (Current Affairs BD)",
+      "language": "bn",
+      "date": "2026-12-24",
+      "title": "চীন থেকে ২০টি জে-১০ সি ই যুদ্ধবিমান কেনার চুক্তি করলো বাংলাদেশ",
+      "summary": "চীন থেকে ২০টি জে-১০ সি ই যুদ্ধবিমান কেনার চুক্তি করলো বাংলাদেশ BBC",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfZFRYNU5maGRoamxZUlFhUUlDLWR0YzdfTVBuNTlLM0tBb2RwZGtLckVJc09ackpCXzVjTElJYjE2aEFvdUNDUGQtUFI0dnMyQTJobmF1QlB2c3F6VG9z0gFkQVVfeXFMUERrSV93ZVRTUHdJcjZoYkdCV0pEUldhU21NbzRxeVVoWHZwRUpxYkVob1A4amZwa1c4eE1aSTNhRi02dkhNNDJTYnQyZE1VdlpGaHZoWGZqU3NpRjJmTUZwdVh6ZQ?oc=5",
+      "bcsTags": [
+        "Bangladesh Affairs"
+      ]
+    },
+    {
       "id": "ca-bd-bn-073071ce77",
       "scope": "Bangladesh",
       "feedName": "বাংলাদেশ সাম্প্রতিক (Current Affairs BD)",
@@ -97,20 +111,6 @@
       "title": "নীতি সুদহার ৯ শতাংশে নামিয়ে আনল বাংলাদেশ ব্যাংক, ব্যবসা–বাণিজ্যে প্রভাব কী",
       "summary": "নীতি সুদহার ৯ শতাংশে নামিয়ে আনল বাংলাদেশ ব্যাংক, ব্যবসা–বাণিজ্যে প্রভাব কী প্রথম আলো",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LVG5DRlBnbXhkUHV4Umt5SU1mWHFuZGVvY0YxVHJ3T1U3LVM5QURPdk1lRGg3NVhxNHJ5WXA2R1dsU19IcGNFYnRHamFSWkh5dm9VV3MwSW5XQdIBZ0FVX3lxTE1iR3I2NWN4YmItSm1sa1ZERGt6SmxDOWxwNmZyMXZRU0Q0bXJoN3AzT2cteUpZQVpTal9aSU1lX2IxLWhfb2pER2JCNnJQc1dHdGVJOFVmaVJ2RTNYWTlMdk92ZTBvQjA?oc=5",
-      "bcsTags": [
-        "Economy & Banking",
-        "Bangladesh Affairs"
-      ]
-    },
-    {
-      "id": "ca-bd-bn-5059c30e8c",
-      "scope": "Bangladesh",
-      "feedName": "বাংলাদেশ সাম্প্রতিক (Current Affairs BD)",
-      "language": "bn",
-      "date": "2026-12-24",
-      "title": "১৫ ব্যাংকে পর্যবেক্ষক বসাল বাংলাদেশ ব্যাংক, কার্যকর রোববার থেকে",
-      "summary": "১৫ ব্যাংকে পর্যবেক্ষক বসাল বাংলাদেশ ব্যাংক, কার্যকর রোববার থেকে The Business Standard",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE12X2wzcWdIZWVOdHh4emhHbjgxVjIyNDhMOUFDbmVocFlUVUFFak5yMXpLVTN2aXNCTk5MVFRQZ2dXdUY2VXEtM1hVMFJpNkVfUDlRbll3M2Fwc0lLRlI3eHhlcUxFeU1welVrWFBB?oc=5",
       "bcsTags": [
         "Economy & Banking",
         "Bangladesh Affairs"
@@ -176,21 +176,6 @@
       ]
     },
     {
-      "id": "ca-bd-en-f51e534b56",
-      "scope": "Bangladesh",
-      "feedName": "Bangladesh Economy & Policy Wire",
-      "language": "en",
-      "date": "2026-12-22",
-      "title": "Bangladesh Bank probes 12 banks over cyberattacks amid fears of financial losses",
-      "summary": "Bangladesh Bank probes 12 banks over cyberattacks amid fears of financial losses New Age BD",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTDJja0QwNW5DT05CT19zY0pxM1N1Rk1mcHVtXzIwVlJOTDF4TV9lNFE3YUY2akFhLTVISlVtMG5ZYjVoRE9qLUhnZV9YYWJ3bWpXbGFOcVNVdE9yNzZBN24xWnVLem5lQWtVOTVhVTVzbFE2VlpsbHBTamtCRm5VTFRRQkM5d2d1Q2diZkNGZC1Fb2FlWXpzSGVpNDB4OUtvUWMzU1g2eThSZmJJTDF4ZjNubnJRV0dzQlFnRjdxbmt2Ulk?oc=5",
-      "bcsTags": [
-        "Bangladesh Affairs",
-        "Economy & Banking",
-        "Science & ICT"
-      ]
-    },
-    {
       "id": "ca-bd-en-e958aa8c44",
       "scope": "Bangladesh",
       "feedName": "Bangladesh Economy & Policy Wire",
@@ -202,21 +187,6 @@
       "bcsTags": [
         "Bangladesh Affairs",
         "Economy & Banking"
-      ]
-    },
-    {
-      "id": "ca-bd-en-49d8e40e19",
-      "scope": "Bangladesh",
-      "feedName": "Bangladesh Economy & Policy Wire",
-      "language": "en",
-      "date": "2026-12-22",
-      "title": "12 banks targeted in cyberattacks, Bangladesh Bank to assess financial losses: Spokesperson",
-      "summary": "12 banks targeted in cyberattacks, Bangladesh Bank to assess financial losses: Spokesperson The Business Standard",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcWdxWmtlNUhuajF2OTkyTlNzc2R1WDJMakNnckx2M01lWGFaaFBaUmE0azdvb3VtSm5MdWQ0Smw3MG5OMzNCSzhtVTNGdVY2eFI5S29EUEZVSjF0bWd1c292T3FJTEpzUUFJX3JuUG5CY2QwU3FUR21XakNJUVJRX1gzbTZsaXB4RldvZG9vcU9fb2RuQkFsMkMzcE1rdW9aTHlZMTBKTGlfVkNIYkhDWTg5QVd3MGRiRHU2dzBzTTQ?oc=5",
-      "bcsTags": [
-        "Bangladesh Affairs",
-        "Economy & Banking",
-        "Science & ICT"
       ]
     },
     {
@@ -232,6 +202,36 @@
         "Science & ICT",
         "Bangladesh Affairs",
         "Economy & Banking"
+      ]
+    },
+    {
+      "id": "ca-bd-en-f51e534b56",
+      "scope": "Bangladesh",
+      "feedName": "Bangladesh Economy & Policy Wire",
+      "language": "en",
+      "date": "2026-12-22",
+      "title": "Bangladesh Bank probes 12 banks over cyberattacks amid fears of financial losses",
+      "summary": "Bangladesh Bank probes 12 banks over cyberattacks amid fears of financial losses New Age BD",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTDJja0QwNW5DT05CT19zY0pxM1N1Rk1mcHVtXzIwVlJOTDF4TV9lNFE3YUY2akFhLTVISlVtMG5ZYjVoRE9qLUhnZV9YYWJ3bWpXbGFOcVNVdE9yNzZBN24xWnVLem5lQWtVOTVhVTVzbFE2VlpsbHBTamtCRm5VTFRRQkM5d2d1Q2diZkNGZC1Fb2FlWXpzSGVpNDB4OUtvUWMzU1g2eThSZmJJTDF4ZjNubnJRV0dzQlFnRjdxbmt2Ulk?oc=5",
+      "bcsTags": [
+        "Bangladesh Affairs",
+        "Economy & Banking",
+        "Science & ICT"
+      ]
+    },
+    {
+      "id": "ca-bd-en-49d8e40e19",
+      "scope": "Bangladesh",
+      "feedName": "Bangladesh Economy & Policy Wire",
+      "language": "en",
+      "date": "2026-12-22",
+      "title": "12 banks targeted in cyberattacks, Bangladesh Bank to assess financial losses: Spokesperson",
+      "summary": "12 banks targeted in cyberattacks, Bangladesh Bank to assess financial losses: Spokesperson The Business Standard",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcWdxWmtlNUhuajF2OTkyTlNzc2R1WDJMakNnckx2M01lWGFaaFBaUmE0azdvb3VtSm5MdWQ0Smw3MG5OMzNCSzhtVTNGdVY2eFI5S29EUEZVSjF0bWd1c292T3FJTEpzUUFJX3JuUG5CY2QwU3FUR21XakNJUVJRX1gzbTZsaXB4RldvZG9vcU9fb2RuQkFsMkMzcE1rdW9aTHlZMTBKTGlfVkNIYkhDWTg5QVd3MGRiRHU2dzBzTTQ?oc=5",
+      "bcsTags": [
+        "Bangladesh Affairs",
+        "Economy & Banking",
+        "Science & ICT"
       ]
     },
     {
@@ -317,30 +317,32 @@
       ]
     },
     {
-      "id": "ca-world-un-3c5337cf68",
-      "scope": "International",
-      "feedName": "Global Diplomacy, UN & Summits",
-      "language": "en",
-      "date": "2026-12-18",
-      "title": "United Nations - Economic Welfare, Cooperation, Global Issues",
-      "summary": "United Nations - Economic Welfare, Cooperation, Global Issues Britannica",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNLWZsT0RBVXFILVp3MXJOTFROMXpINjdKTUktV1REZXJTQzZnX21IaHVZZkxwRXljM1dsUk56b0E3WGJEYlJhRVhmc2dkdEQ3dEdOUUM0U1c2dnBxMkFzTEtwT2VCX0NEcGRyT3lQLS05b0ZIaVJGTW1ObFByT1FEQk5abWtTSG8?oc=5",
-      "bcsTags": [
-        "International Affairs"
-      ]
-    },
-    {
-      "id": "ca-world-un-9d04fc6fb4",
+      "id": "ca-world-un-089f672bb5",
       "scope": "International",
       "feedName": "Global Diplomacy, UN & Summits",
       "language": "en",
       "date": "2026-12-22",
-      "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
-      "summary": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN UN News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5BaGNNTmQ4VjVsdG02RERYeWxMdE45Yzdzc0YwZTNLTUJkWVE3eXg0SHM4NmVRN2NMQm52QWZ0eFlFNC01RmNLdGk0ekJ1V0hkYjJ6VkNiUQ?oc=5",
+      "title": "Human rights violations in Tunisia, the West Bank and Afghanistan",
+      "summary": "Human rights violations in Tunisia, the West Bank and Afghanistan The European Sting",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMTFUZ1lKNlZtejhRUFFYd2U0UkRmR3NtY0hCb3RadV9SQVM2bVMtQkJpMFVQd1M2SF9fdlhJOS0zQkF0dk16T0dRRjhwWGRCUFg1QktlcGdhLUVXVkJjc1ZsSU9zU2xNOVhTV3prZ2c2ZGJPLUxsUXhIb3RFX1NxZDJzQlQ4WGxqYmRvUDB4YVQwLU1TS2hoV0lqMm9VNE5FN1NMWA?oc=5",
       "bcsTags": [
+        "Economy & Banking",
         "International Affairs",
-        "Economy & Banking"
+        "Governance & Law"
+      ]
+    },
+    {
+      "id": "ca-world-un-bb4e0ad6db",
+      "scope": "International",
+      "feedName": "Global Diplomacy, UN & Summits",
+      "language": "en",
+      "date": "2026-12-19",
+      "title": "Landlocked World Reaches the G20 Table",
+      "summary": "Landlocked World Reaches the G20 Table The Astana Times",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE51blg2Z1ZLc0FpZXI4bHdqamtJaEotNjdyZTVOaDFNdVJHazctUnZhQmU1cnozQmFSNjFFQWVnSTJPeHoxdS00ZG5XbmptVHQ5S1RNc1JnZll5Q3cxSnZIZVRxQWpXWnNqbjdUMmNhX0dCd1ZBaHVwWUhXVQ?oc=5",
+      "bcsTags": [
+        "Bangladesh Affairs",
+        "International Affairs"
       ]
     },
     {
@@ -384,16 +386,17 @@
       ]
     },
     {
-      "id": "ca-sci-sports-60446388f0",
+      "id": "ca-sci-sports-a27b2d2b7b",
       "scope": "Science & Sports",
       "feedName": "Science, Tech, Awards & Sports Digest",
       "language": "en",
-      "date": "2026-12-17",
-      "title": "UAF researchers receive federal award to develop wheat that grows in Alaska climate",
-      "summary": "UAF researchers receive federal award to develop wheat that grows in Alaska climate Alaska's News Source",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQTBXRVZJbEZWZk5vOTBMRVAwVFp1N1RrMERwenpLODFCekJvYlFQMzhBOVc3SHpULWtNRUdZaVMxMmd5aXpPR2lnMkVEbGdncng4VDBXRTI4MXhnTVpMTkxfUkZmaUtmQklkYUhRX2JneTRCTFVSaVFJaEtSZUZUYkE5cEFLRXgxbG9aaXpjaWlRTTE1SDhsR3pkNS1mbDN4dVJpWnVjZmQ2QzZvVlJESWJKZFppMElrZDRmYTFhTUvSAdQBQVVfeXFMUG9IR1Q4VjJEUHhlVHVhNGhLbjMteXkwQm9Eb19sOHl3SUVrU0N2azJiRUdYek4wWnIwdjRKXzNHdEx3UGNrWFhUZnAzbVhEbFZmeGMxZ09UT1IzY0Vtdi13NzE0UFdFdkVSZC12Q1RQck5pRkNxMUVYZ05POHI0cWhCOWlHdURDNWVCckRVbHJTODQwdk4tdkw2S1NEcTRXLWlnSmxWTjVaSXFqR2RWUDd0NnIzNHR2aENzdERpdWtwT3ZFcFBjN0lHMVhGajE1ekhVQVQ?oc=5",
+      "date": "2026-12-25",
+      "title": "Floods kill over a hundred in Congo, health ministry report shows",
+      "summary": "Floods kill over a hundred in Congo, health ministry report shows Reuters",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVXzFJNHhXV2tYd3d6Vk1zS2daMHFKZGxKekRmVUNyWjZJZkg4WDIzdnlUbWR6SlRKWEVZSjE5eENtVklaZnNJeU9PSXNTNmZuVXVXcHBhbmtUbk9MeDNIeWJoVFRNUUE?oc=5",
       "bcsTags": [
-        "Environment & Climate"
+        "Environment & Climate",
+        "Society & Education"
       ]
     },
     {
@@ -411,19 +414,6 @@
       ]
     },
     {
-      "id": "ca-sci-sports-840918b97b",
-      "scope": "Science & Sports",
-      "feedName": "Science, Tech, Awards & Sports Digest",
-      "language": "en",
-      "date": "2026-12-22",
-      "title": "OpenAI agents staged a virtual wedding and created a 'daughter' model",
-      "summary": "OpenAI agents staged a virtual wedding and created a 'daughter' model Reuters",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE15ZUZYVUFENUFjd3YwbzhNc2lhaUVkNkhsV3FEUmQtUnM1TERYN1dKbi05VW9qWnl4Vk9uSXpObEFhYVdjMm1tOE1IdVZ0aEpKRVpMYjVHQ2FDQzN1SVhzblJuZG9sSFU?oc=5",
-      "bcsTags": [
-        "Science & ICT"
-      ]
-    },
-    {
       "id": "ca-sci-sports-cb88c8b514",
       "scope": "Science & Sports",
       "feedName": "Science, Tech, Awards & Sports Digest",
@@ -437,14 +427,27 @@
       ]
     },
     {
-      "id": "ca-sci-sports-a320802372",
+      "id": "ca-sci-sports-840918b97b",
       "scope": "Science & Sports",
       "feedName": "Science, Tech, Awards & Sports Digest",
       "language": "en",
-      "date": "2026-12-18",
-      "title": "Donald Trump - Latest news, photos and analysis of the former US President - The Mirror - Page 133",
-      "summary": "Donald Trump - Latest news, photos and analysis of the former US President - The Mirror - Page 133 The Mirror",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBfU0lMMUE4Rm1jMmI1VWlXblpydXhmT2xGUHVLTmdaS1JCdlVhNDJRQ0cyNEZBb1JFSmhjWjVEVWJRazZlOFlIWHhYTmkycEFlRGxhbGFJTkd0NEE4SEx0bUduNGk4OURRcjJIYTh1LWo?oc=5",
+      "date": "2026-12-22",
+      "title": "OpenAI agents staged a virtual wedding and created a 'daughter' model",
+      "summary": "OpenAI agents staged a virtual wedding and created a 'daughter' model Reuters",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE15ZUZYVUFENUFjd3YwbzhNc2lhaUVkNkhsV3FEUmQtUnM1TERYN1dKbi05VW9qWnl4Vk9uSXpObEFhYVdjMm1tOE1IdVZ0aEpKRVpMYjVHQ2FDQzN1SVhzblJuZG9sSFU?oc=5",
+      "bcsTags": [
+        "Science & ICT"
+      ]
+    },
+    {
+      "id": "ca-sci-sports-b0f2d96197",
+      "scope": "Science & Sports",
+      "feedName": "Science, Tech, Awards & Sports Digest",
+      "language": "en",
+      "date": "2026-12-22",
+      "title": "ICC ODI Rankings: Smriti Mandhana regains top spot among batters; Hayley Matthews at top of all-rounders list",
+      "summary": "ICC ODI Rankings: Smriti Mandhana regains top spot among batters; Hayley Matthews at top of all-rounders list ANI News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPcFJRR2JfeVVpbUFUcjdUazBGTzljT2VUdnpEc0lkT1JwbnV2MGZKREFVSTFucTA3ekVoTzFBOEJwRXFNMUJaSmpQMHcyOFR5R0pnMEhVWDV6TnNmVkJwaEpJMTJGcm8tUVQ4NllERlgtVVh2bFJjajFPdWZQMUpqa2wzYXFybC1ZQXVkN2NwS1pEcGlaUElYM1c0amJyV1BFanQyZVBVREdRX3BVTXJFemw5NllsT296b2RZMXIwYU5nb0FhamFnVElsMGFvV1htaURYRzh5R2paaGd2T2JRQjJoQVVVV1lHWXFzd3ExZFVXZmE2RTBMLQ?oc=5",
       "bcsTags": [
         "Bangladesh Affairs",
         "International Affairs"

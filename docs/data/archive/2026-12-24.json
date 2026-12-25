@@ -1,5 +1,586 @@
 [
   {
+    "id": "ittefaq-bn-c54c86bfb1",
+    "date": "2026-12-24",
+    "newspaperId": "ittefaq-bn",
+    "newspaper": "The Daily Ittefaq (ইত্তেফাক)",
+    "shortName": "ইত্তেফাক",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও মতামত",
+    "accent": "#15803d",
+    "paywall": false,
+    "title": "তারেক রহমানের রাজসিক স্বদেশে ফেরার দিন আজ",
+    "author": "Editorial Desk",
+    "publishedAt": "Thu, 24 Dec 2026 21:00:00 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMigwRBVV95cUxQT0lzRWx6bW9HNGJhWE10UnVpY28tMkxiSGV5QUNUVWdHRVQwalItblB0MS1IMlVfQ29pbFg2OTNodHN4eTJBUVBiYkUxQ0FfVWdxVDNiV1NDQktESHBtUnVDeE1oTm42R3RHVDJTb2FaaU15Ykx0SDlLWGs4MnZkWURKaHdtZURCakRIWWt2OUpyZUs2SjdvREs4VE9RQXpaYkNzbU5WNnNGZldHc2lOcExvSnRaN1hFNmxSWE9uUVU0UE1sUGVMT3FQcGFEWk1KaHB1eTFfaVNTNFlrdlJyTzZEU1dUZl9EcFk5dU5qSElwRG1MVzZJcENUTFZERVZGcXh0YTRBbW40emVsZnFBVi16ZVNKbXlwVW9mUk1QcDFfWmpoSGxQRGgxMnJweGVnN1pzMVE2bVRzd1RfdXRKVDBtUGxjVjc4M1gweXkxMnpSTFIxZW15enU0WGk0ejBTTlFyaDZLOEVxZ00wMU9vbTh4Y2lmdHdEaldMUTlKUFM4ci1EUmU2TVh4bmdKMDFiOXBDRHhEX2pqZXR4bHF5c1ZxWGpwNVd4NWpoWlVJeVdIR0puZGVUcnNzT1ljNF9EUTItRjA2R2JGOW1abnM5aXI5aUZpQUluS0VneU1HQnVfNzBqTXhGLUd4YjZWWTJud1FyaHd1NmF4M3NCRXBjVFRoMNIBiARBVV95cUxNbnN1NWxyalM4U2xUVHVUb1RSLUIxWnljN1NPMklKaVM5SEJvSmxVWWdvZTFQNmptRGpWY0QxOWV0NlFxMFlyLUZjUVAyT0stVTVuZm1uYUlUMkpnRG41em5wYU5MaUFmY0Zna25Iemk3YlhIXzdOMFlTYnJIMGhySWU4eC1QV3VzTE16N2k1bmJfVUJKbE1BTlhyd0tiaU5XdnJ6UERFcFZENnZacHNUdjFmVUQ2TjNtNGZIc0ZidEpDRlgySm5GQ01GM2pZamxXQ0QzZ1djMllLZzVVeHZ6RGtQcklpanhjTUtlOExlMXRhbjNRd2xXYzlFcHNBV0lzV2Y3TXNSN3RuaTRHLUdRLThoX002WmJXdTdwbGdyR05NR2NZd09jYlVCVFVUc280Uk9WdGhZWFU2LVVHYzZSVzR4Q2lORzBXUWUyR0o5bFUyX3ZNZERiRVIyX2Qya0VsalJjbWlKZXRyTFBxeWlmZXh3SllhVlNPdTBIaTNCMC0zYzdPdE9Hckh0UEZTVDYyZTR0TUNGX0FBNlYyQzluc1B3MVljYlp0SFhLYmNzOHJraHJCaW5raFgwRmFFdDRock14TjhsM0tPeUJ5eTZ2cWJ5Y0hJbDY2YTI3ZWZObXJ1Nzg0czc5Z1VxSmpNTzd1bzZJSEE2WDBqOWtKdmlfbW1WSVhHRzlX?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "তারেক রহমানের রাজসিক স্বদেশে ফেরার দিন আজ The Daily Ittefaq",
+        "bn": "তারেক রহমানের রাজসিক স্বদেশে ফেরার দিন আজ The Daily Ittefaq"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from The Daily Ittefaq (ইত্তেফাক): তারেক রহমানের রাজসিক স্বদেশে ফেরার দিন আজ",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "তারেক রহমানের রাজসিক স্বদেশে ফেরার দিন আজ The Daily Ittefaq"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"তারেক রহমানের রাজসিক স্বদেশে ফেরার দিন আজ\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Daily Ittefaq (ইত্তেফাক) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"তারেক রহমানের রাজসিক স্বদেশে ফেরার দিন আজ\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "ittefaq-bn-30ddbed4ce",
+    "date": "2026-12-24",
+    "newspaperId": "ittefaq-bn",
+    "newspaper": "The Daily Ittefaq (ইত্তেফাক)",
+    "shortName": "ইত্তেফাক",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও মতামত",
+    "accent": "#15803d",
+    "paywall": false,
+    "title": "‘শেষ সময়ে এসে শেখ হাসিনা দেশে ফেরার সিদ্ধান্ত পরিবর্তন করায় চরম ক্ষুব্ধ কাদের-নানক’",
+    "author": "Editorial Desk",
+    "publishedAt": "Thu, 24 Dec 2026 15:50:58 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMimwRBVV95cUxPT3NQd0ZjbVJZTHRPWERobGxkbWxiSEQ4V2xnS1ViMUZpOWNNLXNQbnJYVE1sc2VsQnhzWEhJdEF1OHdPSGtHRUJvNFZ5akZrQTNJYnl2a2FKdFVISXI5ZWdhNmozUTZqNE9RUXR1NmJSLUNHMHllclNaT2NtbUVUU1o2ZkV5UExmZkNRLWphNlQxRWJNMFdLSFQ0UVBwaXNXNHlCT0RxRnVLcHJxMkp5cWdWeFdFMTFJS1FHRE5NeFhKcE02MGMtdTZBcTF1TzFUSHhNYTB3SDA1b0xqbmVsTE9NRW1TczNiSnpUR2J4UkptYVk0clVCd1Z2T0hxVDhOSTFXeV9uaUREUEp4NXhDeDlpeURWald6a0FzV3F0RUZNR3NidHhncHRHaE1kOFVpUVl2LXpIS2VJNVh4ZmEwcXVlZVhIZlp5UUhETVdwcGFXR01Xai03SEJ4SHVQVEQ4OFdaRGVQWG03RU1XYjlzdzBtZnM4RGRSNWhKYXBpbGNJN01YOVZPUDNOOG9kS2lpSUgtTmJKd1FrNFpRd0xuNTRlc1hUMUotSkFWMlY0R1BoT1E3eGtNS0ozSEZSamZZRjNrTGNDUGItVTk5b3MyWlJJUWVDUUIwbTFYNmp4UTBFUXltS1p2VVpSN0RNU2pMWlJCUUhFdFpFaGExaUdUbElLQVVZRlM0UDdTWWxTM3pyVkpsLUt1X1NHMNIBoARBVV95cUxObkJKay1Gel91MUlsQWxkS2t4R0tST1lIZEtsN19LX0NOWmNRMTdUdmwxaHBYZlE1Nlk3QmVCSGMxR1hnTWdlRTJPMjBQTG1JUkhZN0lSdEtsbHo4bXNQNlVOVGdFWDQ3ek51V3ZhMXRXdGVfVXg0MXBNS3RZNHF3anQxRmU0Vjd4VUtyd2RkYWlPLVN4WG5fRHR3U1FCWGgxTF9VeDhRQkIyMXV0ck43Tm8zWWEzM214dXNwZFhmelZPclVhSXlWdWl2VEttbjIzSC1VUkI5TkxkZW55c01mdW9ObW9RMllsVHZOS2JTcFZIRmIxZDNYcG56eGhUa18xb1d2LWVROVI3bzhOYi16ejNTWGhfeGo2UThWajFjQTRhd0JEYVRybUliMWgzejNzOTRZeUtzeW04Ri1VQ19vN014VDdZb2NKUTlSdEQ2NFhZNnREbTdqV2tERl9SdGM1ZDk2SkhkMTJmN2NNcXJzdF9MaHJiTnp1ZTJqSmZJM2hqbThSdHhkYUNCaFFRcnp4SVlabzJqR0JMdlpxbUdIUEVlVzFwWk1VRkdQTm4wdDBFbUNIcEp4MG9FM3RXUDhVM2s4a1JTcV9aWVdvX3JQNnJQRFVubGtZWVBiWUxJaWJaXzJnOS1aNk1IamZQVUJJT0NyYmtxb01QclBmSGxKamlJYWpYaFpjc2dJQmdQTmYzYzBXT3kwOEtrb3IwbWVP?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "‘শেষ সময়ে এসে শেখ হাসিনা দেশে ফেরার সিদ্ধান্ত পরিবর্তন করায় চরম ক্ষুব্ধ কাদের-নানক’ The Daily Ittefaq",
+        "bn": "‘শেষ সময়ে এসে শেখ হাসিনা দেশে ফেরার সিদ্ধান্ত পরিবর্তন করায় চরম ক্ষুব্ধ কাদের-নানক’ The Daily Ittefaq"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from The Daily Ittefaq (ইত্তেফাক): ‘শেষ সময়ে এসে শেখ হাসিনা দেশে ফেরার সিদ্ধান্ত পরিবর্তন করায় চরম ক্ষুব্ধ কাদের-নানক’",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "‘শেষ সময়ে এসে শেখ হাসিনা দেশে ফেরার সিদ্ধান্ত পরিবর্তন করায় চরম ক্ষুব্ধ কাদের-নানক’ The Daily Ittefaq"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"‘শেষ সময়ে এসে শেখ হাসিনা দেশে ফেরার সিদ্ধান্ত পরিবর্তন করায় চরম ক্ষুব্ধ কাদের-নানক’\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Daily Ittefaq (ইত্তেফাক) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"‘শেষ সময়ে এসে শেখ হাসিনা দেশে ফেরার সিদ্ধান্ত পরিবর্তন করায় চরম ক্ষুব্ধ কাদের-নানক’\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "manabzamin-bn-460bceaa03",
+    "date": "2026-12-24",
+    "newspaperId": "manabzamin-bn",
+    "newspaper": "Manab Zamin (মানবজমিন)",
+    "shortName": "মানবজমিন",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "মতামত ও সম্পাদকীয়",
+    "accent": "#b91c1c",
+    "paywall": false,
+    "title": "শনিবার সীমান্ত দিয়ে ফেরার ঘোষণা হাসিনার",
+    "author": "Editorial Desk",
+    "publishedAt": "Thu, 24 Dec 2026 18:37:02 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFAwS3FLdHMwUlYtQm9ya0NXZTA5VXNtZTJpYWVmbWdQcTNIZHRUUzdvbFV2YTNleGs3dW11SkVTd0Mwd3ViNS0td3JrNkE?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "শনিবার সীমান্ত দিয়ে ফেরার ঘোষণা হাসিনার Manab Zamin",
+        "bn": "শনিবার সীমান্ত দিয়ে ফেরার ঘোষণা হাসিনার Manab Zamin"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Manab Zamin (মানবজমিন): শনিবার সীমান্ত দিয়ে ফেরার ঘোষণা হাসিনার",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "শনিবার সীমান্ত দিয়ে ফেরার ঘোষণা হাসিনার Manab Zamin"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"শনিবার সীমান্ত দিয়ে ফেরার ঘোষণা হাসিনার\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Manab Zamin (মানবজমিন) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"শনিবার সীমান্ত দিয়ে ফেরার ঘোষণা হাসিনার\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "bonik-barta-c48c7a0994",
+    "date": "2026-12-24",
+    "newspaperId": "bonik-barta",
+    "newspaper": "Bonik Barta (বণিক বার্তা)",
+    "shortName": "বণিক বার্তা",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও অভিমত",
+    "accent": "#9a3412",
+    "paywall": false,
+    "title": "জাতিসংঘের সফল সংস্কারের চাবিকাঠি",
+    "author": "Editorial Desk",
+    "publishedAt": "Thu, 24 Dec 2026 06:30:00 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5aWWVEUmc3UUNWQ05tS3o1clozTXZ4cS0zeTF2UmwzS1RRRklKcEl4WC03b0lod1dwQzhjdUVXTmxvTjNOSGVGekRSb25ORDhhRVVIakZETGh2cVRNVEE?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "জাতিসংঘের সফল সংস্কারের চাবিকাঠি Bonik Barta",
+        "bn": "জাতিসংঘের সফল সংস্কারের চাবিকাঠি Bonik Barta"
+      }
+    ],
+    "bcsTags": [
+      "International Affairs",
+      "Governance & Law"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Bonik Barta (বণিক বার্তা): জাতিসংঘের সফল সংস্কারের চাবিকাঠি",
+      "Relevant for BCS International Affairs, Governance & Law preparation."
+    ],
+    "summaryBn": [
+      "জাতিসংঘের সফল সংস্কারের চাবিকাঠি Bonik Barta"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"জাতিসংঘের সফল সংস্কারের চাবিকাঠি\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Bonik Barta (বণিক বার্তা) highlighting urgent reforms related to International Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"জাতিসংঘের সফল সংস্কারের চাবিকাঠি\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "dawn-opinion-d8574c0ece",
+    "date": "2026-12-24",
+    "newspaperId": "dawn-opinion",
+    "newspaper": "Dawn (South Asia)",
+    "shortName": "Dawn",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinion & Editorial",
+    "accent": "#334155",
+    "paywall": false,
+    "title": "Beyond enrolment",
+    "author": "none@none.com (Aamir Latif Siddiqui)",
+    "publishedAt": "Fri, 25 Dec 2026 04:56:04 +0500",
+    "sourceUrl": "https://www.dawn.com/news/2053642/beyond-enrolment",
+    "readingMinutes": 4,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "EDUCATION is not measured by the number of schools we build or certificates we distribute, but by what a child actually learns and becomes capable of doing and competing in the cut-throat race of the 21st century. The challenge is not simply to get children into classrooms; it is to ensure that schooling produces meaningful learning.",
+        "bn": "শিক্ষা আমরা কতগুলি বিদ্যালয় তৈরি করি বা আমরা যে শংসাপত্রগুলি বিতরণ করি তার দ্বারা পরিমাপ করা হয় না, তবে একটি শিশু আসলে কী শিখে এবং 21 শতকের গলা কাটা প্রতিযোগিতায় প্রতিদ্বন্দ্বিতা করতে সক্ষম হয় তার দ্বারা পরিমাপ করা হয়। চ্যালেঞ্জটি কেবল শিশুদের ক্লাসরুমে নিয়ে যাওয়া নয়; এটা নিশ্চিত করা যে স্কুলিং অর্থপূর্ণ শেখার উত্পাদন করে।"
+      },
+      {
+        "original": "Pakistan’s learning poverty has persisted since its inception, although the term and methods used to measure it are relatively recent. The education crisis is often discussed in terms of access, enrolment, infrastructure and the number of out-of-school children. Yet beneath these challenges lies a deeper, more enduring failure: the education system’s inability to ensure that children acquire not only the foundational skills of reading, writing and numeracy, but also civic understanding, analytical reasoning, communication and critical thinking.",
+        "bn": "পাকিস্তানের শেখার দারিদ্র্য তার সূচনা থেকেই অব্যাহত রয়েছে, যদিও এটি পরিমাপ করার জন্য ব্যবহৃত শব্দ এবং পদ্ধতিগুলি তুলনামূলকভাবে সাম্প্রতিক। শিক্ষা সঙ্কট প্রায়শই প্রবেশাধিকার, তালিকাভুক্তি, পরিকাঠামো এবং বিদ্যালয় বহির্ভূত শিশুদের সংখ্যার পরিপ্রেক্ষিতে আলোচনা করা হয়। তবুও এই চ্যালেঞ্জগুলির নীচে একটি গভীর, আরও স্থায়ী ব্যর্থতা রয়েছে: শিশুরা কেবল পড়া, লেখা এবং সংখ্যার মৌলিক দক্ষতাই নয়, নাগরিক বোঝাপড়া, বিশ্লেষণাত্মক যুক্তি, যোগাযোগ এবং সমালোচনামূলক চিন্তাভাবনাও অর্জন করে তা নিশ্চিত করতে শিক্ষা ব্যবস্থার অক্ষমতা।"
+      },
+      {
+        "original": "The roots of this crisis can be traced to the early years of Pakistan. The National Plan of Educational Development (1951-57) set ambitious targets for expanding primary education and eradicating illiteracy. At the time, Pakistan’s literacy rate was estimated at just 16.4pc. However, the decades that followed did little to overcome this foundational weakness. A 1978 study, Literacy and Educational Attainment Levels in Pakistan: 1951-1973, found that only 26.3pc of the population aged 10 and above was literate in 1973. Although these historical figures measure literacy and educational attainment rather than learning poverty in its present technical sense, they illustrate the longstanding failure to establish universal foundational education.",
+        "bn": "এই সংকটের শিকড় পাকিস্তানের প্রাথমিক বছরগুলিতে খুঁজে পাওয়া যায়। শিক্ষাগত উন্নয়নের জাতীয় পরিকল্পনা (1951-57) প্রাথমিক শিক্ষা সম্প্রসারণ এবং নিরক্ষরতা দূর করার জন্য উচ্চাভিলাষী লক্ষ্য নির্ধারণ করেছে। সেই সময়ে, পাকিস্তানের সাক্ষরতার হার অনুমান করা হয়েছিল মাত্র 16.4 শতাংশ। যাইহোক, পরবর্তী দশকগুলি এই ভিত্তিগত দুর্বলতা কাটিয়ে উঠতে খুব কমই করেছে। 1978 সালের একটি সমীক্ষা, পাকিস্তানে সাক্ষরতা এবং শিক্ষাগত অর্জনের স্তর: 1951-1973, দেখা গেছে যে 1973 সালে 10 বছর বা তার বেশি বয়সী জনসংখ্যার মাত্র 26.3 শতাংশ সাক্ষর ছিল। যদিও এই ঐতিহাসিক পরিসংখ্যানগুলি সাক্ষরতা এবং শিক্ষাগত অর্জনকে পরিমাপ করে, দারিদ্র্য শেখার পরিবর্তে তার বর্তমান প্রযুক্তিগত অর্থে শিক্ষার দীর্ঘস্থায়ী ব্যর্থতাকে প্রতিষ্ঠিত করে।"
+      },
+      {
+        "original": "Today, over 25 million children are out of school in Pakistan. Access, however, is only one part of the crisis. The World Bank’s learning poverty estimate for Pakistan was about 80pc, based on pre-pandemic data. Learning poverty measures the share of children unable to read and understand a simple text by around age 10, adjusted for those out of school.",
+        "bn": "আজ, পাকিস্তানে 25 মিলিয়নেরও বেশি শিশু স্কুলের বাইরে। অ্যাক্সেস, যাইহোক, সংকটের একটি অংশ মাত্র। প্রাক-মহামারী তথ্যের ভিত্তিতে পাকিস্তানের জন্য বিশ্বব্যাংকের শেখার দারিদ্র্যের অনুমান প্রায় 80 শতাংশ ছিল। শেখার দারিদ্র্য এমন শিশুদের ভাগ পরিমাপ করে যারা প্রায় 10 বছর বয়সের মধ্যে একটি সাধারণ পাঠ্য পড়তে এবং বুঝতে অক্ষম, যা স্কুলের বাইরে তাদের জন্য সামঞ্জস্য করা হয়।"
+      }
+    ],
+    "bcsTags": [
+      "Economy & Banking",
+      "Governance & Law",
+      "Science & ICT"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "EDUCATION is not measured by the number of schools we build or certificates we distribute, but by what a child actually learns and becomes capable of doing and competing in the cut-throat race of the 21st century.",
+      "The challenge is not simply to get children into classrooms; it is to ensure that schooling produces meaningful learning.",
+      "Pakistan’s learning poverty has persisted since its inception, although the term and methods used to measure it are relatively recent."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (Dawn (South Asia)): \"Beyond enrolment\" — এই সম্পাদকীয়টি বিসিএস-এর Economy & Banking, Governance & Law, Science & ICT অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [
+      {
+        "word": "accountability",
+        "uccharon": "অ্যাকাউন্ট্যাবিলিটি (uh-kown-tuh-BIL-i-tee)",
+        "pos": "noun",
+        "bn": "জবাবদিহিতা / দায়বদ্ধতা",
+        "en": "Obligation to explain and justify actions transparently.",
+        "synonyms": [
+          "responsibility",
+          "answerability",
+          "liability"
+        ],
+        "antonyms": [
+          "impunity",
+          "irresponsibility"
+        ],
+        "bcsRef": "35th–46th BCS Governance",
+        "example": "Institutional accountability is the backbone of democratic governance."
+      }
+    ],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "The National Plan of Educational Development (1951-57) set ambitious targets for expanding primary education and eradicating illiteracy."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "However, the decades that followed did little to overcome this foundational weakness."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "A 1978 study, Literacy and Educational Attainment Levels in Pakistan: 1951-1973, found that only 26.3pc of the population aged 10 and above was literate in 1973."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "Although these historical figures measure literacy and educational attainment rather than learning poverty in its present technical sense, they illustrate the longstanding failure to establish universal foundational education."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "Today, over 25 million children are out of school in Pakistan."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Beyond enrolment\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Dawn (South Asia) highlighting urgent reforms related to Economy & Banking."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Beyond enrolment\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "EDUCATION is not measured by the number of schools we build or certificates we distribute, but by what a child actually learns and becomes capable of doing and competing in the cut-throat race of the 21st century. The challenge is not simply to get children into classrooms; it is to ensure that schooling produces meaningful learning.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "dawn-opinion-7dd56d5726",
+    "date": "2026-12-24",
+    "newspaperId": "dawn-opinion",
+    "newspaper": "Dawn (South Asia)",
+    "shortName": "Dawn",
+    "region": "World English",
+    "language": "en",
+    "section": "Opinion & Editorial",
+    "accent": "#334155",
+    "paywall": false,
+    "title": "Affordable medical devices",
+    "author": "none@none.com (Zafar Mirza)",
+    "publishedAt": "Fri, 25 Dec 2026 04:56:04 +0500",
+    "sourceUrl": "https://www.dawn.com/news/2053644/affordable-medical-devices",
+    "readingMinutes": 4,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "MEDICAL devices are diverse and an integral component of the healthcare system. They consume a sizeable portion of the health budget. In November 2025, WHO published the second edition of its guidance on developing national medical device policies, underlining the need for countries to plan not only for the regulation of devices but also for their assessment, management, affordability, availability and appropriate use.",
+        "bn": "মেডিক্যাল ডিভাইসগুলি বৈচিত্র্যময় এবং স্বাস্থ্যসেবা ব্যবস্থার একটি অবিচ্ছেদ্য উপাদান। তারা স্বাস্থ্য বাজেটের একটি বড় অংশ গ্রাস করে। 2025 সালের নভেম্বরে, ডব্লিউএইচও ন্যাশনাল মেডিক্যাল ডিভাইস নীতির উন্নয়নের বিষয়ে তার নির্দেশিকাটির দ্বিতীয় সংস্করণ প্রকাশ করে, যা শুধুমাত্র ডিভাইসগুলির নিয়ন্ত্রণের জন্য নয়, তাদের মূল্যায়ন, ব্যবস্থাপনা, সামর্থ্য, প্রাপ্যতা এবং উপযুক্ত ব্যবহারের জন্যও দেশগুলির পরিকল্পনা করার প্রয়োজনীয়তার উপর জোর দেয়।"
+      },
+      {
+        "original": "Pakistan needs to take this advice seriously since we have no comprehensive national policy on medical devices.",
+        "bn": "পাকিস্তানের এই পরামর্শটি গুরুত্ব সহকারে নেওয়া দরকার কারণ আমাদের মেডিকেল ডিভাইসগুলির বিষয়ে কোনও বিস্তৃত জাতীয় নীতি নেই।"
+      },
+      {
+        "original": "Despite a huge internal market, Pakistan remains heavily dependent on imports for medical devices. This dependence became painfully apparent during the Covid-19 pandemic. I saw firsthand how difficult it was to meet even our basic requirements from domestic production. We had to shop in a fiercely competitive global market for even personal protective equipment and other essential supplies. The pandemic exposed not merely a shortage of products but a deeper weakness in our capacity to manufacture the equipment on which healthcare depends.",
+        "bn": "একটি বিশাল অভ্যন্তরীণ বাজার থাকা সত্ত্বেও, পাকিস্তান চিকিৎসা ডিভাইসের জন্য আমদানির উপর ব্যাপকভাবে নির্ভরশীল। কোভিড-১৯ মহামারীর সময় এই নির্ভরতা বেদনাদায়কভাবে স্পষ্ট হয়ে ওঠে। আমি নিজে দেখেছি দেশীয় উৎপাদন থেকে আমাদের মৌলিক চাহিদা পূরণ করা কতটা কঠিন। এমনকি ব্যক্তিগত সুরক্ষামূলক সরঞ্জাম এবং অন্যান্য প্রয়োজনীয় সরবরাহের জন্য আমাদের একটি তীব্র প্রতিযোগিতামূলক বিশ্ব বাজারে কেনাকাটা করতে হয়েছিল। মহামারীটি কেবল পণ্যের ঘাটতি নয় বরং স্বাস্থ্যসেবা নির্ভর করে এমন সরঞ্জাম তৈরির আমাদের ক্ষমতার গভীর দুর্বলতা প্রকাশ করেছে।"
+      },
+      {
+        "original": "There has been some improvement since then but our vulnerability remains. According to figures compiled by the Healthcare Devices Association of Pakistan (HDAP) from FBR’s customs records, Pakistan imported medical devices worth at least Rs91.4 billion by sea in FY2024-25. This covered 22,635 shipments from 68 countries. The figure excludes air-freight imports, which include many high-value devices, and therefore understates the actual scale of imports. The domestic industry, meanwhile, has around 100 manufacturers, a substantial proportion of whom produce disposable syringes. Much of what our hospitals need continues to come from abroad.",
+        "bn": "তারপর থেকে কিছু উন্নতি হয়েছে কিন্তু আমাদের দুর্বলতা রয়ে গেছে। এফবিআর-এর কাস্টমস রেকর্ড থেকে হেলথকেয়ার ডিভাইসস অ্যাসোসিয়েশন অফ পাকিস্তান (এইচডিএপি) দ্বারা সংকলিত পরিসংখ্যান অনুসারে, পাকিস্তান FY2024-25 সালে সমুদ্রপথে কমপক্ষে 91.4 বিলিয়ন টাকার চিকিৎসা ডিভাইস আমদানি করেছে। এটি 68টি দেশ থেকে 22,635টি চালান কভার করেছে। চিত্রটি এয়ার-মালবাহী আমদানি বাদ দেয়, যার মধ্যে অনেক উচ্চ-মূল্যের ডিভাইস রয়েছে এবং তাই আমদানির প্রকৃত স্কেলকে ছোট করে। দেশীয় শিল্পে, ইতিমধ্যে, প্রায় 100 নির্মাতা রয়েছে, যাদের একটি উল্লেখযোগ্য অনুপাত নিষ্পত্তিযোগ্য সিরিঞ্জ উত্পাদন করে। আমাদের হাসপাতালের যা প্রয়োজন তার বেশিরভাগই বিদেশ থেকে আসতে থাকে।"
+      }
+    ],
+    "bcsTags": [
+      "Economy & Banking",
+      "Society & Education"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "MEDICAL devices are diverse and an integral component of the healthcare system.",
+      "They consume a sizeable portion of the health budget.",
+      "In November 2025, WHO published the second edition of its guidance on developing national medical device policies, underlining the need for countries to plan not only for the regulation of devices but also for their assessment, management, affordability, availability and appropriate use."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (Dawn (South Asia)): \"Affordable medical devices\" — এই সম্পাদকীয়টি বিসিএস-এর Economy & Banking, Society & Education অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [
+      {
+        "word": "comprehensive",
+        "uccharon": "কমপ্রিহেনসিভ (kom-pri-HEN-siv)",
+        "pos": "adjective",
+        "bn": "ব্যাপক / সর্বাঙ্গীণ / সম্পূর্ণ",
+        "en": "Including or dealing with all or nearly all elements.",
+        "synonyms": [
+          "thorough",
+          "exhaustive",
+          "complete",
+          "all-inclusive"
+        ],
+        "antonyms": [
+          "partial",
+          "incomplete",
+          "limited"
+        ],
+        "bcsRef": "Oxford C1 / IELTS / BCS",
+        "example": "A comprehensive power master plan must integrate nuclear and solar."
+      }
+    ],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "According to figures compiled by the Healthcare Devices Association of Pakistan (HDAP) from FBR’s customs records, Pakistan imported medical devices worth at least Rs91.4 billion by sea in FY2024-25."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "This covered 22,635 shipments from 68 countries."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "The figure excludes air-freight imports, which include many high-value devices, and therefore understates the actual scale of imports."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "The domestic industry, meanwhile, has around 100 manufacturers, a substantial proportion of whom produce disposable syringes."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "The last round of National Health Accounts in 2021-22 put total health expenditure at approximately Rs1.96 trillion."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Affordable medical devices\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Dawn (South Asia) highlighting urgent reforms related to Economy & Banking."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Affordable medical devices\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "MEDICAL devices are diverse and an integral component of the healthcare system. They consume a sizeable portion of the health budget. In November 2025, WHO published the second edition of its guidance on developing national medical device policies, underlining the need for countries to plan not only for the regulation of devices but also for their assessment, management, afford",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "kaler-kantho-bn-a33ef68cf8",
+    "date": "2026-12-24",
+    "newspaperId": "kaler-kantho-bn",
+    "newspaper": "Kaler Kantho (কালের কণ্ঠ)",
+    "shortName": "কালের কণ্ঠ",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "মতামত ও উপ-সম্পাদকীয়",
+    "accent": "#be123c",
+    "paywall": false,
+    "title": "বাস্তবায়নই বড় চ্যালেঞ্জ",
+    "author": "Editorial Desk",
+    "publishedAt": "Thu, 24 Dec 2026 18:00:00 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE14RzlvY0h3Q0pvUThDYmlyemxCcXNMcHh0QUNsU2prdGZmbkJ2N3hCWVQtZmJpdHVHOGRlZ0VmN29tX2VkNENVYWFfeWJibWt5eE9IMWZGOGhiTkx3VWhCdmhuaF9vV3B6MzNkUmphcTdTTFdCOG5pWjR3?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "বাস্তবায়নই বড় চ্যালেঞ্জ কালের কণ্ঠ",
+        "bn": "বাস্তবায়নই বড় চ্যালেঞ্জ কালের কণ্ঠ"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Kaler Kantho (কালের কণ্ঠ): বাস্তবায়নই বড় চ্যালেঞ্জ",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "বাস্তবায়নই বড় চ্যালেঞ্জ কালের কণ্ঠ"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"বাস্তবায়নই বড় চ্যালেঞ্জ\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Kaler Kantho (কালের কণ্ঠ) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"বাস্তবায়নই বড় চ্যালেঞ্জ\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "bbc-world-0086f61d4b",
+    "date": "2026-12-24",
+    "newspaperId": "bbc-world",
+    "newspaper": "BBC News World",
+    "shortName": "BBC World",
+    "region": "World English",
+    "language": "en",
+    "section": "World & Analysis",
+    "accent": "#991b1b",
+    "paywall": false,
+    "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+    "author": "Editorial Desk",
+    "publishedAt": "Thu, 24 Dec 2026 20:56:02 GMT",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+        "bn": "সুমির কাছের সৈন্যরা বিবিসিকে বলেছে যদি রাশিয়ান বাহিনী আক্রমণের প্রস্তুতি নিচ্ছে বলে মনে হয় তারা ব্যবস্থা নিতে দ্বিধা করবে না।"
+      }
+    ],
+    "bcsTags": [
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (BBC News World): \"'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins\" — এই সম্পাদকীয়টি বিসিএস-এর International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of BBC News World highlighting urgent reforms related to International Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
     "id": "new-age-bd-4650996fde",
     "date": "2026-12-24",
     "newspaperId": "new-age-bd",
@@ -20,7 +601,7 @@
     "paragraphs": [
       {
         "original": "New Age | The Outspoken Daily New Age BD",
-        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+        "bn": "নতুন যুগ | স্পষ্টভাষী দৈনিক নিউ এইজ বিডি"
       }
     ],
     "bcsTags": [
@@ -435,7 +1016,7 @@
     "paragraphs": [
       {
         "original": "Hezbollah is unlikely to give up arms if the Israeli occupation continues",
-        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+        "bn": "ইসরায়েলি দখলদারিত্ব অব্যাহত থাকলে হিজবুল্লাহ অস্ত্র ছাড়ার সম্ভাবনা কম"
       }
     ],
     "bcsTags": [
