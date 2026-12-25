@@ -1,5 +1,189 @@
 [
   {
+    "id": "daily-star-editorial-8feff9b86d",
+    "date": "2026-12-23",
+    "newspaperId": "daily-star-editorial",
+    "newspaper": "The Daily Star",
+    "shortName": "Daily Star",
+    "region": "BD English",
+    "language": "en",
+    "section": "Editorial & Opinion",
+    "accent": "#1d4ed8",
+    "paywall": false,
+    "title": "Are banks ready to counter cyberattacks?",
+    "author": "Editorial Desk",
+    "publishedAt": "Wed, 23 Dec 2026 12:19:03 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQi00b0RaQXhyQjBOQjJwemdtQ1NLMnFEanFCOXR0NHhKWWRDUHJ2MUE5dWVBbHVQU2MwRFFfeTFJT2IxQWh2UTlsTVBkejhDNzhleXZzTFNoeUVNT1FxYldCWWc1bnFaWWRnR0F0TDF6RXR1NzdJUmRGQXJiYkE5UXQ0NjdyMDVQekEyT2VEYVA1elV0eUJzRGJaRW4?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Are banks ready to counter cyberattacks? The Daily Star",
+        "bn": ""
+      }
+    ],
+    "bcsTags": [
+      "Economy & Banking",
+      "Science & ICT"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Are banks ready to counter cyberattacks?"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Daily Star): \"Are banks ready to counter cyberattacks?\" — এই সম্পাদকীয়টি বিসিএস-এর Economy & Banking, Science & ICT অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Key Stat / Reference",
+        "value": "Are banks ready to counter cyberattacks?."
+      },
+      {
+        "label": "Key Stat / Reference",
+        "value": "Are banks ready to counter cyberattacks?"
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Are banks ready to counter cyberattacks?\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Daily Star highlighting urgent reforms related to Economy & Banking."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Are banks ready to counter cyberattacks?\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Are banks ready to counter cyberattacks? The Daily Star",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "jugantor-bn-f65d8743c3",
+    "date": "2026-12-23",
+    "newspaperId": "jugantor-bn",
+    "newspaper": "Jugantor (যুগান্তর)",
+    "shortName": "যুগান্তর",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও উপ-সম্পাদকীয়",
+    "accent": "#0284c7",
+    "paywall": false,
+    "title": "গোপালগঞ্জে হামলায় আহত বিএনপি কর্মীর ঢামেকে মৃত্যু",
+    "author": "Editorial Desk",
+    "publishedAt": "Wed, 23 Dec 2026 16:41:22 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4tVlk2dUp3TlRUdGFBVHk4R0lOMUNKcHVzSm1YcmlPSU5iVW1jaGFtSmEteUtsUllOaUdua1luR0JxVmtmZXhhYUZWQUJCZExyMGc?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "গোপালগঞ্জে হামলায় আহত বিএনপি কর্মীর ঢামেকে মৃত্যু Jugantor",
+        "bn": "গোপালগঞ্জে হামলায় আহত বিএনপি কর্মীর ঢামেকে মৃত্যু Jugantor"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Jugantor (যুগান্তর): গোপালগঞ্জে হামলায় আহত বিএনপি কর্মীর ঢামেকে মৃত্যু",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "গোপালগঞ্জে হামলায় আহত বিএনপি কর্মীর ঢামেকে মৃত্যু Jugantor"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"গোপালগঞ্জে হামলায় আহত বিএনপি কর্মীর ঢামেকে মৃত্যু\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Jugantor (যুগান্তর) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"গোপালগঞ্জে হামলায় আহত বিএনপি কর্মীর ঢামেকে মৃত্যু\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "kaler-kantho-bn-661c658978",
+    "date": "2026-12-23",
+    "newspaperId": "kaler-kantho-bn",
+    "newspaper": "Kaler Kantho (কালের কণ্ঠ)",
+    "shortName": "কালের কণ্ঠ",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "মতামত ও উপ-সম্পাদকীয়",
+    "accent": "#be123c",
+    "paywall": false,
+    "title": "দরিদ্রদের রক্ষায় উদ্যোগ নিন",
+    "author": "Editorial Desk",
+    "publishedAt": "Wed, 23 Dec 2026 18:00:00 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1FeExCQVB3YTR5dmduTzRjaGFuTlU3WFZuNGNVcWRmeUs0ZV9kYmk5cjd6RVRpT0U3Q2JwMDgyV1FTZi1ucDhTZE5pSmVscWdwQkpmbmdLdERNTTJaUVdoMHpXZEdGbkRVYU1pRFV3YmZiUEhPN2dpaUlR?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "দরিদ্রদের রক্ষায় উদ্যোগ নিন কালের কণ্ঠ",
+        "bn": "দরিদ্রদের রক্ষায় উদ্যোগ নিন কালের কণ্ঠ"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Kaler Kantho (কালের কণ্ঠ): দরিদ্রদের রক্ষায় উদ্যোগ নিন",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "দরিদ্রদের রক্ষায় উদ্যোগ নিন কালের কণ্ঠ"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"দরিদ্রদের রক্ষায় উদ্যোগ নিন\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Kaler Kantho (কালের কণ্ঠ) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"দরিদ্রদের রক্ষায় উদ্যোগ নিন\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
     "id": "new-age-bd-074510a329",
     "date": "2026-12-23",
     "newspaperId": "new-age-bd",

@@ -1,5 +1,66 @@
 [
   {
+    "id": "financial-express-50eff6a467",
+    "date": "2026-12-21",
+    "newspaperId": "financial-express",
+    "newspaper": "The Financial Express",
+    "shortName": "Financial Express",
+    "region": "BD English",
+    "language": "en",
+    "section": "Views & Editorial",
+    "accent": "#0369a1",
+    "paywall": false,
+    "title": "Beware of fake exports",
+    "author": "Editorial Desk",
+    "publishedAt": "Mon, 21 Dec 2026 18:04:21 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZ0VXbVhPQ0hKaUtfNThVWnNYWVI2WmdjNGRZSm5xTEtKWlFnVlVfS054aENCTlFLR2F0Ql84a0pVNFdtdlFsU0kxbjFneEVUNXZ5U0MzcktkOUtqd1prbTE2bnhkZ20tUFdOdk1PVld1cTZBdHY4U2ZRZU5Yb1Fqc2hoazE3RHdWZkgxMNIBmAFBVV95cUxQY0lGSEtpV1k0OW9UNl9nelFRNHNNdjdxTDUydEFHWmNyZWxKeGFrRFk2c0FoLXFOS2w1RjV2VDBQTnhxWmtxdUJyQkhRemdia1hOcGk3ZjFhRUJqUnJOYjUyX1lrSVN5dWxGRGR2cnA2UDVHcW9CUllpNDRfSWRuRER5aTdmT2hZXy1HbWVFRGpBeHVXZkoyXw?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Beware of fake exports The Financial Express",
+        "bn": ""
+      }
+    ],
+    "bcsTags": [
+      "Economy & Banking"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "Beware of fake exports The Financial Express"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Financial Express): \"Beware of fake exports\" — এই সম্পাদকীয়টি বিসিএস-এর Economy & Banking অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Beware of fake exports\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Financial Express highlighting urgent reforms related to Economy & Banking."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Beware of fake exports\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Beware of fake exports The Financial Express",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
     "id": "new-age-bd-63a2825e24",
     "date": "2026-12-21",
     "newspaperId": "new-age-bd",

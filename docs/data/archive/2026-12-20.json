@@ -1,5 +1,87 @@
 [
   {
+    "id": "daily-star-editorial-8416d8faec",
+    "date": "2026-12-20",
+    "newspaperId": "daily-star-editorial",
+    "newspaper": "The Daily Star",
+    "shortName": "Daily Star",
+    "region": "BD English",
+    "language": "en",
+    "section": "Editorial & Opinion",
+    "accent": "#1d4ed8",
+    "paywall": false,
+    "title": "Bangladesh’s green-certified factories are not as sustainable as they seem",
+    "author": "Editorial Desk",
+    "publishedAt": "Sun, 20 Dec 2026 05:01:38 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdHJrNDZva2RnV1JyUld1eG9VdjFSSU5peHJORDRwX3phaVFDcUJQYWFzdGZBRzB6TkxkTEhxb1FvUlhRTW5raU1waHhlVzFRaWZwTGdKQkVpSzZtblEwZ3p3Q19yZXZRWHE0ZHJaZjRDYTViMnZnMnlEOXBfNXNiOHpGNDhWRkF5X0lpaUppS3VmN0dCMTdScmotODI4aGFHOUJIdkRqOE4tZVEtRGptUm1nSzk2ckFTRTJoMEhsQTI?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Bangladesh’s green-certified factories are not as sustainable as they seem The Daily Star",
+        "bn": ""
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs"
+    ],
+    "bcsRelevanceScore": "Medium",
+    "summaryEn": [
+      "Bangladesh’s green-certified factories are not as sustainable as they seem The Daily Star"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Daily Star): \"Bangladesh’s green-certified factories are not as sustainable as they seem\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [
+      {
+        "word": "sustainable",
+        "uccharon": "সাসটেইনেবল (suh-STAY-nuh-buhl)",
+        "pos": "adjective",
+        "bn": "টেকসই / দীর্ঘমেয়াদী ও পরিবেশবান্ধব",
+        "en": "Able to be maintained at a certain rate or level without depleting resources.",
+        "synonyms": [
+          "viable",
+          "durable",
+          "eco-friendly",
+          "enduring"
+        ],
+        "antonyms": [
+          "unsustainable",
+          "temporary",
+          "depleting"
+        ],
+        "bcsRef": "35th–46th BCS Core",
+        "example": "Sustainable urban planning must prioritize public transit and green parks."
+      }
+    ],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Bangladesh’s green-certified factories are not as sustainable as they seem\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Daily Star highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Bangladesh’s green-certified factories are not as sustainable as they seem\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Bangladesh’s green-certified factories are not as sustainable as they seem The Daily Star",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
     "id": "tbs-thoughts-93d542e1d9",
     "date": "2026-12-20",
     "newspaperId": "tbs-thoughts",

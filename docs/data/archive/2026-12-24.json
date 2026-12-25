@@ -1,5 +1,67 @@
 [
   {
+    "id": "new-age-bd-a53e0a6dfa",
+    "date": "2026-12-24",
+    "newspaperId": "new-age-bd",
+    "newspaper": "New Age Bangladesh",
+    "shortName": "New Age",
+    "region": "BD English",
+    "language": "en",
+    "section": "Editorial & Opinion",
+    "accent": "#334155",
+    "paywall": false,
+    "title": "Bangladesh signs deal with China to procure J-10CE fighter jets",
+    "author": "Editorial Desk",
+    "publishedAt": "Thu, 24 Dec 2026 06:43:00 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVEE0QXpac1E2bTBHaWVHSU0tOTQ2OFo4T0ZBM1lVTTFRQnp6THpmNmpVemlDa0hVOHRjSkYyeEdvNUtkd3FJTEFyYlZMdk85RGRYS0ZrOUtsTkd3MjhCb0hhTEE2a0s4Nm9GMFZIeTlCNmNBVTB5MExUZVdCME9jbUVzMjA4YTRnOTJDaFY1SWZrSWJ2Y2dlOHlfaG1jazRJZjRoUlN3bWxwczRKMVlZX2NjTjBLNWs?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Bangladesh signs deal with China to procure J-10CE fighter jets New Age BD",
+        "bn": "নিউ এজ বিডি J-10CE যুদ্ধবিমান ক্রয়ের জন্য বাংলাদেশ চীনের সাথে চুক্তি স্বাক্ষর করেছে"
+      }
+    ],
+    "bcsTags": [
+      "International Affairs",
+      "Bangladesh Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Bangladesh signs deal with China to procure J-10CE fighter jets New Age BD"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (New Age Bangladesh): \"Bangladesh signs deal with China to procure J-10CE fighter jets\" — এই সম্পাদকীয়টি বিসিএস-এর International Affairs, Bangladesh Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Bangladesh signs deal with China to procure J-10CE fighter jets\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of New Age Bangladesh highlighting urgent reforms related to International Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Bangladesh signs deal with China to procure J-10CE fighter jets\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Bangladesh signs deal with China to procure J-10CE fighter jets New Age BD",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
     "id": "ittefaq-bn-c54c86bfb1",
     "date": "2026-12-24",
     "newspaperId": "ittefaq-bn",
@@ -1078,7 +1140,7 @@
     "paragraphs": [
       {
         "original": "Odisha asphyxiation deaths are a reminder that ignorance can be fatal",
-        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+        "bn": "ওড়িশা শ্বাসরোধে মৃত্যু একটি অনুস্মারক যে অজ্ঞতা মারাত্মক হতে পারে"
       }
     ],
     "bcsTags": [
@@ -1316,15 +1378,15 @@
     "paragraphs": [
       {
         "original": "My father turned down the chance to see Arab music’s eternal star Umm Kalthoum. My ragged, bruised, 59-year-old heart yearns for such a chance",
-        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+        "bn": "আমার বাবা আরব সঙ্গীতের চিরন্তন তারকা উম্মে কালথুমকে দেখার সুযোগ ফিরিয়ে দেন। আমার রাগ, ক্ষতবিক্ষত, 59 বছর বয়সী হৃদয় এমন একটি সুযোগের জন্য আকুল"
       },
       {
         "original": "It is February 1959 in Cairo. A year that might have linked my family to an icon of Egyptian history and legend, if only a conversation between my father and his neighbour had gone differently. And so I must travel back in time to correct a monumental mistake.",
-        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+        "bn": "এটি 1959 সালের ফেব্রুয়ারিতে কায়রোতে। একটি বছর যা আমার পরিবারকে মিশরীয় ইতিহাস এবং কিংবদন্তির আইকনের সাথে যুক্ত করতে পারে, যদি কেবল আমার বাবা এবং তার প্রতিবেশীর মধ্যে একটি কথোপকথন অন্যভাবে চলে যেত। এবং তাই একটি স্মরণীয় ভুল সংশোধন করার জন্য আমাকে অবশ্যই সময়মতো ফিরে যেতে হবে।"
       },
       {
         "original": "My father, Tareef, is 16. His high school friend and neighbour, Mumtaz, has just knocked on his door.",
-        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+        "bn": "আমার বাবা, তারিফ, 16 বছর বয়সী। তার উচ্চ বিদ্যালয়ের বন্ধু এবং প্রতিবেশী, মমতাজ, তার দরজায় কড়া নাড়ছে।"
       }
     ],
     "bcsTags": [
@@ -1392,15 +1454,15 @@
     "paragraphs": [
       {
         "original": "Lucy Powell reveals a UK cabinet exhibiting all the characters one might find in a lively school classroom – and I find I like them more",
-        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+        "bn": "লুসি পাওয়েল একটি UK মন্ত্রিসভা প্রকাশ করেছেন যে সমস্ত চরিত্রগুলি একটি প্রাণবন্ত স্কুল শ্রেণীকক্ষে খুঁজে পেতে পারে - এবং আমি দেখতে পাই যে আমি তাদের বেশি পছন্দ করি"
       },
       {
         "original": "Very occasionally, life gives us an opportunity to think of politicians as regular people and to preserve against cynicism – the very idea! It is probably wise to enjoy these moments at face value when they come. So, just in time for Christmas, let’s turn to the education secretary, Lucy Powell, and her interview on a careers podcast this week, in which she talks us through the various personalities in government in a way that makes them seem not only human, but almost like people with whom we might identify.",
-        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+        "bn": "খুব মাঝে মাঝে, জীবন আমাদের রাজনীতিবিদদের নিয়মিত মানুষ হিসাবে ভাবার এবং নিন্দাবাদের বিরুদ্ধে রক্ষা করার সুযোগ দেয় - খুব ধারণা! এই মুহূর্তগুলো যখন আসে তখন তাদের অভিহিত মূল্যে উপভোগ করাই বুদ্ধিমানের কাজ। তাই, ক্রিসমাসের ঠিক সময়ে, আসুন শিক্ষা সচিব, লুসি পাওয়েল, এবং এই সপ্তাহে একটি কেরিয়ার পডকাস্টে তার সাক্ষাত্কারের দিকে ফিরে যাই, যেখানে তিনি সরকারের বিভিন্ন ব্যক্তিত্বের মাধ্যমে এমনভাবে আমাদের সাথে কথা বলেছেন যা তাদের কেবল মানুষই নয়, প্রায় এমন লোকদের মতো যাদের সাথে আমরা সনাক্ত করতে পারি।"
       },
       {
         "original": "The degree to which it is useful to identify with the people who lead us is another question, but before we get to that, let’s look at the evidence. Speaking on Jimmy’s Jobs of the Future, a podcast hosted by former Downing Street special adviser Jimmy McLoughlin, Powell cast her mind back to Keir Starmer’s cabinet meetings and the crowd control necessary to keep order. Top line, as noted in the Times: Lisa Nandy and Ed Miliband having to be stopped from sitting next to each other for … chatting too much.",
-        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+        "bn": "আমাদের নেতৃত্ব দেয় এমন লোকেদের সাথে শনাক্ত করা যে ডিগ্রীতে উপযোগী তা হল আরেকটি প্রশ্ন, তবে আমরা এটিতে পৌঁছানোর আগে, আসুন প্রমাণগুলি দেখি। প্রাক্তন ডাউনিং স্ট্রিটের বিশেষ উপদেষ্টা জিমি ম্যাকলাফলিন দ্বারা হোস্ট করা একটি পডকাস্ট জিমির জবস অফ দ্য ফিউচারের বিষয়ে কথা বলতে গিয়ে, পাওয়েল তার মন ফিরিয়ে দিয়েছিলেন কেয়ার স্টারমারের ক্যাবিনেট মিটিং এবং শৃঙ্খলা বজায় রাখার জন্য প্রয়োজনীয় ভিড় নিয়ন্ত্রণে। টপ লাইন, যেমন টাইমস-এ উল্লেখ করা হয়েছে: লিসা নন্দি এবং এড মিলিব্যান্ডকে একে অপরের পাশে বসা থেকে বিরত থাকতে হবে … খুব বেশি চ্যাটিং করার জন্য।"
       }
     ],
     "bcsTags": [

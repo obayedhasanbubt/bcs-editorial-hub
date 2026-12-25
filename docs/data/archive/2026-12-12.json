@@ -1,5 +1,67 @@
 [
   {
+    "id": "financial-express-b07564b59a",
+    "date": "2026-12-12",
+    "newspaperId": "financial-express",
+    "newspaper": "The Financial Express",
+    "shortName": "Financial Express",
+    "region": "BD English",
+    "language": "en",
+    "section": "Views & Editorial",
+    "accent": "#0369a1",
+    "paywall": false,
+    "title": "Green policy or green words?",
+    "author": "Editorial Desk",
+    "publishedAt": "Sat, 12 Dec 2026 18:02:23 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeTI4TzRiWkF3dG1lNGtyclNBc1lWaGU2VzYwN1BJODFVMXI1NzJLZ2ZoekdrdmZJVmlpVkRtUHd2SFUtZXZGLXpVTGJLV3dfRXI2RU9zNkhIUEtEcmtPRHJMSTZNb2JGSWZrVl9KZnkzOGpySFFIV3BvY201SWtId0xPUkkwYTRoS3pjaDFPcXZ3M1XSAZ8BQVVfeXFMTnE3eEZlY0hZQXlhQThBMGtzQU5HZTB2UUxtVFdaNGdVX19vX1dmckQ5SC1sYkVRTzBqU0k4QUdycTdTaVFXTGxsQ3lmNTh5X2RWa1NxdVZtbnlLSVJ2MV9Qb0QzdFhlVGZ6aUI0bFV5Q2Y4RVd1aXRfVmhQSUpaYklWWGFaLWdLekFQUHZQOGpGSElSQWZQeDBFYTVtVVcw?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Green policy or green words? The Financial Express",
+        "bn": ""
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Green policy or green words?"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (The Financial Express): \"Green policy or green words?\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Green policy or green words?\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of The Financial Express highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Green policy or green words?\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Green policy or green words? The Financial Express",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
     "id": "tbs-thoughts-c3630cb4e3",
     "date": "2026-12-12",
     "newspaperId": "tbs-thoughts",
