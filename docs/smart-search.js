@@ -4,7 +4,7 @@
 (function () {
   const RECENT_KEY = 'bcs_hub_recent_searches_v1';
   const LIVE_CACHE_KEY = 'bcs_hub_live_dict_cache_v1';
-  const ASSET_VER = '20261226v17';
+  const ASSET_VER = '20261226v18';
 
   // 1. Clean URL immediately: strip any ?v=... query param so address bar stays spotless!
   (function cleanAddressBar() {
