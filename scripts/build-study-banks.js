@@ -75,11 +75,11 @@ const EXTRA_BANK_QUESTIONS = {
 // Cross-index mapping: also pull verified MCQs from Subject Care files into their matching Job Solution Banks!
 const SUBJECT_TO_BANK_MAP = {
   'eee-power-tech': ['eee-circuits.json', 'eee-machines.json', 'eee-power-systems.json', 'eee-electronics.json', 'eee-comm-control-digital.json'],
-  'bcs-constitution': ['gk-bd-constitution.json', 'gk-intl-geo-ethics.json', 'bn-grammar-literature.json', 'en-grammar-literature-bank.json', 'science-banking-gk.json', 'math-general-mental.json'],
-  'bb-combined-bank': ['bank-math-analytical.json', 'science-banking-gk.json', 'en-grammar-literature-bank.json'],
-  'nsi-iba-petrobangla': ['bank-math-analytical.json', 'gk-intl-geo-ethics.json', 'gk-bd-constitution.json', 'math-general-mental.json'],
-  'it-bank-govt-bank': ['it-programming-dsa.json', 'it-dbms-networks.json', 'it-os-se-office.json'],
-  'grade-9-20-noncadre': ['bn-grammar-literature.json', 'math-general-mental.json', 'science-banking-gk.json', 'it-os-se-office.json', 'gk-bd-constitution.json']
+  'bcs-constitution': ['bn-grammar.json', 'bn-literature.json', 'en-grammar.json', 'en-literature.json', 'gk-bd-constitution.json', 'gk-intl.json', 'general-science.json', 'math-general.json', 'mental-ability.json', 'bcs-ict.json', 'geo-environment.json', 'ethics-governance.json'],
+  'bb-combined-bank': ['bank-math.json', 'iba-analytical.json', 'banking-finance.json', 'en-grammar.json'],
+  'nsi-iba-petrobangla': ['iba-analytical.json', 'bank-math.json', 'gk-intl.json', 'gk-bd-constitution.json', 'math-general.json', 'mental-ability.json', 'bn-grammar.json'],
+  'it-bank-govt-bank': ['it-programming-dsa.json', 'it-dbms.json', 'it-networks-security.json', 'it-os-se.json', 'bcs-ict.json'],
+  'grade-9-20-noncadre': ['bn-grammar.json', 'math-general.json', 'general-science.json', 'bcs-ict.json', 'gk-bd-constitution.json']
 };
 
 function main() {

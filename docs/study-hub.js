@@ -79,7 +79,7 @@
 
   async function ensureCatalogLoaded() {
     if (hub.catalog) return hub.catalog;
-    const res = await fetch('./data/study/catalog.json?v=20261223v4', { cache: 'no-cache' });
+    const res = await fetch('./data/study/catalog.json?v=20261225v5', { cache: 'no-cache' });
     hub.catalog = await res.json();
     updateBadges();
     return hub.catalog;
@@ -87,7 +87,7 @@
 
   async function ensureBanksLoaded() {
     if (hub.banksData) return hub.banksData;
-    const res = await fetch('./data/study/job-solution-banks.json?v=20261223v4', { cache: 'no-cache' });
+    const res = await fetch('./data/study/job-solution-banks.json?v=20261225v5', { cache: 'no-cache' });
     hub.banksData = await res.json();
     updateBadges();
     return hub.banksData;
@@ -95,7 +95,7 @@
 
   async function loadSubjectData(subjectObj) {
     if (hub.loadedSubjects[subjectObj.id]) return hub.loadedSubjects[subjectObj.id];
-    const res = await fetch(`./data/study/${subjectObj.file}?v=20261223v4`, { cache: 'no-cache' });
+    const res = await fetch(`./data/study/${subjectObj.file}?v=20261225v5`, { cache: 'no-cache' });
     const data = await res.json();
     hub.loadedSubjects[subjectObj.id] = data;
     return data;
@@ -164,19 +164,23 @@
       hub.activeSubjectId = null;
     }
 
-    const groups = ['all', 'EEE Core', 'IT & CSE Core', 'BCS & General', 'Bank & IBA'];
+    const groups = ['all', 'BCS Subjects', 'EEE Technical', 'IT & CSE', 'Bank & IBA'];
     const filtered = cat.subjects.filter(s => hub.activeGroup === 'all' || s.group === hub.activeGroup);
 
     el.innerHTML = `
       <div class="page-header-row">
         <div>
-          <h2>📖 Subject Care — Textbook Guide + Topic MCQ + Written Exam</h2>
-          <p class="muted bn-text">প্রতিটি সাবজেক্টের প্রতিটি টপিকে পাচ্ছেন: স্ট্যান্ডার্ড টেক্সটবুক বেসিক + ফর্মুলা + টপিকভিত্তিক MCQ (Read ও Quiz মোড) + BUET/BPSC লিখিত সমাধান + কমন না পড়লেও লেখার কৌশল!</p>
+          <h2>📖 Subject Care — BCS, EEE Technical, IT &amp; Bank Full Syllabus</h2>
+          <p class="muted bn-text">অফিশিয়াল ২০০ নম্বরের বিসিএস সিলেবাস (১২টি আলাদা সাবজেক্ট), EEE Technical (৫টি), IT/CSE (৪টি) ও Bank/IBA (৩টি) — প্রতিটি অধ্যায়ে পূর্ণাঙ্গ টেক্সটবুক গাইড, টেবিল, MCQ ও লিখিত সমাধান!</p>
         </div>
       </div>
 
       <div class="chip-group" id="subjGroupChips">
-        ${groups.map(g => `<button class="chip ${hub.activeGroup === g ? 'active' : ''}" data-grp="${esc(g)}">${g === 'all' ? 'All Subjects' : esc(g)}</button>`).join('')}
+        ${groups.map(g => {
+          const cnt = g === 'all' ? cat.subjects.length : cat.subjects.filter(x => x.group === g).length;
+          const label = g === 'all' ? `All Subjects (${cnt})` : `${g} (${cnt})`;
+          return `<button class="chip ${hub.activeGroup === g ? 'active' : ''}" data-grp="${esc(g)}">${esc(label)}</button>`;
+        }).join('')}
       </div>
 
       <div class="subject-grid">
@@ -187,12 +191,10 @@
             <div class="subject-card ${isLive ? '' : 'upcoming'}" data-subjid="${esc(s.id)}" data-live="${isLive ? '1' : '0'}">
               <div class="track-head">
                 <span class="region-pill">${esc(s.group)}</span>
-                ${isLive
-                  ? `<span class="bcs-tag">✓ Live Now ${masteredCount ? '• ' + masteredCount + ' Revised' : ''}</span>`
-                  : `<span class="paywall-pill">Coming in ${esc(s.status.toUpperCase())}</span>`}
+                <span class="bcs-tag">${esc(s.marks || '✓ Live')} ${masteredCount ? '• ' + masteredCount + ' Done' : ''}</span>
               </div>
-              <div class="track-title">${esc(s.icon)} ${esc(s.name)}</div>
-              <div class="small muted">📚 ${esc(s.textbook)}</div>
+              <div class="track-title bn-text">${esc(s.icon)} ${esc(s.name)}</div>
+              <div class="small muted bn-text">📚 ${esc(s.textbook)}</div>
               <div class="tag-row">${s.exams.map(ex => `<span class="bcs-tag">${esc(ex)}</span>`).join('')}</div>
             </div>
           `;

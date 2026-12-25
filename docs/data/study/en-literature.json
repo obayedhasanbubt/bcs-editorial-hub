@@ -1,0 +1,425 @@
+{
+  "id": "en-literature",
+  "name": "English 1st Paper (Literature)",
+  "group": "BCS Subjects",
+  "textbookRef": "An ABC of English Literature (Dr. M. Mofizar Rahman) • ইংরেজি সাহিত্যের ইতিহাস (শীতল ঘোষ)",
+  "examWeight": "BCS Preli: 15 Marks (Elizabethan to 21st Century Writers & Quotations)",
+  "topics": [
+    {
+      "id": "en-literature-core",
+      "title": "2. English Essence — Literary Periods, Shakespeare, Romantics, Moderns & Figures of Speech (BCS 15 Marks)",
+      "textbook": "Edward Albert (History of English Literature) • An ABC of English Literature (Dr. M. Mofizar Rahman)",
+      "basicsBn": "বিসিএস প্রিলিমিনারিতে English Literature থেকে সরাসরি ১৫ নম্বর আসে, যা তুলনামূলক কম পরিশ্রমেই ১২–১৪ নম্বর নিশ্চিত করার সেরা জায়গা! সবচেয়ে বেশি প্রশ্ন আসে ৫টি অংশ থেকে: (১) Literary Periods ও তাদের সঠিক সময়কাল, (২) William Shakespeare (২–৩ নম্বর প্রায় নিশ্চিত—Tragedies, Comedies, Sonnets ও বিখ্যাত Quotes), (৩) Romantic Poets (Wordsworth, Coleridge, Shelley, Keats, Byron, Blake), (৪) Victorian ও Modern Authors (Tennyson, Browning, Dickens, G.B. Shaw, T.S. Eliot, W.B. Yeats, George Orwell, Ernest Hemingway), এবং (৫) Literary Terms ও Figures of Speech।",
+      "sections": [
+        {
+          "heading": "Old, Middle & The Renaissance / Elizabethan Golden Age (450–1660)",
+          "body": "English literature begins with the Old English (Anglo-Saxon) epic 'Beowulf', matures in the Middle English Period under Geoffrey Chaucer, and explodes into creative brilliance during the Renaissance—especially the Elizabethan Age (1558–1603), universally called the Golden Age of English Literature.",
+          "bullets": [
+            "Old & Middle English: 'Beowulf' (earliest epic, anonymous). Geoffrey Chaucer (1343–1400) is the 'Father of English Poetry' and 'Morning Star of the Renaissance'—masterpiece: 'The Canterbury Tales' (24 stories told by pilgrims).",
+            "University Wits & Marlowe: Christopher Marlowe (Father of English Tragedy / Blank Verse pioneer) wrote 'Doctor Faustus', 'Tamburlaine the Great', and 'The Jew of Malta'.",
+            "Edmund Spenser ('Poet's Poet'): Wrote the epic 'The Faerie Queene'. Sir Francis Bacon ('Father of English Essay'): Wrote aphoristic essays ('Of Studies'—'Reading maketh a full man'; 'Of Truth'; 'Of Revenge').",
+            "Jacobean & Caroline / Puritan Age (1603–1660): John Donne ('Father of Metaphysical Poetry'—'The Good-Morrow', 'The Sun Rising'). John Milton ('Epic Poet'—wrote 'Paradise Lost' in blank verse to 'justify the ways of God to men', plus 'Paradise Regained' and 'Lycidas')."
+          ]
+        },
+        {
+          "heading": "William Shakespeare (1564–1616) — BCS Guaranteed 2–3 Marks!",
+          "body": "Known as the 'Bard of Avon' and the National Poet of England, William Shakespeare wrote 37 plays, 154 sonnets (rhyme scheme: abab cdcd efef gg), and 2 narrative poems. Virtually every BCS exam asks 2 to 3 questions on his tragedies, comedies, characters, or immortal quotes.",
+          "bullets": [
+            "4 Great Tragedies (H-O-K-M): 'Hamlet' (Prince of Denmark; Ophelia, Claudius; 'To be, or not to be'; 'Frailty, thy name is woman'), 'Othello' (Moor of Venice; Desdemona, villain Iago—jealousy), 'King Lear' (Cordelia, Goneril, Regan—filial ingratitude), 'Macbeth' (Lady Macbeth, Three Witches; 'Life's but a walking shadow'—overvaulting ambition).",
+            "Other Famous Tragedies & Roman Plays: 'Romeo and Juliet', 'Julius Caesar' ('Cowards die many times before their deaths'; 'Et tu, Brute?'), 'Antony and Cleopatra'.",
+            "Major Comedies & Tragi-Comedies: 'The Tempest' (last play—Prospero, Miranda, Caliban—'Swan Song'), 'The Merchant of Venice' (Shylock, Portia, Antonio—'All that glitters is not gold'), 'As You Like It' (Rosalind—'All the world's a stage'; 'Sweet are the uses of adversity'), 'Twelfth Night' (Viola), 'A Midsummer Night's Dream', 'Measure for Measure' (problem play)."
+          ]
+        },
+        {
+          "heading": "Neoclassical (1660–1798) & The Romantic Period (1798–1832)",
+          "body": "The Neoclassical Period prized reason, satire, order, and wit, whereas the Romantic Period rebelled against rigid rules to celebrate nature, emotion, imagination, liberty, and the common man. The Romantic Period officially began in 1798 with the publication of 'Lyrical Ballads' by Wordsworth and Coleridge.",
+          "bullets": [
+            "Neoclassical Giants: John Dryden ('Father of English Criticism'). Alexander Pope ('Mock-epic' master—'The Rape of the Lock'; 'To err is human, to forgive divine'; 'A little learning is a dangerous thing'). Jonathan Swift (greatest satirist—'Gulliver's Travels'). Daniel Defoe ('Robinson Crusoe'). Henry Fielding ('Father of English Novel'—'Tom Jones'). Samuel Johnson (first great English Dictionary, 1755).",
+            "William Wordsworth (Poet of Nature, Poet Laureate 1843): 'Tintern Abbey', 'I Wandered Lonely as a Cloud (Daffodils)', 'The Solitary Reaper', 'The Prelude'. Quotes: 'Child is the father of the man'; 'Nature never did betray the heart that loved her.'",
+            "S.T. Coleridge (Poet of Supernaturalism): 'The Rime of the Ancient Mariner' ('Water, water, everywhere, nor any drop to drink'; 'He prayeth best, who loveth best'), 'Kubla Khan', 'Biographia Literaria'.",
+            "P.B. Shelley (Revolutionary Poet): 'Ode to the West Wind' ('If Winter comes, can Spring be far behind?'), 'To a Skylark' ('Our sweetest songs are those that tell of saddest thought'), 'Ozymandias', 'Prometheus Unbound', 'Adonais' (elegy on Keats).",
+            "John Keats (Poet of Beauty / Sensuousness): 'Ode on a Grecian Urn' ('Beauty is truth, truth beauty'), 'Ode to a Nightingale', 'To Autumn', 'Endymion' ('A thing of beauty is a joy for ever'). Also: William Blake ('Songs of Innocence and of Experience'), Lord Byron ('Don Juan'—Rebel Poet), Jane Austen ('Pride and Prejudice', 'Emma')."
+          ]
+        },
+        {
+          "heading": "Victorian (1832–1901) & Modern / Postmodern Periods (1901–Present)",
+          "body": "The Victorian Age reflected rapid industrialization, scientific doubt (Darwin's 1859 'Origin of Species'), and social reform, while the Modern Period broke traditional narrative forms following the trauma of World War I.",
+          "bullets": [
+            "Victorian Poets: Alfred, Lord Tennyson (Representative Poet of the Victorian Age—'Ulysses', 'In Memoriam', 'The Lotos-Eaters', 'Locksley Hall'). Robert Browning (Master of Dramatic Monologue—'My Last Duchess', 'Andrea del Sarto', 'The Patriot'). Matthew Arnold ('Dover Beach', 'Sohrab and Rustum').",
+            "Victorian Novelists: Charles Dickens (greatest Victorian novelist—'David Copperfield', 'Oliver Twist', 'Great Expectations', 'A Tale of Two Cities'—'It was the best of times, it was the worst of times'). Thomas Hardy (pessimist—'Tess of the d'Urbervilles', 'The Return of the Native'). Charlotte Bronte ('Jane Eyre'), Emily Bronte ('Wuthering Heights').",
+            "Modern Poets & Dramatists: T.S. Eliot (Nobel 1948—'The Waste Land' 1922, 'The Love Song of J. Alfred Prufrock', 'Murder in the Cathedral'). W.B. Yeats (Nobel 1923, Irish—'The Second Coming', 'The Lake Isle of Innisfree', 'Easter 1916'). G.B. Shaw (Nobel 1925, greatest modern dramatist—'Arms and the Man', 'Man and Superman', 'Pygmalion', 'Caesar and Cleopatra', 'Candida').",
+            "Modern & American Novelists: George Orwell ('Animal Farm', 'Nineteen Eighty-Four / 1984'). E.M. Forster ('A Passage to India'). Virginia Woolf ('Mrs Dalloway', 'To the Lighthouse'—stream of consciousness). James Joyce ('Ulysses'). Ernest Hemingway (Nobel 1954—'The Old Man and the Sea', 'A Farewell to Arms')."
+          ]
+        },
+        {
+          "heading": "Essential Literary Terms & Figures of Speech (Guaranteed 2–3 BCS Marks!)",
+          "body": "Understanding core poetic devices and literary genres helps you answer direct definition MCQs and spot figures of speech in quoted lines effortlessly.",
+          "bullets": [
+            "Comparison Devices: Simile (explicit comparison with 'like/as'—'My love is like a red, red rose'); Metaphor (implicit comparison WITHOUT like/as—'Life is a walking shadow'); Personification (human qualities given to non-human objects—'The angry waves roared').",
+            "Contrast & Wordplay: Oxymoron (two contradictory words directly side-by-side—'bitter sweet', 'open secret', 'living dead'); Paradox (a seemingly self-contradictory statement containing deeper truth—'Child is the father of the man'); Irony (saying the opposite of what is meant, or outcome contradicting expectation); Euphemism (mild term for harsh reality—'passed away' instead of 'died').",
+            "Sound & Exaggeration: Alliteration (repetition of initial consonant sounds—'The fair breeze blew, the white foam flew'); Hyperbole (deliberate exaggeration—'Ten thousand saw I at a glance'); Onomatopoeia (words imitating sound—'buzz', 'hiss', 'murmur').",
+            "Poetic & Dramatic Genres: Elegy (mournful poem lamenting the dead—e.g. 'Adonais', 'Lycidas', 'In Memoriam'); Sonnet (14-line lyric in iambic pentameter); Ballad (narrative folk poem meant to be sung); Soliloquy (character speaking inner thoughts aloud alone on stage); Blank Verse (unrhymed iambic pentameter)."
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "title": "Major Periods of English Literature (Exact Years, Features & Top Writers)",
+          "headers": [
+            "Period",
+            "Exact Years",
+            "Key Hallmarks",
+            "Top Authors"
+          ],
+          "rows": [
+            [
+              "Old English (Anglo-Saxon)",
+              "450–1066",
+              "Heroic epics, oral alliterative verse",
+              "Anonymous (Beowulf), Caedmon"
+            ],
+            [
+              "Middle English",
+              "1066–1500",
+              "Chivalric romance, rise of English vernacular",
+              "Geoffrey Chaucer, William Langland"
+            ],
+            [
+              "Renaissance / Elizabethan",
+              "1500–1660\n(Eliz: 1558–1603)",
+              "Golden Age of drama, humanism, sonnets, blank verse",
+              "Shakespeare, Marlowe, Spenser, Bacon, Donne, Milton"
+            ],
+            [
+              "Neoclassical Period",
+              "1660–1798",
+              "Reason, satire, mock-epic, birth of English novel",
+              "Dryden, Pope, Swift, Defoe, Fielding, Dr. Johnson"
+            ],
+            [
+              "Romantic Period",
+              "1798–1832",
+              "Nature, imagination, emotion, liberty (Lyrical Ballads 1798)",
+              "Wordsworth, Coleridge, Shelley, Keats, Byron, Blake, Jane Austen"
+            ],
+            [
+              "Victorian Period",
+              "1832–1901",
+              "Industrialization, social realism, dramatic monologue",
+              "Tennyson, Browning, Arnold, Dickens, Hardy, Bronte sisters"
+            ],
+            [
+              "Modern Period",
+              "1901–1939",
+              "Post-WWI disillusionment, stream of consciousness, symbolism",
+              "T.S. Eliot, W.B. Yeats, G.B. Shaw, Virginia Woolf, James Joyce"
+            ],
+            [
+              "Postmodern / Contemporary",
+              "1939–Present",
+              "Dystopia, absurdism, postcolonialism, magic realism",
+              "George Orwell, Samuel Beckett, Harold Pinter, Seamus Heaney"
+            ]
+          ]
+        },
+        {
+          "title": "Top 12 High-Frequency BCS Authors, Masterpieces & Famous Quotes",
+          "headers": [
+            "Author",
+            "Title / Nickname",
+            "Must-Know Works",
+            "Famous Quote"
+          ],
+          "rows": [
+            [
+              "William Shakespeare",
+              "Bard of Avon",
+              "Hamlet, Macbeth, Othello, King Lear, The Tempest",
+              "'To be, or not to be: that is the question.' (Hamlet)"
+            ],
+            [
+              "Christopher Marlowe",
+              "Father of English Tragedy",
+              "Doctor Faustus, Tamburlaine",
+              "'Was this the face that launched a thousand ships?'"
+            ],
+            [
+              "John Milton",
+              "Epic Poet",
+              "Paradise Lost, Lycidas",
+              "'Better to reign in Hell, than serve in Heaven.'"
+            ],
+            [
+              "Alexander Pope",
+              "Mock-Heroic Poet",
+              "The Rape of the Lock, Essay on Criticism",
+              "'To err is human, to forgive divine.'"
+            ],
+            [
+              "William Wordsworth",
+              "Poet of Nature",
+              "Lyrical Ballads, Daffodils, Tintern Abbey",
+              "'The child is father of the man.'"
+            ],
+            [
+              "S.T. Coleridge",
+              "Poet of Supernaturalism",
+              "Rime of the Ancient Mariner, Kubla Khan",
+              "'Water, water, everywhere, nor any drop to drink.'"
+            ],
+            [
+              "P.B. Shelley",
+              "Revolutionary Poet",
+              "Ode to the West Wind, Adonais, Ozymandias",
+              "'If Winter comes, can Spring be far behind?'"
+            ],
+            [
+              "John Keats",
+              "Poet of Beauty",
+              "Ode on a Grecian Urn, Ode to a Nightingale",
+              "'Beauty is truth, truth beauty.'"
+            ],
+            [
+              "Alfred Tennyson",
+              "Representative Victorian",
+              "Ulysses, In Memoriam, Locksley Hall",
+              "'To strive, to seek, to find, and not to yield.'"
+            ],
+            [
+              "Charles Dickens",
+              "Greatest Victorian Novelist",
+              "Great Expectations, Oliver Twist, A Tale of Two Cities",
+              "'It was the best of times, it was the worst of times.'"
+            ],
+            [
+              "G.B. Shaw",
+              "Greatest Modern Dramatist",
+              "Arms and the Man, Man and Superman, Pygmalion",
+              "'Nine soldiers out of ten are born fools.'"
+            ],
+            [
+              "T.S. Eliot",
+              "Modernist Giant (Nobel 1948)",
+              "The Waste Land, Prufrock",
+              "'April is the cruellest month.'"
+            ]
+          ]
+        }
+      ],
+      "formulas": [
+        {
+          "name": "Shakespeare Memory Code (37 Plays, 154 Sonnets)",
+          "eq": "4 Great Tragedies (H-O-K-M): Hamlet, Othello, King Lear, Macbeth\nSwan Song (Last Play): The Tempest\nFamous Villain: Iago (Othello) | Famous Clown: Touchstone (As You Like It)\nSonnet Structure: 3 Quatrains + 1 Rhyming Couplet (abab cdcd efef gg)"
+        },
+        {
+          "name": "6 Romantic Poets (Big Six — 1798–1832)",
+          "eq": "1st Generation (Lake Poets): William Wordsworth, S.T. Coleridge (+ Robert Southey) & William Blake\n2nd Generation (Younger Rebels): Lord Byron, P.B. Shelley, John Keats\n(All 3 of 2nd Gen died young!)"
+        },
+        {
+          "name": "5 Must-Know Elegies (Poems of Mourning)",
+          "eq": "1. Lycidas — John Milton (on Edward King)\n2. Elegy Written in a Country Churchyard — Thomas Gray\n3. Adonais — P.B. Shelley (on John Keats)\n4. In Memoriam — Alfred Tennyson (on Arthur Hallam)\n5. O Captain! My Captain! — Walt Whitman (on Abraham Lincoln)"
+        },
+        {
+          "name": "Literary Fathers & Titles (Guaranteed 1 Mark!)",
+          "eq": "Father of English Poetry: Geoffrey Chaucer\nFather of English Tragedy: Christopher Marlowe\nFather of English Essay: Sir Francis Bacon\nFather of English Criticism: John Dryden\nFather of English Novel: Henry Fielding\nFather of Modern English Literature / Drama: G.B. Shaw"
+        },
+        {
+          "name": "Figures of Speech Quick Contrast",
+          "eq": "Simile: uses 'like / as' (brave as a lion)\nMetaphor: NO 'like / as' (He is a lion in battle)\nOxymoron: 2 opposite words together (open secret, deafening silence)\nParadox: seemingly absurd truth in a full statement (Less is more)\nHyperbole: overstatement (rivers of blood) | Euphemism: polite substitute (passed away)"
+        },
+        {
+          "name": "Nobel Prize Winners in English Lit (BCS Favorites)",
+          "eq": "1907: Rudyard Kipling | 1913: Rabindranath Tagore | 1923: W.B. Yeats\n1925: G.B. Shaw | 1948: T.S. Eliot | 1950: Bertrand Russell\n1953: Winston Churchill | 1954: Ernest Hemingway | 1969: Samuel Beckett | 2016: Bob Dylan"
+        }
+      ],
+      "workedExamples": [
+        {
+          "title": "Identifying Figures of Speech in Quoted Poetic Lines",
+          "problem": "Identify the primary figure of speech in each line:\n(a) 'Ten thousand saw I at a glance, tossing their heads in sprightly dance.' (Wordsworth)\n(b) 'Water, water, everywhere, nor any drop to drink.' (Coleridge)\n(c) 'Life's but a walking shadow.' (Shakespeare)",
+          "steps": "(a) 'Ten thousand saw I at a glance...' (Daffodils):\n  • 'Ten thousand at a glance' = Hyperbole (deliberate exaggeration).\n  • 'tossing their heads in sprightly dance' = Personification (giving flowers human actions).\n\n(b) 'Water, water, everywhere, nor any drop to drink.' (Ancient Mariner):\n  • Situational Irony (surrounded by ocean water yet dying of thirst).\n\n(c) 'Life's but a walking shadow.' (Macbeth):\n  • Metaphor (direct implicit comparison of life to a walking shadow without using 'like' or 'as')."
+        },
+        {
+          "title": "Eliminating Confusing Similar-Titled Works in BCS MCQs",
+          "problem": "Distinguish between these frequently confused literary pairs:\n(a) 'A Passage to India' vs 'A Passage to England'\n(b) 'The Waste Land' vs 'The Return of the Native'\n(c) 'Ulysses' (Poem) vs 'Ulysses' (Novel)",
+          "steps": "(a) Passage Pair:\n  • 'A Passage to India' (1924) = E.M. Forster (British modernist novel).\n  • 'A Passage to England' (1959) = Nirad C. Chaudhuri (Bengali-English travelogue).\n\n(b) Waste Land vs Return of the Native:\n  • 'The Waste Land' (1922) = T.S. Eliot (landmark modernist poem).\n  • 'The Return of the Native' (1878) = Thomas Hardy (Victorian novel set in Wessex).\n\n(c) Ulysses Pair:\n  • 'Ulysses' (Poem, dramatic monologue) = Alfred, Lord Tennyson (Victorian).\n  • 'Ulysses' (Novel, stream of consciousness) = James Joyce (Modern)."
+        },
+        {
+          "title": "Matching Shakespearean Quotes to Plays & Speakers",
+          "problem": "Match these 3 iconic BCS quotes to their exact play:\n1. 'All the world's a stage, and all the men and women merely players.'\n2. 'Cowards die many times before their deaths; the valiant never taste of death but once.'\n3. 'Some are born great, some achieve greatness, and some have greatness thrust upon them.'",
+          "steps": "1. 'All the world's a stage...' → 'As You Like It' (spoken by Jaques).\n2. 'Cowards die many times before their deaths...' → 'Julius Caesar' (spoken by Caesar).\n3. 'Some are born great...' → 'Twelfth Night' (read by Malvolio in Maria's forged letter)."
+        }
+      ],
+      "setterTraps": [
+        "BPSC Trap #1 (Lyrical Ballads 1798): Romantic Period শুরু হয় ১৭৯৮ সালে Wordsworth ও Coleridge-এর যৌথ কাব্যগ্রন্থ 'Lyrical Ballads' প্রকাশের মাধ্যমে (১৮০০ বা ১৭৯৯ নয়)!",
+        "BCS Trap #2 (Ulysses Poem vs Novel): 'Ulysses' কবিতাটি লিখেছেন Alfred Tennyson, আর 'Ulysses' উপন্যাসটি লিখেছেন James Joyce! প্রশ্নে Poem না Novel বলা আছে ভালো করে দেখুন।",
+        "BCS Trap #3 (Poet of Nature vs Beauty vs Supernaturalism): Wordsworth = Poet of Nature; John Keats = Poet of Beauty (Sensuousness); P.B. Shelley = Revolutionary Poet; S.T. Coleridge = Poet of Supernaturalism.",
+        "BPSC Trap #4 (Oxymoron vs Paradox): পাশাপাশি দুটি বিপরীত শব্দ বসলে (open secret, bitter sweet) = Oxymoron; আর পুরো একটি বাক্য আপাতবিরোধী কিন্তু গভীর সত্য বহন করলে ('Child is the father of the man') = Paradox!",
+        "BCS Trap #5 (Father of English Poetry vs Novel vs Essay): Geoffrey Chaucer = Poetry; Henry Fielding = Novel; Sir Francis Bacon = Essay; Christopher Marlowe = Tragedy."
+      ],
+      "uncommonFramework": "English Literature ১৫ নম্বরে ১৩+ পাওয়ার ৩-ধাপের রিভিশন কৌশল:\n১. যুগের সময়রেখা (Chronology): ৭টি যুগের সাল ও ২টি মূল বৈশিষ্ট্য মুখস্থ রাখুন।\n২. লেখক গ্রুপ: প্রতিটি যুগের ৪–৫ জন প্রধান লেখক ও তাঁদের ৩–৪টি মাস্টারপিস একসাথে পড়ুন (যেমন: 4 Great Tragedies of Shakespeare = H-O-K-M; 6 Romantic Poets)।\n৩. কোট ও টার্ম: বিগত ১০–৪৬তম বিসিএসের সকল কোটেশন এবং ২০টি প্রধান Literary Terms রিভিশন দিন—৬০% প্রশ্ন সরাসরি রিপিট হয়!",
+      "mcqs": [
+        {
+          "q": "Who wrote the famous line: `If Winter comes, can Spring be far behind?`",
+          "options": [
+            "William Wordsworth",
+            "John Keats",
+            "P.B. Shelley",
+            "S.T. Coleridge"
+          ],
+          "ans": 2,
+          "examTag": "28th, 38th & 44th BCS",
+          "exp": "Source:\n  Closing line of 'Ode to the West Wind' (1819) by P.B. Shelley (Romantic Period).\nTheme:\n  Optimism that revolution and renewal follow despair."
+        },
+        {
+          "q": "The Romantic Period in English Literature (1798–1832) began with the publication of:",
+          "options": [
+            "Paradise Lost",
+            "Lyrical Ballads",
+            "The Waste Land",
+            "The Canterbury Tales"
+          ],
+          "ans": 1,
+          "examTag": "35th & 43rd BCS",
+          "exp": "Historical Milestone:\n  'Lyrical Ballads' (1798), jointly published by William Wordsworth and S.T. Coleridge, inaugurated the Romantic Period."
+        },
+        {
+          "q": "In which play of William Shakespeare does the soliloquy `To be, or not to be: that is the question` appear?",
+          "options": [
+            "Macbeth",
+            "Othello",
+            "Hamlet",
+            "King Lear"
+          ],
+          "ans": 2,
+          "examTag": "BCS / NSI / Bank",
+          "exp": "Source:\n  Spoken by Prince Hamlet in Act 3, Scene 1 of William Shakespeare's tragedy 'Hamlet'."
+        },
+        {
+          "q": "The phrase `bitter sweet` or `open secret` is an example of which literary device?",
+          "options": [
+            "Simile",
+            "Metaphor",
+            "Oxymoron",
+            "Alliteration"
+          ],
+          "ans": 2,
+          "examTag": "37th & 45th BCS",
+          "exp": "Definition:\n  An Oxymoron places two contradictory words directly side by side for poetic effect (e.g., bitter sweet, deafening silence, open secret)."
+        },
+        {
+          "q": "Who is known as the `Poet of Beauty` and wrote `A thing of beauty is a joy for ever`?",
+          "options": [
+            "John Keats",
+            "Lord Byron",
+            "Robert Browning",
+            "Alfred Tennyson"
+          ],
+          "ans": 0,
+          "examTag": "36th & 42nd BCS",
+          "exp": "Source:\n  John Keats ('Poet of Beauty' / 'Poet of Sensuousness') wrote this opening line in his poem 'Endymion' (1818)."
+        },
+        {
+          "q": "Who wrote the dystopian political classics `1984` and `Animal Farm`?",
+          "options": [
+            "George Bernard Shaw",
+            "George Orwell",
+            "T.S. Eliot",
+            "Charles Dickens"
+          ],
+          "ans": 1,
+          "examTag": "39th & 45th BCS",
+          "exp": "Author:\n  George Orwell (pen name of Eric Arthur Blair) wrote 'Animal Farm' (1945) and 'Nineteen Eighty-Four' (1949)."
+        },
+        {
+          "q": "Which play is considered William Shakespeare's `Swan Song` (last complete play)?",
+          "options": [
+            "Hamlet",
+            "The Tempest",
+            "Twelfth Night",
+            "Macbeth"
+          ],
+          "ans": 1,
+          "examTag": "35th & 41st BCS",
+          "exp": "Definition:\n  'Swan Song' means a writer's final work before retirement/death.\nFact:\n  'The Tempest' (featuring Prospero, Miranda, Ariel, and Caliban) is Shakespeare's swan song."
+        },
+        {
+          "q": "Who is regarded as the `Father of English Poetry` and author of `The Canterbury Tales`?",
+          "options": [
+            "Edmund Spenser",
+            "Geoffrey Chaucer",
+            "John Milton",
+            "Christopher Marlowe"
+          ],
+          "ans": 1,
+          "examTag": "34th & 44th BCS",
+          "exp": "Literary Title:\n  Geoffrey Chaucer (Middle English Period) is known as the Father of English Poetry and the Morning Star of the Renaissance."
+        },
+        {
+          "q": "Who wrote the landmark modernist poem `The Waste Land` (1922) and won the Nobel Prize in 1948?",
+          "options": [
+            "W.B. Yeats",
+            "T.S. Eliot",
+            "Robert Frost",
+            "W.H. Auden"
+          ],
+          "ans": 1,
+          "examTag": "38th & 43rd BCS",
+          "exp": "Fact:\n  T.S. Eliot wrote 'The Waste Land' (1922, opening with 'April is the cruellest month') and received the Nobel Prize in Literature in 1948."
+        },
+        {
+          "q": "The poetic form consisting of unrhymed lines in iambic pentameter (used by Marlowe, Shakespeare & Milton) is called:",
+          "options": [
+            "Free Verse",
+            "Blank Verse",
+            "Heroic Couplet",
+            "Ballad"
+          ],
+          "ans": 1,
+          "examTag": "37th & 45th BCS",
+          "exp": "Distinction:\n  Blank Verse = Unrhymed iambic pentameter (has regular meter, no rhyme).\n  Free Verse = Neither regular meter nor rhyme."
+        },
+        {
+          "q": "Who is the author of `A Passage to India`?",
+          "options": [
+            "Rudyard Kipling",
+            "E.M. Forster",
+            "Nirad C. Chaudhuri",
+            "George Orwell"
+          ],
+          "ans": 1,
+          "examTag": "36th & 42nd BCS",
+          "exp": "Distinction:\n  'A Passage to India' (1924) → E.M. Forster.\n  'A Passage to England' (1959) → Nirad C. Chaudhuri."
+        },
+        {
+          "q": "Which Victorian poet is famous for perfecting the `Dramatic Monologue` (e.g., `My Last Duchess`)?",
+          "options": [
+            "Alfred Tennyson",
+            "Robert Browning",
+            "Matthew Arnold",
+            "Thomas Hardy"
+          ],
+          "ans": 1,
+          "examTag": "35th & 44th BCS",
+          "exp": "Fact:\n  Robert Browning is the undisputed master of the Dramatic Monologue ('My Last Duchess', 'Andrea del Sarto', 'The Patriot')."
+        }
+      ],
+      "written": [
+        {
+          "title": "BCS English Written — Contextual Translation Practice (Editorial EN → BN)",
+          "question": "Translate into fluent Bangla:\n'Education is not merely the acquisition of degrees; it is the cultivation of critical thinking, ethical responsibility, and lifelong adaptability. A nation that invests in quality teachers and scientific research builds the strongest foundation for shared prosperity.'",
+          "solution": "Model Bangla Translation:\nশিক্ষা কেবল সনদ বা ডিগ্রি অর্জন নয়; এটি হলো সূক্ষ্ম বিশ্লেষণী চিন্তাশক্তি, নৈতিক দায়বদ্ধতা এবং আজীবন পরিবর্তনের সাথে খাপ খাইয়ে নেওয়ার সক্ষমতার বিকাশ সাধন। যে জাতি মানসম্মত শিক্ষক এবং বিজ্ঞানভিত্তিক গবেষণায় বিনিয়োগ করে, সে জাতিই সম্মিলিত সমৃদ্ধির সবচেয়ে মজবুত ভিত্তি গড়ে তোলে।\n\nKey Translation Choices:\n• acquisition of degrees → সনদ বা ডিগ্রি অর্জন\n• cultivation of critical thinking → সূক্ষ্ম বিশ্লেষণী চিন্তাশক্তির বিকাশ সাধন\n• shared prosperity → সম্মিলিত সমৃদ্ধি"
+        },
+        {
+          "title": "BCS Viva & Literature Note — Romanticism vs Victorian Realism",
+          "question": "Summarize the 3 main differences between the Romantic Period (1798–1832) and the Victorian Period (1832–1901) in English literature.",
+          "solution": "1. Core Focus (Nature & Emotion vs Society & Reform):\n   Romantic writers (Wordsworth, Keats, Shelley) idealized nature, personal imagination, and emotional liberty. Victorian writers (Dickens, Tennyson, Browning) focused on urban industrialization, poverty, class conflict, and social morality.\n\n2. Dominant Literary Genre (Poetry vs Novel):\n   Lyric poetry was the supreme genre of the Romantic Age. During the Victorian Age, the realistic social novel (Dickens, Bronte sisters, Hardy) rose to dominance.\n\n3. Attitude Toward Science & Faith:\n   Romantics distrusted cold rationalism and mechanization. Victorians wrestled deeply with the conflict between religious faith and modern science—especially after Charles Darwin's 'On the Origin of Species' (1859)."
+        },
+        {
+          "title": "BCS & Bank Written — Identifying & Explaining Literary Devices",
+          "question": "Explain with one original example each: (a) Metaphor, (b) Irony, (c) Euphemism.",
+          "solution": "(a) Metaphor:\n    Definition: An implicit comparison between two dissimilar things without using 'like' or 'as'.\n    Example: 'Time is a thief that silently steals our youth.'\n\n(b) Irony:\n    Definition: A contrast between appearance and reality, or between what is expected and what actually happens.\n    Example: 'A fire station burned down while the firefighters were attending a fire-safety seminar.'\n\n(c) Euphemism:\n    Definition: Substituting a mild, indirect expression for one considered harsh, unpleasant, or blunt.\n    Example: Using 'passed away' instead of 'died', or 'downsizing staff' instead of 'firing workers'."
+        }
+      ]
+    }
+  ]
+}

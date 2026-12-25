@@ -1,0 +1,377 @@
+{
+  "id": "it-dbms",
+  "name": "DBMS & SQL Queries",
+  "group": "IT & CSE",
+  "textbookRef": "Database System Concepts (Silberschatz) • Elmasri & Navathe",
+  "examWeight": "BB AP & Combined Bank Officer (IT): 20–25% (SQL Written Guaranteed!)",
+  "topics": [
+    {
+      "id": "dbms-sql-norm",
+      "title": "1. DBMS, ER Model, SQL Queries (Joins & Subqueries), Normalization (1NF–BCNF), ACID & Indexing",
+      "textbook": "Silberschatz Ch. 1–3, 7, 14–16",
+      "basicsBn": "Bank IT (BB AP, Combined Bank Officer IT) ও BUET CSE Govt IT লিখিত পরীক্ষায় SQL Query এবং Normalization প্রায় ১০০% নিশ্চিত আসে। SQL-এর মূল লজিক্যাল এক্সিকিউশন ক্রম হলো `FROM → JOIN → WHERE → GROUP BY → HAVING → SELECT → ORDER BY`। ডেটাবেজে ডেটা ডুপ্লিকেসি (Redundancy) এবং Insertion, Deletion ও Update Anomaly দূর করতে Normalization (1NF → 2NF → 3NF → BCNF) করা হয়। ব্যাংকিং সিস্টেমের কোর ট্রানজ্যাকশন (যেমন এক অ্যাকাউন্ট থেকে অন্য অ্যাকাউন্টে টাকা ট্রান্সফার) নিরাপদ রাখতে ACID প্রপার্টি, Concurrency Control (2PL ও Conflict Serializability) এবং দ্রুত ডেটা সার্চের জন্য B+ Tree Indexing অপরিহার্য।",
+      "sections": [
+        {
+          "heading": "DBMS Architecture, Keys & ER-to-Relational Mapping",
+          "body": "Silberschatz-এর প্রথম অধ্যায়ে DBMS-এর 3-Schema Architecture (External View, Conceptual/Logical, Internal/Physical) ডেটা ইনডিপেন্ডেন্স নিশ্চিত করে। রিলেশনাল মডেলে প্রতিটি টেবিল (Relation)-এর রৌ (Tuple) ইউনিকভাবে শনাক্ত করতে Keys ব্যবহৃত হয়।",
+          "bullets": [
+            "Super Key vs Candidate Key vs Primary Key: কোনো টেবিলের রৌ ইউনিকভাবে শনাক্তকারী যেকোনো অ্যাট্রিবিউট সেট হলো Super Key। Minimal Super Key-কে Candidate Key বলে। Candidate Key-গুলোর মধ্য থেকে ডেটাবেজ ডিজাইনার যেটি বেছে নেন সেটি Primary Key (NULL হতে পারে না, টেবিলে ১টিই থাকে); বাকিগুলো Alternate Key।",
+            "Foreign Key & Referential Integrity: এক টেবিলের অ্যাট্রিবিউট অন্য টেবিলের Primary/Unique Key-কে নির্দেশ করে (যেমন `Employee.dept_id → Department.dept_id`)। এটি অনাথ (orphan) রেকর্ড ঠেকায় (`ON DELETE CASCADE` বা `RESTRICT`)।",
+            "ER Model Cardinality & Mapping: `1:1` ও `1:N` সম্পর্কে Foreign Key 'Many' পাশের টেবিলে বসে; `M:N` (Many-to-Many) সম্পর্কের জন্য অবশ্যই একটি নতুন Junction/Bridge টেবিল বানাতে হয় (যার Composite PK দুটি টেবিলের FK-এর সমন্বয়ে গঠিত)।",
+            "Weak Entity: যার নিজস্ব Primary Key নেই এবং অস্তিত্বের জন্য Strong/Owner Entity-র ওপর নির্ভরশীল (যেমন Employee-এর Dependent) — ER ডায়াগ্রামে Double Rectangle দিয়ে দেখানো হয়।"
+          ]
+        },
+        {
+          "heading": "SQL Queries — Joins, Aggregation, Subqueries & Views",
+          "body": "ব্যাংক ও বিআইবিএম (BIBM) পরীক্ষায় রিয়েল-ওয়ার্ল্ড ব্যাংকিং স্কিমা (Account, Customer, Branch, Loan, Employee, Department) দিয়ে ৩–৪টি SQL কুয়েরি লিখতে দেওয়া হয়।",
+          "bullets": [
+            "SQL Join Types: `INNER JOIN` (শুধু ম্যাচ করা রৌ), `LEFT OUTER JOIN` (বাম টেবিলের সব রৌ + ডানের ম্যাচ, না মিললে NULL), `RIGHT OUTER JOIN` (ডানের সব রৌ), `FULL OUTER JOIN` (উভয়ের সব রৌ), `SELF JOIN` (একই টেবিলের নিজের সাথে জয়েন, যেমন Employee ও তার Manager বের করা), `CROSS JOIN` (Cartesian Product `m × n` রৌ)।",
+            "WHERE vs HAVING: `WHERE` অ্যাগ্রিগেশনের আগে আলাদা রৌ ফিল্টার করে (এতে `SUM/AVG/COUNT` লেখা যায় না); `HAVING` `GROUP BY`-এর পর গ্রুপগুলোকে ফিল্টার করে (যেমন `HAVING AVG(salary) > 50000`)।",
+            "Aggregate & NULL Rule: `COUNT(*)` NULL সহ সব রৌ গোনে, কিন্তু `COUNT(column)`, `SUM()`, `AVG()` NULL মানগুলো উপেক্ষা করে! আর NULL চেক করতে `= NULL` নয়, `IS NULL` / `IS NOT NULL` লিখতে হয়।",
+            "Subquery & View: একটি কুয়েরির ভেতরে আরেকটি কুয়েরি হলো Subquery। Correlated Subquery বাইরের প্রতিটি রৌ-এর জন্য আলাদাভাবে রান হয় (যেমন `WHERE salary > (SELECT AVG(salary) FROM Emp e2 WHERE e2.dept_id = e1.dept_id)`)। `VIEW` হলো একটি ভার্চুয়াল টেবিল যা সংরক্ষিত SQL কুয়েরি থেকে তৈরি হয়।"
+          ]
+        },
+        {
+          "heading": "Database Normalization Step-by-Step (1NF → 2NF → 3NF → BCNF)",
+          "body": "অসংগঠিত (Unnormalized) টেবিলে একই তথ্য বারবার থাকায় ৩ ধরনের Anomaly হয়: Insertion (অন্য ডেটা ছাড়া নতুন তথ্য ঢোকানো যায় না), Update (এক জায়গায় বদলালে বাকি জায়গায় অসঙ্গতি), এবং Deletion (এক তথ্য মুছতে গিয়ে অন্য জরুরি তথ্যও মুছে যায়)। Normalization ধাপে ধাপে Functional Dependency (`X → Y`) বিশ্লেষণ করে এগুলো দূর করে।",
+          "bullets": [
+            "1NF (First Normal Form): প্রতিটি সেলে কেবল Atomic (একক, অবিভাজ্য) মান থাকবে — কোনো Multi-valued অ্যাট্রিবিউট বা Repeating Group থাকবে না।",
+            "2NF (Second Normal Form): 1NF হতে হবে + কোনো **Partial Dependency** থাকবে না। অর্থাৎ Composite Primary Key-এর কোনো একটি অংশের ওপর কোনো Non-Prime অ্যাট্রিবিউট নির্ভর করতে পারবে না। (সিঙ্গেল-কলাম PK হলে টেবিল স্বয়ংক্রিয়ভাবে 2NF-এ থাকে!)।",
+            "3NF (Third Normal Form): 2NF হতে হবে + কোনো **Transitive Dependency** থাকবে না (`PK → A → B`, যেখানে `A` ও `B` উভয়ই Non-Prime, যেমন `emp_id → dept_id → dept_name`)।",
+            "BCNF (Boyce-Codd Normal Form): 3NF-এর কঠোরতম রূপ — প্রতিটি নন-ট্রিভিয়াল Functional Dependency `X → Y`-এর বাম পাশ (`X`, Determinant) অবশ্যই একটি **Super Key** হতে হবে। BCNF সর্বদা Lossless-Join হয়, তবে কখনো কখনো Dependency Preservation হারায় (3NF উভয়ই রক্ষা করে)।"
+          ]
+        },
+        {
+          "heading": "Transactions, ACID, Concurrency Control & Conflict Serializability",
+          "body": "ব্যাংকে প্রতি সেকেন্ডে হাজার হাজার ট্রানজ্যাকশন একসাথে (Concurrently) চলে। এগুলো যেন ডেটাবেজ নষ্ট না করে সেজন্য ACID ও Concurrency Control ব্যবহৃত হয়।",
+          "bullets": [
+            "ACID Properties: Atomicity (হয় পুরোটা হবে নয়তো Rollback — Write-Ahead Logging দিয়ে নিশ্চিত), Consistency (একটি বৈধ অবস্থা থেকে আরেক বৈধ অবস্থায় যাওয়া), Isolation (একাধিক ট্রানজ্যাকশন একে অপরের মধ্যবর্তী ডেটা দেখবে না), Durability (COMMIT হলে ক্র্যাশ করলেও ডেটা স্থায়ী থাকে)।",
+            "Concurrency Anomalies: Dirty Read (Uncommitted ডেটা পড়া), Non-Repeatable Read (একই ট্রানজ্যাকশনে দুবার পড়ে ভিন্ন মান পাওয়া), Phantom Read (রেঞ্জ কুয়েরিতে নতুন রৌ উদয় হওয়া)।",
+            "Conflict Serializability: দুটি অপারেশন কনফ্লিক্ট করে যদি তারা (১) ভিন্ন ট্রানজ্যাকশনের হয়, (২) একই ডেটা আইটেমে কাজ করে, এবং (৩) অন্তত একটি Write হয় (`R-W`, `W-R`, `W-W`)। Precedence Graph এঁকে কোনো **Cycle না থাকলে** শিডিউলটি Conflict Serializable!",
+            "Two-Phase Locking (2PL): Growing Phase (শুধু লক নেওয়া যায়) এবং Shrinking Phase (শুধু লক ছাড়া যায়)। Strict 2PL সব এক্সক্লুসিভ লক `COMMIT/ABORT` পর্যন্ত ধরে রাখে — এটি Cascading Rollback ঠেকায় এবং Conflict Serializability নিশ্চিত করে (তবে Deadlock হতে পারে)।"
+          ]
+        },
+        {
+          "heading": "Indexing — B-Tree vs B+ Tree & Clustered Index",
+          "body": "কোটি কোটি রৌ-এর টেবিলে Full Table Scan (`O(n)`) না করে `O(log n)` ডিস্ক অ্যাক্সেসে ডেটা খুঁজতে Indexing ব্যবহৃত হয়।",
+          "bullets": [
+            "Clustered vs Non-Clustered Index: Clustered Index টেবিলের আসল ফিজিক্যাল রৌ-গুলোকে সাজিয়ে রাখে — তাই একটি টেবিলে সর্বোচ্চ **১টি** Clustered Index (সাধারণত Primary Key) থাকতে পারে। Non-Clustered Index আলাদা লুকআপ স্ট্রাকচার তৈরি করে — একটি টেবিলে একাধিক থাকতে পারে।",
+            "B+ Tree (DBMS-এর মানদণ্ড): B+ Tree-তে সব ডেটা পয়েন্টার কেবল **Leaf Node**-এ থাকে এবং সব Leaf Node একটি Doubly Linked List দিয়ে যুক্ত থাকে। ফলে Range Query (`BETWEEN`, `>`, `<`) এবং `ORDER BY` অত্যন্ত দ্রুত হয়।",
+            "B-Tree vs B+ Tree: B-Tree-তে ইন্টারনাল নোডেও ডেটা পয়েন্টার থাকে, তাই B+ Tree-এর ইন্টারনাল নোডে বেশি কী (Higher Fan-out) ধরে এবং ট্রির উচ্চতা কম হয় → কম Disk I/O লাগে!"
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "title": "SQL Command Categories & DELETE vs TRUNCATE vs DROP",
+          "headers": [
+            "Category / Command",
+            "Type",
+            "WHERE Clause?",
+            "Rollback?",
+            "Key Action"
+          ],
+          "rows": [
+            [
+              "DDL (CREATE, ALTER, DROP, TRUNCATE)",
+              "Schema Definition",
+              "No",
+              "Auto-committed (generally No)",
+              "Defines or modifies table structure"
+            ],
+            [
+              "DML (SELECT, INSERT, UPDATE, DELETE)",
+              "Data Manipulation",
+              "Yes",
+              "Yes (via TCL ROLLBACK)",
+              "Reads or modifies table rows"
+            ],
+            [
+              "DCL (GRANT, REVOKE)",
+              "Access Control",
+              "No",
+              "Auto-committed",
+              "Manages user privileges & permissions"
+            ],
+            [
+              "TCL (COMMIT, ROLLBACK, SAVEPOINT)",
+              "Transaction Control",
+              "No",
+              "Controls rollback itself",
+              "Saves or undoes DML transactions"
+            ],
+            [
+              "DELETE",
+              "DML",
+              "Yes (row-by-row)",
+              "Yes",
+              "Removes matching rows; fires triggers; slower"
+            ],
+            [
+              "TRUNCATE",
+              "DDL",
+              "No (all rows)",
+              "No (in most RDBMS)",
+              "Deallocates pages fast; resets identity/auto-increment"
+            ],
+            [
+              "DROP",
+              "DDL",
+              "No",
+              "No",
+              "Deletes all data AND destroys table schema completely"
+            ]
+          ]
+        },
+        {
+          "title": "Normalization Forms (1NF to BCNF) Quick Reference",
+          "headers": [
+            "Normal Form",
+            "Core Rule",
+            "Eliminates",
+            "Typical Violation Example"
+          ],
+          "rows": [
+            [
+              "1NF",
+              "Atomic (indivisible) cell values only",
+              "Multi-valued attributes & repeating groups",
+              "`Phone = '01711, 01819'` in one cell"
+            ],
+            [
+              "2NF",
+              "1NF + Every non-prime attr fully depends on whole PK",
+              "Partial Dependency (on composite key)",
+              "PK `(StudentID, CourseID)` → `StudentName` depends only on `StudentID`"
+            ],
+            [
+              "3NF",
+              "2NF + No non-prime attr depends on another non-prime attr",
+              "Transitive Dependency (`A → B → C`)",
+              "`EmpID → DeptID → DeptLocation`"
+            ],
+            [
+              "BCNF",
+              "3NF + For every non-trivial FD `X → Y`, `X` is a Super Key",
+              "Anomalies from overlapping candidate keys",
+              "Non-superkey attribute determining part of a candidate key"
+            ]
+          ]
+        }
+      ],
+      "formulas": [
+        {
+          "name": "SQL Logical Execution Order",
+          "eq": "1. FROM / JOIN → 2. WHERE → 3. GROUP BY → 4. HAVING\n→ 5. SELECT → 6. DISTINCT → 7. ORDER BY → 8. LIMIT"
+        },
+        {
+          "name": "2nd Highest Salary (Classic Bank IT)",
+          "eq": "SELECT MAX(salary) FROM Employee\nWHERE salary < (SELECT MAX(salary) FROM Employee);"
+        },
+        {
+          "name": "Nth Highest Salary (General / Window)",
+          "eq": "SELECT DISTINCT salary FROM Employee\nORDER BY salary DESC LIMIT 1 OFFSET (N-1);\n/* Or using DENSE_RANK() OVER (ORDER BY salary DESC) = N */"
+        },
+        {
+          "name": "Normalization Ladder",
+          "eq": "1NF: Atomic values\n2NF: 1NF + No Partial Dependency\n3NF: 2NF + No Transitive Dependency\nBCNF: Every determinant X (in X → Y) is a Super Key"
+        },
+        {
+          "name": "ACID Transaction Properties",
+          "eq": "A = Atomicity (All or Nothing)\nC = Consistency (Preserves DB invariants)\nI = Isolation (Concurrent tx act serially)\nD = Durability (Committed changes survive crash)"
+        },
+        {
+          "name": "Conflict Pair Rule (Serializability)",
+          "eq": "Two ops conflict iff: Different Tx + Same Data Item + ≥1 Write\nPrecedence Graph has NO Cycle ⇔ Conflict Serializable!"
+        },
+        {
+          "name": "Relational Algebra Core Operators",
+          "eq": "σ (Selection = rows/WHERE) | π (Projection = columns/SELECT)\n⋈ (Natural Join) | × (Cartesian Product) | ∪ (Union) | − (Difference)"
+        }
+      ],
+      "workedExamples": [
+        {
+          "title": "Step-by-Step Normalization from Unnormalized Table to 3NF",
+          "problem": "Normalize the following unnormalized relation into 1NF, 2NF, and 3NF:\n  Enrollment(StudentID, StudentName, DeptID, DeptName, Courses[{CourseID, CourseTitle, Grade}])",
+          "steps": "Step 1 — Convert to 1NF (Remove Repeating Group `Courses`):\n  Flatten multi-valued cells so every cell holds a single atomic value.\n  Composite Primary Key = (StudentID, CourseID)\n  R_1NF(StudentID, CourseID, StudentName, DeptID, DeptName, CourseTitle, Grade)\n\nStep 2 — Convert to 2NF (Eliminate Partial Dependencies on Composite PK):\n  Identify Partial Dependencies:\n    - StudentID → StudentName, DeptID, DeptName  (depends ONLY on StudentID!)\n    - CourseID  → CourseTitle                    (depends ONLY on CourseID!)\n    - (StudentID, CourseID) → Grade              (Full dependency!)\n  Decompose into 3 tables:\n    - Student(StudentID [PK], StudentName, DeptID, DeptName)\n    - Course(CourseID [PK], CourseTitle)\n    - Enrollment(StudentID [FK], CourseID [FK], Grade)  [PK: (StudentID, CourseID)]\n\nStep 3 — Convert to 3NF (Eliminate Transitive Dependency):\n  Look at `Student`: StudentID → DeptID → DeptName (Transitive Dependency!).\n  Decompose `Student` into `Student` and `Department`:\n    1. Department(DeptID [PK], DeptName)\n    2. Student(StudentID [PK], StudentName, DeptID [FK])\n    3. Course(CourseID [PK], CourseTitle)\n    4. Enrollment(StudentID [FK], CourseID [FK], Grade)  [PK: (StudentID, CourseID)]\n\nResult: All 4 tables are in 3NF (and BCNF), lossless, and free of anomalies!"
+        },
+        {
+          "title": "SQL JOIN + GROUP BY + HAVING Execution Trace on Sample Data",
+          "problem": "Given:\n  Dept: (1, 'IT'), (2, 'HR'), (3, 'Audit')\n  Emp:  (101, 'A', 1, 60000), (102, 'B', 1, 80000), (103, 'C', 2, 40000)\nTrace: `SELECT d.dept_name, COUNT(e.emp_id) AS emp_cnt, COALESCE(AVG(e.salary), 0) AS avg_sal FROM Dept d LEFT JOIN Emp e ON d.dept_id = e.dept_id GROUP BY d.dept_id, d.dept_name ORDER BY avg_sal DESC;`",
+          "steps": "Step 1 — FROM & LEFT JOIN (`Dept d LEFT JOIN Emp e`):\n  Matches all Dept rows, keeping Audit even with no employees:\n    (1, 'IT',    101, 'A', 60000)\n    (1, 'IT',    102, 'B', 80000)\n    (2, 'HR',    103, 'C', 40000)\n    (3, 'Audit', NULL, NULL, NULL)\n\nStep 2 — GROUP BY (d.dept_id, d.dept_name):\n  Group 'IT':    emp_ids = {101, 102}, salaries = {60000, 80000}\n  Group 'HR':    emp_ids = {103},      salaries = {40000}\n  Group 'Audit': emp_ids = {NULL},     salaries = {NULL}\n\nStep 3 — Aggregate Evaluation:\n  Note: COUNT(e.emp_id) ignores NULL! (COUNT(*) would wrongly give 1 for Audit!)\n    'IT':    emp_cnt = 2, avg_sal = (60000 + 80000)/2 = 70000\n    'HR':    emp_cnt = 1, avg_sal = 40000\n    'Audit': emp_cnt = 0, avg_sal = COALESCE(NULL, 0) = 0\n\nStep 4 — ORDER BY avg_sal DESC:\n  1. IT    | 2 | 70000\n  2. HR    | 1 | 40000\n  3. Audit | 0 | 0"
+        }
+      ],
+      "setterTraps": [
+        "BUET / BIBM Trap #1 (DELETE vs TRUNCATE vs DROP): DELETE হলো DML (WHERE ক্লজ দেওয়া যায়, Rollback করা যায়); TRUNCATE হলো DDL (পুরো টেবিলের সব রৌ দ্রুত মুছে দেয়, WHERE দেওয়া যায় না); DROP টেবিলের স্ট্রাকচারসহ পুরোটা মুছে দেয়!",
+        "Bank IT Trap #2 (2nd Highest Salary SQL): ব্যাংক IT পরীক্ষায় '2nd highest salary' প্রায় প্রতি বছর আসে — `SELECT MAX(salary) FROM emp WHERE salary < (SELECT MAX(salary) FROM emp);` ডুপ্লিকেট সর্বোচ্চ বেতন থাকলেও নিখুঁত কাজ করে!",
+        "DBMS Trap #3 (Primary Key vs Unique Key): টেবিলে Primary Key মাত্র ১টি থাকে এবং NULL হতে পারে না; Unique Key একাধিক থাকতে পারে এবং সাধারণত NULL অনুমোদন করে।",
+        "SQL Trap #4 (`COUNT(*)` vs `COUNT(col)` with LEFT JOIN): `LEFT JOIN`-এর পর যে ডিপার্টমেন্টে কোনো কর্মী নেই, সেখানে `COUNT(*)` দিলে `1` দেখাবে (NULL রৌ গুনে!), তাই সঠিক সংখ্যা `0` পেতে অবশ্যই `COUNT(e.emp_id)` ব্যবহার করতে হবে!",
+        "Normalization Trap #5 (2NF on Single-Attribute PK): কোনো 1NF টেবিলের Primary Key যদি মাত্র একটি কলাম হয়, তবে সেখানে Partial Dependency-র সুযোগই নেই — তাই সেটি স্বয়ংক্রিয়ভাবে 2NF-এ থাকে!"
+      ],
+      "uncommonFramework": "যেকোনো SQL Written প্রশ্ন সমাধানের ৫-ধাপ ফ্রেমওয়ার্ক:\n১) আগে প্রতিটি টেবিলের Primary Key ও Foreign Key আন্ডারলাইন করুন।\n২) দুটি টেবিলের তথ্য লাগলে `INNER JOIN` (শুধু ম্যাচ) না কি `LEFT JOIN` ('যাদের কোনো রেকর্ড নেই তাদেরসহ') তা ঠিক করুন।\n৩) 'প্রতিটি ডিপার্টমেন্ট/ব্রাঞ্চের মোট বা গড়' চাইলে `GROUP BY` দিন।\n৪) সাধারণ শর্ত `WHERE`-এ এবং অ্যাগ্রিগেটের শর্ত (`SUM/COUNT/AVG > X`) অবশ্যই `HAVING`-এ দিন।\n৫) 'সর্বোচ্চ/গড়ের চেয়ে বেশি' চাইলে একটি পরিষ্কার Subquery ব্যবহার করুন!",
+      "mcqs": [
+        {
+          "q": "Which SQL query correctly returns the SECOND highest salary from table `Employee(id, name, salary)` even when duplicates exist?",
+          "options": [
+            "SELECT MAX(salary) FROM Employee;",
+            "SELECT MAX(salary) FROM Employee WHERE salary < (SELECT MAX(salary) FROM Employee);",
+            "SELECT MIN(salary) FROM Employee;",
+            "SELECT salary FROM Employee GROUP BY salary;"
+          ],
+          "ans": 1,
+          "examTag": "BB AP / Combined Bank IT",
+          "exp": "The inner subquery finds the maximum salary, and the outer query finds the maximum salary strictly less than that — guaranteed to be the 2nd highest even if multiple employees share the top salary."
+        },
+        {
+          "q": "Which SQL command is a DDL command that removes all rows from a table without logging individual row deletions and cannot use a WHERE clause?",
+          "options": [
+            "DELETE",
+            "TRUNCATE",
+            "REMOVE",
+            "ROLLBACK"
+          ],
+          "ans": 1,
+          "examTag": "BIBM / BUET CSE",
+          "exp": "TRUNCATE is a DDL command that deallocates data pages quickly without a WHERE clause. DELETE is DML and supports WHERE."
+        },
+        {
+          "q": "A relation in 2NF with NO transitive dependency between non-key attributes is guaranteed to be in:",
+          "options": [
+            "1NF",
+            "2NF only",
+            "3NF",
+            "4NF"
+          ],
+          "ans": 2,
+          "examTag": "BB AP / BCS ICT",
+          "exp": "Definition of 3NF: Relation is in 2NF AND no non-prime attribute is transitively dependent on any candidate key."
+        },
+        {
+          "q": "In database transactions, ensuring that a fund transfer either completes BOTH debit and credit or rolls back completely represents which ACID property?",
+          "options": [
+            "Atomicity",
+            "Consistency",
+            "Isolation",
+            "Durability"
+          ],
+          "ans": 0,
+          "examTag": "Bank Officer IT / BB AP",
+          "exp": "Atomicity enforces the 'all-or-nothing' rule: if credit fails after debit, the entire transaction is rolled back."
+        },
+        {
+          "q": "Which JOIN returns ALL rows from the left table and matched rows from the right table (filling NULL where no match exists)?",
+          "options": [
+            "INNER JOIN",
+            "LEFT OUTER JOIN",
+            "RIGHT OUTER JOIN",
+            "CROSS JOIN"
+          ],
+          "ans": 1,
+          "examTag": "Bank IT / BIBM",
+          "exp": "LEFT OUTER JOIN preserves every record from the left table regardless of whether a matching record exists in the right table."
+        },
+        {
+          "q": "In SQL, which statement comparing `WHERE` and `HAVING` is TRUE?",
+          "options": [
+            "WHERE filters groups; HAVING filters rows",
+            "WHERE filters rows before GROUP BY; HAVING filters groups after GROUP BY",
+            "Both are identical",
+            "HAVING cannot use COUNT()"
+          ],
+          "ans": 1,
+          "examTag": "BUET CSE / BB AP",
+          "exp": "WHERE operates on raw rows before aggregation; HAVING operates on aggregated groups after GROUP BY."
+        },
+        {
+          "q": "Why do modern RDBMS engines prefer B+ Trees over standard B-Trees for database indexing?",
+          "options": [
+            "B+ Trees store data pointers in internal nodes",
+            "B+ Trees link all leaf nodes sequentially for fast range queries and have higher fan-out",
+            "B+ Trees do not require balancing",
+            "B+ Trees take O(n) search time"
+          ],
+          "ans": 1,
+          "examTag": "BUET CSE / BB AP",
+          "exp": "In B+ Trees, internal nodes store only keys (higher fan-out → lower height) and all leaf nodes are linked in a doubly linked list, making range queries (`BETWEEN`, `>`) extremely fast."
+        },
+        {
+          "q": "Reading uncommitted data written by another concurrent transaction that later rolls back is called:",
+          "options": [
+            "Phantom Read",
+            "Dirty Read",
+            "Lost Update",
+            "Deadlock"
+          ],
+          "ans": 1,
+          "examTag": "Bank IT / Silberschatz",
+          "exp": "A Dirty Read occurs when T2 reads a value modified by T1 before T1 commits; if T1 aborts, T2 has read invalid data. Prevented by `READ COMMITTED` isolation level or higher."
+        },
+        {
+          "q": "In a table `Orders(order_id, amount)` with 5 rows where 2 rows have `amount = NULL`, what do `COUNT(*)` and `COUNT(amount)` return respectively?",
+          "options": [
+            "5 and 5",
+            "5 and 3",
+            "3 and 3",
+            "3 and 5"
+          ],
+          "ans": 1,
+          "examTag": "BB AP / BIBM",
+          "exp": "`COUNT(*)` counts all rows including NULLs (5), whereas `COUNT(column)` counts only non-NULL values in that column (3)."
+        },
+        {
+          "q": "Given relation `R(A, B, C, D)` with functional dependencies `A → B`, `B → C`, `C → D`, what is the Candidate Key of `R`?",
+          "options": [
+            "A",
+            "AB",
+            "B",
+            "D"
+          ],
+          "ans": 0,
+          "examTag": "BUET CSE / BCC",
+          "exp": "Compute attribute closure of A: `A⁺ = {A, B, C, D}` = all attributes of R! Since A is a single attribute, it is minimal → Candidate Key = A."
+        },
+        {
+          "q": "What is the maximum number of Clustered Indexes a single database table can have?",
+          "options": [
+            "0",
+            "1",
+            "2",
+            "Unlimited"
+          ],
+          "ans": 1,
+          "examTag": "Combined Bank IT / Govt IT",
+          "exp": "A Clustered Index dictates the physical storage order of table rows on disk; rows can only be physically sorted in ONE order → maximum 1 per table."
+        },
+        {
+          "q": "A concurrent schedule is Conflict Serializable if and only if its Precedence (Serialization) Graph:",
+          "options": [
+            "Is a complete graph",
+            "Contains at least one cycle",
+            "Is acyclic (contains NO cycle)",
+            "Has only one node"
+          ],
+          "ans": 2,
+          "examTag": "BUET CSE / BB AP",
+          "exp": "An acyclic precedence graph admits a topological ordering, which gives an equivalent serial schedule."
+        }
+      ],
+      "written": [
+        {
+          "title": "BB AP / Combined Bank IT Classic Written — Multi-Table SQL Queries",
+          "question": "Given tables:\n  Department(dept_id, dept_name)\n  Employee(emp_id, emp_name, dept_id, salary)\nWrite SQL queries to:\n(a) Show each department name and its average salary for departments having average salary > 50,000.\n(b) Find employees earning more than the overall average salary.\n(c) List departments that currently have ZERO employees.",
+          "solution": "(a) Department-wise Average Salary > 50,000:\nSELECT d.dept_name, AVG(e.salary) AS avg_salary\nFROM Department d\nINNER JOIN Employee e ON d.dept_id = e.dept_id\nGROUP BY d.dept_id, d.dept_name\nHAVING AVG(e.salary) > 50000\nORDER BY avg_salary DESC;\n\n(b) Employees Earning Above Overall Average:\nSELECT emp_name, salary\nFROM Employee\nWHERE salary > (SELECT AVG(salary) FROM Employee);\n\n(c) Departments with ZERO Employees (LEFT JOIN + IS NULL):\nSELECT d.dept_name\nFROM Department d\nLEFT JOIN Employee e ON d.dept_id = e.dept_id\nWHERE e.emp_id IS NULL;"
+        },
+        {
+          "title": "BUET / Bank IT Written — Normalize Banking Invoice Schema to 3NF",
+          "question": "A bank stores loan records in a single table:\n  LoanRecord(LoanID, CustomerID, CustomerName, BranchID, BranchCity, Amount)\nFunctional Dependencies: `LoanID → CustomerID, BranchID, Amount`; `CustomerID → CustomerName`; `BranchID → BranchCity`.\nIdentify the normal form violations and decompose into 3NF.",
+          "solution": "Step 1 (Check 1NF & 2NF):\n  - Primary Key is single attribute `LoanID`.\n  - Assuming atomic values, it is in 1NF and automatically in 2NF (no composite key, so no partial dependency).\n\nStep 2 (Identify 3NF Violations — Transitive Dependencies):\n  1. LoanID → CustomerID → CustomerName  (Non-prime determines non-prime!)\n  2. LoanID → BranchID   → BranchCity    (Non-prime determines non-prime!)\n\nStep 3 (Decompose into 3NF):\n  1. Customer(CustomerID [PK], CustomerName)\n  2. Branch(BranchID [PK], BranchCity)\n  3. Loan(LoanID [PK], CustomerID [FK], BranchID [FK], Amount)\n\nVerification:\n  - Every non-key attribute depends solely on its table's Primary Key (No partial or transitive dependency).\n  - Lossless join preserved via `CustomerID` and `BranchID` foreign keys."
+        },
+        {
+          "title": "BUET CSE DBMS Written — Conflict Serializability Precedence Graph",
+          "question": "Check whether the following schedule S of transactions T1 and T2 is Conflict Serializable using a Precedence Graph:\n  S: R1(A), W1(A), R2(A), W2(A), R2(B), W1(B)",
+          "solution": "Step 1 — List All Conflicting Pairs (Different Tx, Same Item, ≥1 Write):\n  On Data Item A:\n    - R1(A) before W2(A) → Edge T1 → T2\n    - W1(A) before R2(A) → Edge T1 → T2\n    - W1(A) before W2(A) → Edge T1 → T2\n\n  On Data Item B:\n    - R2(B) before W1(B) → Edge T2 → T1\n\nStep 2 — Construct Precedence Graph:\n  Nodes: {T1, T2}\n  Edges: T1 → T2  AND  T2 → T1\n\nStep 3 — Cycle Detection:\n  There is a directed cycle: T1 → T2 → T1.\n\nConclusion:\n  Schedule S is NOT Conflict Serializable.\n  (Note: If W1(B) occurred before R2(B), only edge T1 → T2 would exist, making it Conflict Serializable with equivalent serial order T1 → T2.)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,385 @@
+{
+  "id": "bcs-ict",
+  "name": "কম্পিউটার ও তথ্যপ্রযুক্তি (BCS ICT — ১৫)",
+  "group": "BCS Subjects",
+  "textbookRef": "NCTB তথ্য ও যোগাযোগ প্রযুক্তি (৯ম–১০ম) • উচ্চ মাধ্যমিক ICT (প্রকৌশলী মুজিবুর রহমান)",
+  "examWeight": "BCS Preli: ১৫ (কম্পিউটার ১০ + তথ্যপ্রযুক্তি ৫) • Written: ৪০ • 11th–17th Computer Operator",
+  "topics": [
+    {
+      "id": "applied-ict-office-digital",
+      "title": "3. Applied ICT, Number Systems, Digital Logic, HTML & MS Office Practical (BCS 15 Marks & 11th–17th Grade)",
+      "textbook": "NCTB HSC ICT (Ch. 1–6) • Digital Design (M. Morris Mano)",
+      "basicsBn": "বিসিএস প্রিলিমিনারি (১৫ নম্বর), ব্যাংক প্রিলি কম্পিউটার এবং ১১তম–১৭তম গ্রেডের কম্পিউটার অপারেটর/অফিস সহকারী পরীক্ষায় এই অধ্যায়টি সবচেয়ে বেশি নম্বর নিশ্চিত করে! এখানে কম্পিউটার আর্কিটেকচার (Von Neumann, CPU, Cache/RAM/ROM, System Bus), সংখ্যা পদ্ধতি ও ২-এর পরিপূরক (Binary/Octal/Hex/2's Complement), বুলিয়ান অ্যালজেবরা ও ডিজিটাল লজিক গেট (Universal Gates NAND/NOR, De Morgan's Laws, Half/Full Adder), বেসিক HTML ট্যাগ, এবং MS Word, Excel ও PowerPoint-এর ব্যবহারিক শর্টকাট ও ফর্মুলা (`$A$1`, `IF`, `VLOOKUP`, `COUNTIF`) থেকে সরাসরি প্রশ্ন আসে।",
+      "sections": [
+        {
+          "heading": "Computer Architecture, CPU Components & Memory Hierarchy",
+          "body": "আধুনিক ডিজিটাল কম্পিউটার জন ভন নিউম্যান (John von Neumann, 1945) প্রদত্ত Stored-Program Architecture-এর ওপর প্রতিষ্ঠিত, যেখানে ডেটা ও প্রোগ্রাম উভয়ই একই মেমোরিতে থাকে।",
+          "bullets": [
+            "CPU-র ৩টি অংশ: ALU (Arithmetic Logic Unit — গাণিতিক ও লজিক্যাল কাজ), CU (Control Unit — নির্দেশ ডিকোড ও নিয়ন্ত্রণ), এবং Registers (CPU-র ভেতরে দ্রুততম অস্থায়ী মেমোরি যেমন PC, IR, MAR, MDR, Accumulator)।",
+            "System Bus-এর ৩ ধরন: Address Bus (Unidirectional — CPU থেকে মেমোরি/I/O-তে ঠিকানা পাঠায়), Data Bus (Bidirectional — ডেটা আদান-প্রদান করে), Control Bus (Read/Write/Clock/Interrupt সিগন্যাল)।",
+            "Primary vs Secondary Memory: RAM (Volatile — বিদ্যুৎ গেলে মুছে যায়; DRAM মেইন মেমোরি, SRAM ক্যাশ), ROM/BIOS/UEFI (Non-Volatile — বুট লোডার স্টোর করে; PROM, EPROM, EEPROM/Flash), Secondary (SSD = Flash-ভিত্তিক দ্রুত, HDD = ম্যাগনেটিক প্লেটার)।"
+          ]
+        },
+        {
+          "heading": "Number Systems, 2's Complement & Character Encoding (ASCII vs Unicode)",
+          "body": "কম্পিউটার কেবল বাইনারি (0 ও 1) বোঝে। মানুষের কাজের সুবিধার জন্য Octal (Base-8, প্রতি ডিজিট ৩ বিট) এবং Hexadecimal (Base-16, প্রতি ডিজিট ৪ বিট — `0–9, A–F`) ব্যবহৃত হয়।",
+          "bullets": [
+            "Base Conversion শর্টকাট: Binary ↔ Octal-এ ৩ বিট করে এবং Binary ↔ Hex-এ ৪ বিট করে গ্রুপ করুন (যেমন `1101 1010₂ = DA₁₆`)। Decimal → Binary করতে ২ দিয়ে ভাগ করে ভাগশেষ নিচ থেকে উপরে লিখুন।",
+            "2's Complement (ঋণাত্মক সংখ্যা ও বিয়োগ): কোনো বাইনারি সংখ্যার সব বিট উল্টে দিলে **1's Complement**, তার সাথে `+1` যোগ করলে **2's Complement**। আধুনিক কম্পিউটারে বিয়োগ `A - B` করা হয় `A + (2's Complement of B)` যোগ করে! n-বিট 2's Complement রেঞ্জ = `-2^(n-1)` থেকে `+2^(n-1) - 1` (8-বিটে `-128` থেকে `+127`)।",
+            "BCD vs ASCII vs Unicode: BCD প্রতিটি দশমিক অঙ্ককে ৪ বিটে লেখে (যেমন `25 = 0010 0101`). ASCII = ৭ বিট (১২৮টি অক্ষর; Extended ASCII ৮ বিট = ২৫৬টি, কেবল ইংরেজি)। বাংলাসহ বিশ্বের সব ভাষা সাপোর্ট করে **Unicode** (UTF-8 ভ্যারিয়েবল 1–4 বাইট, UTF-16)!"
+          ]
+        },
+        {
+          "heading": "Boolean Algebra, Digital Logic Gates & Combinational Circuits",
+          "body": "NCTB HSC ICT অধ্যায় ৩ এবং BUET/BCS পরীক্ষায় লজিক গেট ও De Morgan's Law থেকে নিশ্চিত ১–২টি প্রশ্ন থাকে।",
+          "bullets": [
+            "মৌলিক ও সার্বজনীন গেট: মৌলিক গেট ৩টি (`AND`, `OR`, `NOT`)। **Universal Gates (সার্বজনীন গেট) ২টি: `NAND` এবং `NOR`** — কারণ কেবল NAND অথবা কেবল NOR গেট দিয়ে অন্য যেকোনো লজিক গেট ও সার্কিট তৈরি করা যায়!",
+            "বিশেষ গেট: `XOR` (`A ⊕ B = A'B + AB'`) — দুটি ইনপুট ভিন্ন হলে আউটপুট `1` (বিজোড় সংখ্যক 1 ডিটেক্টর); `XNOR` — দুটি ইনপুট সমান হলে আউটপুট `1`।",
+            "De Morgan's Laws: `(A + B)' = A' · B'` এবং `(A · B)' = A' + B'` (বার ভাঙলে চিহ্ন বদলে যায় — OR হয় AND, AND হয় OR!)।",
+            "Half Adder vs Full Adder: Half Adder ২টি বিট যোগ করে (`Sum = A ⊕ B`, `Carry = A · B`); Full Adder ৩টি বিট (`A, B, C_in`) যোগ করে (২টি Half Adder + ১টি OR গেট দিয়ে তৈরি)।"
+          ]
+        },
+        {
+          "heading": "HTML5 Web Design Essentials (NCTB ICT Ch. 4 & BCS Preli)",
+          "body": "HTML (HyperText Markup Language — উদ্ভাবক Tim Berners-Lee) কোনো প্রোগ্রামিং ল্যাঙ্গুয়েজ নয়, এটি একটি Markup Language যা ওয়েবপেজের কাঠামো তৈরি করে।",
+          "bullets": [
+            "Container vs Empty Tags: Container ট্যাগের ওপেনিং ও ক্লোজিং উভয়ই আছে (`<p>...</p>`, `<h1>...</h1>`, `<table>...</table>`); Empty (Void) ট্যাগের ক্লোজিং নেই (`<br>`, `<hr>`, `<img>`, `<input>`, `<meta>`)।",
+            "অবশ্যই জানা ট্যাগ ও অ্যাট্রিবিউট: হাইপারলিংক `<a href=\"url\">Text</a>`, ছবি `<img src=\"pic.jpg\" alt=\"desc\">`, তালিকা `<ul>` (Unordered/Bullet), `<ol>` (Ordered/Number), `<li>` (List Item)।",
+            "HTML টেবিল: `<table>`, রো `<tr>`, হেডার সেল `<th>` (বোল্ড ও সেন্টার), ডেটা সেল `<td>`। একাধিক কলাম জোড়া লাগাতে `colspan`, একাধিক রো জোড়া লাগাতে `rowspan`।"
+          ]
+        },
+        {
+          "heading": "MS Office Practical Mastery — Word, Excel & PowerPoint",
+          "body": "১১তম–১৭তম গ্রেডের কম্পিউটার অপারেটর, ডাটা এন্ট্রি অপারেটর ও ব্যাংক প্রিলিমিনারিতে MS Word, Excel ও PowerPoint থেকে সরাসরি শর্টকাট ও ফাংশন প্রশ্ন আসে।",
+          "bullets": [
+            "MS Word: `.docx` এক্সটেনশন। Mail Merge দিয়ে একই চিঠি এক ক্লিকে শত শত প্রাপকের নামে তৈরি করা যায়। গুরুত্বপূর্ণ শর্টকাট: `Ctrl+H` (Find & Replace), `Ctrl+K` (Hyperlink), `Ctrl+J` (Justify Align), `F7` (Spell & Grammar Check), `F12` (Save As)।",
+            "MS Excel: `.xlsx` এক্সটেনশন। প্রতিটি ফর্মুলা `=` চিহ্ন দিয়ে শুরু হয়! Cell Reference ৩ ধরন: Relative (`A1` — কপি করলে বদলায়), Absolute (`$A$1` — ফিক্সড থাকে, `F4` চেপে টগল করা যায়!), Mixed (`$A1` বা `A$1`)।",
+            "Excel Core Functions: `=SUM(A1:A10)`, `=AVERAGE(A1:A10)`, `=IF(B2>=40, \"Pass\", \"Fail\")`, `=COUNTIF(C2:C50, \">5000\")`, `=VLOOKUP(lookup_val, table_range, col_index, FALSE)` (Exact match-এর জন্য শেষ প্যারামিটার `FALSE`/`0`!)।",
+            "MS PowerPoint: `.pptx` এক্সটেনশন। প্রথম স্লাইড থেকে Slide Show শুরু = `F5`, বর্তমান স্লাইড থেকে = `Shift + F5`, নতুন স্লাইড যোগ = `Ctrl + M` (সতর্কতা: `Ctrl + N` নতুন প্রেজেন্টেশন খোলে, স্লাইড নয়!)।"
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "title": "Complete MS Word, Excel & PowerPoint High-Yield Keyboard Shortcuts",
+          "headers": [
+            "Shortcut",
+            "MS Word",
+            "MS Excel",
+            "MS PowerPoint"
+          ],
+          "rows": [
+            [
+              "Ctrl + H",
+              "Find and Replace",
+              "Find and Replace",
+              "Find and Replace"
+            ],
+            [
+              "Ctrl + K",
+              "Insert Hyperlink",
+              "Insert Hyperlink",
+              "Insert Hyperlink"
+            ],
+            [
+              "Ctrl + M",
+              "Increase Indent",
+              "—",
+              "Insert NEW Slide (Trap: NOT Ctrl+N!)"
+            ],
+            [
+              "Ctrl + E / J / R",
+              "Center / Justify / Right Align",
+              "Ctrl+E = Flash Fill",
+              "Center / Justify / Right Align"
+            ],
+            [
+              "F2",
+              "Move text/graphic",
+              "Edit active cell directly",
+              "Edit selected text box"
+            ],
+            [
+              "F4",
+              "Repeat last action",
+              "Toggle Absolute Cell Reference ($A$1)",
+              "Repeat last action"
+            ],
+            [
+              "F5 / Shift+F5",
+              "Go To dialog",
+              "Go To dialog",
+              "F5 = Start Slide Show | Shift+F5 = From Current Slide"
+            ],
+            [
+              "F7 / F12",
+              "F7 = Spell Check | F12 = Save As",
+              "F7 = Spell Check | F12 = Save As",
+              "F7 = Spell Check | F12 = Save As"
+            ]
+          ]
+        },
+        {
+          "title": "Digital Logic Gates & Hexadecimal Quick Conversion Table",
+          "headers": [
+            "Gate / Concept",
+            "Boolean Expression",
+            "Output = 1 Condition",
+            "Exam Note"
+          ],
+          "rows": [
+            [
+              "AND",
+              "Y = A · B",
+              "Only when ALL inputs are 1",
+              "Basic Gate (Series switches)"
+            ],
+            [
+              "OR",
+              "Y = A + B",
+              "When AT LEAST ONE input is 1",
+              "Basic Gate (Parallel switches)"
+            ],
+            [
+              "NAND",
+              "Y = (A · B)'",
+              "Except when all inputs are 1",
+              "UNIVERSAL GATE"
+            ],
+            [
+              "NOR",
+              "Y = (A + B)'",
+              "Only when ALL inputs are 0",
+              "UNIVERSAL GATE"
+            ],
+            [
+              "XOR",
+              "Y = A ⊕ B = A'B + AB'",
+              "When inputs are DIFFERENT (odd 1s)",
+              "Used in Half Adder Sum & Parity"
+            ],
+            [
+              "Hex 10–15",
+              "A=10, B=11, C=12, D=13, E=14, F=15",
+              "1010, 1011, 1100, 1101, 1110, 1111",
+              "1 Hex digit = 4 bits = 1 Nibble"
+            ]
+          ]
+        }
+      ],
+      "formulas": [
+        {
+          "name": "Data Storage Units (Binary Prefix)",
+          "eq": "1 Nibble = 4 bits  |  1 Byte = 8 bits\n1 KB = 1024 Bytes (2¹⁰) | 1 MB = 1024 KB (2²⁰)\n1 GB = 1024 MB (2³⁰)    | 1 TB = 1024 GB (2⁴⁰)"
+        },
+        {
+          "name": "De Morgan's Theorems",
+          "eq": "(A + B)' = A' · B'\n(A · B)' = A' + B'"
+        },
+        {
+          "name": "2's Complement Formula & Signed Range",
+          "eq": "2's Complement = (1's Complement) + 1\nSubtraction: A - B = A + (2's Complement of B)\nn-bit Signed Range: -2^(n-1) to +2^(n-1) - 1  (8-bit: -128 to +127)"
+        },
+        {
+          "name": "Half Adder & Full Adder Equations",
+          "eq": "Half Adder: Sum = A ⊕ B  |  Carry = A · B\nFull Adder: Sum = A ⊕ B ⊕ C_in  |  C_out = AB + C_in(A ⊕ B)"
+        },
+        {
+          "name": "Boolean Simplification Laws",
+          "eq": "A + A' = 1 | A · A' = 0 | A + 1 = 1 | A · 0 = 0\nAbsorption: A + AB = A | Distributive: A + BC = (A+B)(A+C)"
+        },
+        {
+          "name": "Essential MS Excel Formulas",
+          "eq": "=SUM(B2:B10) | =AVERAGE(B2:B10) | =MAX(B2:B10)\n=IF(B2>=50, \"Pass\", \"Fail\") | =COUNTIF(B2:B10, \">80\")\n=VLOOKUP(A2, $E$2:$G$10, 3, FALSE)"
+        },
+        {
+          "name": "HTML Core Tag Syntax",
+          "eq": "Link: <a href=\"https://example.com\">Click</a>\nImage: <img src=\"logo.png\" alt=\"Logo\">\nTable: <table><tr><th>Head</th><td>Data</td></tr></table>"
+        }
+      ],
+      "workedExamples": [
+        {
+          "title": "Base Conversion & 8-Bit 2's Complement Binary Subtraction (25 − 14)",
+          "problem": "Convert (25)₁₀ and (14)₁₀ into 8-bit binary and hexadecimal, then compute `25 - 14` using 8-bit 2's complement addition.",
+          "steps": "Step 1 — Binary & Hex Conversion:\n  25₁₀ = 16 + 8 + 1  = 0001 1001₂  = 19₁₆\n  14₁₀ = 8 + 4 + 2   = 0000 1110₂  = 0E₁₆\n\nStep 2 — Find (-14) in 8-bit 2's Complement:\n  +14 in 8-bit binary:  0000 1110\n  1's Complement (flip): 1111 0001\n  Add 1:               + 0000 0001\n  -14 (2's Complement):  1111 0010\n\nStep 3 — Compute 25 + (-14):\n      0001 1001   (+25)\n    + 1111 0010   (-14)\n    -----------\n   (1)0000 1011\n\nStep 4 — Discard Overflow Carry Bit (9th bit = 1):\n  8-bit Result = 0000 1011₂ = 8 + 2 + 1 = +11₁₀\n\nVerification: 25 - 14 = 11 (Exact Match!)"
+        },
+        {
+          "title": "MS Excel Practical Banking Salary Sheet Formulas",
+          "problem": "In an MS Excel sheet, cell `G1` stores the uniform House Rent rate `40%` (0.40). Row 2 has: `A2 = EmpName`, `B2 = Basic Salary (30000)`. Write exact Excel formulas for:\n(a) `C2`: House Rent Allowance (HRA) using Absolute Reference so dragging down works.\n(b) `D2`: Gross Salary (`Basic + HRA`).\n(c) `E2`: Tax Status — `\"Taxable\"` if Gross Salary ≥ 40,000, else `\"Exempt\"`.",
+          "steps": "(a) House Rent Allowance in C2 (Must lock G1 as `$G$1`!):\n    =B2*$G$1\n    - Evaluation for Row 2: 30000 × 0.40 = 12,000.\n    - When dragged to Row 3, becomes `=B3*$G$1` (B2 updates to B3, while `$G$1` stays locked!).\n\n(b) Gross Salary in D2:\n    =B2+C2   (or =SUM(B2:C2))\n    - Evaluation for Row 2: 30000 + 12000 = 42,000.\n\n(c) Tax Status in E2 using IF():\n    =IF(D2>=40000, \"Taxable\", \"Exempt\")\n    - Since 42000 >= 40000 is TRUE, E2 displays: Taxable."
+        }
+      ],
+      "setterTraps": [
+        "BCS & 11th–17th Trap #1 (ROM vs RAM): BIOS/UEFI স্টোর থাকে নন-ভোলাটাইল ROM/Flash-এ; RAM হলো ভোলাটাইল (বিদ্যুৎ গেলে ডেটা মুছে যায়)।",
+        "Computer Operator Trap #2 (PowerPoint New Slide): PowerPoint-এ নতুন স্লাইড যোগ করার শর্টকাট **`Ctrl + M`** — `Ctrl + N` নয় (`Ctrl + N` সম্পূর্ণ নতুন ফাইল খোলে)!",
+        "ICT Trap #3 (Universal Gates): কেবল **`NAND`** ও **`NOR`** হলো Universal Gate — XOR বা AND নয়!",
+        "BCS ICT Trap #4 (Bangla Character Encoding): ৭-বিট ASCII-তে বাংলা লেখা যায় না; বাংলাসহ সব ভাষার আন্তর্জাতিক মান হলো **Unicode** (UTF-8 / UTF-16)!",
+        "Excel Trap #5 (Relative vs Absolute Reference): ফর্মুলা নিচে ড্র্যাগ করার সময় যে সেল স্থির রাখতে হয় তাতে ডলার চিহ্ন (`$G$1`) না দিলে রেফারেন্স সরে গিয়ে ভুল/0 ফলাফল দেয়!"
+      ],
+      "uncommonFramework": "BCS ICT বা ১১তম–১৭তম গ্রেডের যেকোনো ব্যবহারিক/ডিজিটাল লজিক প্রশ্ন দ্রুত সমাধানের কৌশল:\n১) বাইনারি কনভার্সনে `128-64-32-16-8-4-2-1` ওজন সারি কাগজে লিখে নিন — ১০ সেকেন্ডে যেকোনো Decimal ↔ Binary হয়ে যাবে!\n২) বুলিয়ান অ্যালজেবরায় আটকে গেলে ইনপুটের ৪টি কম্বিনেশন `(00, 01, 10, 11)` বসিয়ে Truth Table চেক করে উত্তর ১০০% নিশ্চিত করুন।\n৩) MS Excel প্রশ্নে মনে রাখুন: ফর্মুলা শুরু হয় `=` দিয়ে, স্থির সেল `$A$1`, আর রেঞ্জের মাঝখানে কোলন `:` (যেমন `A1:A10`) বসে!",
+      "mcqs": [
+        {
+          "q": "In MS Word, which keyboard shortcut opens the 'Find and Replace' dialog box?",
+          "options": [
+            "Ctrl + F",
+            "Ctrl + H",
+            "Ctrl + R",
+            "Ctrl + G"
+          ],
+          "ans": 1,
+          "examTag": "11th–17th Computer Operator",
+          "exp": "Ctrl+F = Find only; Ctrl+H = Find and Replace; Ctrl+R = Right Align; Ctrl+G = Go To."
+        },
+        {
+          "q": "How many bits make 1 Nibble and 1 Byte respectively?",
+          "options": [
+            "2 and 8",
+            "4 and 8",
+            "4 and 16",
+            "8 and 16"
+          ],
+          "ans": 1,
+          "examTag": "BCS Preli / 14th–20th",
+          "exp": "1 Nibble = 4 bits (represents exactly 1 Hexadecimal digit: 0–F); 1 Byte = 8 bits."
+        },
+        {
+          "q": "Which two logic gates are known as 'Universal Gates' because any other gate can be constructed from either of them alone?",
+          "options": [
+            "AND and OR",
+            "XOR and XNOR",
+            "NAND and NOR",
+            "NOT and AND"
+          ],
+          "ans": 2,
+          "examTag": "BCS Preli ICT / NCTB ICT",
+          "exp": "NAND and NOR are Universal Gates: using only NAND gates (or only NOR gates), you can build NOT, AND, OR, XOR, and any digital circuit."
+        },
+        {
+          "q": "What is the Hexadecimal equivalent of the binary number `(11011010)₂`?",
+          "options": [
+            "CA",
+            "DA",
+            "D9",
+            "EA"
+          ],
+          "ans": 1,
+          "examTag": "BCS Preli / Bank IT",
+          "exp": "Group into 4-bit nibbles:\n1101₂ = 8 + 4 + 1 = 13 = D\n1010₂ = 8 + 2 = 10 = A\nAnswer: DA₁₆."
+        },
+        {
+          "q": "What is the 8-bit 2's Complement representation of the decimal number `-10`?",
+          "options": [
+            "11110101",
+            "11110110",
+            "00001010",
+            "10001010"
+          ],
+          "ans": 1,
+          "examTag": "BUET / BCS ICT",
+          "exp": "Step 1: +10 = 00001010₂\nStep 2: 1's complement = 11110101\nStep 3: Add 1 → 11110110₂.\nCheck: -128 + 64 + 32 + 16 + 4 + 2 = -128 + 118 = -10."
+        },
+        {
+          "q": "According to De Morgan's Law, the Boolean expression `(A + B)'` is equivalent to:",
+          "options": [
+            "A' + B'",
+            "A' · B'",
+            "A · B",
+            "A + B'"
+          ],
+          "ans": 1,
+          "examTag": "BCS ICT / HSC ICT",
+          "exp": "De Morgan's First Theorem: `(A + B)' = A' · B'` (Break the bar, change the sign!)."
+        },
+        {
+          "q": "In MS PowerPoint, which shortcut inserts a NEW slide into the current presentation?",
+          "options": [
+            "Ctrl + N",
+            "Ctrl + M",
+            "Ctrl + S",
+            "Ctrl + D"
+          ],
+          "ans": 1,
+          "examTag": "11th–17th Computer Operator",
+          "exp": "`Ctrl + M` inserts a new slide; `Ctrl + N` creates an entirely new presentation file!"
+        },
+        {
+          "q": "In MS Excel, which cell reference remains completely FIXED (both column and row) when a formula is copied to other cells?",
+          "options": [
+            "A1",
+            "$A1",
+            "A$1",
+            "$A$1"
+          ],
+          "ans": 3,
+          "examTag": "Computer Operator / Bank Preli",
+          "exp": "`$A$1` is an Absolute Reference (locks both Column A and Row 1). Press `F4` in Excel to cycle reference types."
+        },
+        {
+          "q": "Which character encoding standard supports Bangla and virtually all writing systems worldwide?",
+          "options": [
+            "7-bit ASCII",
+            "BCD",
+            "Unicode (UTF-8 / UTF-16)",
+            "EBCDIC"
+          ],
+          "ans": 2,
+          "examTag": "BCS Preli ICT / Govt Job",
+          "exp": "7-bit ASCII supports only 128 English characters; Unicode supports Bangla and over 149,000 international characters."
+        },
+        {
+          "q": "In HTML, which tag is used to create a clickable hyperlink, and which tag creates a bulleted (unordered) list?",
+          "options": [
+            "<link> and <ol>",
+            "<a> and <ul>",
+            "<href> and <li>",
+            "<url> and <list>"
+          ],
+          "ans": 1,
+          "examTag": "BCS ICT / HSC ICT",
+          "exp": "`<a href=\"...\">` creates a hyperlink (anchor tag), and `<ul>` creates an unordered (bulleted) list."
+        },
+        {
+          "q": "Which bus inside a computer architecture is strictly UNIDIRECTIONAL (from CPU to Memory/I/O)?",
+          "options": [
+            "Data Bus",
+            "Address Bus",
+            "Control Bus",
+            "USB Bus"
+          ],
+          "ans": 1,
+          "examTag": "BCS Preli ICT / Bank IT",
+          "exp": "The Address Bus carries memory/I/O addresses solely from the CPU outward (unidirectional), whereas the Data Bus is bidirectional."
+        },
+        {
+          "q": "What are the Sum and Carry output expressions of a Half Adder with inputs A and B?",
+          "options": [
+            "Sum = A · B, Carry = A + B",
+            "Sum = A ⊕ B, Carry = A · B",
+            "Sum = A + B, Carry = A ⊕ B",
+            "Sum = (A · B)', Carry = A'"
+          ],
+          "ans": 1,
+          "examTag": "BUET / BCS ICT / HSC ICT",
+          "exp": "In binary addition of A and B: Sum = A ⊕ B (XOR gate) and Carry = A · B (AND gate)."
+        }
+      ],
+      "written": [
+        {
+          "title": "BCS ICT / Bank IT Written — Base Conversion & 2's Complement Subtraction",
+          "question": "(a) Convert `(75)₁₀` into Binary, Octal, and Hexadecimal.\n(b) Compute `(18)₁₀ - (12)₁₀` using 8-bit 2's Complement arithmetic.",
+          "solution": "(a) Conversions of 75₁₀:\n  - Binary (repeated division by 2):\n    75 = 64 + 8 + 2 + 1 = (1001011)₂\n  - Octal (group 3 bits from right: 001 001 011):\n    001=1, 001=1, 011=3 → (113)₈\n  - Hexadecimal (group 4 bits from right: 0100 1011):\n    0100=4, 1011=11=B → (4B)₁₆\n\n(b) 18 - 12 Using 8-bit 2's Complement:\n  - +18 = 0001 0010₂\n  - +12 = 0000 1100₂\n  - 1's Complement of 12 = 1111 0011\n  - 2's Complement (-12) = 1111 0011 + 1 = 1111 0100\n\n  Add (+18) + (-12):\n      0001 0010\n    + 1111 0100\n    -----------\n   (1)0000 0110\n\n  Discard carry-out (1) → 0000 0110₂ = +6₁₀. (Verified: 18 - 12 = 6!)"
+        },
+        {
+          "title": "BCS / Govt IT Written — Boolean Simplification Using De Morgan's Laws",
+          "question": "Simplify the Boolean function `F(A, B) = (A' + B)' + A·B` algebraically using De Morgan's Laws and verify your answer with a Truth Table.",
+          "solution": "Algebraic Simplification:\n  F(A, B) = (A' + B)' + A·B\n  Step 1 (De Morgan's Law: (X + Y)' = X' · Y'):\n          = (A')' · B' + A·B\n  Step 2 (Double Negation: (A')' = A):\n          = A·B' + A·B\n  Step 3 (Distributive Law):\n          = A · (B' + B)\n  Step 4 (Complement Law: B' + B = 1):\n          = A · 1\n          = A\n\nTruth Table Verification:\n  A | B | A' | (A'+B)' | A·B | F = (A'+B)' + A·B\n  --|---|----|---------|-----|------------------\n  0 | 0 | 1  |    0    |  0  |         0  (= A)\n  0 | 1 | 1  |    0    |  0  |         0  (= A)\n  1 | 0 | 0  |    1    |  0  |         1  (= A)\n  1 | 1 | 0  |    0    |  1  |         1  (= A)\n\nVerified: F(A, B) = A!"
+        },
+        {
+          "title": "Computer Operator / BCS ICT Written — HTML Table with Colspan & Essential Excel Functions",
+          "question": "(a) Write HTML code to display a 2-column table with a merged top header `\"Result Sheet\"` (`colspan=\"2\"`) and rows for Name and Marks.\n(b) Briefly explain 5 essential MS Excel functions used in banking/office work.",
+          "solution": "(a) HTML Table Code:\n<table border=\"1\">\n  <tr>\n    <th colspan=\"2\">Result Sheet</th>\n  </tr>\n  <tr>\n    <th>Name</th>\n    <th>Marks</th>\n  </tr>\n  <tr>\n    <td>Rahim</td>\n    <td>88</td>\n  </tr>\n</table>\n\n(b) 5 Essential MS Excel Functions:\n  1. SUM(range): Adds all numeric values (e.g., `=SUM(B2:B20)` for total salary).\n  2. AVERAGE(range): Computes arithmetic mean of a range.\n  3. IF(condition, true_val, false_val): Performs conditional logic (e.g., Pass/Fail or Tax slab).\n  4. COUNTIF(range, criteria): Counts cells meeting a condition (e.g., `=COUNTIF(C2:C50, \">=80\")`).\n  5. VLOOKUP(val, table, col_idx, FALSE): Looks up a value vertically in the first column of a table and returns matching data from another column."
+        }
+      ]
+    }
+  ]
+}

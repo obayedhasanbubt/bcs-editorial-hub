@@ -1,0 +1,686 @@
+{
+  "id": "it-os-se",
+  "name": "Operating Systems & Software Engineering",
+  "group": "IT & CSE",
+  "textbookRef": "Operating System Concepts (Silberschatz) • Software Engineering (Pressman)",
+  "examWeight": "BB AP, Combined Bank IT & BUET CSE Govt IT: 20–25%",
+  "topics": [
+    {
+      "id": "os-scheduling-deadlock",
+      "title": "1. Operating Systems — Process States, CPU Scheduling, Deadlock, Paging & Virtual Memory",
+      "textbook": "Silberschatz Ch. 3–10",
+      "basicsBn": "অপারেটিং সিস্টেম (OS) হলো হার্ডওয়্যার ও ব্যবহারকারীর মধ্যবর্তী রিসোর্স ম্যানেজার। OS-এ Process হলো চলমান প্রোগ্রাম যার নিজস্ব মেমোরি স্পেস আছে, আর Thread হলো প্রসেসের ভেতরে হালকা এক্সিকিউশন ইউনিট (একই প্রসেসের থ্রেডগুলো Heap, Code ও Global Data শেয়ার করে, কিন্তু নিজের Stack ও Register আলাদা রাখে)। CPU Scheduling-এ Shortest Job First (SJF/SRTF) সর্বনিম্ন গড় Waiting Time দেয় (অপটিমাল!), আর Round Robin টাইম-শেয়ারিং সিস্টেমে ফেয়ারনেস নিশ্চিত করে। Deadlock প্রতিরোধে ৪টি Coffman শর্তের যেকোনো ১টি ভাঙতে হয় এবং Banker's Algorithm দিয়ে Deadlock Avoidance করা হয়। Virtual Memory-তে Paging ও TLB দিয়ে RAM-এর চেয়ে বড় প্রোগ্রাম চালানো যায়, তবে অতিরিক্ত Page Fault হলে সিস্টেম Thrashing-এ পড়ে যায়।",
+      "sections": [
+        {
+          "heading": "Process States, PCB & Process vs Thread",
+          "body": "একটি প্রোগ্রাম ডিস্কে থাকা অবস্থায় প্যাসিভ ফাইল, কিন্তু RAM-এ লোড হয়ে এক্সিকিউট শুরু করলে সেটি একটি অ্যাকটিভ Process। অপারেটিং সিস্টেম প্রতিটি প্রসেসের তথ্য Process Control Block (PCB)-এ সংরক্ষণ করে।",
+          "bullets": [
+            "5-State Process Lifecycle: New → Ready (CPU-র জন্য অপেক্ষমাণ) → Running (CPU-তে চলছে) → Waiting/Blocked (I/O-র জন্য অপেক্ষমাণ) → Terminated। Running থেকে Time Quantum শেষ হলে Ready-তে ফেরে, আর I/O লাগলে Waiting-এ যায়।",
+            "Context Switching: এক প্রসেস থেকে অন্য প্রসেসে CPU স্যুইচ করার সময় বর্তমান PCB সেভ করে নতুন PCB লোড করা — এটি বিশুদ্ধ ওভারহেড (সিস্টেম কোনো দরকারি কাজ করে না)।",
+            "Process vs Thread: Process ভারী (আলাদা মেমোরি অ্যাড্রেস স্পেস, স্যুইচিং ধীর, IPC লাগে); Thread হালকা (একই প্রসেসের Code/Data/Heap শেয়ার করে, শুধু Stack, Registers ও Program Counter আলাদা — তাই Context Switch খুব দ্রুত)।"
+          ]
+        },
+        {
+          "heading": "CPU Scheduling Algorithms — Preemptive vs Non-Preemptive",
+          "body": "Ready Queue থেকে কোন প্রসেস CPU পাবে তা ঠিক করে Short-Term Scheduler (CPU Scheduler)। পরীক্ষার জন্য প্রতিটি অ্যালগরিদমের Gantt Chart, TAT, WT এবং সুবিধা-অসুবিধা জানা বাধ্যতামূলক।",
+          "bullets": [
+            "FCFS (First-Come First-Served, Non-Preemptive): সহজ কিন্তু **Convoy Effect** হয় — একটি বিশাল CPU-bound প্রসেসের পেছনে অনেক ছোট প্রসেস আটকে থেকে গড় Waiting Time বাড়িয়ে দেয়।",
+            "SJF (Non-Preemptive) & SRTF (Preemptive SJF): গাণিতিকভাবে **সর্বনিম্ন গড় Waiting Time (Optimal)** দেয়। সীমাবদ্ধতা: ভবিষ্যতের Burst Time আগে থেকে জানা যায় না এবং বড় প্রসেসগুলোর Starvation হতে পারে।",
+            "Priority Scheduling: সর্বোচ্চ অগ্রাধিকারের প্রসেস আগে চলে। লো-প্রায়োরিটি প্রসেসের Starvation দূর করতে **Aging** (সময়ের সাথে ধীরে ধীরে প্রায়োরিটি বাড়ানো) ব্যবহৃত হয়।",
+            "Round Robin (Preemptive): প্রতিটি প্রসেস নির্দিষ্ট Time Quantum `q` করে CPU পায় — টাইম-শেয়ারিং সিস্টেমে সেরা Response Time ও Starvation-free। `q` খুব বড় হলে FCFS-এর মতো হয়, আর খুব ছোট হলে অতিরিক্ত Context Switch ওভারহেড হয়।"
+          ]
+        },
+        {
+          "heading": "Process Synchronization & Deadlock (Coffman Conditions + Banker's Algorithm)",
+          "body": "একাধিক প্রসেস বা থ্রেড একসাথে শেয়ার্ড ডেটা পরিবর্তন করলে Race Condition ঘটে। আবার রিসোর্স নিয়ে পারস্পরিক অপেক্ষায় আটকে গেলে Deadlock হয়।",
+          "bullets": [
+            "Critical Section & Semaphore: একবারে কেবল একটি প্রসেস Critical Section-এ ঢুকবে (Mutual Exclusion)। Semaphore-এ দুটি অ্যাটমিক অপারেশন আছে: `wait(S)` / `P()` (মান কমায়) এবং `signal(S)` / `V()` (মান বাড়ায়)। Binary Semaphore (0/1) বা Mutex লকিংয়ে এবং Counting Semaphore একাধিক রিসোর্স ইনস্ট্যান্স নিয়ন্ত্রণে ব্যবহৃত হয়।",
+            "4 Necessary Deadlock Conditions (সব ৪টি একসাথে ঘটলেই Deadlock হয়): (1) Mutual Exclusion, (2) Hold and Wait, (3) No Preemption, (4) Circular Wait।",
+            "Deadlock Handling Strategies: Prevention (৪ শর্তের অন্তত ১টি অসম্ভব করা), Avoidance (**Banker's Algorithm** — রিসোর্স দেওয়ার আগে সিস্টেম Safe State-এ থাকবে কি না যাচাই করা), Detection & Recovery (Wait-for Graph-এ সাইকেল খোঁজা), Ignorance (Ostrich Algorithm — Linux/Windows-এ ব্যবহৃত)।"
+          ]
+        },
+        {
+          "heading": "Memory Management — Fragmentation, Paging & TLB",
+          "body": "মেমোরি অ্যালোকেশনে (First Fit, Best Fit, Worst Fit) ফাঁকা জায়গা খণ্ডবিখণ্ড হয়ে যাওয়ার সমস্যাকে Fragmentation বলে। আধুনিক OS-এ এটি সমাধানে Paging ব্যবহৃত হয়।",
+          "bullets": [
+            "Internal vs External Fragmentation: বরাদ্দকৃত ফিক্সড-সাইজ ব্লকের ভেতরে অব্যবহৃত অংশ নষ্ট হলে **Internal Fragmentation** (Paging-এ শেষ পেজে হয়)। বাইরে পর্যাপ্ত মোট ফ্রি মেমোরি থাকলেও একটানা (contiguous) জায়গা না থাকায় প্রসেস ঢুকতে না পারলে **External Fragmentation** (Contiguous Allocation ও Segmentation-এ হয়; সমাধান: Compaction বা Paging)।",
+            "Paging Mechanics: Logical Memory সমান আকারের **Pages**-এ এবং Physical RAM সমান আকারের **Frames**-এ বিভক্ত (`Page Size = Frame Size`)। Page Table লজিক্যাল পেজ নম্বরকে ফিজিক্যাল ফ্রেম নম্বরে ম্যাপ করে — এতে External Fragmentation সম্পূর্ণ দূর হয়!",
+            "TLB (Translation Lookaside Buffer): Page Table-এর দ্রুতগতির হার্ডওয়্যার ক্যাশ। TLB Hit হলে মাত্র ১টি মেমোরি অ্যাক্সেসে ডেটা মেলে; TLB Miss হলে ২টি মেমোরি অ্যাক্সেস (Page Table + Data) লাগে।"
+          ]
+        },
+        {
+          "heading": "Virtual Memory, Page Replacement & Disk Scheduling",
+          "body": "Demand Paging-এ প্রোগ্রামের পুরোটা একসাথে RAM-এ না এনে কেবল চলমান পেজগুলো আনা হয়। প্রয়োজনীয় পেজ RAM-এ না থাকলে **Page Fault** ঘটে।",
+          "bullets": [
+            "Page Replacement Algorithms: FIFO (সবচেয়ে পুরনো পেজ বাদ — সহজ কিন্তু **Belady's Anomaly** ঘটে!), Optimal/OPT (ভবিষ্যতে সবচেয়ে দেরিতে ব্যবহৃত হবে এমন পেজ বাদ — তাত্ত্বিক বেঞ্চমার্ক), LRU (Least Recently Used — অতীতে সবচেয়ে বেশি সময় ধরে ব্যবহৃত হয়নি এমন পেজ বাদ; Belady's Anomaly হয় না!)।",
+            "Thrashing: অতিরিক্ত প্রসেস একসাথে চালালে প্রতিটি প্রসেস পর্যাপ্ত ফ্রেম পায় না → অনবরত Page Fault ও ডিস্ক সোয়াপিং চলতে থাকে এবং CPU Utilization ধসে পড়ে। সমাধান: Working Set Model বা Degree of Multiprogramming কমানো।",
+            "Disk Scheduling: FCFS (ক্রম অনুযায়ী), SSTF (নিকটতম ট্র্যাক আগে — Starvation হতে পারে), SCAN (Elevator Algorithm — এক প্রান্ত থেকে অন্য প্রান্তে যায়), C-SCAN (এক দিকে সার্ভিস দিয়ে শুরুতে ফিরে আসে — সমান ওয়েটিং টাইম)।"
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "title": "CPU Scheduling Algorithms Comparison (Silberschatz Ch. 5)",
+          "headers": [
+            "Algorithm",
+            "Preemptive?",
+            "Starvation?",
+            "Optimal Metric / Key Issue"
+          ],
+          "rows": [
+            [
+              "FCFS",
+              "No",
+              "No",
+              "Simple, but suffers from Convoy Effect"
+            ],
+            [
+              "SJF",
+              "No",
+              "Yes (long jobs)",
+              "Minimum average waiting time (Non-preemptive optimal)"
+            ],
+            [
+              "SRTF",
+              "Yes",
+              "Yes (long jobs)",
+              "Minimum average waiting time overall (Preemptive SJF)"
+            ],
+            [
+              "Priority",
+              "Both",
+              "Yes (low priority)",
+              "Starvation fixed by Aging"
+            ],
+            [
+              "Round Robin (RR)",
+              "Yes",
+              "No",
+              "Fairness & best response time for time-sharing systems"
+            ]
+          ]
+        },
+        {
+          "title": "Process vs Thread & Paging vs Segmentation",
+          "headers": [
+            "Comparison Aspect",
+            "Option A",
+            "Option B"
+          ],
+          "rows": [
+            [
+              "Process vs Thread (Memory)",
+              "Process: Isolated address space (heavy)",
+              "Thread: Shares Code, Data, Heap; private Stack/Registers"
+            ],
+            [
+              "Process vs Thread (Context Switch)",
+              "Process: Slower (flushes TLB/page tables)",
+              "Thread: Much faster (same address space)"
+            ],
+            [
+              "Paging vs Segmentation (Block Size)",
+              "Paging: Fixed-size Pages & Frames",
+              "Segmentation: Variable-size logical units (Code/Stack/Data)"
+            ],
+            [
+              "Paging vs Segmentation (Fragmentation)",
+              "Paging: NO External, slight Internal fragmentation",
+              "Segmentation: NO Internal, suffers External fragmentation"
+            ]
+          ]
+        }
+      ],
+      "formulas": [
+        {
+          "name": "CPU Scheduling Formulas",
+          "eq": "Turnaround Time (TAT) = Completion Time (CT) - Arrival Time (AT)\nWaiting Time (WT) = Turnaround Time (TAT) - Burst Time (BT)\nResponse Time = First CPU Allocation Time - Arrival Time"
+        },
+        {
+          "name": "4 Necessary Deadlock Conditions",
+          "eq": "1. Mutual Exclusion  |  2. Hold and Wait\n3. No Preemption     |  4. Circular Wait\n(Banker's Algorithm = Deadlock Avoidance via Safe State!)"
+        },
+        {
+          "name": "Banker's Algorithm Need Matrix",
+          "eq": "Need[i] = Max[i] - Allocation[i]\nProcess i can run iff Need[i] ≤ Work; after finish: Work = Work + Allocation[i]"
+        },
+        {
+          "name": "TLB Effective Access Time (EAT)",
+          "eq": "EAT = α × (t_TLB + t_mem) + (1 - α) × (t_TLB + 2 × t_mem)\nwhere α = TLB hit ratio, t_TLB = TLB lookup, t_mem = RAM access time"
+        },
+        {
+          "name": "Paging Address Bit Split",
+          "eq": "Logical Address Bits = Page Number Bits (p) + Offset Bits (d)\nPage Size = 2^d bytes | Number of Pages = 2^p"
+        },
+        {
+          "name": "Memory Hierarchy (Fastest → Slowest)",
+          "eq": "CPU Registers → L1/L2/L3 Cache (SRAM) → Main RAM (DRAM) → SSD → HDD"
+        },
+        {
+          "name": "Page Replacement Anomaly Rule",
+          "eq": "Belady's Anomaly (more frames → MORE page faults) occurs in FIFO,\nNEVER in stack algorithms like LRU or Optimal!"
+        }
+      ],
+      "workedExamples": [
+        {
+          "title": "Round Robin (Quantum = 2 ms) with Non-Zero Arrival Times",
+          "problem": "Compute Completion Time (CT), Turnaround Time (TAT), Waiting Time (WT), Avg TAT, and Avg WT using Round Robin (Time Quantum q = 2 ms) for:\n  P1: AT = 0, BT = 5 ms\n  P2: AT = 1, BT = 3 ms\n  P3: AT = 2, BT = 1 ms",
+          "steps": "Trace Ready Queue & Gantt Chart:\n  - t = 0: Queue = [P1]. Run P1 (0→2), rem P1 = 3.\n           During 0..2, P2 arrives (t=1), P3 arrives (t=2). P1 re-enqueues → [P2, P3, P1].\n  - t = 2: Run P2 (2→4), rem P2 = 1. P2 re-enqueues → [P3, P1, P2].\n  - t = 4: Run P3 (4→5), rem P3 = 0 → P3 DONE (CT = 5)! Queue: [P1, P2].\n  - t = 5: Run P1 (5→7), rem P1 = 1. P1 re-enqueues → [P2, P1].\n  - t = 7: Run P2 (7→8), rem P2 = 0 → P2 DONE (CT = 8)! Queue: [P1].\n  - t = 8: Run P1 (8→9), rem P1 = 0 → P1 DONE (CT = 9)!\n\nGantt Chart:\n  | 0 -- P1 -- 2 | 2 -- P2 -- 4 | 4 - P3 - 5 | 5 -- P1 -- 7 | 7 - P2 - 8 | 8 - P1 - 9 |\n\nMetrics Table:\n  Process | AT | BT | CT | TAT (CT-AT) | WT (TAT-BT)\n  --------|----|----|----|-------------|------------\n  P1      | 0  | 5  | 9  | 9 - 0 = 9   | 9 - 5 = 4\n  P2      | 1  | 3  | 8  | 8 - 1 = 7   | 7 - 3 = 4\n  P3      | 2  | 1  | 5  | 5 - 2 = 3   | 3 - 1 = 2\n\nAverage TAT = (9 + 7 + 3) / 3 = 19 / 3 = 6.33 ms\nAverage WT  = (4 + 4 + 2) / 3 = 10 / 3 = 3.33 ms"
+        },
+        {
+          "title": "FIFO vs LRU Page Fault Calculation (3 Frames)",
+          "problem": "Calculate the total number of Page Faults for the page reference string `7, 0, 1, 2, 0, 3, 0, 4` with 3 memory frames using (a) FIFO and (b) LRU.",
+          "steps": "(a) FIFO (Replace Oldest Loaded Page):\n  Ref | Frames (3)  | Status\n  ----|-------------|-------\n   7  | [7, -, -]   | Fault 1\n   0  | [7, 0, -]   | Fault 2\n   1  | [7, 0, 1]   | Fault 3\n   2  | [2, 0, 1]   | Fault 4 (replaces 7)\n   0  | [2, 0, 1]   | Hit\n   3  | [2, 3, 1]   | Fault 5 (replaces 0)\n   0  | [2, 3, 0]   | Fault 6 (replaces 1)\n   4  | [4, 3, 0]   | Fault 7 (replaces 2)\n  Total FIFO Page Faults = 7 (1 Hit)\n\n(b) LRU (Replace Least Recently Used Page):\n  Ref | Frames (3)  | Status\n  ----|-------------|-------\n   7  | [7, -, -]   | Fault 1\n   0  | [7, 0, -]   | Fault 2\n   1  | [7, 0, 1]   | Fault 3\n   2  | [2, 0, 1]   | Fault 4 (LRU = 7 replaced)\n   0  | [2, 0, 1]   | Hit     (0 becomes most recent; LRU = 1)\n   3  | [2, 0, 3]   | Fault 5 (LRU = 1 replaced; next LRU = 2)\n   0  | [2, 0, 3]   | Hit     (0 refreshed; LRU = 2)\n   4  | [4, 0, 3]   | Fault 6 (LRU = 2 replaced)\n  Total LRU Page Faults = 6 (2 Hits)"
+        }
+      ],
+      "setterTraps": [
+        "BUET Trap #1 (Convoy Effect): FCFS শিডিউলিংয়ে একটি বড় প্রসেসের পেছনে অনেক ছোট প্রসেস আটকে যাওয়াকে Convoy Effect বলে!",
+        "BUET Trap #2 (Starvation): SJF এবং Priority Scheduling-এ লো-প্রায়োরিটি প্রসেস অনন্তকাল অপেক্ষা করতে পারে (Starvation) — এর সমাধান হলো Aging!",
+        "Bank IT Trap #3 (SRAM vs DRAM): Cache memory তৈরি হয় SRAM (Static RAM — ফ্লিপ-ফ্লপ, দ্রুত, রিফ্রেশ লাগে না, দামি) দিয়ে; আর Main RAM তৈরি হয় DRAM (ক্যাপাসিটর, রিফ্রেশ লাগে) দিয়ে!",
+        "OS Trap #4 (Paging & Fragmentation): Paging-এ External Fragmentation শূন্য (0), কিন্তু প্রতিটি প্রসেসের শেষ পেজে গড়ে অর্ধেক পেজ পরিমাণ **Internal Fragmentation** থাকে!",
+        "BUET CSE Trap #5 (Round Robin Ready Queue Tie): নতুন প্রসেস একই সময়ে এলে এবং চলমান প্রসেসের কোয়ান্টাম শেষ হলে, প্রচলিত Silberschatz নিয়ম অনুযায়ী নতুন আসা প্রসেস আগে কিউতে ঢোকে, তারপর প্রিএম্পট হওয়া প্রসেস পেছনে বসে!"
+      ],
+      "uncommonFramework": "OS Scheduling বা Banker's Algorithm অঙ্ক সমাধানের ৪-ধাপ পদ্ধতি:\n১) Scheduling-এ সবার আগে Gantt Chart আঁকুন এবং প্রতিটি টাইম-স্লটে Ready Queue পাশে লিখে রাখুন;\n২) টেবিল বানিয়ে CT → TAT (= CT - AT) → WT (= TAT - BT) হিসাব করুন;\n৩) Banker's-এ সবার আগে `Need = Max - Allocation` ম্যাট্রিক্স বের করুন, তারপর `Need ≤ Work` চেক করে ধাপে ধাপে `Work += Allocation` আপডেট করুন;\n৪) Page Replacement-এ প্রতিটি রেফারেন্সের নিচে ৩টি ফ্রেম বক্স ও `F`/`H` লিখে গুণলে ভুল হওয়ার কোনো সম্ভাবনা থাকে না!",
+      "mcqs": [
+        {
+          "q": "Which CPU scheduling algorithm gives the MINIMUM average waiting time for a given set of processes (non-preemptive)?",
+          "options": [
+            "FCFS",
+            "Shortest Job First (SJF)",
+            "Round Robin",
+            "Priority Scheduling"
+          ],
+          "ans": 1,
+          "examTag": "BUET CSE / BB AP",
+          "exp": "SJF is provably optimal in minimizing average waiting time among non-preemptive algorithms, though it can cause starvation for long jobs."
+        },
+        {
+          "q": "Banker's Algorithm in an Operating System is used for:",
+          "options": [
+            "Deadlock Prevention",
+            "Deadlock Avoidance",
+            "CPU Scheduling",
+            "Page Replacement"
+          ],
+          "ans": 1,
+          "examTag": "Bank IT / BIBM",
+          "exp": "Dijkstra's Banker's Algorithm checks whether granting a resource request keeps the system in a 'Safe State' — this is Deadlock Avoidance."
+        },
+        {
+          "q": "Belady's Anomaly (increasing page frames causes MORE page faults) can occur in which page replacement algorithm?",
+          "options": [
+            "LRU",
+            "Optimal",
+            "FIFO",
+            "LFU"
+          ],
+          "ans": 2,
+          "examTag": "BUET CSE",
+          "exp": "FIFO suffers from Belady's Anomaly; stack algorithms like LRU and Optimal never suffer from it."
+        },
+        {
+          "q": "What is 'Thrashing' in Virtual Memory management?",
+          "options": [
+            "CPU running at 100% useful work",
+            "System spending more time swapping pages (page faults) than executing instructions",
+            "Hard disk formatting",
+            "Cache hit rate reaching 100%"
+          ],
+          "ans": 1,
+          "examTag": "BB AP / Govt IT",
+          "exp": "When degree of multiprogramming is too high, processes lack enough frames, triggering continuous page faults and collapsing CPU utilization (Thrashing)."
+        },
+        {
+          "q": "Which component is SHARED among multiple threads belonging to the SAME process?",
+          "options": [
+            "Stack",
+            "Program Counter",
+            "CPU Registers",
+            "Heap and Code/Global Data"
+          ],
+          "ans": 3,
+          "examTag": "BUET / Bank IT",
+          "exp": "Threads of the same process share Code, Global Data, Heap, and open files, while each thread has its own private Stack, Registers, and Program Counter."
+        },
+        {
+          "q": "A system has TLB hit ratio α = 80%, TLB access time = 10 ns, and Main Memory access time = 100 ns. What is the Effective Access Time (EAT)?",
+          "options": [
+            "110 ns",
+            "130 ns",
+            "150 ns",
+            "210 ns"
+          ],
+          "ans": 1,
+          "examTag": "BUET CSE / BB AP",
+          "exp": "EAT = 0.8 × (10 + 100) + 0.2 × (10 + 2 × 100)\n= 0.8 × 110 + 0.2 × 210\n= 88 + 42 = 130 ns."
+        },
+        {
+          "q": "Which technique prevents Starvation in Priority Scheduling?",
+          "options": [
+            "Compaction",
+            "Aging",
+            "Paging",
+            "Swapping"
+          ],
+          "ans": 1,
+          "examTag": "Combined Bank IT / BCC",
+          "exp": "Aging gradually increases the priority of processes that wait in the Ready Queue for a long time, guaranteeing they eventually execute."
+        },
+        {
+          "q": "Paging completely eliminates which type of memory fragmentation?",
+          "options": [
+            "Internal Fragmentation",
+            "External Fragmentation",
+            "Both Internal and External",
+            "Neither"
+          ],
+          "ans": 1,
+          "examTag": "BUET / Govt IT",
+          "exp": "Since any free physical frame can hold any logical page (non-contiguous), Paging completely eliminates External Fragmentation (though slight Internal Fragmentation remains in the last page)."
+        },
+        {
+          "q": "A 32-bit logical address space uses a page size of 4 KB (2¹² bytes). How many pages are in the logical address space?",
+          "options": [
+            "2¹²",
+            "2²⁰",
+            "2²²",
+            "2³²"
+          ],
+          "ans": 1,
+          "examTag": "BUET CSE / BB AP",
+          "exp": "Offset bits d = 12 (since 4 KB = 2¹² bytes).\nPage number bits p = 32 - 12 = 20.\nTotal pages = 2²⁰ (1,048,576 pages)."
+        },
+        {
+          "q": "Which of the following is NOT one of the four necessary Coffman conditions for Deadlock?",
+          "options": [
+            "Mutual Exclusion",
+            "Hold and Wait",
+            "Preemption Allowed",
+            "Circular Wait"
+          ],
+          "ans": 2,
+          "examTag": "Bank Officer IT / BCS ICT",
+          "exp": "The 3rd Coffman condition is **No Preemption** (resources cannot be forcibly taken away). Allowing preemption actually prevents deadlock!"
+        },
+        {
+          "q": "In Disk Scheduling, which algorithm moves the disk arm back and forth across the disk like an elevator, servicing requests along the way?",
+          "options": [
+            "FCFS",
+            "SSTF",
+            "SCAN",
+            "Random"
+          ],
+          "ans": 2,
+          "examTag": "BUET / PGCB IT",
+          "exp": "SCAN is known as the Elevator Algorithm because the disk head sweeps from one end of the disk to the other and reverses direction."
+        },
+        {
+          "q": "Which type of RAM is used to build ultra-fast CPU Cache memory (L1/L2/L3)?",
+          "options": [
+            "DRAM",
+            "SRAM",
+            "SDRAM",
+            "ROM"
+          ],
+          "ans": 1,
+          "examTag": "BCS ICT / Bank IT",
+          "exp": "CPU Cache uses SRAM (Static RAM — flip-flop based, fast, no refresh cycle needed); Main Memory uses DRAM (capacitor based, needs periodic refresh)."
+        }
+      ],
+      "written": [
+        {
+          "title": "BUET / BB AP Written — SJF & FCFS Gantt Chart + Average Waiting Time",
+          "question": "Three processes arrive at t = 0 with burst times: P1 = 6 ms, P2 = 2 ms, P3 = 4 ms. Calculate Average Waiting Time under (a) FCFS and (b) SJF.",
+          "solution": "(a) FCFS Order: P1 → P2 → P3\nGantt Chart: | 0 -- P1 -- 6 | 6 -- P2 -- 8 | 8 -- P3 -- 12 |\n\nWaiting Times (since Arrival Time = 0 for all):\n  WT(P1) = 0 ms\n  WT(P2) = 6 ms\n  WT(P3) = 8 ms\n  Average WT (FCFS) = (0 + 6 + 8) / 3 = 14 / 3 = 4.67 ms\n\n(b) SJF Order (Shortest Burst First): P2 (2) → P3 (4) → P1 (6)\nGantt Chart: | 0 -- P2 -- 2 | 2 -- P3 -- 6 | 6 -- P1 -- 12 |\n\nWaiting Times:\n  WT(P2) = 0 ms\n  WT(P3) = 2 ms\n  WT(P1) = 6 ms\n  Average WT (SJF) = (0 + 2 + 6) / 3 = 8 / 3 = 2.67 ms\n\nConclusion: SJF reduces average waiting time from 4.67 ms to 2.67 ms!"
+        },
+        {
+          "title": "BUET CSE Classic Written — Banker's Algorithm Safe Sequence Verification",
+          "question": "A system has 3 processes (P0, P1, P2) and 3 resource types (A, B, C) with Available = (3, 3, 2):\n  Allocation: P0=(0,1,0), P1=(2,0,0), P2=(3,0,2)\n  Max:        P0=(7,4,3), P1=(3,2,2), P2=(7,0,2)\nDetermine whether the system is in a SAFE state and find a Safe Sequence.",
+          "solution": "Step 1 — Compute Need Matrix (Need = Max - Allocation):\n  P0: (7-0, 4-1, 3-0) = (7, 3, 3)\n  P1: (3-2, 2-0, 2-0) = (1, 2, 2)\n  P2: (7-3, 0-0, 2-2) = (4, 0, 0)\n\nStep 2 — Safety Check (Initialize Work = Available = (3, 3, 2)):\n  1. Check P0: Need (7,3,3) ≤ Work (3,3,2)? NO.\n  2. Check P1: Need (1,2,2) ≤ Work (3,3,2)? YES!\n     → Execute P1; release Allocation(P1) = (2,0,0).\n     → New Work = (3,3,2) + (2,0,0) = (5, 3, 2).\n  3. Check P2: Need (4,0,0) ≤ Work (5,3,2)? YES!\n     → Execute P2; release Allocation(P2) = (3,0,2).\n     → New Work = (5,3,2) + (3,0,2) = (8, 3, 4).\n  4. Check P0: Need (7,3,3) ≤ Work (8,3,4)? YES!\n     → Execute P0; release Allocation(P0) = (0,1,0).\n     → Final Work = (8,3,4) + (0,1,0) = (8, 4, 4).\n\nConclusion:\n  All processes complete safely!\n  The system IS in a SAFE state with Safe Sequence: <P1, P2, P0>."
+        },
+        {
+          "title": "BB AP / BUET Written — Prove Belady's Anomaly Using FIFO Page Replacement",
+          "question": "Demonstrate Belady's Anomaly using FIFO page replacement on the reference string `1, 2, 3, 4, 1, 2, 5, 1, 2, 3, 4, 5` with 3 frames vs 4 frames.",
+          "solution": "Case A — FIFO with 3 Frames:\n  1(F):[1] | 2(F):[1,2] | 3(F):[1,2,3] | 4(F):[4,2,3] | 1(F):[4,1,3] | 2(F):[4,1,2]\n  5(F):[5,1,2] | 1(H) | 2(H) | 3(F):[5,3,2] | 4(F):[5,3,4] | 5(H)\n  Total Page Faults (3 frames) = 9.\n\nCase B — FIFO with 4 Frames:\n  1(F):[1] | 2(F):[1,2] | 3(F):[1,2,3] | 4(F):[1,2,3,4] | 1(H) | 2(H)\n  5(F):[5,2,3,4] | 1(F):[5,1,3,4] | 2(F):[5,1,2,4] | 3(F):[5,1,2,3] | 4(F):[4,1,2,3] | 5(F):[4,5,2,3]\n  Total Page Faults (4 frames) = 10.\n\nResult:\n  Increasing frames from 3 to 4 INCREASED page faults from 9 to 10!\n  This counterintuitive behavior is Belady's Anomaly (occurs because FIFO does not satisfy the stack inclusion property, unlike LRU and Optimal)."
+        }
+      ]
+    },
+    {
+      "id": "se-web-ict-office",
+      "title": "2. Software Engineering (SDLC, Testing, Design Patterns), REST APIs & Cloud / DevOps",
+      "textbook": "Software Engineering: A Practitioner's Approach (Pressman) • Sommerville",
+      "basicsBn": "ব্যাংক ও সরকারি সফটওয়্যার ডেভেলপমেন্টে Software Engineering, REST API ও Cloud Computing এখন অন্যতম প্রধান সিলেবাস। SDLC-তে Agile/Scrum ইটারেটিভ ও দ্রুত পরিবর্তনশীল প্রজেক্টের জন্য সেরা, আর Waterfall মডেল স্থির রিকোয়ারমেন্টের জন্য; Spiral মডেল ঝুঁকি বিশ্লেষণের (Risk Analysis) জন্য পরিচিত। ডিজাইনের মূল নীতি হলো High Cohesion (একটি মডিউলের ভেতরের কাজগুলোর দৃঢ় সম্পর্ক) ও Low Coupling (ভিন্ন মডিউলের মধ্যে ন্যূনতম নির্ভরশীলতা)। টেস্টিংয়ে White-Box (কোড ও Cyclomatic Complexity যাচাই), Black-Box (Equivalence Partitioning & Boundary Value Analysis), এবং Regression Testing অত্যন্ত গুরুত্বপূর্ণ। আধুনিক ওয়েব আর্কিটেকচারে REST HTTP মেথড/স্ট্যাটাস কোড, Cloud (IaaS/PaaS/SaaS) এবং Docker Container বনাম VM থেকে নিয়মিত প্রশ্ন আসে।",
+      "sections": [
+        {
+          "heading": "SDLC Process Models — Waterfall, Spiral, V-Model & Agile Scrum",
+          "body": "সফটওয়্যার তৈরি ও রক্ষণাবেক্ষণের সুশৃঙ্খল জীবনচক্রকে Software Development Life Cycle (SDLC) বলে। প্রজেক্টের ধরন অনুযায়ী সঠিক মডেল বেছে নিতে হয়।",
+          "bullets": [
+            "Waterfall Model: রৈখিক ও ধারাবাহিক (Requirement → Design → Coding → Testing → Deployment → Maintenance)। রিকোয়ারমেন্ট শতভাগ স্থির থাকলে ভালো, তবে শেষ পর্যায়ে পরিবর্তন অত্যন্ত ব্যয়বহুল।",
+            "Spiral Model (Barry Boehm): প্রতিটি চক্রের মূল ফোকাস হলো **Risk Analysis** — বড় ও উচ্চ-ঝুঁকিপূর্ণ এন্টারপ্রাইজ/ডিফেন্স প্রজেক্টের জন্য সেরা।",
+            "V-Model (Verification & Validation): প্রতিটি ডেভেলপমেন্ট ধাপের বিপরীতে একটি টেস্টিং ধাপ ম্যাপ করা থাকে (Requirement ↔ Acceptance Test, HLD ↔ Integration Test, LLD ↔ Unit Test)।",
+            "Agile & Scrum: ২–৪ সপ্তাহের ছোট **Sprint**-এ কার্যকর সফটওয়্যার ডেলিভারি। ৩টি Scrum Role: Product Owner (Backlog ও ব্যবসায়িক অগ্রাধিকার), Scrum Master (বাধা দূর ও প্রক্রিয়া অনুসরণ), Development Team (ক্রস-ফাংশনাল বিল্ডার)।"
+          ]
+        },
+        {
+          "heading": "Software Design Principles — Cohesion, Coupling & GoF Design Patterns",
+          "body": "ভালো সফটওয়্যার আর্কিটেকচারের প্রধান গুণ হলো পরিবর্তনযোগ্যতা (Maintainability) এবং স্কেলেবিলিটি।",
+          "bullets": [
+            "High Cohesion + Low Coupling (গোল্ডেন রুল): Cohesion হলো একটি মডিউলের ভেতরের ফাংশনগুলো কতটা একক উদ্দেশ্যে নিবেদিত (সর্বোত্তম: Functional Cohesion)। Coupling হলো দুটি আলাদা মডিউলের পরস্পর নির্ভরশীলতা (সর্বোত্তম: Data Coupling, সবচেয়ে খারাপ: Content Coupling)।",
+            "MVC Architecture: Model (ডেটা ও বিজনেস লজিক), View (UI উপস্থাপনা), Controller (ইউজার রিকোয়েস্ট নিয়ে Model ও View সমন্বয়)।",
+            "Essential GoF Design Patterns: Singleton (পুরো অ্যাপে ক্লাসের কেবল ১টি ইনস্ট্যান্স — যেমন DB Connection Pool), Factory (ইনস্ট্যান্স তৈরির লজিক আলাদা করা), Observer (এক অবজেক্ট বদলালে সাবস্ক্রাইবারদের স্বয়ংক্রিয় নোটিফিকেশন), Adapter (ভিন্ন ইন্টারফেসকে সামঞ্জস্যপূর্ণ করা)।",
+            "Monolith vs Microservices: Monolith একক ডেপ্লয়েবল ইউনিট (সহজ শুরু); Microservices ছোট স্বাধীন সার্ভিসে বিভক্ত (আলাদা স্কেলিং, তবে ডিস্ট্রিবিউটেড জটিলতা বেশি)।"
+          ]
+        },
+        {
+          "heading": "Software Testing — Verification vs Validation, White-Box & Black-Box",
+          "body": "বাগ যত দেরিতে (প্রোডাকশনে) ধরা পড়ে, তা ঠিক করার খরচ তত বহুগুণ বাড়ে। তাই ধাপে ধাপে (Unit → Integration → System → UAT) টেস্টিং করা হয়।",
+          "bullets": [
+            "Verification vs Validation (Barry Boehm): Verification = 'Are we building the product right?' (Static — কোড রিভিউ, ইন্সপেকশন, ওয়াকথ্রু — কোড না চালিয়ে); Validation = 'Are we building the right product?' (Dynamic — কোড চালিয়ে আসল ইউজার চাহিদা যাচাই)।",
+            "White-Box Testing: কোডের অভ্যন্তরীণ স্ট্রাকচার, শাখা (branch) ও পাথ পরীক্ষা করা। McCabe's Cyclomatic Complexity `V(G) = E - N + 2` ন্যূনতম স্বাধীন টেস্ট পাথ সংখ্যা বলে দেয়।",
+            "Black-Box Testing: কোড না দেখে ইনপুট-আউটপুট স্পেসিফিকেশন পরীক্ষা। প্রধান কৌশল: Equivalence Partitioning (ইনপুটকে বৈধ/অবৈধ ক্লাসে ভাগ) এবং **Boundary Value Analysis (BVA)** (সীমানার মান যেমন `min-1, min, max, max+1` পরীক্ষা — কারণ অধিকাংশ বাগ বাউন্ডারিতে হয়!)।",
+            "Regression, Smoke & Alpha/Beta Testing: Regression (নতুন চেঞ্জ পুরনো ফিচার ভেঙেছে কি না যাচাই), Smoke (বিল্ড টেস্ট করার যোগ্য কি না প্রাথমিক চেক), Alpha (ডেভেলপার সাইটে), Beta (বাস্তব ইউজার সাইটে)।"
+          ]
+        },
+        {
+          "heading": "Web Architecture, RESTful APIs & HTTP Status Codes",
+          "body": "আধুনিক ব্যাংকিং অ্যাপ, মোবাইল ফিন্যান্সিয়াল সার্ভিস (bKash/Nagad) এবং গভর্নমেন্ট ই-সার্ভিসগুলো RESTful API-র মাধ্যমে যোগাযোগ করে।",
+          "bullets": [
+            "REST Constraints: Client-Server, **Stateless** (সার্ভার ক্লায়েন্টের সেশন স্টেট রাখে না — প্রতিটি রিকোয়েস্টে Auth Token যেমন JWT থাকে), Cacheable, Uniform Interface (রিসোর্স-ভিত্তিক URI যেমন `/api/accounts/101`)।",
+            "HTTP Methods & Idempotency: `GET` (Read — Safe & Idempotent), `POST` (Create — NOT Idempotent!), `PUT` (Full Replace — Idempotent), `PATCH` (Partial Update), `DELETE` (Remove — Idempotent)।",
+            "HTTP Status Code Families: `2xx` Success (`200 OK`, `201 Created`, `204 No Content`), `3xx` Redirection (`301/302`), `4xx` Client Error (`400 Bad Request`, `401 Unauthorized` [লগইন নেই], `403 Forbidden` [লগইন আছে কিন্তু পারমিশন নেই!], `404 Not Found`), `5xx` Server Error (`500 Internal Server Error`, `502 Bad Gateway`, `503 Service Unavailable`)।"
+          ]
+        },
+        {
+          "heading": "Cloud Computing (IaaS/PaaS/SaaS), Virtualization & DevOps",
+          "body": "ব্যাংক ও এন্টারপ্রাইজ ডেটা সেন্টারে ক্লাউড, কন্টেইনারাইজেশন ও CI/CD এখন অপরিহার্য।",
+          "bullets": [
+            "Cloud Service Models: IaaS (ভার্চুয়াল সার্ভার/নেটওয়ার্ক — AWS EC2, Azure VM), PaaS (রানটাইম ও ডেপ্লয়মেন্ট প্ল্যাটফর্ম — Heroku, Google App Engine), SaaS (রেডিমেড সফটওয়্যার — Gmail, Office 365, Salesforce)।",
+            "VM vs Docker Container: Virtual Machine (Hypervisor) প্রতিটি অ্যাপের জন্য আলাদা পুরো Guest OS চালায় (ভারী, বুট হতে মিনিট লাগে); Docker Container হোস্ট OS-এর Kernel শেয়ার করে কেবল অ্যাপ ও ডিপেন্ডেন্সি আইসোলেট করে (হালকা, সেকেন্ডে বুট হয়!)।",
+            "CI/CD & Git: CI (Continuous Integration — প্রতিটি কমিটে স্বয়ংক্রিয় বিল্ড ও ইউনিট টেস্ট), CD (Continuous Delivery/Deployment)। Git-এ `clone`, `pull`, `branch`, `commit`, `merge`, `push` ভার্সন কন্ট্রোল করে।"
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "title": "White-Box vs Black-Box Testing Comparison (Pressman Ch. 17)",
+          "headers": [
+            "Feature",
+            "White-Box Testing (Glass-Box)",
+            "Black-Box Testing (Behavioral)"
+          ],
+          "rows": [
+            [
+              "Code Visibility",
+              "Requires full knowledge of internal source code",
+              "No knowledge of internal code needed"
+            ],
+            [
+              "Performed By",
+              "Usually Developers",
+              "Usually QA Testers / End Users"
+            ],
+            [
+              "Testing Level",
+              "Unit & Integration Testing",
+              "System & User Acceptance Testing (UAT)"
+            ],
+            [
+              "Key Techniques",
+              "Statement/Branch/Path Coverage, Cyclomatic Complexity",
+              "Equivalence Partitioning, Boundary Value Analysis (BVA)"
+            ],
+            [
+              "Primary Focus",
+              "Internal logic paths, loops, hidden errors",
+              "Functional requirements, I/O behavior, usability"
+            ]
+          ]
+        },
+        {
+          "title": "REST HTTP Methods & Status Codes Quick Reference",
+          "headers": [
+            "Method / Code",
+            "Meaning / Action",
+            "Idempotent?",
+            "Banking API Example"
+          ],
+          "rows": [
+            [
+              "GET",
+              "Retrieve resource (Read-only)",
+              "Yes (also Safe)",
+              "`GET /api/accounts/101` → 200 OK"
+            ],
+            [
+              "POST",
+              "Create a new resource",
+              "NO!",
+              "`POST /api/transfers` → 201 Created"
+            ],
+            [
+              "PUT",
+              "Replace entire existing resource",
+              "Yes",
+              "`PUT /api/customers/55` → 200 OK"
+            ],
+            [
+              "PATCH",
+              "Partially update a resource",
+              "Usually No",
+              "`PATCH /api/customers/55` (update phone only)"
+            ],
+            [
+              "DELETE",
+              "Remove a resource",
+              "Yes",
+              "`DELETE /api/tokens/9` → 204 No Content"
+            ],
+            [
+              "401 vs 403",
+              "401 = Unauthenticated (missing/invalid token); 403 = Authenticated but NOT authorized (no permission)",
+              "—",
+              "Officer trying Admin endpoint → 403 Forbidden"
+            ]
+          ]
+        }
+      ],
+      "formulas": [
+        {
+          "name": "McCabe's Cyclomatic Complexity",
+          "eq": "V(G) = E - N + 2   (Edges - Nodes + 2)\nV(G) = P + 1       (Predicate/Decision nodes + 1)\nV(G) = Number of Regions in planar Control Flow Graph"
+        },
+        {
+          "name": "Golden Modular Design Principle",
+          "eq": "Target: HIGH Cohesion + LOW Coupling\n(Functional Cohesion = Best | Data Coupling = Best)"
+        },
+        {
+          "name": "Verification vs Validation",
+          "eq": "Verification = 'Building the product RIGHT' (Static Reviews)\nValidation   = 'Building the RIGHT product' (Dynamic Testing)"
+        },
+        {
+          "name": "Cloud Service Models",
+          "eq": "IaaS (Infrastructure): AWS EC2, Azure VM\nPaaS (Platform): Google App Engine, Heroku\nSaaS (Software): Gmail, Google Docs, Office 365"
+        },
+        {
+          "name": "REST HTTP Status Families",
+          "eq": "2xx Success (200/201/204) | 3xx Redirect (301/302)\n4xx Client Error (400/401/403/404) | 5xx Server Error (500/502/503)"
+        },
+        {
+          "name": "BVA Test Case Formula (Single Variable)",
+          "eq": "For valid range [Min, Max]:\nStandard BVA (5 values): Min, Min+1, Nominal, Max-1, Max\nRobust BVA (7 values): adds Min-1 and Max+1 (Invalid boundaries)"
+        }
+      ],
+      "workedExamples": [
+        {
+          "title": "McCabe's Cyclomatic Complexity & Independent Test Paths",
+          "problem": "A control flow graph (CFG) of a banking fee calculator has 6 nodes (N = 6), 7 directed edges (E = 7), and 2 decision/predicate nodes (`if` and `while`, P = 2). Compute its Cyclomatic Complexity V(G) and interpret what it means for testing.",
+          "steps": "Method 1 (Edge-Node Formula):\n  V(G) = E - N + 2\n       = 7 - 6 + 2 = 3\n\nMethod 2 (Predicate Node Formula):\n  V(G) = P + 1\n       = 2 + 1 = 3\n\nMethod 3 (Planar Regions):\n  2 enclosed loops/branches + 1 outer unbounded region = 3.\n\nTesting Interpretation:\n  - V(G) = 3 means there are exactly 3 linearly independent paths through the code.\n  - A developer needs a MINIMUM of 3 test cases (Basis Path Testing) to achieve 100% branch coverage.\n  - Pressman Rule of Thumb: Modules with V(G) > 10 are overly complex and should be refactored!"
+        },
+        {
+          "title": "Black-Box Equivalence Partitioning & Boundary Value Analysis (BVA)",
+          "problem": "A mobile banking app allows fund transfers from BDT 100 to BDT 50,000 inclusive. Design test cases using Equivalence Partitioning (EP) and Robust Boundary Value Analysis (BVA).",
+          "steps": "Step 1 — Equivalence Partitioning (3 Partitions):\n  - Invalid Partition 1 (< 100):          e.g., 50   → Expect Error\n  - Valid Partition (100 to 50,000):      e.g., 5000 → Expect Success\n  - Invalid Partition 2 (> 50,000):       e.g., 60000 → Expect Error\n\nStep 2 — Robust Boundary Value Analysis (7 Key Boundary Values):\n  - Just below Min (Min - 1):   99     → Invalid (Rejected)\n  - Exact Min:                 100     → Valid (Accepted)\n  - Just above Min (Min + 1):  101     → Valid (Accepted)\n  - Nominal (Mid value):     25000     → Valid (Accepted)\n  - Just below Max (Max - 1): 49999    → Valid (Accepted)\n  - Exact Max:               50000     → Valid (Accepted)\n  - Just above Max (Max + 1): 50001    → Invalid (Rejected)\n\nWhy BVA Catches Bugs: Off-by-one coding errors (`>` instead of `>=`) are caught immediately at 100 and 50,000!"
+        }
+      ],
+      "setterTraps": [
+        "Bank IT Trap #1 (Verification vs Validation): Verification = 'Are we building the product right?' (Docs/Reviews — Static); Validation = 'Are we building the right product?' (Dynamic Testing against user needs)!",
+        "SE Trap #2 (Cohesion vs Coupling): ভালো ডিজাইন মানে **High Cohesion** এবং **Low Coupling** — কখনো উল্টোটা দাগাবেন না!",
+        "REST API Trap #3 (HTTP 401 vs 403): `401 Unauthorized` মানে লগইন/টোকেন নেই বা অবৈধ (Unauthenticated); আর `403 Forbidden` মানে লগইন সফল হয়েছে কিন্তু এই রিসোর্স দেখার অনুমতি নেই (Unauthorized)!",
+        "HTTP Trap #4 (POST vs PUT Idempotency): `PUT` একই ডেটা ১০ বার পাঠালেও ফলাফল একই থাকে (Idempotent); কিন্তু `POST` ১০ বার পাঠালে ১০টি নতুন রেকর্ড তৈরি হয় (NOT Idempotent)!",
+        "Cloud Trap #5 (VM vs Container): Docker Container প্রতিটি অ্যাপের জন্য আলাদা OS বুট করে না — এটি Host OS Kernel শেয়ার করে!"
+      ],
+      "uncommonFramework": "Software Engineering বা System Design লিখিত প্রশ্ন এলে উত্তরটি ৪টি কাঠামোবদ্ধ অংশে সাজান:\n১) মূল সংজ্ঞা ও গোল (যেমন High Cohesion / Statelessness / Risk Reduction);\n২) আর্কিটেকচার ডায়াগ্রাম বা ফ্লো (টেক্সট অ্যারো দিয়ে `Client → API Gateway → Service → DB`);\n৩) বাস্তব ব্যাংকিং উদাহরণ (যেমন ATM, Mobile Banking Transfer, Core Banking);\n৪) ৩টি সুবিধা ও ২টি সীমাবদ্ধতা/ট্রেড-অফ বুলেট পয়েন্টে লিখুন!",
+      "mcqs": [
+        {
+          "q": "Testing software to ensure that recent code changes have NOT broken existing working functionality is called:",
+          "options": [
+            "Smoke Testing",
+            "Regression Testing",
+            "Stress Testing",
+            "Alpha Testing"
+          ],
+          "ans": 1,
+          "examTag": "BB AP / Bank IT",
+          "exp": "Regression testing re-runs existing test suites after bug fixes or feature additions to confirm no unintended regressions."
+        },
+        {
+          "q": "Gmail and Google Docs are classic examples of which Cloud Computing service model?",
+          "options": [
+            "IaaS",
+            "PaaS",
+            "SaaS",
+            "DaaS"
+          ],
+          "ans": 2,
+          "examTag": "BCS Preli ICT / Bank IT",
+          "exp": "SaaS (Software as a Service) delivers ready-to-use applications directly over the browser without managing servers or runtimes."
+        },
+        {
+          "q": "In RESTful APIs, which HTTP method is used to submit/create a new resource on the server (and is NOT idempotent)?",
+          "options": [
+            "GET",
+            "POST",
+            "PUT",
+            "DELETE"
+          ],
+          "ans": 1,
+          "examTag": "Bank IT / BB AP",
+          "exp": "POST creates a new resource (repeating it creates multiple resources → non-idempotent). GET, PUT, and DELETE are idempotent."
+        },
+        {
+          "q": "In good modular software design, a developer should always strive for:",
+          "options": [
+            "Low Cohesion and High Coupling",
+            "High Cohesion and Low Coupling",
+            "High Cohesion and High Coupling",
+            "Low Cohesion and Low Coupling"
+          ],
+          "ans": 1,
+          "examTag": "BUET CSE / BB AP",
+          "exp": "High Cohesion keeps related logic tightly focused inside a module; Low Coupling minimizes dependencies between modules, maximizing maintainability."
+        },
+        {
+          "q": "Which SDLC model explicitly centers every iteration around systematic Risk Analysis?",
+          "options": [
+            "Waterfall Model",
+            "Spiral Model",
+            "Code-and-Fix Model",
+            "Big Bang Model"
+          ],
+          "ans": 1,
+          "examTag": "Combined Bank Officer IT",
+          "exp": "Barry Boehm's Spiral Model combines iterative prototyping with formal Risk Analysis in every spiral quadrant."
+        },
+        {
+          "q": "If a Control Flow Graph has 10 edges and 8 nodes, what is its McCabe's Cyclomatic Complexity V(G)?",
+          "options": [
+            "2",
+            "4",
+            "6",
+            "8"
+          ],
+          "ans": 1,
+          "examTag": "BUET CSE / Pressman",
+          "exp": "V(G) = E - N + 2 = 10 - 8 + 2 = 4."
+        },
+        {
+          "q": "An authenticated regular user attempts to access an Admin-only REST endpoint. Which HTTP status code should the server return?",
+          "options": [
+            "400 Bad Request",
+            "401 Unauthorized",
+            "403 Forbidden",
+            "404 Not Found"
+          ],
+          "ans": 2,
+          "examTag": "BB AP / Backend IT",
+          "exp": "401 means missing/invalid authentication credentials; 403 Forbidden means the user IS authenticated but lacks permission for the resource."
+        },
+        {
+          "q": "Which GoF Design Pattern ensures that a class has only ONE instance globally (e.g., a database connection pool manager) and provides a global access point to it?",
+          "options": [
+            "Factory Pattern",
+            "Observer Pattern",
+            "Singleton Pattern",
+            "Decorator Pattern"
+          ],
+          "ans": 2,
+          "examTag": "Bank IT / BUET CSE",
+          "exp": "The Singleton pattern makes the constructor private and returns the single shared instance via a static `getInstance()` method."
+        },
+        {
+          "q": "What is the primary architectural difference between a Docker Container and a traditional Virtual Machine (VM)?",
+          "options": [
+            "Containers run a full separate Guest OS",
+            "Containers share the Host OS kernel, making them much lighter and faster to start",
+            "VMs cannot run Linux",
+            "Containers require hardware BIOS virtualization only"
+          ],
+          "ans": 1,
+          "examTag": "BB AP / DevOps",
+          "exp": "VMs virtualize hardware and boot a full Guest OS via a Hypervisor; Docker Containers isolate processes at the OS level and share the Host OS kernel."
+        },
+        {
+          "q": "Boundary Value Analysis (BVA) and Equivalence Partitioning are techniques belonging to:",
+          "options": [
+            "White-Box Testing",
+            "Black-Box Testing",
+            "Performance Profiling",
+            "Static Code Analysis"
+          ],
+          "ans": 1,
+          "examTag": "BIBM / Bank Officer IT",
+          "exp": "Both BVA and Equivalence Partitioning derive test inputs purely from functional specifications without inspecting source code (Black-Box)."
+        },
+        {
+          "q": "In Scrum Agile development, who is responsible for prioritizing the Product Backlog to maximize business value?",
+          "options": [
+            "Scrum Master",
+            "Product Owner",
+            "Database Administrator",
+            "QA Tester"
+          ],
+          "ans": 1,
+          "examTag": "Bank IT / Modern SE",
+          "exp": "The Product Owner owns and prioritizes the Product Backlog; the Scrum Master facilitates Scrum practices and removes team impediments."
+        }
+      ],
+      "written": [
+        {
+          "title": "BCS ICT / Bank IT Written — Waterfall vs Agile SDLC Comparison",
+          "question": "Compare Waterfall and Agile software development models with suitable real-world use cases.",
+          "solution": "1. Waterfall Model (Linear / Sequential):\n   - Phases: Requirement → Design → Implementation → Testing → Deployment → Maintenance.\n   - Strength: Clear milestones, extensive documentation, predictable upfront budget.\n   - Weakness: Very costly to accommodate requirement changes late; working software seen only at the end.\n   - Best Use Case: Government compliance / regulatory systems with 100% fixed requirements.\n\n2. Agile Model (Iterative & Incremental — e.g., Scrum):\n   - Delivers working software increments in short 2–4 week Sprints with continuous stakeholder feedback.\n   - Strength: Welcomes changing requirements, early risk detection, faster time-to-market.\n   - Weakness: Requires active customer involvement and experienced self-organizing teams.\n   - Best Use Case: Mobile banking apps, e-commerce platforms, fintech products."
+        },
+        {
+          "title": "BUET / BB AP Written — Cohesion vs Coupling & MVC Architecture",
+          "question": "(a) Define Cohesion and Coupling and explain why 'High Cohesion, Low Coupling' is ideal.\n(b) Briefly explain the MVC architectural pattern with a web banking example.",
+          "solution": "(a) Cohesion vs Coupling:\n  - Cohesion: Degree to which elements inside a SINGLE module belong together to perform one well-defined task.\n  - Coupling: Degree of interdependence BETWEEN different modules.\n  - Why High Cohesion + Low Coupling?\n    If `InterestCalculator` only calculates interest (High Cohesion) and communicates via clean DTOs rather than accessing `AccountController`'s internal variables (Low Coupling), changing interest rules will not break login, UI, or reporting modules!\n\n(b) MVC (Model-View-Controller) in Online Banking:\n  1. Model: `Account` class + DB layer (holds balance, enforces `balance >= amount` business logic).\n  2. View: HTML/React/Mobile screen showing balance & transfer form.\n  3. Controller: `TransferController` receives HTTP `POST /transfer`, validates input, invokes Model to debit/credit, and instructs View to render the confirmation receipt."
+        },
+        {
+          "title": "Bank Officer IT Written — Design a RESTful API for a Bank Account Module",
+          "question": "Design RESTful API endpoints (HTTP Method, URI, Expected Status Code) for a Bank Account service supporting: (1) Create account, (2) View account by ID, (3) Update contact info partially, (4) Close/Delete account, and (5) List transactions for an account.",
+          "solution": "RESTful API Specification (JSON over HTTPS, Stateless JWT Bearer Auth):\n\n1. Create New Account:\n   - Request:  POST /api/v1/accounts\n   - Body:     { \"customerId\": 42, \"type\": \"SAVINGS\", \"initialDeposit\": 5000 }\n   - Response: 201 Created (with `Location: /api/v1/accounts/1001`)\n\n2. View Specific Account:\n   - Request:  GET /api/v1/accounts/1001\n   - Response: 200 OK (or 404 Not Found / 403 Forbidden if not owner)\n\n3. Partially Update Contact Info:\n   - Request:  PATCH /api/v1/accounts/1001\n   - Body:     { \"phone\": \"+8801711000000\" }\n   - Response: 200 OK\n\n4. Close / Delete Account:\n   - Request:  DELETE /api/v1/accounts/1001\n   - Response: 204 No Content\n\n5. List Transactions of an Account (Nested Resource + Pagination):\n   - Request:  GET /api/v1/accounts/1001/transactions?page=1&limit=20\n   - Response: 200 OK"
+        }
+      ]
+    }
+  ]
+}

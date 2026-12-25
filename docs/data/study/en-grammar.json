@@ -1,0 +1,726 @@
+{
+  "id": "en-grammar",
+  "name": "English 2nd Paper (Language, Grammar & Written)",
+  "group": "BCS Subjects",
+  "textbookRef": "Cliffs TOEFL • Wren & Martin • Raymond Murphy • Live MCQ English Wizard",
+  "examWeight": "BCS Preli: 15 (Written: 200) • BB/Bank: 20+100 • NSI/IBA: 25 • 9th–20th: 20",
+  "topics": [
+    {
+      "id": "en-grammar-master",
+      "title": "1. High-Yield English Grammar (SVA, Tenses, Conditionals, Subjunctive, Voice, Narration & Prepositions)",
+      "textbook": "Cliffs TOEFL • Wren & Martin (Gold Standard for BCS, Bank & IBA!)",
+      "basicsBn": "বিসিএস, বাংলাদেশ ব্যাংক, সমন্বিত ব্যাংক, IBA এবং NSI-এর ইংরেজি গ্রামার প্রশ্নের ৮৫%-ই আসে Cliffs TOEFL ও Wren & Martin-এর ৭টি কোর অধ্যায় থেকে: (১) Subject-Verb Agreement ও Pronoun Reference, (২) 12 Tenses ও 4 Conditionals, (৩) Subjunctive Mood ও Causative Verbs, (৪) Active-Passive Voice ও Narration, (৫) Parallelism, Dangling Modifier ও Inversion, (৬) Gerund vs Infinitive এবং (৭) Appropriate Prepositions। প্রতিটি রুল উদাহরণ ও টেবিলসহ এখানে একদম পরিষ্কার করে সাজানো হয়েছে।",
+      "sections": [
+        {
+          "heading": "Subject-Verb Agreement (SVA) & Pronoun Consistency",
+          "body": "The golden rule of English grammar is that a singular subject takes a singular verb, and a plural subject takes a plural verb. However, BCS, BB AD, and IBA examiners insert prepositional phrases, correlative conjunctions, or collective expressions between the subject and verb to create traps.",
+          "bullets": [
+            "Additive Phrases (Ignore the addition!): When two subjects are joined by 'along with', 'together with', 'as well as', 'accompanied by', or 'in addition to', the verb ALWAYS agrees with the FIRST subject. Example: 'The director, along with his advisors, IS visiting the plant.'",
+            "Correlative Conjunctions (Proximity Rule): With 'Either...or', 'Neither...nor', and 'Not only...but also', the verb agrees with the NEARER subject. Example: 'Neither the manager nor the employees WERE informed.' / 'Neither the employees nor the manager WAS informed.'",
+            "'A number of' vs 'The number of': 'A number of + Plural Noun' means 'many' → PLURAL verb ('A number of candidates ARE applying'). 'The number of + Plural Noun' refers to a single statistic → SINGULAR verb ('The number of candidates IS rising').",
+            "Indefinite Pronouns & Fractions: 'Each', 'Every', 'Either', 'Neither', 'One of the + Plural Noun' ALWAYS take a SINGULAR verb ('One of the engineers HAS submitted the report'). For fractions/percentages ('Half of', '20% of', 'None of'), the verb matches the noun after 'of' ('Half of the milk IS spoiled' vs 'Half of the apples ARE fresh')."
+          ]
+        },
+        {
+          "heading": "Tenses, Sequence of Tenses & All 4 Conditionals",
+          "body": "Mastery of verb tenses prevents errors in sentence completion, error spotting, and written essays. Pay special attention to 'Since / For' with Perfect Continuous tenses, 'Before / After' with Past Perfect, and the four conditional structures (Zero, 1st, 2nd, and 3rd).",
+          "bullets": [
+            "Past Perfect with 'Before' & 'After': The EARLIER past action takes Past Perfect (had + V3), and the LATER past action takes Past Simple (V2). Shortcut: Past Perfect BEFORE Past Simple ('The train had left before we reached the station'); Past Simple AFTER Past Perfect ('We reached after the train had left').",
+            "Since vs For: Use 'since' with a specific starting point in time (since 2018, since Monday, since morning) and 'for' with a duration (for five years, for two hours). Both typically pair with Present Perfect or Present Perfect Continuous.",
+            "3rd Conditional & Inversion: Standard form: 'If + Subject + had + V3 → Subject + would/could/might have + V3.' Inverted form (drops 'If'): 'Had I known about the delay, I would have taken the metro.'",
+            "Unreal Wishes ('Wish / As if / As though / It is high time'): After 'It is time / It is high time + Subject', ALWAYS use Past Simple V2 ('It is high time we REFORMED the banking sector'). For unreal present conditions, always use 'were' for all subjects ('He talks as if he WERE the CEO')."
+          ]
+        },
+        {
+          "heading": "Subjunctive Mood, Causative Verbs & Negative Inversion",
+          "body": "These three Cliffs TOEFL chapters are guaranteed favorites in IBA, Bangladesh Bank AD, and recent BCS exams because Bangladeshi students frequently apply normal subject-verb rules where special syntactic structures are required.",
+          "bullets": [
+            "Mandative Subjunctive: After verbs of urgency/recommendation (advise, ask, command, demand, insist, propose, recommend, request, suggest, urge) or adjectives (essential, imperative, important, mandatory, necessary, urgent) + THAT + Subject → ALWAYS use the bare BASE verb (V1 without -s, -es, -ed; use 'be' instead of is/are, and 'not + V1' for negatives!). Example: 'The central bank mandated that every commercial bank MAINTAIN (not maintains) adequate liquidity.'",
+            "Causative Verbs (Make, Let, Have, Get, Help): Make/Let + Person + V1 ('The coach made him RUN'). Have + Person + V1 ('I had the mechanic FIX my car') vs Have + Thing + V3 ('I had my car FIXED'). Get + Person + to V1 ('I got him TO SIGN') vs Get + Thing + V3 ('I got the report PRINTED').",
+            "Negative Inversion: When a sentence begins with a negative or restrictive adverbial (Never, Rarely, Seldom, Hardly, Scarcely, No sooner, Not only, Little, Only after), invert the auxiliary verb before the subject! Example: 'Hardly HAD he entered the hall WHEN the bell rang.' / 'No sooner HAD the train started THAN it began to rain.'"
+          ]
+        },
+        {
+          "heading": "Active-Passive Voice & Direct-Indirect Narration",
+          "body": "Voice and Narration questions appear in nearly every BCS, NSI, and 11th–20th Grade exam. Rather than memorizing random sentences, learn the exact auxiliary verb transformation rule for Voice and the tense backshift rule for Narration.",
+          "bullets": [
+            "Passive Core Equation: Active Object becomes Passive Subject + appropriate form of 'BE' (matching the original tense) + V3 (Past Participle) + by/with/to/at + Agent.",
+            "Non-'by' Passive Prepositions (Huge BCS Trap!): 'Known TO' (not by), 'Filled WITH', 'Satisfied/Pleased WITH', 'Surprised/Shocked/Marveled AT', 'Contained IN', 'Seized WITH'. Example: 'Panic seized the writer' → 'The writer was seized WITH panic.'",
+            "Interrogative & Imperative Passive: 'Who + V2 + Obj?' → 'By whom + was/were + Obj + V3?' ('Who taught you English?' → 'By whom were you taught English?'). Imperative 'Do the work' → 'Let the work be done.' Reflexive/Quasi-passive: 'Honey tastes sweet' → 'Honey is sweet when it is tasted.'",
+            "Narration Backshift Rules: When the reporting verb is in Past Tense ('He said'), Present Simple → Past Simple, Present Continuous → Past Continuous, Present Perfect → Past Perfect, Past Simple → Past Perfect, will → would, can → could. Exception: Universal truths and habitual facts NEVER change tense ('The teacher said that the earth MOVES round the sun')."
+          ]
+        },
+        {
+          "heading": "Parallelism, Dangling Modifiers, Gerund/Infinitive & Appropriate Prepositions",
+          "body": "IBA and Bank sentence-correction questions heavily test stylistic precision—especially Parallel Structure, Misplaced/Dangling Modifiers, Gerund triggers, and fixed Appropriate Prepositions.",
+          "bullets": [
+            "Parallelism: Items joined by 'and, but, or' or correlatives ('both...and', 'not only...but also', 'either...or') MUST have the same grammatical form. Wrong: 'She likes reading, writing, and to swim.' Right: 'She likes reading, writing, and swimming.'",
+            "Dangling Modifier: An introductory participial phrase MUST logically modify the very first noun/pronoun immediately after the comma! Wrong: 'Walking down the street, the building caught my eye.' (Buildings cannot walk!) Right: 'Walking down the street, I noticed the building.'",
+            "Gerund (V+ing) after 'to' Phrases: Phrases ending in the preposition 'to' take V+ing, NOT bare V1: look forward to, with a view to, be used to, get used to, accustomed to, addicted to, committed to, devoted to, object to, confess to.",
+            "Top Confusing Prepositions: Die OF (disease) vs Die FROM (overwork/cause) vs Die FOR (country) vs Die BY (accident/violence). Blind OF (one eye) vs Blind TO (faults). Deal IN (business/goods) vs Deal WITH (a person/problem). Agree WITH (person) vs Agree TO (proposal) vs Agree ON (a point)."
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "title": "Complete 12 Tenses & Active-to-Passive Voice Transformation Table",
+          "headers": [
+            "Tense",
+            "Active Structure",
+            "Passive Structure",
+            "Active → Passive Example"
+          ],
+          "rows": [
+            [
+              "Present Simple",
+              "S + V1(s/es) + O",
+              "O + am/is/are + V3",
+              "He writes a letter → A letter is written by him."
+            ],
+            [
+              "Present Continuous",
+              "S + am/is/are + V-ing + O",
+              "O + am/is/are + being + V3",
+              "He is writing a letter → A letter is being written."
+            ],
+            [
+              "Present Perfect",
+              "S + has/have + V3 + O",
+              "O + has/have + been + V3",
+              "He has written a letter → A letter has been written."
+            ],
+            [
+              "Present Perf. Cont.",
+              "S + has/have been + V-ing",
+              "(Rarely passivized in exams)",
+              "He has been writing since morning."
+            ],
+            [
+              "Past Simple",
+              "S + V2 + O",
+              "O + was/were + V3",
+              "He wrote a letter → A letter was written by him."
+            ],
+            [
+              "Past Continuous",
+              "S + was/were + V-ing + O",
+              "O + was/were + being + V3",
+              "He was writing a letter → A letter was being written."
+            ],
+            [
+              "Past Perfect",
+              "S + had + V3 + O",
+              "O + had + been + V3",
+              "He had written a letter → A letter had been written."
+            ],
+            [
+              "Past Perf. Cont.",
+              "S + had been + V-ing",
+              "(Rarely passivized in exams)",
+              "He had been writing for two hours."
+            ],
+            [
+              "Future Simple",
+              "S + will/shall + V1 + O",
+              "O + will/shall + be + V3",
+              "He will write a letter → A letter will be written."
+            ],
+            [
+              "Future Continuous",
+              "S + will be + V-ing",
+              "(No standard passive form)",
+              "He will be writing a letter at 5 PM."
+            ],
+            [
+              "Future Perfect",
+              "S + will have + V3 + O",
+              "O + will have + been + V3",
+              "He will have written it → It will have been written."
+            ],
+            [
+              "Modal Verbs",
+              "S + can/may/must/should + V1",
+              "O + modal + be + V3",
+              "We must obey laws → Laws must be obeyed."
+            ]
+          ]
+        },
+        {
+          "title": "All 4 Conditionals + Subjunctive Mood Master Rules Table",
+          "headers": [
+            "Rule Type",
+            "If-Clause / Trigger",
+            "Main Clause",
+            "Exam Example"
+          ],
+          "rows": [
+            [
+              "Zero Conditional (Fact)",
+              "If + Present Simple",
+              "Present Simple",
+              "If you heat ice, it melts."
+            ],
+            [
+              "1st Conditional (Likely)",
+              "If + Present Simple",
+              "will / can / may + V1",
+              "If it rains, we will cancel the match."
+            ],
+            [
+              "2nd Conditional (Unreal Now)",
+              "If + Past Simple (were)",
+              "would / could / might + V1",
+              "If I were a bird, I would fly across the sky."
+            ],
+            [
+              "3rd Conditional (Unreal Past)",
+              "If + Past Perfect (had+V3)",
+              "would / could + have + V3",
+              "If he had studied harder, he would have passed."
+            ],
+            [
+              "Inverted 3rd Conditional",
+              "Had + Subject + V3",
+              "would / could + have + V3",
+              "Had she arrived earlier, she would have met him."
+            ],
+            [
+              "Subjunctive Mood",
+              "insist/demand/suggest/imperative + that + S",
+              "Bare Base Verb (V1 / be / not V1)",
+              "The judge ordered that the witness BE present."
+            ]
+          ]
+        }
+      ],
+      "formulas": [
+        {
+          "name": "Subject-Verb Agreement (Top 5 Traps)",
+          "eq": "1. A number of + Plural Noun → PLURAL Verb\n   The number of + Plural Noun → SINGULAR Verb\n2. A + along with / as well as / together with + B → Verb agrees with FIRST subject (A)\n3. Neither A nor B / Either A or B → Verb agrees with NEARER subject (B)\n4. Each / Every / One of the + Plural Noun → SINGULAR Verb\n5. Collective Noun (jury, committee): acting as one unit → SINGULAR; divided → PLURAL"
+        },
+        {
+          "name": "3 Conditionals + Inverted Forms",
+          "eq": "1st: If + V1 → will/can/may + V1\n2nd: If + V2 (were) → would/could/might + V1  |  Inverted: Were I you, I would go.\n3rd: If + had + V3 → would/could + have + V3  |  Inverted: Had I known, I would have helped."
+        },
+        {
+          "name": "Subjunctive Mood (Cliffs TOEFL Favorite)",
+          "eq": "Trigger Verbs: advise, demand, insist, propose, recommend, request, suggest, urge\nTrigger Adjectives: essential, imperative, important, mandatory, necessary, urgent\nFormula: Trigger + THAT + Subject + BASE VERB (V1 without s/es/ed; passive: be + V3)"
+        },
+        {
+          "name": "Causative Verbs (Have / Get / Make / Let / Help)",
+          "eq": "Make / Let + Person + V1 (bare infinitive)\nHave + Person + V1   |  Have + Thing + V3\nGet + Person + to V1 |  Get + Thing + V3\nHelp + Person + V1 or to V1 (both acceptable)"
+        },
+        {
+          "name": "Correlative Conjunctions & Inversion Pairs",
+          "eq": "No sooner had ... THAN\nHardly had ... WHEN / BEFORE\nScarcely had ... WHEN / BEFORE\nBoth ... AND  |  Not only ... BUT ALSO  |  Between ... AND  |  From ... TO"
+        },
+        {
+          "name": "High-Yield Appropriate Prepositions",
+          "eq": "Abide BY (rule) | Accused OF | Acquainted WITH | Adept AT/IN | Averse TO\nComprise (NO 'of' in active!) | Consist OF | Deprived OF | Insist ON\nPrefer X TO Y | Senior/Junior/Superior/Inferior/Prior TO | Prevent FROM + V-ing"
+        },
+        {
+          "name": "Countable vs Uncountable Determiners",
+          "eq": "Countable (Plural): many, few, a few, fewer, a number of\nUncountable (Singular): much, little, a little, less, an amount of\nAlways Uncountable (No -s, singular verb): advice, equipment, furniture, information, luggage, machinery, news, poetry, scenery"
+        }
+      ],
+      "workedExamples": [
+        {
+          "title": "IBA / BB AD Error Spotting & Correction (Parallelism + Dangling Modifier)",
+          "problem": "Identify and correct the grammatical errors in these two exam sentences:\n(a) 'Having finished the audit report, the files were locked in the cabinet.'\n(b) 'The new policy aims not only to reduce inflation, and also boosting exports.'",
+          "steps": "(a) Dangling Modifier Analysis:\n  Step 1: Look at the opening phrase: 'Having finished the audit report'.\n  Step 2: Ask: Who finished the report? The noun right after the comma is 'the files'—files cannot finish a report!\n  Step 3: Place the actual doer immediately after the comma.\n  Corrected: 'Having finished the audit report, the auditor locked the files in the cabinet.'\n\n(b) Correlative & Parallelism Analysis:\n  Step 1: Correlative pair error → 'not only' MUST pair with 'but also' (not 'and also').\n  Step 2: Parallel structure error → 'to reduce' (infinitive) must match 'to boost' (infinitive), NOT 'boosting' (gerund).\n  Corrected: 'The new policy aims not only to reduce inflation but also to boost exports.'"
+        },
+        {
+          "title": "BCS Voice & Narration Transformation (Tricky Exceptions)",
+          "problem": "Transform the following:\n(a) Passive Voice: 'His behavior surprised me.'\n(b) Passive Voice: 'Who broke the glass?'\n(c) Indirect Narration: He said to me, 'Let us go for a walk.'",
+          "steps": "(a) 'His behavior surprised me.'\n  Step 1: Tense = Past Simple (surprised) → Passive uses 'was/were + V3'.\n  Step 2: Exception Preposition → 'surprised' takes 'AT' (not 'by')!\n  Answer: 'I was surprised at his behavior.'\n\n(b) 'Who broke the glass?'\n  Step 1: 'Who' changes to 'By whom'.\n  Step 2: Tense = Past Simple ('broke') → auxiliary 'was' before object 'the glass' + V3 'broken'.\n  Answer: 'By whom was the glass broken?'\n\n(c) He said to me, 'Let us go for a walk.'\n  Step 1: 'Let us' expresses a proposal/suggestion → Reporting verb becomes 'proposed to / suggested to'.\n  Step 2: Use 'that + we/they + should + V1'. (Since 'me' is included, use 'we'.)\n  Answer: 'He proposed to me that we should go for a walk.'"
+        },
+        {
+          "title": "Subjunctive vs Indicative & Gerund Trigger Debugging",
+          "problem": "Choose the grammatically correct word in each sentence:\n(a) 'It is imperative that the applicant (submits / submit / submitted) all documents before Friday.'\n(b) 'She is accustomed to (work / working) under strict deadlines.'",
+          "steps": "(a) Subjunctive Check:\n  Step 1: Identify trigger → 'It is imperative that...'\n  Step 2: Rule → Always use bare base verb V1 regardless of singular subject 'applicant'.\n  Answer: 'submit'\n\n(b) Gerund after Preposition 'to':\n  Step 1: Identify phrase → 'be accustomed to'.\n  Step 2: Here 'to' is a preposition (not an infinitive marker), so it requires a noun or gerund (V+ing).\n  Answer: 'working'"
+        }
+      ],
+      "setterTraps": [
+        "BB / IBA Trap #1 (Comprise vs Consist of): Active voice-এ 'comprise'-এর পর কখনো 'of' বসে না! Right: 'The committee comprises five members.' (Passive-এ 'is comprised of' বা Active-এ 'consists of' সঠিক)।",
+        "BCS / Bank Trap #2 (Look forward to / With a view to): এগুলোর শেষে 'to' থাকলেও পরের Verb-এ অবশ্যই V+ing বসবে! Right: 'I look forward to hearing from you.'",
+        "IBA Trap #3 (Scarcely / Hardly / No sooner): 'No sooner had ... THAN'; 'Hardly/Scarcely had ... WHEN' (কখনো 'then' বা 'than' উল্টো বসাবেন না)!",
+        "BCS Trap #4 (Uncountable Nouns): 'informations', 'furnitures', 'equipments', 'advices', 'sceneries'—এগুলোর শেষে কখনো '-s' বসে না এবং Verb সর্বদা Singular হয়!",
+        "Bank Trap #5 (Discuss / Enter / Resemble / Emphasize): এগুলো Transitive Verb—এগুলোর পর সরাসরি Object বসে, কোনো Preposition নয়! Wrong: 'discuss about', 'enter into a room', 'resemble with', 'emphasize on'. Right: 'discuss the issue', 'enter the room', 'resemble her mother', 'emphasize quality'."
+      ],
+      "uncommonFramework": "কোনো Sentence Correction বা Fill-in-the-blank প্রশ্ন অচেনা লাগলে এই ৫-পয়েন্ট গ্রামার চেকলিস্ট দিয়ে অপশন বাদ দিন:\n1. Subject-Verb Agreement চেক করুন (আসল Subject কোনটি? Singular না Plural?)।\n2. Tense & Sequence চেক করুন (Past-এর সাথে Past, Conditional-এর দুই পাশ মিলছে কি?)।\n3. Modifier & Parallelism চেক করুন ('and/but/not only' এর দুই পাশে একই ফর্ম আছে কি?)।\n4. Preposition / Redundancy চেক করুন ('return back', 'repeat again', 'comprise of', 'discuss about' বাদ দিন)।\n5. Subjunctive / Gerund Trigger চেক করুন (suggest that + V1, look forward to + V-ing)।",
+      "mcqs": [
+        {
+          "q": "The number of applicants for Bangladesh Bank jobs ___ increasing every year.",
+          "options": [
+            "are",
+            "is",
+            "were",
+            "have been"
+          ],
+          "ans": 1,
+          "examTag": "BB AD / BCS / IBA",
+          "exp": "Rule:\n  'The number of + Plural Noun' refers to a single count → SINGULAR verb ('is').\nContrast:\n  'A number of + Plural Noun' means 'many' → PLURAL verb ('are')."
+        },
+        {
+          "q": "The manager, along with his three assistants, ___ attending the BIBM seminar today.",
+          "options": [
+            "are",
+            "is",
+            "were",
+            "have"
+          ],
+          "ans": 1,
+          "examTag": "Combined Bank / BCS",
+          "exp": "Rule:\n  Phrases like 'along with', 'as well as', and 'together with' do NOT make a singular subject plural.\nApplication:\n  First subject = 'The manager' (singular) → verb = 'is'."
+        },
+        {
+          "q": "Had I known about the traffic jam earlier, I ___ the metro rail.",
+          "options": [
+            "would take",
+            "will take",
+            "would have taken",
+            "took"
+          ],
+          "ans": 2,
+          "examTag": "38th & 45th BCS / BB",
+          "exp": "Rule (Inverted 3rd Conditional):\n  Had + Subject + V3 → Subject + would/could have + V3.\nAnswer:\n  'would have taken'"
+        },
+        {
+          "q": "The board demanded that the auditor ___ the final report immediately.",
+          "options": [
+            "submits",
+            "submitted",
+            "submit",
+            "will submit"
+          ],
+          "ans": 2,
+          "examTag": "IBA / BB AD / NSI",
+          "exp": "Rule (Cliffs TOEFL Subjunctive):\n  After demand/insist/suggest/recommend + that + Subject → ALWAYS use bare base verb V1.\nAnswer:\n  'submit' (never 'submits' or 'submitted')."
+        },
+        {
+          "q": "I am looking forward to ___ you at the conference next week.",
+          "options": [
+            "meet",
+            "meeting",
+            "met",
+            "have met"
+          ],
+          "ans": 1,
+          "examTag": "BCS / Bank / 11th–17th",
+          "exp": "Rule:\n  Expressions ending in preposition 'to' (look forward to, with a view to, accustomed to, addicted to) take Gerund (V + ing).\nAnswer:\n  'meeting'"
+        },
+        {
+          "q": "No sooner had the train left the station ___ it began to rain heavily.",
+          "options": [
+            "when",
+            "then",
+            "than",
+            "before"
+          ],
+          "ans": 2,
+          "examTag": "BCS / NSI / Bank",
+          "exp": "Correlative Rule:\n  No sooner ... THAN (not 'then' or 'when').\n  Hardly / Scarcely ... WHEN / BEFORE."
+        },
+        {
+          "q": "Choose the correct Passive Voice of: `Who taught you English?`",
+          "options": [
+            "By whom were you taught English?",
+            "By whom was you taught English?",
+            "Who was taught English by you?",
+            "By whom you were taught English?"
+          ],
+          "ans": 0,
+          "examTag": "35th & 43rd BCS",
+          "exp": "Step-by-step Passive:\n  1. 'Who' → 'By whom'\n  2. Past Simple ('taught') with subject 'you' → auxiliary 'were' BEFORE subject 'you'\n  3. V3 = 'taught'\nResult:\n  'By whom were you taught English?'"
+        },
+        {
+          "q": "She is senior ___ me by three years, yet she prefers tea ___ coffee.",
+          "options": [
+            "than, than",
+            "to, to",
+            "from, over",
+            "to, than"
+          ],
+          "ans": 1,
+          "examTag": "Bank / 11th–17th / BCS",
+          "exp": "Rule:\n  Latin comparatives (senior, junior, superior, inferior, prior) and the verb 'prefer' ALWAYS take 'TO', never 'than'."
+        },
+        {
+          "q": "It is high time we ___ strict measures against food adulteration.",
+          "options": [
+            "take",
+            "took",
+            "will take",
+            "have taken"
+          ],
+          "ans": 1,
+          "examTag": "36th & 44th BCS",
+          "exp": "Rule:\n  'It is time / It is high time + Subject' is ALWAYS followed by Past Simple (V2) to show urgency.\nAnswer:\n  'took'"
+        },
+        {
+          "q": "Identify the grammatically correct sentence:",
+          "options": [
+            "The committee comprises of seven experts.",
+            "We discussed about the inflation rate.",
+            "He gave me much useful information.",
+            "Neither the teacher nor the students was present."
+          ],
+          "ans": 2,
+          "examTag": "IBA / BB AD",
+          "exp": "Elimination:\n  (A) Wrong: 'comprises' does not take 'of' in active voice.\n  (B) Wrong: 'discuss' does not take 'about'.\n  (D) Wrong: nearer subject 'students' is plural → needs 'were'.\n  (C) Correct: 'information' is uncountable and takes 'much' (no -s)."
+        },
+        {
+          "q": "Choose the correct Passive Voice of: `Panic seized the writer.`",
+          "options": [
+            "The writer was seized by panic.",
+            "The writer was seized with panic.",
+            "The writer is seized by panic.",
+            "Panic was seized by the writer."
+          ],
+          "ans": 1,
+          "examTag": "34th & 41st BCS",
+          "exp": "Exception Preposition Rule:\n  In passive voice, 'seized' takes the preposition 'WITH' (not 'by').\nResult:\n  'The writer was seized with panic.'"
+        },
+        {
+          "q": "Walking through the old bazaar, ___.",
+          "options": [
+            "a colorful tapestry caught Rina's attention",
+            "the aroma of spices filled the air",
+            "Rina discovered a rare antique brass lamp",
+            "many historical shops were seen by Rina"
+          ],
+          "ans": 2,
+          "examTag": "IBA / BB AD / NSI AD",
+          "exp": "Dangling Modifier Rule:\n  The opening phrase 'Walking through the old bazaar' requires the actual person who was walking ('Rina') immediately after the comma.\n  A tapestry, aroma, or shops cannot walk!\nAnswer:\n  (C) 'Rina discovered a rare antique brass lamp'"
+        }
+      ],
+      "written": [
+        {
+          "title": "BCS & Bank Written Grammar — Sentence Correction Set (10 Marks)",
+          "question": "Correct the following five sentences with brief grammatical reasons:\n1. One of my friend live in Sylhet.\n2. He insists that she goes to the doctor.\n3. Scarcely had I reached the airport than the flight took off.\n4. The sceneries of Cox's Bazar are charming.\n5. Walking in the garden, a snake bit him.",
+          "solution": "1. Corrected: One of my friends lives in Sylhet.\n   Reason: 'One of the + Plural Noun' takes a Singular Verb ('lives').\n\n2. Corrected: He insists that she go to the doctor.\n   Reason: Mandative Subjunctive after 'insist + that' takes bare base verb V1 ('go').\n\n3. Corrected: Scarcely had I reached the airport when the flight took off.\n   Reason: Correlative pair is 'Scarcely/Hardly ... when' (not 'than').\n\n4. Corrected: The scenery of Cox's Bazar is charming.\n   Reason: 'Scenery' is an uncountable noun (no plural '-ies') and takes a singular verb ('is').\n\n5. Corrected: While he was walking in the garden, a snake bit him. (Or: Walking in the garden, he was bitten by a snake.)\n   Reason: Fixes the dangling modifier—the person, not the snake, was walking in the garden."
+        },
+        {
+          "title": "BCS Written — Transformation of Sentences (Simple, Complex, Compound, Voice & Narration)",
+          "question": "Transform the following sentences as directed:\n(a) Though he is poor, he is honest. (Make it Simple)\n(b) Work hard or you will fail. (Make it Complex)\n(c) Change to Indirect Speech: The teacher said to the boy, 'Why were you absent yesterday?'\n(d) Change to Passive: 'One should keep one's promises.'",
+          "solution": "(a) Simple Sentence:\n    In spite of his poverty, he is honest. (Or: Despite being poor, he is honest.)\n\n(b) Complex Sentence:\n    If you do not work hard, you will fail. (Or: Unless you work hard, you will fail.)\n\n(c) Indirect Speech:\n    The teacher asked the boy why he had been absent the previous day.\n    (Note: Past Simple 'were' → Past Perfect 'had been'; 'yesterday' → 'the previous day'; interrogative word order becomes assertive 'he had been'.)\n\n(d) Passive Voice:\n    Promises should be kept.\n    (Note: Indefinite pronoun 'one' is omitted in the passive form.)"
+        },
+        {
+          "title": "BB AD & Combined Bank Written — Idioms & Appropriate Prepositions in Sentences",
+          "question": "Use the following expressions in meaningful sentences showing their exact sense:\n(a) At sixes and sevens  (b) Burn the midnight oil  (c) Adept at  (d) Averse to",
+          "solution": "(a) At sixes and sevens (in a state of confusion or disorder):\n    After the sudden resignation of the chief accountant, the company's ledger books were at sixes and sevens.\n\n(b) Burn the midnight oil (study or work late into the night):\n    She had to burn the midnight oil for six months to secure the top merit position in the Bangladesh Bank AD exam.\n\n(c) Adept at (highly skilled in):\n    Modern central bankers must be adept at analyzing both domestic inflation and global exchange-rate volatility.\n\n(d) Averse to (strongly opposed to / reluctant):\n    Conservative investors are usually averse to high-risk speculative stocks."
+        }
+      ]
+    },
+    {
+      "id": "en-written-reading-bank",
+      "title": "3. Bank & BCS English Written — Focus Writing, Reading Comprehension, Thematic Translation & Precis",
+      "textbook": "The Economist / Financial Express Editorial Style • BB AD & BCS 200-Mark English Written Guide",
+      "basicsBn": "বিসিএস লিখিত পরীক্ষায় ইংরেজিতে ২০০ নম্বর (Reading Comprehension, Summary, Letter/Report, Essay ৫০ নম্বর ও Translation ৫০ নম্বর) এবং বাংলাদেশ ব্যাংক (AD/AP) ও সমন্বিত ব্যাংক লিখিত পরীক্ষায় ইংরেজিতে ৭০–১০০ নম্বর থাকে। মুখস্থ রচনা নয়—সুসংগঠিত থিসিস, স্পষ্ট যুক্তি, সাম্প্রতিক অর্থনৈতিক তথ্য, ভুলমুক্ত বাক্যগঠন এবং প্রাসঙ্গিক Editorial Vocabulary-ই আপনাকে শীর্ষ মেধাতালিকায় নিয়ে যাবে।",
+      "sections": [
+        {
+          "heading": "High-Scoring Focus Writing & Argumentative Essay (BB AD 30 Marks / BCS 50 Marks)",
+          "body": "Whether you are writing a 300-word Bank Focus Writing or a 1,000-word BCS Essay, examiners evaluate four criteria: Task Response (answering the prompt directly), Coherence & Cohesion (logical flow and transitions), Lexical Resource (precise academic vocabulary), and Grammatical Accuracy.",
+          "bullets": [
+            "5-Paragraph Bank Focus Writing Blueprint (250–350 words): Para 1 (Hook + Context + Clear Thesis Statement, 50 words); Para 2 (Current Landscape & Positive Drivers with 1–2 stats, 70 words); Para 3 (Core Challenges / Bottlenecks, 70 words); Para 4 (Actionable Policy Way Forward—3 to 4 crisp recommendations, 70 words); Para 5 (Balanced Forward-Looking Conclusion, 40 words).",
+            "BCS 50-Mark Essay Structure (800–1,000 words): Use 6–8 clear sub-headings (Introduction, Historical/Conceptual Context, Economic & Social Dimensions, Bangladesh's Current Reality, Key Challenges, Global Best Practices, Policy Roadmap, Conclusion). Integrate 1–2 relevant quotes and authentic data (Bangladesh Bank, BBS, World Bank, UN SDG targets).",
+            "Golden Rule of Clarity: Prefer crisp, grammatically accurate 15–22 word sentences over tangled 45-word sentences full of comma splices. One solid complex sentence per paragraph shows mastery without risking errors."
+          ]
+        },
+        {
+          "heading": "Reading Comprehension (RC) & Inference Strategy (BCS 30 Marks & IBA)",
+          "body": "In BCS Written (Part A) and IBA/BB tests, Reading Comprehension measures your ability to extract facts, infer tone/purpose, and paraphrase answers in your own words without blindly copying whole sentences from the passage.",
+          "bullets": [
+            "3-Step RC Protocol: Step 1 — Skim the questions FIRST (30 seconds) to know what to hunt for. Step 2 — Read the passage actively, underlining topic sentences (first and last lines of each paragraph) and contrast words ('however', 'nevertheless', 'yet', 'contrary to'). Step 3 — Paraphrase answers concisely using synonyms.",
+            "Answering Tone & Main Idea Questions: Beware of 'too narrow' (only one paragraph) or 'too extreme' ('always', 'never', 'completely') options in MCQs. Academic passages usually have an analytical, cautious, or balanced tone rather than a violently emotional one.",
+            "BCS Summary Writing (20 Marks): Strictly write 1/3rd of the passage length in ONE paragraph, in your own words, omitting examples, statistics, and direct quotes."
+          ]
+        },
+        {
+          "heading": "Thematic Translation (BN → EN & EN → BN) — 50 Marks in BCS / 40 Marks in BB AD",
+          "body": "Translation is the single biggest score differentiator in both BCS and Bangladesh Bank written exams. Most candidates lose marks due to tense inconsistency, literal translation of Bangla idioms, and missing articles/prepositions.",
+          "bullets": [
+            "BN → EN Golden Formula: First find the MAIN VERB at the end of the Bangla sentence and identify its exact Tense! Then locate the Subject (who does it), then the Object, and finally place Manner–Place–Time modifiers in proper English order (M-P-T: 'worked diligently in Dhaka last year').",
+            "Handling Bangla 'আছে / রয়েছে' Sentences: Use 'There is / There are' for existence ('নদীর তীরে একটি গ্রাম আছে' → 'There is a village on the riverbank') and 'has / possesses' for ownership/attribute ('বাংলাদেশের উর্বর ভূমি রয়েছে' → 'Bangladesh possesses fertile land').",
+            "Editorial Vocabulary Upgrades: Replace weak words—instead of 'very big problem', write 'pressing challenge'; instead of 'make better', write 'enhance / bolster / revitalize'; instead of 'stop corruption', write 'curb / eradicate corruption'."
+          ]
+        },
+        {
+          "heading": "Precis Writing, Business Letter & Formal Report Format",
+          "body": "Banks frequently test formal Business Letters (to a Branch Manager, Central Bank regulator, or Editor) and Precis Writing, while BCS tests Letters to the Editor / Feature Articles. Clean formatting guarantees easy structural marks.",
+          "bullets": [
+            "Precis Rules: Always include a crisp, relevant TITLE (3–6 words). Keep length strictly to 1/3rd of the original passage. Write in Third Person and Past Tense (unless universal truth). Never add outside commentary.",
+            "Formal Letter / Editor Letter Layout: Sender's Address & Date → Recipient's Title & Address (e.g., The Editor, The Daily Star, Dhaka) → Subject Line (bold/underlined) → Salutation ('Sir / Madam,') → 3 crisp body paragraphs (Purpose, Key Issue & Impact, Concrete Request/Solution) → Complementary Close ('Sincerely yours,') + Name."
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "title": "High-Scoring Academic Connectors & Transitions for Focus Writing / Essays",
+          "headers": [
+            "Logical Purpose",
+            "Weak / Overused",
+            "High-Scoring Academic Transitions"
+          ],
+          "rows": [
+            [
+              "Adding a Point",
+              "Also, And, Besides",
+              "Furthermore, Moreover, In addition, Equally important"
+            ],
+            [
+              "Showing Contrast",
+              "But, Still",
+              "However, Nevertheless, Conversely, Notwithstanding, Whereas"
+            ],
+            [
+              "Cause & Effect",
+              "So, Because of this",
+              "Consequently, Therefore, As a result, Accordingly, Thus"
+            ],
+            [
+              "Giving Examples",
+              "Like, Such as",
+              "For instance, Notably, A case in point is, To illustrate"
+            ],
+            [
+              "Concluding",
+              "At last, Finally",
+              "In conclusion, Taken together, Ultimately, Moving forward"
+            ]
+          ]
+        },
+        {
+          "title": "Top 8 Common Mistakes in Bangladeshi Written Scripts (Wrong vs Right)",
+          "headers": [
+            "Common Error (Wrong)",
+            "Why It Is Wrong",
+            "High-Scoring Correction (Right)"
+          ],
+          "rows": [
+            [
+              "Despite of the inflation...",
+              "'Despite' never takes 'of'",
+              "Despite the inflation... / In spite of the inflation..."
+            ],
+            [
+              "We must cope up with...",
+              "Redundant 'up' with cope",
+              "We must cope with global climate shocks."
+            ],
+            [
+              "Discuss about the budget",
+              "'Discuss' is transitive",
+              "Discuss the national budget."
+            ],
+            [
+              "According to me, ...",
+              "Never used for 1st person",
+              "In my view / In my opinion, ..."
+            ],
+            [
+              "The government should take steps for reducing...",
+              "Unnatural gerund after steps",
+              "The government should take steps to reduce..."
+            ],
+            [
+              "More better / most highest",
+              "Double comparative/superlative",
+              "Much better / the highest"
+            ],
+            [
+              "Return back / repeat again",
+              "Redundancy (tautology)",
+              "Return / repeat"
+            ],
+            [
+              "One of the major problem is...",
+              "Singular noun after 'one of the'",
+              "One of the major problems is..."
+            ]
+          ]
+        }
+      ],
+      "formulas": [
+        {
+          "name": "Bank Focus Writing 5-Part Formula (30 Marks)",
+          "eq": "1. Hook + Thesis (15%)\n2. Positive Progress & Current Data (25%)\n3. Core Challenges / Risks (25%)\n4. Concrete Policy Recommendations (25%)\n5. Crisp Balanced Conclusion (10%)"
+        },
+        {
+          "name": "BN → EN Sentence Construction Rule",
+          "eq": "Step 1: Identify Bangla Verb (at end) → Fix English Tense\nStep 2: Identify Subject + Object\nStep 3: Order Adverbs as M-P-T (Manner → Place → Time)\nExample: সে গতকাল ঢাকায় চমৎকার বক্তৃতা দিয়েছে → He delivered a brilliant speech in Dhaka yesterday."
+        },
+        {
+          "name": "Precis / Summary Exact Check Formula",
+          "eq": "Target Length = Original Words ÷ 3 (±10%)\nFormat = Title (for Precis) + Single Paragraph + Third Person + Zero Examples/Quotes"
+        },
+        {
+          "name": "High-Impact Editorial Verbs (For Essays & Translation)",
+          "eq": "Accelerate (ত্বরান্বিত করা) | Bolster (জোরদার করা) | Curb (নিয়ন্ত্রণ করা)\nAlleviate (লাঘব করা) | Foster (লালন/উৎসাহিত করা) | Mitigate (প্রশমন করা)\nRevitalize (পুনরুজ্জীবিত করা) | Undermine (দুর্বল/ক্ষুণ্ন করা) | Spearhead (নেতৃত্ব দেওয়া)"
+        },
+        {
+          "name": "BCS 50-Mark Essay Data Anchors",
+          "eq": "Always keep 5 versatile macro-anchors ready:\n• Bangladesh LDC Graduation Timeline (2026) & Export Diversification\n• Remittance & RMG as twin foreign-exchange pillars\n• Financial Inclusion (MFS, Agent Banking, Digital Banking)\n• Climate Vulnerability & Renewable Energy Transition (SDG-7 & SDG-13)\n• Demographic Dividend & Technical/Vocational Skill Upgradation"
+        }
+      ],
+      "workedExamples": [
+        {
+          "title": "Upgrading an Average Paragraph into a BB AD / BCS Top-Scoring Paragraph",
+          "problem": "Upgrade this weak paragraph on inflation:\n'Price hike is a very big problem in Bangladesh now. Poor people suffer very much because food price is very high. Government should stop syndicate and make market good.'",
+          "steps": "Weaknesses Diagnosed:\n  • Repetitive informal words ('very big', 'very much', 'very high', 'make good').\n  • Missing articles ('Government' → 'The government', 'market' → 'the market').\n  • No economic terminology.\n\nUpgraded Top-Scoring Version:\n  'Persistent inflation has emerged as one of the most pressing macroeconomic challenges in Bangladesh. Rising prices of essential food staples disproportionately erode the purchasing power of low- and fixed-income households. To restore price stability, the government must pair prudent monetary tightening with stringent market monitoring, streamlined supply chains, and decisive action against anti-competitive hoarding.'"
+        },
+        {
+          "title": "BN → EN Translation Step-by-Step (BB AD Standard)",
+          "problem": "Translate into crisp, idiomatic English:\n‘একটি দেশের প্রকৃত অগ্রগতি কেবল অবকাঠামোগত উন্নয়নের মাধ্যমে পরিমাপ করা যায় না; বরং নাগরিকদের শিক্ষার মান, স্বাস্থ্যসেবা এবং মতপ্রকাশের স্বাধীনতাই এর প্রকৃত সূচক।’",
+          "steps": "Step 1 (Break into two logical clauses):\n  Clause 1: একটি দেশের প্রকৃত অগ্রগতি কেবল অবকাঠামোগত উন্নয়নের মাধ্যমে পরিমাপ করা যায় না\n    → True progress of a nation cannot be measured solely by infrastructural development\n  Clause 2: বরং নাগরিকদের শিক্ষার মান, স্বাস্থ্যসেবা এবং মতপ্রকাশের স্বাধীনতাই এর প্রকৃত সূচক।\n    → rather, the quality of education, healthcare, and freedom of expression of its citizens are its true indicators.\n\nStep 2 (Polish into seamless editorial English):\n  'A nation's true progress cannot be measured solely by infrastructural development; rather, the quality of education, accessible healthcare, and citizens' freedom of expression serve as its genuine indicators.'"
+        }
+      ],
+      "setterTraps": [
+        "BB AD Trap #1 (Off-Topic Memorized Essay): যদি প্রশ্ন আসে 'Digital Banking and Financial Inclusion', তবে সাধারণ 'Digital Bangladesh' মুখস্থ লিখলে নম্বর ৪০% কমে যাবে—প্রথম বাক্য থেকেই মূল কীওয়ার্ড ধরে লিখুন!",
+        "BCS Written Trap #2 (Summary Copy-Paste): Reading Comprehension-এর Summary-তে প্যাসেজ থেকে হুবহু ৪–৫ লাইন কপি করলে পরীক্ষক গড়পড়তা নম্বর দেন—অন্তত ৬০–৭০% শব্দ ও বাক্যগঠন নিজের ভাষায় paraphrase করুন।",
+        "Bank Trap #3 ('Despite of' & 'Cope up with'): লিখিত খাতায় এই দুটি ভুল দেখলেই পরীক্ষক গ্রামারের মান নিচু ধরে নেন—সর্বদা 'Despite + Noun' এবং 'Cope with' লিখুন।",
+        "BCS Trap #4 (Exceeding Word Limit in Precis): ২০০ শব্দের প্যাসেজের Precis ১০০–১২০ শব্দে লিখলে তা Precis হিসেবে গণ্য হয় না—strictly ৬০–৭০ শব্দের মধ্যে রাখুন।"
+      ],
+      "uncommonFramework": "English Written Focus Writing / Essay কমন না পড়লে এই 5-Pillar 'EMERG' Framework ব্যবহার করুন:\nE — Economic Dimension (growth, jobs, inflation, exports)\nM — Management & Governance (regulation, transparency, accountability)\nE — Environmental / Energy Impact (sustainability, climate resilience)\nR — Rights & Social Inclusion (education, youth, gender, rural access)\nG — Global Alignment (SDGs, LDC graduation, regional trade)\nযেকোনো আনকমন টপিকে এই ৫টি অ্যাঙ্গেল থেকে ৩টি বেছে নিলেই অনায়াসে ৩০০–৮০০ শব্দের চমৎকার লেখা তৈরি হয়ে যাবে!",
+      "mcqs": [
+        {
+          "q": "Choose the closest synonym of the editorial word `MITIGATE`:",
+          "options": [
+            "Aggravate",
+            "Alleviate",
+            "Instigate",
+            "Eliminate"
+          ],
+          "ans": 1,
+          "examTag": "BB AD / IBA / BCS",
+          "exp": "Meaning:\n  Mitigate = to make less severe, painful, or serious (প্রশমন করা).\nSynonym:\n  Alleviate (লাঘব করা).\nAntonym:\n  Aggravate (আরও খারাপ করা)."
+        },
+        {
+          "q": "Choose the correct antonym of `PRUDENT` (as in 'prudent monetary policy'):",
+          "options": [
+            "Cautious",
+            "Judicious",
+            "Reckless",
+            "Frugal"
+          ],
+          "ans": 2,
+          "examTag": "Combined Bank / IBA",
+          "exp": "Meaning:\n  Prudent = wise, careful, showing good judgment for the future.\nAntonym:\n  Reckless (বেপরোয়া / অবিবেচক)."
+        },
+        {
+          "q": "Which sentence uses the idiom `a white elephant` correctly?",
+          "options": [
+            "The rare white elephant attracted thousands of tourists.",
+            "The idle power plant has become a white elephant draining public funds.",
+            "He worked like a white elephant to finish the project.",
+            "She spotted a white elephant in the financial report."
+          ],
+          "ans": 1,
+          "examTag": "BCS / NSI / Bank",
+          "exp": "Idiom Meaning:\n  'A white elephant' = a costly possession that is expensive to maintain yet yields little or no practical value."
+        },
+        {
+          "q": "Choose the sentence free from redundancy and grammatical error:",
+          "options": [
+            "Despite of heavy rain, the meeting continued.",
+            "We must cope up with rapid technological change.",
+            "The committee returned back to the conference room.",
+            "The central bank adopted stringent measures to curb inflation."
+          ],
+          "ans": 3,
+          "examTag": "BB AD / IBA",
+          "exp": "Error Check:\n  (A) 'Despite of' is wrong (use 'Despite').\n  (B) 'cope up with' is wrong (use 'cope with').\n  (C) 'returned back' is redundant (use 'returned').\n  (D) Completely accurate and idiomatic."
+        },
+        {
+          "q": "Complete the Analogy: `INFLATION : PURCHASING POWER :: DROUGHT : ___`",
+          "options": [
+            "Rainfall",
+            "Crop Yield",
+            "Irrigation",
+            "Temperature"
+          ],
+          "ans": 1,
+          "examTag": "IBA / BB AD / NSI AD",
+          "exp": "Relationship:\n  Inflation erodes/reduces purchasing power.\n  Similarly, drought erodes/reduces crop yield."
+        },
+        {
+          "q": "What does the phrase `to read between the lines` mean?",
+          "options": [
+            "To read very quickly",
+            "To skip difficult paragraphs",
+            "To understand the hidden or implied meaning",
+            "To proofread a text for spelling mistakes"
+          ],
+          "ans": 2,
+          "examTag": "BCS / 11th–17th / Bank",
+          "exp": "Meaning:\n  'Read between the lines' = detect an unstated, implicit, or hidden meaning behind the literal words."
+        },
+        {
+          "q": "Choose the best word to complete the sentence: `Because the audit uncovered widespread irregularities, the board decided to ___ the existing procurement guidelines.`",
+          "options": [
+            "overhaul",
+            "condone",
+            "perpetuate",
+            "neglect"
+          ],
+          "ans": 0,
+          "examTag": "BB AD / IBA",
+          "exp": "Context Clue:\n  'Widespread irregularities' require thorough reform.\n  Overhaul = examine and thoroughly reform/restructure a system."
+        },
+        {
+          "q": "Which of the following is the BEST translation of: `দুর্নীতি উন্নয়নের প্রধান অন্তরায়।`",
+          "options": [
+            "Corruption is the main problem of developing.",
+            "Corruption is the prime impediment to development.",
+            "Corruption does obstacle to development.",
+            "Corruption is a big stop for development."
+          ],
+          "ans": 1,
+          "examTag": "BCS / Bank Written",
+          "exp": "Precision:\n  'অন্তরায়' = impediment / obstacle / barrier (takes preposition 'to').\n  'Corruption is the prime impediment to development' is concise, formal, and grammatically exact."
+        },
+        {
+          "q": "In Precis Writing, which of the following practices is STRICTLY prohibited?",
+          "options": [
+            "Adding a suitable title",
+            "Writing in third person",
+            "Including your own personal opinion or outside examples",
+            "Reducing the passage to one-third length"
+          ],
+          "ans": 2,
+          "examTag": "BCS / Bank Written",
+          "exp": "Rule:\n  A precis must faithfully condense ONLY the author's original ideas—never insert personal opinions, criticisms, or new examples."
+        },
+        {
+          "q": "Choose the correct word pair: `Although the new tariff policy was designed to ___ domestic industry, critics warned it could inadvertently ___ consumer prices.`",
+          "options": [
+            "harm, reduce",
+            "bolster, escalate",
+            "weaken, stabilize",
+            "subsidize, plummet"
+          ],
+          "ans": 1,
+          "examTag": "IBA / BB AD",
+          "exp": "Logic Check ('Although' signals contrast):\n  Positive goal = 'bolster' (strengthen) domestic industry.\n  Negative unintended effect = 'escalate' (drive up) consumer prices."
+        }
+      ],
+      "written": [
+        {
+          "title": "BB AD & BCS Written — Model Focus Writing (Energy Transition & Grid Modernization)",
+          "question": "Write a structured 220-word Focus Writing on: 'Energy Transition and Power Grid Modernization in Bangladesh.'",
+          "solution": "Energy Transition and Power Grid Modernization in Bangladesh\n\nReliable, affordable, and clean energy is the lifeblood of industrial competitiveness and post-LDC growth in Bangladesh. Over the past decade, the country achieved remarkable progress in expanding electricity generation capacity and universal grid access. However, sustaining this momentum now demands an urgent transition toward renewable energy and a modernized national power grid.\n\nCurrently, heavy dependence on imported LNG, furnace oil, and coal exposes the economy to global commodity price shocks and strains foreign-exchange reserves. Simultaneously, peak-hour transmission bottlenecks, aging distribution feeders, and capacity-payment obligations constrain fiscal space and power reliability.\n\nAddressing these twin challenges requires four coordinated policy measures. First, Bangladesh should accelerate utility-scale solar parks, industrial rooftop solar under net metering, and coastal wind power to diversify its energy mix. Second, upgrading 400 kV transmission substations with Smart Grid sensors and SCADA automation will curb technical losses and improve load dispatching. Third, enforcing distribution power-factor discipline and prepaid smart metering will reduce non-technical losses. Fourth, expanding regional clean-energy trade—particularly hydroelectricity imports from Nepal and Bhutan—can provide cost-effective baseload power.\n\nUltimately, a pragmatic blend of grid efficiency, transparent energy governance, and green financing will secure Bangladesh's long-term energy sovereignty and climate resilience."
+        },
+        {
+          "title": "BB AD & BCS Written — Thematic Translation (BN → EN)",
+          "question": "Translate the following passage into fluent, idiomatic English:\n‘আর্থিক অন্তর্ভুক্তি কেবল একটি ব্যাংক হিসাব খোলার মধ্যে সীমাবদ্ধ নয়; বরং এটি প্রান্তিক জনগোষ্ঠীকে সাশ্রয়ী ঋণ, সঞ্চয়, বীমা এবং ডিজিটাল লেনদেনের আওতায় নিয়ে আসার একটি সমন্বিত প্রক্রিয়া। মোবাইল ফিন্যান্সিয়াল সার্ভিস এবং এজেন্ট ব্যাংকিং গ্রামীণ অর্থনীতিতে এক নীরব বিপ্লব ঘটিয়েছে।’",
+          "solution": "Model English Translation:\nFinancial inclusion is not merely confined to opening a bank account; rather, it is an integrated process of bringing marginalized communities under the umbrella of affordable credit, savings, insurance, and digital payment services. Mobile Financial Services (MFS) and agent banking have sparked a silent revolution in the rural economy.\n\nVocabulary Highlights:\n• প্রান্তিক জনগোষ্ঠী → marginalized communities\n• সমন্বিত প্রক্রিয়া → integrated process\n• নীরব বিপ্লব ঘটিয়েছে → have sparked a silent revolution"
+        },
+        {
+          "title": "BCS & Bank Written — Short Precis Writing Practice",
+          "question": "Write a precis (in about 45–50 words) with a suitable title for the following 135-word passage:\n'In an era of rapid digital connectivity, misinformation spreads faster than verified facts. Social media algorithms are often engineered to maximize user engagement, which inadvertently amplifies sensational and emotionally charged claims. When citizens act upon unverified rumors, the consequences can range from financial scams and panic buying to serious social disharmony. Combating this challenge does not mean restricting free expression; instead, it requires strengthening digital media literacy across schools and workplaces. Individuals must cultivate the habit of cross-checking sources before sharing content online. At the same time, technology platforms and independent fact-checking organizations must collaborate transparently to label manipulated media. Ultimately, an informed and critically minded citizenry remains the strongest safeguard of a healthy information ecosystem.'",
+          "solution": "Title: Combating Digital Misinformation through Media Literacy\n\nPrecis:\nEngagement-driven social media algorithms rapidly amplify misinformation, triggering financial fraud and social unrest. Rather than curbing free speech, tackling this threat demands widespread digital media literacy, responsible source verification by users, and transparent collaboration between tech platforms and fact-checkers to foster an informed citizenry.\n\nWord Count Check: 44 words (≈ 1/3 of 135 words), single paragraph, third person, zero outside commentary."
+        }
+      ]
+    }
+  ]
+}

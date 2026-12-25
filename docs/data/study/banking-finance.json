@@ -1,0 +1,381 @@
+{
+  "id": "banking-finance",
+  "name": "Banking & Financial Knowledge (English)",
+  "group": "Bank & IBA",
+  "textbookRef": "Bangladesh Bank Monetary Policy Statement (MPS) • Basel-III • BIBM",
+  "examWeight": "BB AD, Combined Bank SO/Officer & Private Bank: 15–20 Marks",
+  "topics": [
+    {
+      "id": "banking-finance-core",
+      "title": "3. Banking & Financial Knowledge (Bangladesh Bank, Monetary Policy, Trade Finance, Payment Systems & Basel-III — English + বাংলা)",
+      "textbook": "Bangladesh Bank Monetary Policy Statement (MPS) • Bank Company Act 1991 • BIBM Banking Fundamentals",
+      "basicsBn": "বাংলাদেশ ব্যাংক (AD/AP), সমন্বিত ব্যাংক (SO/Officer) এবং প্রাইভেট ব্যাংকের পরীক্ষায় Banking & Financial Knowledge প্রায় সম্পূর্ণ ইংরেজিতে আসে (১৫–২০ নম্বর MCQ এবং লিখিত Focus Writing-এ সরাসরি প্রয়োগ)। কেন্দ্রীয় ব্যাংক হিসেবে বাংলাদেশ ব্যাংকের গঠন ও মুদ্রানীতি (Repo, Reverse Repo/SDF, CRR, SLR, Bank Rate), রাজস্বনীতির সাথে পার্থক্য, আন্তর্জাতিক বাণিজ্য অর্থায়ন (LC, Bill of Lading, Incoterms), আধুনিক পেমেন্ট সিস্টেম (RTGS, BEFTN, NPSB, BACPS, SWIFT, MFS), এবং ব্যাংক সুশাসন (Basel-III, CRAR, LCR/NSFR, CAMELS, NPL ও BFIU) আয়ত্ত করলে ব্যাংক জব GK-তে ৯০%+ প্রশ্ন কমন নিশ্চিত!",
+      "sections": [
+        {
+          "heading": "Central Banking & Bangladesh Bank Structure (বাংলাদেশ ব্যাংক ও ব্যাংকিং কাঠামো)",
+          "body": "Bangladesh Bank (BB) is the central bank of Bangladesh, established with retrospective effect from 16 December 1971 under the Bangladesh Bank Order, 1972 (President's Order No. 127). It regulates the banking sector under the Bank Company Act, 1991.",
+          "bullets": [
+            "Core Functions of Bangladesh Bank: (1) Sole authority to issue Bank Notes (Tk 10 to Tk 1000 signed by the BB Governor; whereas Tk 1, 2, and 5 notes/coins are Government Currency issued by the Ministry of Finance and signed by the Finance Secretary!), (2) Formulating & implementing Monetary Policy (MPS), (3) Banker to the Government, (4) Bankers' Bank & Lender of Last Resort, (5) Custodian of Foreign Exchange Reserves, and (6) Bank Supervision & Payment System regulation.",
+            "Scheduled vs Non-Scheduled Banks: Scheduled Banks are licensed under the Bank Company Act 1991 and listed in the Second Schedule of BB Order 1972 — they must maintain minimum paid-up capital and Cash Reserve Ratio (CRR) with BB (currently 61 Scheduled Banks: SOCBs, Specialized Banks, PCBs, Islamic Banks, and FCBs). Non-Scheduled Banks (5 banks: Ansar VDP Unnayan, Karmasangsthan, Grameen, Jubilee, and Palli Sanchay Bank) are established under special Acts for specific objectives and cannot perform full commercial banking.",
+            "Financial Sector Regulators in BD: Bangladesh Bank (Banks, NBFIs/Finance Companies, MFS), BSEC (Capital Market / DSE & CSE), IDRA (Insurance), MRA (Microfinance Institutions / NGOs), and BFIU (Anti-Money Laundering & Combating Financing of Terrorism)."
+          ]
+        },
+        {
+          "heading": "Monetary Policy vs Fiscal Policy & Inflation Control Tools (মুদ্রানীতি বনাম রাজস্বনীতি)",
+          "body": "Price stability (curbing inflation) and sustainable GDP growth depend on synergy between Bangladesh Bank's Monetary Policy and the Ministry of Finance's Fiscal Policy. Bangladesh Bank now uses an Interest Rate Corridor (IRC) targeting short-term policy rates.",
+          "bullets": [
+            "Policy / Repo Rate (Repurchase Agreement): The benchmark short-term interest rate at which BB lends money to commercial banks against government securities. Raising the Repo Rate (Contractionary / Hawkish policy) makes borrowing costlier, shrinks excess liquidity, and cools demand-pull inflation.",
+            "Standing Deposit Facility (SDF / Reverse Repo) & Standing Lending Facility (SLF): In BB's Interest Rate Corridor (IRC), SLF acts as the upper ceiling rate (banks borrow overnight from BB) and SDF acts as the lower floor rate (banks park excess liquidity with BB).",
+            "Bank Rate, CRR & SLR: Bank Rate (4% in BD) is the standard discount/reference rate for penal computation. CRR (Cash Reserve Ratio) is the mandatory percentage of Demand & Time Liabilities (DTL) banks must keep in cash with BB (earns no interest). SLR (Statutory Liquidity Ratio) is the percentage of DTL held in liquid assets (cash, gold, unencumbered govt securities — 13% for conventional banks, 5.5% for Shariah-based Islamic banks).",
+            "Open Market Operations (OMO) & Selective Tools: BB buys govt T-Bills/Bonds to inject liquidity (Expansionary) and sells them to absorb excess money (Contractionary). Qualitative tools include Margin Requirements, Moral Suasion, and Credit Rationing.",
+            "Monetary vs Fiscal Policy: Monetary Policy is run by Bangladesh Bank (Repo, CRR, SLR, OMO); Fiscal Policy is run by the Government / Ministry of Finance through the National Budget (Income Tax, VAT, Customs Duty, Public Expenditure, Subsidies, Deficit Financing)."
+          ]
+        },
+        {
+          "heading": "International Trade Finance: LC, Bill of Lading, Incoterms & Remittance",
+          "body": "Banks facilitate global import-export trade by mitigating payment risk between buyers and sellers in different countries using documentary credits governed by ICC rules (UCP 600).",
+          "bullets": [
+            "Letter of Credit (LC / Documentary Credit): A written undertaking issued by the importer's bank (Issuing Bank) guaranteeing payment to the exporter (Beneficiary) upon presentation of compliant shipping documents. Key types: Sight LC (immediate payment), Usance/Deferred LC (credit period), Irrevocable LC (cannot be cancelled without consent), and Back-to-Back LC (vital for Bangladesh RMG — raw materials imported against Master Export LC!).",
+            "Key Shipping Documents: Bill of Lading (B/L — issued by shipping line; serves as receipt, contract of carriage, and negotiable document of title to goods), Commercial Invoice, Packing List, Certificate of Origin (COO — needed for GSP/duty-free claims), and Marine Insurance Policy.",
+            "Incoterms (International Commercial Terms): FOB (Free on Board — seller's risk ends when goods cross ship's rail at loading port), CIF (Cost, Insurance & Freight — seller pays freight & insurance up to destination port), EXW (Ex Works), DDP (Delivered Duty Paid).",
+            "Balance of Payments (BoP) & Forex: BoP records all international economic transactions (Current Account: Trade Balance + Remittances + Services; Capital & Financial Account: FDI + Foreign Loans). Remittance via banking channels strengthens Gross Foreign Exchange Reserves (calculated per IMF BPM6 standard), whereas illegal Hundi drains reserves."
+          ]
+        },
+        {
+          "heading": "Modern Payment Systems & Digital Financial Inclusion (RTGS, BEFTN, NPSB, SWIFT)",
+          "body": "Bangladesh Bank has modernized the national payment ecosystem from manual cheque clearing to real-time electronic settlements, enabling rapid commerce and financial inclusion.",
+          "bullets": [
+            "RTGS (Real Time Gross Settlement): Instant, individual (transaction-by-transaction), and irrevocable interbank settlement for high-value transfers (minimum BDT 1,00,000 for local currency; also supports selected foreign currencies like USD/EUR/GBP).",
+            "BEFTN (Bangladesh Electronic Funds Transfer Network): Batch-based paperless clearing system for interbank credit and debit transfers (e.g., government/corporate salaries, dividends, utility bills, tax payments) — no minimum/maximum amount cap.",
+            "NPSB (National Payment Switch Bangladesh): Electronic platform enabling interoperability across member banks' ATMs, POS terminals, and Internet Banking Fund Transfers (IBFT).",
+            "BACPS (Bangladesh Automated Cheque Processing System): Image-based clearing of MICR (Magnetic Ink Character Recognition) cheques in Same-Day / High-Value and Regular clearing sessions.",
+            "SWIFT (Society for Worldwide Interbank Financial Telecommunication): Global secure financial messaging network (HQ: La Hulpe, Belgium; founded 1973). Uses 8- or 11-character BIC/SWIFT codes for cross-border remittances and LC advisories — note: SWIFT transfers messages, NOT actual cash!",
+            "MFS & Agent Banking: Mobile Financial Services (bKash, Nagad, Rocket) and Agent Banking bring unbanked rural populations into formal banking under BB's Financial Inclusion drive."
+          ]
+        },
+        {
+          "heading": "Bank Risk Management, Basel-III, CAMELS Rating, NPL & AML Governance",
+          "body": "After the 2008 global financial crisis, international bank supervision shifted to strict capital adequacy, liquidity buffers, asset quality monitoring, and anti-money laundering compliance.",
+          "bullets": [
+            "Basel Accords (BCBS — Bank for International Settlements, Basel, Switzerland): Basel I (1988 — Credit risk, 8% CAR), Basel II (2004 — 3 Pillars: Minimum Capital Requirement, Supervisory Review Process, Market Discipline; added Market & Operational Risk), Basel III (2010 — introduced stronger CET1 capital, Capital Conservation Buffer 2.5%, Leverage Ratio ≥ 3%, and two Liquidity Ratios: LCR ≥ 100% for 30-day stress and NSFR ≥ 100% for 1-year funding stability).",
+            "CRAR in Bangladesh: Under BB's Basel-III roadmap, banks must maintain minimum Capital to Risk-Weighted Assets Ratio (CRAR) of 10% + 2.5% Capital Conservation Buffer (CCB) = 12.5%.",
+            "CAMELS Supervisory Rating (1 = Strongest, 5 = Critical): C = Capital Adequacy, A = Asset Quality, M = Management Efficiency, E = Earnings, L = Liquidity, S = Sensitivity to Market Risk.",
+            "Loan Classification & NPL (Non-Performing Loan): Performing loans = Standard & Special Mention Account (SMA). Classified / Defaulted Loans (NPL) = Sub-Standard (SS), Doubtful (DF), and Bad/Loss (BL — requires 100% provisioning!). High NPL erodes bank capital and raises lending rates.",
+            "AML / CFT Governance: Bangladesh Financial Intelligence Unit (BFIU) operates under the Money Laundering Prevention Act, 2012 and Anti-Terrorism Act, 2009 — enforces KYC/e-KYC, CTR (Cash Transaction Report), and STR (Suspicious Transaction Report)."
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "title": "Bangladesh Bank Monetary Policy Tools & Economic Effects (BB AD / SO Must-Know)",
+          "headers": [
+            "Monetary Tool",
+            "Full Form / Definition",
+            "To Curb Inflation (Contractionary)",
+            "To Boost Growth (Expansionary)"
+          ],
+          "rows": [
+            [
+              "Repo Rate (Policy Rate)",
+              "Rate at which BB lends short-term money to commercial banks against securities",
+              "Increase (↑) — makes loans costlier, cools demand",
+              "Decrease (↓) — cheaper credit stimulates investment"
+            ],
+            [
+              "SDF (Reverse Repo)",
+              "Floor rate of IRC at which banks park excess liquidity with BB",
+              "Increase (↑) — absorbs idle market liquidity",
+              "Decrease (↓) — encourages banks to lend instead of parking"
+            ],
+            [
+              "SLF",
+              "Ceiling rate of IRC for overnight emergency borrowing from BB",
+              "Increase (↑) — tightens overnight money market",
+              "Decrease (↓) — eases bank liquidity pressure"
+            ],
+            [
+              "CRR",
+              "Cash Reserve Ratio — mandatory cash banks keep with BB (no interest)",
+              "Increase (↑) — directly cuts banks' loanable funds",
+              "Decrease (↓) — frees cash for commercial lending"
+            ],
+            [
+              "SLR",
+              "Statutory Liquidity Ratio (13% Conventional; 5.5% Islamic) in cash/gold/govt securities",
+              "Increase (↑) — locks more funds in govt securities",
+              "Decrease (↓) — expands private credit supply"
+            ],
+            [
+              "OMO",
+              "Open Market Operations — buying & selling of Govt T-Bills & T-Bonds",
+              "Sell securities — sucks Taka out of economy",
+              "Buy securities — injects Taka into economy"
+            ],
+            [
+              "Bank Rate",
+              "Standard discount/penal reference rate (4% in Bangladesh)",
+              "Increase (↑) — signals tighter credit regime",
+              "Decrease (↓) — signals accommodative stance"
+            ]
+          ]
+        },
+        {
+          "title": "Bangladesh Payment & Financial Messaging Systems Comparison",
+          "headers": [
+            "System",
+            "Full Form",
+            "Settlement Mode",
+            "Scope & Primary Use Case"
+          ],
+          "rows": [
+            [
+              "RTGS",
+              "Real Time Gross Settlement",
+              "Instant, individual, irrevocable",
+              "High-value interbank transfers (BDT 1 lakh+ & FX)"
+            ],
+            [
+              "BEFTN",
+              "Bangladesh Electronic Funds Transfer Network",
+              "Batch-based (deferred net)",
+              "Salaries, dividends, taxes, utility & bulk credit/debit"
+            ],
+            [
+              "NPSB",
+              "National Payment Switch Bangladesh",
+              "Real-time electronic switch",
+              "Interbank ATM cash withdrawal, POS & IBFT"
+            ],
+            [
+              "BACPS",
+              "Bangladesh Automated Cheque Processing System",
+              "Image-based batch clearing",
+              "MICR paper cheque clearing (High-Value & Regular)"
+            ],
+            [
+              "SWIFT",
+              "Society for Worldwide Interbank Financial Telecommunication",
+              "Secure messaging only (HQ: Belgium)",
+              "Cross-border wire transfers, LC advisories (8/11-char BIC)"
+            ],
+            [
+              "MFS",
+              "Mobile Financial Services (bKash, Nagad, Rocket)",
+              "Instant mobile wallet",
+              "Retail P2P, merchant payments, inward remittance & inclusion"
+            ]
+          ]
+        }
+      ],
+      "formulas": [
+        {
+          "name": "Bangladesh Bank Core Facts (Exam Guaranteed!)",
+          "eq": "Established: 16 December 1971 (Bangladesh Bank Order 1972 — PO 127)\nCurrency Rule: Tk 1, 2, 5 = Govt Currency (Finance Secretary signs!)\nTk 10 to Tk 1000 = Bank Notes (Bangladesh Bank Governor signs!)\nSLR: 13% (Conventional Banks) | 5.5% (Shariah-based Islamic Banks) | Bank Rate: 4%"
+        },
+        {
+          "name": "Monetary Policy vs Inflation Direction Rule",
+          "eq": "High Inflation → Contractionary (Hawkish) Policy → ↑ Repo Rate, ↑ CRR, Sell Govt Bonds\nRecession / Low Growth → Expansionary (Dovish) Policy → ↓ Repo Rate, ↓ CRR, Buy Govt Bonds"
+        },
+        {
+          "name": "Basel-III Key Ratios (BB AD / BIBM Favorite!)",
+          "eq": "CRAR = (Eligible Capital / Risk-Weighted Assets) ≥ 10% + 2.5% CCB = 12.5% in BD\nLCR (Liquidity Coverage Ratio) ≥ 100% (30-day liquidity stress buffer)\nNSFR (Net Stable Funding Ratio) ≥ 100% (1-year structural liquidity) | Leverage Ratio ≥ 3%"
+        },
+        {
+          "name": "CAMELS Rating & Loan Classification",
+          "eq": "CAMELS = Capital adequacy, Asset quality, Management, Earnings, Liquidity, Sensitivity\nPerforming Loans: Standard, SMA (Special Mention Account)\nNon-Performing Loans (NPL): Sub-Standard (SS), Doubtful (DF), Bad/Loss (BL — 100% Provision!)"
+        },
+        {
+          "name": "International Trade Finance & SWIFT Essentials",
+          "eq": "LC Rules: ICC UCP 600 | RMG Lifeline: Back-to-Back LC\nDocument of Title to Goods: Bill of Lading (B/L) | Incoterms: FOB vs CIF\nSWIFT HQ: La Hulpe, Belgium (Messaging network, not a bank/settlement fund!)"
+        },
+        {
+          "name": "Key Banking Acronyms (1-Line Recall)",
+          "eq": "RTGS = Real Time Gross Settlement | BEFTN = Bangladesh Electronic Funds Transfer Network\nNPSB = National Payment Switch Bangladesh | BACPS = BD Automated Cheque Processing System\nBFIU = Bangladesh Financial Intelligence Unit | BPM6 = IMF Balance of Payments Manual 6th Ed."
+        }
+      ],
+      "workedExamples": [
+        {
+          "title": "BB AD Written Analytical Model — Tackling Stubborn Inflation in Bangladesh",
+          "problem": "Why has inflation remained sticky despite Bangladesh Bank raising the Policy (Repo) Rate, and what coordinated Policy Mix is required?",
+          "steps": "Step 1 (Diagnosis — Demand-Pull vs Cost-Push): Raising the Repo Rate and adopting a Contractionary Monetary Policy effectively cools Demand-Pull Inflation by curbing credit growth. However, a large share of Bangladesh's inflation is Cost-Push (imported fuel/food prices, exchange rate depreciation, and domestic supply-chain syndication).\n\nStep 2 (Monetary Policy Actions): Maintain a tight Policy Rate corridor (Repo/SDF/SLF), enforce market-aligned exchange rates to boost formal remittances and stabilize forex reserves, and stop printing high-powered money (devolvement on BB) for deficit financing.\n\nStep 3 (Fiscal & Supply-Side Synergy): Rationalize import duties on essential commodities, strengthen market monitoring by the Competition Commission, expand OMS/TCB social safety nets for low-income groups, and enhance agricultural cold-storage logistics.\n\nConclusion: Monetary tightening alone has a lag; durable price stability demands synchronized Monetary, Fiscal, and Supply-Chain governance."
+        },
+        {
+          "title": "Combined Bank SO Written Model — Reducing Non-Performing Loans (NPL) & Restoring Banking Governance",
+          "problem": "How do high Non-Performing Loans (NPLs) destabilize the banking sector, and what structural reforms are essential to curb willful default?",
+          "steps": "Step 1 (Macroeconomic Impact of High NPL): Rising classified loans (SS, DF, BL) force banks to set aside heavy provisions, eroding profitability and Capital Adequacy (CRAR under Basel-III). This creates liquidity stress, widens interest rate spreads, and crowds out genuine SME and industrial borrowers.\n\nStep 2 (Root Causes): Weak credit appraisal, collateral overvaluation, directed/connected lending, frequent loan rescheduling, and slow litigation in Artha Rin Adalat (Money Loan Courts).\n\nStep 3 (Structural Reforms):\n   - Empower independent Bank Boards and enforce strict 'Fit & Proper' tests for directors.\n   - Enforce strict Credit Information Bureau (CIB) reporting and zero tolerance for willful defaulters (travel/credit restrictions).\n   - Establish specialized Asset Management Companies (AMCs), fast-track Artha Rin Adalat benches, and conduct independent Asset Quality Reviews (AQR) alongside risk-based supervision."
+        }
+      ],
+      "setterTraps": [
+        "BB AD Trap #1 (Who Signs 1, 2, 5 Taka Notes?): ১, ২ ও ৫ টাকার নোট/কয়েন হলো সরকারি মুদ্রা — এতে অর্থ সচিব (Finance Secretary) স্বাক্ষর করেন! ১০ টাকা থেকে ১০০০ টাকার ব্যাংক নোটে বাংলাদেশ ব্যাংকের গভর্নর স্বাক্ষর করেন!",
+        "Bank SO Trap #2 (Inflation Control): মুদ্রাস্ফীতি কমাতে কেন্দ্রীয় ব্যাংক সংকোচনমূলক মুদ্রানীতি (Contractionary Monetary Policy) নেয় → অর্থাৎ Repo Rate ও CRR বাড়িয়ে দেয় (কমায় না!)।",
+        "BIBM Trap #3 (SWIFT Does NOT Move Money!): SWIFT কেবল ব্যাংকগুলোর মধ্যে নিরাপদ বার্তা (Encrypted Financial Messages) আদান-প্রদান করে — এটি নিজে কোনো ব্যাংক বা অর্থ নিষ্পত্তিকারী তহবিল নয়!",
+        "Basel Trap #4 (CRAR in BD = 12.5%, Not 8%!): আন্তর্জাতিক Basel-I-এ CAR ছিল ৮%; কিন্তু বাংলাদেশে Basel-III অনুযায়ী ন্যূনতম CRAR হলো ১০% + ২.৫% Capital Conservation Buffer = ১২.৫%!",
+        "SLR Trap #5 (Conventional vs Islamic Bank SLR): প্রচলিত বাণিজ্যিক ব্যাংকের SLR ১৩%, কিন্তু শরিয়াহভিত্তিক ইসলামী ব্যাংকের SLR ৫.৫%!"
+      ],
+      "uncommonFramework": "BB AD বা Combined Bank Written-এ যেকোনো অর্থনৈতিক ও ব্যাংকিং Focus Writing (যেমন: Inflation, Cashless Bangladesh, Banking Sector Reform, Forex Reserve, Sustainable Finance) লিখতে গেলে এই ৫টি ব্যাংকিং স্তম্ভ অবশ্যই যুক্ত করুন: (1) Macroeconomic Context & Data, (2) Monetary Policy & BB Directives (Repo/IRC/CRR), (3) Governance & Risk Standards (Basel-III, CAMELS, NPL/BFIU), (4) Digital & Financial Inclusion (RTGS/NPSB/MFS/e-KYC), এবং (5) Actionable Policy Recommendations!",
+      "mcqs": [
+        {
+          "q": "In Bangladesh, who signs the 2-Taka and 5-Taka government currency notes?",
+          "options": [
+            "Finance Secretary (Ministry of Finance)",
+            "Governor of Bangladesh Bank",
+            "Chairman of NBR",
+            "Prime Minister"
+          ],
+          "ans": 0,
+          "examTag": "BB AD / Combined Bank / BCS",
+          "exp": "1, 2, and 5 Taka notes/coins are Government Currency signed by the Finance Secretary; 10 to 1000 Taka are Bank Notes signed by the Bangladesh Bank Governor."
+        },
+        {
+          "q": "To curb high demand-pull inflation, a central bank typically adopts a Contractionary Monetary Policy by:",
+          "options": [
+            "Lowering the Repo Rate",
+            "Raising the Repo Rate and CRR",
+            "Printing unlimited money",
+            "Eliminating SLR"
+          ],
+          "ans": 1,
+          "examTag": "BB AD / BIBM / BCS",
+          "exp": "Raising Repo Rate and CRR makes borrowing costlier and reduces excess money supply in the market, cooling demand-pull inflation."
+        },
+        {
+          "q": "What does the acronym `SWIFT` stand for in international banking?",
+          "options": [
+            "Standard Wire International Finance Transfer",
+            "Secure World Interbank Fund Transfer",
+            "Society for Worldwide Interbank Financial Telecommunication",
+            "System for World International Financial Trade"
+          ],
+          "ans": 2,
+          "examTag": "Combined Bank SO / BB AP",
+          "exp": "SWIFT (HQ: La Hulpe, Belgium) is the global secure messaging network used by banks for cross-border financial transactions."
+        },
+        {
+          "q": "In bank supervisory evaluation, what does the `A` in `CAMELS` rating stand for?",
+          "options": [
+            "Accounting",
+            "Autonomy",
+            "Audit",
+            "Asset Quality"
+          ],
+          "ans": 3,
+          "examTag": "BB AD / Private Bank",
+          "exp": "CAMELS = Capital adequacy, Asset quality, Management, Earnings, Liquidity, Sensitivity to market risk."
+        },
+        {
+          "q": "Which payment network in Bangladesh enables instant high-value interbank fund settlements in real time?",
+          "options": [
+            "RTGS",
+            "BEFTN",
+            "MICR",
+            "BACPS"
+          ],
+          "ans": 0,
+          "examTag": "Bank Officer / BB AP",
+          "exp": "RTGS (Real Time Gross Settlement) settles high-value interbank transfers individually in real time; BEFTN settles batch electronic transfers."
+        },
+        {
+          "q": "Under Bangladesh Bank's Basel-III framework, what is the minimum Capital to Risk-Weighted Assets Ratio (CRAR) including the 2.5% Capital Conservation Buffer?",
+          "options": [
+            "8.0%",
+            "12.5%",
+            "10.0%",
+            "15.0%"
+          ],
+          "ans": 1,
+          "examTag": "BB AD / Combined Bank SO",
+          "exp": "Banks in Bangladesh must maintain a minimum CRAR of 10% plus a 2.5% Capital Conservation Buffer (CCB), totaling 12.5%."
+        },
+        {
+          "q": "Which trade finance instrument is specifically used by Bangladesh's RMG exporters to import raw materials against a Master Export LC?",
+          "options": [
+            "Standby LC",
+            "Traveller's Cheque",
+            "Back-to-Back LC",
+            "Promissory Note"
+          ],
+          "ans": 2,
+          "examTag": "BIBM / Bank Officer / BB AD",
+          "exp": "Back-to-Back LC enables RMG exporters to open an import LC for fabrics/accessories using the buyer's Master Export LC as collateral."
+        },
+        {
+          "q": "Which shipping document acts as a negotiable 'Document of Title' to the goods in sea-borne international trade?",
+          "options": [
+            "Packing List",
+            "Certificate of Origin",
+            "Proforma Invoice",
+            "Bill of Lading (B/L)"
+          ],
+          "ans": 3,
+          "examTag": "BB AD / Combined Bank SO",
+          "exp": "Bill of Lading (B/L) issued by the carrier serves as receipt of goods, contract of carriage, and negotiable document of title."
+        },
+        {
+          "q": "What is the Statutory Liquidity Ratio (SLR) requirement for Conventional Banks and Shariah-based Islamic Banks in Bangladesh respectively?",
+          "options": [
+            "13% and 5.5%",
+            "10% and 5%",
+            "15% and 8%",
+            "4% and 2%"
+          ],
+          "ans": 0,
+          "examTag": "BB AD / Bank SO / Cash",
+          "exp": "In Bangladesh, conventional commercial banks maintain 13% SLR while Shariah-based Islamic banks maintain 5.5% SLR."
+        },
+        {
+          "q": "Which two liquidity ratios were introduced globally under the Basel-III accord?",
+          "options": [
+            "CRR and SLR",
+            "LCR and NSFR",
+            "ROA and ROE",
+            "NPL and CAR"
+          ],
+          "ans": 1,
+          "examTag": "BB AD / BIBM / Private Bank",
+          "exp": "Basel-III introduced LCR (Liquidity Coverage Ratio ≥100% for 30-day short-term stress) and NSFR (Net Stable Funding Ratio ≥100% for 1-year funding stability)."
+        },
+        {
+          "q": "Which central agency in Bangladesh is responsible for combating money laundering and terrorist financing (AML/CFT)?",
+          "options": [
+            "NBR",
+            "BSEC",
+            "BFIU",
+            "MRA"
+          ],
+          "ans": 2,
+          "examTag": "BB AD / NSI / Bank Officer",
+          "exp": "BFIU (Bangladesh Financial Intelligence Unit) operates under the Money Laundering Prevention Act 2012 to analyze CTRs and STRs."
+        },
+        {
+          "q": "Which bank is known as the 'Lender of Last Resort' during a systemic liquidity crisis?",
+          "options": [
+            "Sonali Bank PLC",
+            "Grameen Bank",
+            "World Bank",
+            "Bangladesh Bank (Central Bank)"
+          ],
+          "ans": 3,
+          "examTag": "BCS / Combined Bank / BB AP",
+          "exp": "As the central bank, Bangladesh Bank acts as the Bankers' Bank and Lender of Last Resort to prevent commercial bank runs and systemic collapse."
+        }
+      ],
+      "written": [
+        {
+          "title": "BB AD / Combined Bank Written — Role of Monetary Policy vs Fiscal Policy",
+          "question": "Distinguish between Monetary Policy and Fiscal Policy with their key instruments and explain how they coordinate in Bangladesh.",
+          "solution": "1. Formulating Authority:\n   - Monetary Policy: Formulated and implemented by Bangladesh Bank (Central Bank) via half-yearly Monetary Policy Statements (MPS).\n   - Fiscal Policy: Formulated by the Government (Ministry of Finance) through the annual National Budget.\n\n2. Key Instruments:\n   - Monetary Policy: Policy/Repo Rate, Standing Deposit Facility (SDF), Standing Lending Facility (SLF), CRR, SLR, Open Market Operations (OMO), and Exchange Rate management.\n   - Fiscal Policy: Direct & Indirect Taxes (Income Tax, VAT, Customs Duty), Public Expenditure (ADP), Subsidies, and Government Borrowing.\n\n3. Core Objective & Synergy:\n   Monetary policy primarily targets price stability (inflation control) and liquidity management, whereas fiscal policy targets inclusive growth, infrastructure, and income redistribution. Effective macroeconomic stability requires tight coordination — e.g., when Bangladesh Bank raises Repo rates to curb inflation, the Finance Ministry must simultaneously rationalize import tariffs on essentials and avoid excessive bank borrowing that crowds out private investment."
+        },
+        {
+          "title": "BB AD / Bank SO Written — Mechanism & Importance of Letter of Credit (LC) in International Trade",
+          "question": "What is a Letter of Credit (LC)? Briefly explain its key parties and why Back-to-Back LC is vital for Bangladesh's RMG sector.",
+          "solution": "1. Definition:\n   A Letter of Credit (LC) is a formal written undertaking issued by a bank (Issuing Bank) on behalf of an importer (Applicant) guaranteeing payment to an exporter (Beneficiary), provided the exporter submits shipping documents strictly conforming to LC terms (governed by ICC UCP 600).\n\n2. Key Parties:\n   - Applicant (Importer / Buyer)\n   - Issuing Bank (Importer's Bank)\n   - Advising / Confirming Bank (Exporter's Bank)\n   - Beneficiary (Exporter / Seller)\n\n3. Role of Back-to-Back LC in Bangladesh RMG:\n   Bangladesh's Ready-Made Garments (RMG) industry relies heavily on imported fabrics, yarn, and accessories. Under a Back-to-Back LC, local exporters do not need massive upfront working capital — their local bank opens an import LC for raw materials using the foreign buyer's Master Export LC as security, making Bangladesh's $40B+ apparel export engine possible."
+        },
+        {
+          "title": "BB AD Written — Digital Payment Ecosystem & Financial Inclusion in Bangladesh",
+          "question": "Evaluate the role of Bangladesh Bank's modern payment platforms (RTGS, BEFTN, NPSB) and MFS/Agent Banking in building a Cashless Bangladesh.",
+          "solution": "1. Core Interbank Infrastructure:\n   - RTGS enables instant, irrevocable high-value corporate and treasury settlements.\n   - BEFTN automates bulk salary, dividend, and government G2P (Government-to-Person) social safety-net disbursements without leakage.\n   - NPSB connects ATMs, POS terminals, and Internet Banking across banks seamlessly.\n\n2. Last-Mile Financial Inclusion:\n   - Mobile Financial Services (bKash, Nagad, Rocket), Bangla QR, and Agent Banking have brought millions of rural citizens, women, and RMG workers into formal finance.\n   - Digital e-KYC has drastically reduced account-opening costs and accelerated formal inward remittances.\n\n3. Remaining Challenges & Way Forward:\n   Enhancing cybersecurity, reducing transaction charges on Bangla QR/MFS, ensuring interoperability across banks and MFS, and expanding rural digital financial literacy are essential for achieving a truly Cashless Bangladesh."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,350 @@
+{
+  "id": "iba-analytical",
+  "name": "IBA & Bank Analytical Ability",
+  "group": "Bank & IBA",
+  "textbookRef": "GMAT Official Guide • GRE Big Book • IBA Past Papers (NSI/BB/Petrobangla)",
+  "examWeight": "IBA Faculty, NSI AD, Petrobangla & Private Bank: 20–25 Marks",
+  "topics": [
+    {
+      "id": "iba-analytical-core",
+      "title": "3. IBA, BB & NSI Analytical Ability (Data Sufficiency, Syllogism, Critical Reasoning & Logic Puzzles)",
+      "textbook": "GRE Big Book • GMAT Official Guide (Direct Source for IBA, BB AD & NSI AD!)",
+      "basicsBn": "IBA (DU MBA/BBA), বাংলাদেশ ব্যাংক AD, NSI Assistant Director, পেট্রোবাংলা এবং প্রথম সারির প্রাইভেট ব্যাংকের সবচেয়ে স্কোরিং কিন্তু কৌশলী অংশ হলো Analytical Ability। এখানে মুখস্থ করার কিছু নেই—সঠিক নিয়ম জানলে শতভাগ নির্ভুল উত্তর করা যায়: (১) Data Sufficiency-তে অঙ্ক পুরোটা না কষে কেবল ইউনিক উত্তর পাওয়া যায় কি না চেক করতে হয়, (২) Formal Logic-এ Contrapositive নিয়ম, (৩) Syllogism-এ Venn Diagram, (৪) Logic Puzzle-এ সংক্ষিপ্ত নোটেশন এবং (৫) Critical Reasoning-এ Assumption, Strengthen ও Weaken। নিচে সম্পূর্ণ অনুশীলনী ইংরেজি মাধ্যমে দেওয়া হলো!",
+      "sections": [
+        {
+          "heading": "Data Sufficiency (GMAT / IBA 5-Choice Protocol & AD/BCE Grid)",
+          "body": "In Data Sufficiency (DS), you are NOT asked to compute the final number unless needed—you are asked to decide whether Statement (1) alone, Statement (2) alone, BOTH together, EACH alone, or NEITHER is sufficient to yield ONE UNIQUE answer.",
+          "bullets": [
+            "The Golden Rule of Isolation: When evaluating Statement (2) alone, COMPLETELY ERASE Statement (1) from your mind! Over 50% of DS errors happen when candidates unconsciously carry information from (1) into (2).",
+            "Value Questions vs Yes/No Questions: In a Value question ('What is x?'), you MUST get ONE unique value (x² = 25 gives +5 or -5 → NOT sufficient!). In a Yes/No question ('Is x > 0?'), a definite 'ALWAYS YES' is sufficient AND a definite 'ALWAYS NO' is ALSO sufficient! Only 'Sometimes Yes, Sometimes No' is insufficient.",
+            "AD / BCE Elimination Grid: Check (1) first. If (1) is sufficient, cross out B, C, E immediately (only A or D remain!). If (1) is insufficient, cross out A and D immediately (only B, C, E remain!)."
+          ]
+        },
+        {
+          "heading": "Conditional Logic, Contrapositive & Necessary vs Sufficient Rules",
+          "body": "Formal logic ('If P, then Q') is the backbone of IBA Critical Reasoning and GRE Big Book puzzles. Memorize which deductions are 100% logically valid and which are classic fallacies.",
+          "bullets": [
+            "Valid Deduction — Contrapositive: If `P → Q` is TRUE, then `NOT Q → NOT P` is ALWAYS TRUE! Example: 'If a bank fails stress testing, it loses its license' ≡ 'If a bank keeps its license, it did NOT fail stress testing.'",
+            "Two Fatal Fallacies: Never assume the Converse (`Q → P`) or the Inverse (`NOT P → NOT Q`). 'If it rains, the street is wet' does NOT imply 'The street is wet, so it rained' (a sprinkler could have wet it!).",
+            "Keyword Translations: 'Only if Q, P' means `P → Q` (Q is necessary). 'Unless Q, P' means `NOT Q → P` (equivalently `NOT P → Q`). 'No A are B' means `A → NOT B` and `B → NOT A`."
+          ]
+        },
+        {
+          "heading": "Syllogisms & Venn Diagram Deduction (All, Some, No)",
+          "body": "Syllogisms give 2–3 premises ('All A are B', 'Some B are C', 'No C is D') and ask which conclusions MUST follow. Always test conclusions by trying to draw a counter-example Venn diagram—a conclusion is valid ONLY if it holds in EVERY possible diagram!",
+          "bullets": [
+            "'All A are B' (Circle A completely inside Circle B): Valid inference → 'Some B are A' and 'Some A are B'. INVALID inference → 'All B are A'.",
+            "'Some A are B' (At least one overlap between A and B): Valid inference → 'Some B are A'. INVALID inference → 'Some A are NOT B' (because in formal logic, 'some' includes 'all'!).",
+            "'No A are B' (Two completely disjoint circles): Valid inference → 'No B are A'.",
+            "Transitive Chain: 'All A are B' + 'All B are C' ⇒ 'All A are C'. WARNING: 'Some A are B' + 'Some B are C' yields NO definite link between A and C!"
+          ]
+        },
+        {
+          "heading": "GRE Big Book Logic Puzzles (Linear, Circular & Grouping)",
+          "body": "IBA and NSI AD exams routinely include a 4-to-5 question Analytical Puzzle set (seating, scheduling, or team selection). Speed comes from writing crisp symbolic rules before reading the questions.",
+          "bullets": [
+            "Symbolic Shorthand: `A - B` (A before B), `[AB]` (A immediately left of B), `AB/BA` (adjacent in either order), `A ≠ B` (cannot be adjacent/together), `A → B` (if A is chosen, B must be chosen).",
+            "3-Step Setup Order: (1) Place FIXED constraints first (e.g., 'C sits in slot 3'). (2) Place large ADJACENT blocks (`[DE]`). (3) Combine conditional chains (`A → B → C`) and spot 'floaters' (unrestricted items).",
+            "Question-Level Strategy: For 'Which of the following COULD be an acceptable order?' questions, NEVER try to generate all arrangements—just check each rule one by one against the 4 options to eliminate 3 invalid choices in 20 seconds!"
+          ]
+        },
+        {
+          "heading": "Critical Reasoning — Assumption, Strengthen, Weaken & Logical Flaw",
+          "body": "Critical Reasoning paragraphs present Premise(s) → Conclusion. Almost every argument has an unstated gap (Assumption) connecting the evidence to the conclusion.",
+          "bullets": [
+            "Find the Conclusion FIRST: Look for indicator words ('Therefore', 'Thus', 'Hence', 'Consequently', 'Clearly', 'Must'). Everything supporting it is a Premise.",
+            "Assumption Negation Test: A necessary assumption is something that MUST be true for the conclusion to hold. Mentally NEGATE a candidate choice—if negating it destroys the conclusion, it is the correct Assumption!",
+            "Strengthen vs Weaken: Strengtheners rule out alternative causes or confirm the causal link; Weakeners introduce an alternative cause, show reverse causation, or expose an unrepresentative sample.",
+            "Top 4 Argument Flaws: (1) Correlation ≠ Causation, (2) Unrepresentative / Biased Sample, (3) Confusing Percentage with Absolute Numbers, (4) Circular Reasoning."
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "title": "GMAT / IBA Data Sufficiency Standard Choices & AD/BCE Elimination Strategy",
+          "headers": [
+            "Option",
+            "Standard Meaning",
+            "AD / BCE Elimination Path"
+          ],
+          "rows": [
+            [
+              "A",
+              "Statement (1) ALONE is sufficient, but (2) alone is NOT sufficient.",
+              "Test (1) → YES ⇒ Only A or D possible! Test (2) → NO ⇒ Pick A."
+            ],
+            [
+              "B",
+              "Statement (2) ALONE is sufficient, but (1) alone is NOT sufficient.",
+              "Test (1) → NO ⇒ Only B, C, or E possible! Test (2) → YES ⇒ Pick B."
+            ],
+            [
+              "C",
+              "BOTH statements TOGETHER are sufficient, but NEITHER alone is sufficient.",
+              "Test (1) → NO, Test (2) → NO, Combine (1)+(2) → YES ⇒ Pick C."
+            ],
+            [
+              "D",
+              "EACH statement ALONE is sufficient.",
+              "Test (1) → YES, Test (2) → YES ⇒ Pick D."
+            ],
+            [
+              "E",
+              "Statements (1) and (2) TOGETHER are NOT sufficient.",
+              "Test (1) → NO, Test (2) → NO, Combine (1)+(2) → NO ⇒ Pick E."
+            ]
+          ]
+        },
+        {
+          "title": "Formal Logic & Syllogism Validity Matrix (Valid Deduction vs Common Fallacy)",
+          "headers": [
+            "Given Premise(s)",
+            "100% VALID Deduction",
+            "INVALID Fallacy (Trap!)"
+          ],
+          "rows": [
+            [
+              "If P, then Q  (P → Q)",
+              "If NOT Q, then NOT P (Contrapositive)",
+              "If Q, then P (Converse) / If NOT P, then NOT Q (Inverse)"
+            ],
+            [
+              "All A are B",
+              "Some B are A  |  Some A are B",
+              "All B are A"
+            ],
+            [
+              "Some A are B",
+              "Some B are A",
+              "Some A are NOT B"
+            ],
+            [
+              "All A are B; No B are C",
+              "No A are C  |  No C are A",
+              "Some A are C"
+            ],
+            [
+              "Some A are B; Some B are C",
+              "No definite conclusion linking A & C!",
+              "Some A are C (False — circles A & C may not touch!)"
+            ]
+          ]
+        }
+      ],
+      "formulas": [
+        {
+          "name": "Data Sufficiency 3 Golden Checks",
+          "eq": "1. Test (1) alone first → narrows choices to {A,D} or {B,C,E}.\n2. Test (2) alone while COMPLETELY FORGETTING (1).\n3. Remember: In Yes/No DS, a definite 'NO' is 100% SUFFICIENT!"
+        },
+        {
+          "name": "Contrapositive Equivalence",
+          "eq": "P → Q   ≡   (¬Q) → (¬P)\nChain Rule: If (P → Q) and (Q → R), then (P → R) and (¬R → ¬P)!"
+        },
+        {
+          "name": "Translation of Tricky Logic Keywords",
+          "eq": "'P only if Q'     ≡  P → Q\n'P unless Q'      ≡  ¬Q → P\n'If P, not Q'     ≡  P → ¬Q  (Mutual exclusion: P and Q cannot both occur)"
+        },
+        {
+          "name": "Data Sufficiency Algebra Red Flags",
+          "eq": "x² = 16  →  x = +4 or -4 (NOT unique unless sign is given!)\nx × y = 0 → Either x = 0 or y = 0 (NOT necessarily both!)\nx > y     → Does NOT imply x² > y² (fails for negative numbers like x = 1, y = -5!)"
+        },
+        {
+          "name": "Critical Reasoning Negation Test",
+          "eq": "To verify a Necessary Assumption:\n  Negate the answer choice → If the author's conclusion COLLAPSES, that choice is CORRECT!"
+        },
+        {
+          "name": "Linear Puzzle Elimination Shortcut",
+          "eq": "On 'Acceptable Order' questions:\n  Do NOT solve from scratch — test Rule 1, Rule 2, Rule 3 against the 4 options and cross out violations!"
+        }
+      ],
+      "workedExamples": [
+        {
+          "title": "Data Sufficiency Yes/No Trap (Definite 'NO' Is Sufficient!)",
+          "problem": "Data Sufficiency: Is integer n > 10?\n(1) n < 8\n(2) n is an even integer",
+          "steps": "Step 1 (Check Statement 1 ALONE):\n  Given: n < 8.\n  Ask: Is n > 10?\n  Answer: DEFINITELY NO! (No integer less than 8 can ever be greater than 10.)\n  Since the answer is a 100% consistent 'NO', Statement (1) ALONE IS SUFFICIENT!\n\nStep 2 (Check Statement 2 ALONE — forget Statement 1!):\n  Given: n is even.\n  If n = 4 → NO (not > 10). If n = 12 → YES (> 10).\n  Since it can be Yes or No, Statement (2) ALONE is NOT sufficient.\n\nConclusion:\n  Statement (1) ALONE is sufficient, but (2) alone is not → Answer: (A)."
+        },
+        {
+          "title": "GRE / IBA Linear Scheduling Puzzle Step-by-Step",
+          "problem": "Six candidates P, Q, R, S, T, U are interviewed sequentially in slots 1 to 6.\n• R is interviewed immediately before S: [RS]\n• P is interviewed earlier than Q: P ... Q\n• T is in slot 1 or slot 6.\n• U is in slot 4.\nIf T is in slot 1 and Q is in slot 6, which slots MUST R and S occupy?",
+          "steps": "Step 1 (Draw 6 slots and place FIXED items):\n  Slots: [1] [2] [3] [4] [5] [6]\n  Given: [1] = T, [4] = U, [6] = Q\n  Board: [T] [ _ ] [ _ ] [U] [ _ ] [Q]\n\nStep 2 (Place the [RS] consecutive block):\n  Open slots are: 2, 3, and 5.\n  [RS] requires TWO adjacent empty slots!\n  The ONLY two adjacent empty slots are [2] and [3]!\n  Therefore: [2] = R, [3] = S.\n\nStep 3 (Place remaining candidate P):\n  Only slot [5] remains → [5] = P.\n  Check rule P ... Q: Slot 5 is before Slot 6 → VALID!\n\nAnswer: R must be in slot 2 and S must be in slot 3."
+        },
+        {
+          "title": "Syllogism Counter-Example Check",
+          "problem": "Statements:\n1. All bankers are graduates.\n2. Some graduates are engineers.\nConclusions:\nI. Some bankers are engineers.\nII. Some graduates are bankers.\nWhich conclusion(s) MUST logically follow?",
+          "steps": "Step 1 (Visualize Venn Diagram):\n  Statement 1: Circle [Bankers] is completely INSIDE Circle [Graduates].\n  Statement 2: Circle [Engineers] overlaps Circle [Graduates], but does NOT have to touch Circle [Bankers]!\n\nStep 2 (Test Conclusion I: 'Some bankers are engineers'):\n  Can we draw Engineers touching Graduates OUTSIDE Bankers? YES!\n  So Conclusion I is NOT guaranteed → INVALID.\n\nStep 3 (Test Conclusion II: 'Some graduates are bankers'):\n  Since ALL bankers are inside Graduates, at least those graduates who are bankers MUST exist → ALWAYS TRUE!\n\nAnswer: Only Conclusion II follows."
+        }
+      ],
+      "setterTraps": [
+        "IBA Trap #1 (Converse Fallacy): 'If it rains, the ground is wet' সত্য হলে 'The ground is wet, so it rained' কিন্তু সত্য নয়! কেবল Contrapositive ('Ground NOT wet → Did NOT rain') ১০০% সত্য!",
+        "DS Trap #2 (x² = 25 & Sign Omission): x² = 25 থেকে x = +5 এবং -5 দুটি মান আসে—তাই x > 0 বা x < 0 না বলা থাকলে এটি একটি একক মান নির্ণয়ের জন্য Sufficient নয়!",
+        "DS Trap #3 (Forgetting 'NO' Is Sufficient): Yes/No Data Sufficiency প্রশ্নে নিশ্চিত 'NO' উত্তর এলে অনেকেই ভাবেন Insufficient—আসলে নিশ্চিত 'NO' সম্পূর্ণ Sufficient!",
+        "Syllogism Trap #4 ('Some A are B' + 'Some B are C'): দুটি 'Some' স্টেটমেন্ট মিলে কখনোই A ও C-এর মধ্যে কোনো নিশ্চিত সম্পর্ক তৈরি করে না!",
+        "CR Trap #5 (Percentage vs Absolute Number): 'City A's crime rate rose 20% while City B's rose 10%'—এর মানে এই নয় যে City A-তে মোট অপরাধের সংখ্যা বেশি (কারণ Base population আলাদা হতে পারে)!"
+      ],
+      "uncommonFramework": "IBA Analytical Puzzle ও Critical Reasoning সমাধানের ৩-ধাপ পদ্ধতি:\n1. Puzzle-এ প্রথমে Fixed slot → তারপর Adjacent block (`[AB]`) → শেষে Conditional chain (`A → B`) বসান।\n2. Data Sufficiency-তে AD/BCE গ্রিড ব্যবহার করুন এবং Statement (2) যাচাই করার সময় Statement (1) পুরোপুরি ভুলে যান।\n3. Critical Reasoning-এ আগে Conclusion চিহ্নিত করুন, তারপর Assumption/Weaken অপশনগুলোকে Conclusion-এর সাথে সরাসরি সংযুক্ত করে যাচাই করুন।",
+      "mcqs": [
+        {
+          "q": "Logical Deduction (IBA): `If a candidate masters basics, they pass the exam.` Which statement MUST be logically equivalent?",
+          "options": [
+            "If a candidate passes, they mastered basics.",
+            "If a candidate did NOT pass, they did NOT master basics.",
+            "If a candidate did not master basics, they will not pass.",
+            "Everyone who studies passes the exam."
+          ],
+          "ans": 1,
+          "examTag": "IBA / NSI AD",
+          "exp": "Contrapositive Rule:\n  P → Q  ≡  (¬Q → ¬P)\nHere P = masters basics, Q = passes exam.\nTherefore:\n  NOT pass → NOT master basics is 100% logically equivalent."
+        },
+        {
+          "q": "Data Sufficiency: What is the value of x?\n(1) x² = 25\n(2) x < 0",
+          "options": [
+            "(1) alone is sufficient",
+            "(2) alone is sufficient",
+            "BOTH (1) and (2) TOGETHER are sufficient, but neither alone",
+            "Even together they are NOT sufficient"
+          ],
+          "ans": 2,
+          "examTag": "IBA / BB AD / Private Bank",
+          "exp": "Check (1) alone:\n  x² = 25 → x = +5 or -5 (NOT unique → Insufficient).\nCheck (2) alone:\n  x < 0 → infinitely many negative values (Insufficient).\nCombine (1) + (2):\n  x = -5 (Unique value! → Sufficient together)."
+        },
+        {
+          "q": "Seating Puzzle: Five friends A, B, C, D, E sit in a row. C is in the middle. A and B sit at the two ends. D sits to the immediate left of C. Who sits to the immediate right of C?",
+          "options": [
+            "A",
+            "B",
+            "D",
+            "E"
+          ],
+          "ans": 3,
+          "examTag": "NSI AD / IBA / Bank",
+          "exp": "Row of 5 slots: [1] [2] [3] [4] [5]\nStep 1: C is in middle → [3] = C\nStep 2: A & B at ends → [1] & [5] are A/B\nStep 3: D immediate left of C → [2] = D\nStep 4: Only slot [4] (immediate right of C) remains for E!\nAnswer: E."
+        },
+        {
+          "q": "Syllogism:\nStatements: (1) All managers are leaders. (2) No leader is lazy.\nWhich conclusion MUST follow?",
+          "options": [
+            "Some managers are lazy.",
+            "No manager is lazy.",
+            "All leaders are managers.",
+            "Some lazy people are leaders."
+          ],
+          "ans": 1,
+          "examTag": "BB AD / IBA / NSI AD",
+          "exp": "Venn Diagram Chain:\n  [Managers] ⊂ [Leaders]\n  [Leaders] ∩ [Lazy] = ∅ (disjoint)\n\nTherefore:\n  Since every manager is inside Leaders, NO manager can be inside Lazy → 'No manager is lazy.'"
+        },
+        {
+          "q": "Data Sufficiency (Yes/No): Is integer k divisible by 6?\n(1) k is divisible by 3.\n(2) k is an even integer.",
+          "options": [
+            "(1) alone is sufficient",
+            "(2) alone is sufficient",
+            "BOTH (1) and (2) TOGETHER are sufficient, but neither alone",
+            "EACH statement alone is sufficient"
+          ],
+          "ans": 2,
+          "examTag": "IBA / BB AD",
+          "exp": "Check (1) alone:\n  k = 9 (divisible by 3, NOT by 6) vs k = 6 (YES) → Insufficient.\nCheck (2) alone:\n  k = 4 (even, NOT by 6) vs k = 6 (YES) → Insufficient.\nCombine (1) + (2):\n  Divisible by BOTH 2 and 3 ⇒ ALWAYS divisible by 6 → Sufficient together!"
+        },
+        {
+          "q": "Critical Reasoning: `A survey of 500 smartphone users in Gulshan showed 85% use mobile banking apps. Therefore, 85% of Bangladesh's population uses mobile banking apps.` What is the main flaw?",
+          "options": [
+            "Circular reasoning",
+            "Unrepresentative / biased sample",
+            "False dilemma",
+            "Attacking the person (ad hominem)"
+          ],
+          "ans": 1,
+          "examTag": "IBA / NSI AD / BB AD",
+          "exp": "Flaw Analysis:\n  Smartphone users in an affluent urban neighborhood (Gulshan) do NOT represent the entire national population (including rural and non-smartphone residents).\n  This is a classic Unrepresentative Sample flaw."
+        },
+        {
+          "q": "Conditional Chain: `If the power plant shuts down, factory output drops. If factory output drops, export revenue declines.` If export revenue did NOT decline, what MUST be true?",
+          "options": [
+            "Factory output dropped anyway.",
+            "The power plant did NOT shut down.",
+            "Exports increased sharply.",
+            "The power plant operated at 100% capacity."
+          ],
+          "ans": 1,
+          "examTag": "IBA / BB AD",
+          "exp": "Chain Rule:\n  Shutdown (P) → Output drops (Q) → Revenue declines (R)\n  Combined: P → R\n\nContrapositive (¬R → ¬P):\n  Revenue did NOT decline → Power plant did NOT shut down."
+        },
+        {
+          "q": "Data Sufficiency: Is x > y?\n(1) x² > y²\n(2) x - y = 4",
+          "options": [
+            "(1) alone is sufficient",
+            "(2) alone is sufficient",
+            "BOTH together are sufficient",
+            "EACH alone is sufficient"
+          ],
+          "ans": 1,
+          "examTag": "GMAT / IBA / BB AD",
+          "exp": "Check (1) alone:\n  If x = -5, y = 2 → x²(25) > y²(4), yet x < y (NO).\n  If x = 5, y = 2 → x² > y², and x > y (YES) → Insufficient.\nCheck (2) alone:\n  x - y = 4 ⇒ x = y + 4 ⇒ x is ALWAYS greater than y (YES) → Sufficient!"
+        },
+        {
+          "q": "Grouping Logic: A 3-person audit team must be chosen from {A, B, C, D, E}. Rule 1: If A is selected, B must also be selected. Rule 2: C and D cannot be on the same team. Which of the following is an ACCEPTABLE team?",
+          "options": [
+            "{A, C, E}",
+            "{B, C, D}",
+            "{A, B, C}",
+            "{A, D, C}"
+          ],
+          "ans": 2,
+          "examTag": "GRE Big Book / IBA",
+          "exp": "Eliminate by rules:\n  (A) {A, C, E} → Violates Rule 1 (A without B).\n  (B) {B, C, D} → Violates Rule 2 (C and D together).\n  (D) {A, D, C} → Violates BOTH Rule 1 & Rule 2.\n  (C) {A, B, C} → A has B (OK), D not with C (OK) → VALID!"
+        },
+        {
+          "q": "Critical Reasoning (Weaken): `Company X introduced free office coffee in January, and employee productivity rose by 15% in February. Clearly, free coffee boosts productivity.` Which fact MOST weakens this conclusion?",
+          "options": [
+            "Coffee prices rose globally in February.",
+            "In late January, Company X also installed faster computers and launched a performance bonus.",
+            "Most employees prefer tea over coffee.",
+            "Company X spent Tk 50,000 on coffee machines."
+          ],
+          "ans": 1,
+          "examTag": "IBA / BB AD / GMAT",
+          "exp": "Weaken Strategy (Alternative Cause):\n  Introducing faster computers and a performance bonus at the exact same time provides strong alternative causes for the 15% productivity jump, undermining the claim that coffee caused it."
+        },
+        {
+          "q": "Syllogism:\nStatements: (1) Some doctors are researchers. (2) Some researchers are authors.\nWhich conclusion MUST be true?",
+          "options": [
+            "Some doctors are authors.",
+            "All researchers are doctors.",
+            "Some researchers are doctors.",
+            "No doctor is an author."
+          ],
+          "ans": 2,
+          "examTag": "BB AD / NSI / Bank",
+          "exp": "Rule Check:\n  Two 'Some' statements (Some D are R; Some R are A) create NO definite link between D and A → (A) & (D) invalid.\n  However, 'Some doctors are researchers' ALWAYS converts validly to 'Some researchers are doctors' → (C) is 100% valid!"
+        },
+        {
+          "q": "Circular Seating: Four executives P, Q, R, S sit around a square table facing the center. P sits opposite R. Q sits to the immediate right of P. Who sits to the immediate left of R?",
+          "options": [
+            "P",
+            "Q",
+            "S",
+            "Cannot be determined"
+          ],
+          "ans": 1,
+          "examTag": "IBA / NSI AD / Combined Bank",
+          "exp": "Facing Center (Clockwise = Left, Counter-Clockwise = Right):\n  Place P at South (facing North). Opposite R is at North (facing South).\n  Immediate right of P (facing North) = East → Q sits at East.\n  Now look from R (at North, facing South): R's immediate LEFT is East!\n  Who sits at East? Q!\nAnswer: Q."
+        }
+      ],
+      "written": [
+        {
+          "title": "IBA / NSI AD Written — Critical Reasoning Argument Evaluation",
+          "question": "Statement: 'Last year, City X increased traffic fines by 50%, yet road accidents rose by 10%. Therefore, higher traffic fines are completely ineffective at improving road safety.' Identify three logical flaws in this argument.",
+          "solution": "Three Core Logical Flaws:\n\n1. Enforcement Gap Ignored (Policy vs Execution):\n   Increasing fines on paper has zero deterrent impact if traffic police fail to enforce the law consistently or if violators evade penalties.\n\n2. Confounding Variables & Baseline Counterfactual:\n   Total registered vehicles, urban road construction, or severe monsoon weather may have surged during the same year. Without higher fines, accidents might have risen by 35% instead of 10%—meaning higher fines could actually have prevented many crashes.\n\n3. Hasty Generalization ('Completely Ineffective'):\n   Drawing a sweeping conclusion from a single year's aggregate statistic without isolating fine-related offenses (such as speeding or red-light running) commits a correlation-vs-causation fallacy."
+        },
+        {
+          "title": "IBA / BB AD Analytical Written — Complete Logic Puzzle Deduction",
+          "question": "Six files—F, G, H, J, K, L—are stacked vertically from Position 1 (bottom) to Position 6 (top) according to these rules:\n1. F is directly below G.\n2. H is somewhere above J.\n3. K is at Position 1 or Position 6.\n4. L is at Position 3.\nIf K is at Position 6 and J is at Position 4, determine the exact position of all six files.",
+          "solution": "Step 1 (Draw 6 vertical positions and place FIXED items):\n  Pos 6 (Top):    K  (given)\n  Pos 5:          _\n  Pos 4:          J  (given)\n  Pos 3:          L  (Rule 4)\n  Pos 2:          _\n  Pos 1 (Bottom): _\n\nStep 2 (Apply Rule 2 — H is somewhere above J):\n  J is at Pos 4. The only empty slot above Pos 4 is Pos 5!\n  Therefore: Pos 5 = H.\n\nStep 3 (Apply Rule 1 — F is directly below G):\n  The remaining empty slots are Pos 1 and Pos 2.\n  Since F must be directly below G:\n    Pos 2 = G\n    Pos 1 = F\n\nFinal Verified Stack (Bottom to Top):\n  1: F  |  2: G  |  3: L  |  4: J  |  5: H  |  6: K\nAll 4 rules satisfied!"
+        },
+        {
+          "title": "GMAT / IBA Written — Data Sufficiency Justification Exercise",
+          "question": "Determine with step-by-step justification whether the given statements are sufficient to answer:\n'What is the value of the positive integer n?'\nStatement (1): n is a prime number less than 10.\nStatement (2): n + 2 is also a prime number, and n > 3.",
+          "solution": "Step 1 (Evaluate Statement 1 ALONE):\n  Prime numbers less than 10 are: 2, 3, 5, 7.\n  Since there are 4 possible values, Statement (1) ALONE is NOT sufficient.\n\nStep 2 (Evaluate Statement 2 ALONE — ignore Statement 1):\n  Twin primes where n > 3 include n = 5 (5, 7), n = 11 (11, 13), n = 17 (17, 19), etc.\n  Multiple values exist → Statement (2) ALONE is NOT sufficient.\n\nStep 3 (Combine Statement 1 AND Statement 2):\n  From (1), n ∈ {2, 3, 5, 7}.\n  From (2), n > 3 narrows candidates to {5, 7}.\n  Test n + 2 being prime:\n    • If n = 5 → n + 2 = 7 (PRIME → Valid!)\n    • If n = 7 → n + 2 = 9 (NOT prime → Eliminated!)\n\n  Therefore, n = 5 is the UNIQUE answer!\n\nConclusion: BOTH statements TOGETHER are sufficient, but neither alone is sufficient → Choice (C)."
+        }
+      ]
+    }
+  ]
+}
