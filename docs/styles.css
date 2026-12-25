@@ -3,10 +3,14 @@
   --surface: #ffffff;
   --surface-alt: #eef2f7;
   --border: #dfe5ef;
-  --ink: #162033;
-  --ink-soft: #435068;
-  --ink-muted: #6b7892;
+  --ink: #141e30;
+  --ink-soft: #334155;
+  --ink-muted: #52607a;
   --navy: #0e1e3d;
+  --font-sans: 'Inter', 'Noto Sans Bengali', system-ui, -apple-system, sans-serif;
+  --font-reading: 'Source Serif 4', 'Noto Serif Bengali', 'Noto Sans Bengali', Georgia, serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Noto Sans Bengali', monospace;
+  --reading-scale: 1;
   --primary: #0b7a6c;
   --primary-hover: #096358;
   --primary-soft: #e3f5f2;
@@ -26,9 +30,9 @@
   --surface: #121b2e;
   --surface-alt: #19243b;
   --border: #24334f;
-  --ink: #eef2fb;
-  --ink-soft: #bac6dc;
-  --ink-muted: #8896b3;
+  --ink: #edf2fb;
+  --ink-soft: #c5d1e6;
+  --ink-muted: #98a7c4;
   --navy: #e2ecff;
   --primary: #2dd4bf;
   --primary-hover: #14b8a6;
@@ -43,20 +47,25 @@
   --shadow-lg: 0 20px 48px rgba(0, 0, 0, 0.58);
 }
 
+html[data-font-size="lg"] { --reading-scale: 1.09; }
+html[data-font-size="xl"] { --reading-scale: 1.18; }
+
 * { box-sizing: border-box; margin: 0; padding: 0; }
 
 body {
-  font-family: 'Plus Jakarta Sans', 'Hind Siliguri', system-ui, -apple-system, sans-serif;
+  font-family: var(--font-sans);
   background: var(--bg);
   color: var(--ink);
-  line-height: 1.68;
+  font-size: 15px;
+  line-height: 1.72;
   min-height: 100vh;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
 }
 
 .bn-text {
-  font-family: 'Hind Siliguri', 'Plus Jakarta Sans', sans-serif;
+  font-family: var(--font-sans);
+  line-height: 1.76;
 }
 
 /* Topbar */
@@ -87,7 +96,7 @@ body {
   border-radius: 10px;
   background: linear-gradient(135deg, #102347, #0f766e);
   color: #fff;
-  font-family: 'Newsreader', Georgia, serif;
+  font-family: var(--font-reading);
   font-weight: 700;
   font-size: 18px;
   display: grid;
@@ -95,7 +104,7 @@ body {
 }
 
 .brand-title {
-  font-family: 'Newsreader', Georgia, serif;
+  font-family: var(--font-reading);
   font-weight: 700;
   font-size: 19px;
   color: var(--navy);
@@ -290,12 +299,12 @@ body {
 }
 
 .feed-header h2 {
-  font-family: 'Newsreader', Georgia, serif;
+  font-family: var(--font-reading);
   font-size: 20px;
   color: var(--navy);
 }
-.muted { color: var(--ink-muted); font-size: 13px; }
-.small { font-size: 12px; }
+.muted { color: var(--ink-muted); font-size: 13.5px; line-height: 1.6; }
+.small { font-size: 13px; line-height: 1.58; }
 
 .article-list {
   display: flex;
@@ -352,7 +361,7 @@ body {
 }
 
 .card-title {
-  font-family: 'Newsreader', 'Hind Siliguri', serif;
+  font-family: var(--font-reading);
   font-size: 15.5px;
   font-weight: 700;
   color: var(--navy);
@@ -397,7 +406,7 @@ body {
 }
 
 .reader-title {
-  font-family: 'Newsreader', 'Hind Siliguri', serif;
+  font-family: var(--font-reading);
   font-size: 28px;
   line-height: 1.25;
   color: var(--navy);
@@ -438,22 +447,22 @@ body {
 }
 
 .para-original {
-  font-family: 'Newsreader', 'Hind Siliguri', Georgia, serif;
-  font-size: 18px;
-  line-height: 1.78;
+  font-family: var(--font-reading);
+  font-size: calc(18.5px * var(--reading-scale));
+  line-height: 1.88;
   color: var(--ink);
 }
 
 .para-bn {
   margin-top: 10px;
-  padding: 12px 15px;
-  border-radius: 9px;
+  padding: 14px 17px;
+  border-radius: 10px;
   background: var(--bg);
-  border-left: 3px solid var(--primary);
-  font-family: 'Hind Siliguri', sans-serif;
-  font-size: 15.5px;
-  line-height: 1.72;
-  color: var(--ink-soft);
+  border-left: 3.5px solid var(--primary);
+  font-family: var(--font-reading);
+  font-size: calc(16.5px * var(--reading-scale));
+  line-height: 1.88;
+  color: var(--ink);
 }
 
 .para-bn-label {
@@ -585,7 +594,7 @@ body {
 }
 
 .vocab-bn {
-  font-family: 'Hind Siliguri', sans-serif;
+  font-family: var(--font-sans);
   font-size: 15.5px;
   font-weight: 600;
   color: var(--primary);
@@ -738,7 +747,7 @@ body {
 }
 
 .flashcard-word {
-  font-family: 'Newsreader', serif;
+  font-family: var(--font-reading);
   font-size: 34px;
   font-weight: 700;
   color: var(--navy);
@@ -762,7 +771,7 @@ body {
   padding: 26px 28px;
   margin-bottom: 22px;
 }
-.hero-banner h2 { font-family: 'Hind Siliguri', sans-serif; font-size: 25px; margin-bottom: 8px; }
+.hero-banner h2 { font-family: var(--font-sans); font-size: 24px; font-weight: 700; margin-bottom: 8px; line-height: 1.35; }
 .hero-banner p { opacity: 0.92; font-size: 15px; }
 
 .stats-4-grid {
@@ -944,7 +953,7 @@ body {
 .speak-btn:hover { border-color: var(--primary); background: var(--primary-soft); }
 
 .uccharon-line {
-  font-family: 'Hind Siliguri', sans-serif;
+  font-family: var(--font-sans);
   font-size: 12.5px;
   color: var(--blue);
   font-weight: 600;
@@ -978,7 +987,7 @@ body {
 }
 
 .ca-title {
-  font-family: 'Newsreader', 'Hind Siliguri', serif;
+  font-family: var(--font-reading);
   font-size: 16.5px;
   font-weight: 700;
   color: var(--navy);
@@ -1035,7 +1044,7 @@ body {
   padding: 7px 10px;
   font-size: 12.5px;
   color: var(--ink);
-  font-family: 'Hind Siliguri', sans-serif;
+  font-family: var(--font-sans);
 }
 
 .quiz-options-grid {
@@ -1111,13 +1120,20 @@ body {
 .subject-card {
   background: var(--surface);
   border: 1px solid var(--border);
-  border-radius: 11px;
-  padding: 16px;
+  border-radius: 13px;
+  padding: 18px 19px;
   cursor: pointer;
-  transition: transform 0.12s ease, border-color 0.12s ease, box-shadow 0.12s ease;
+  transition: transform 0.14s ease, border-color 0.14s ease, box-shadow 0.14s ease;
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: 9px;
+  box-shadow: 0 1px 4px rgba(14, 30, 61, 0.04);
+}
+.subject-card .track-title {
+  font-size: 16.5px;
+  font-weight: 700;
+  line-height: 1.48;
+  color: var(--navy);
 }
 
 .subject-card:hover { transform: translateY(-2px); border-color: var(--primary); box-shadow: var(--shadow); }
@@ -1165,7 +1181,7 @@ body {
 }
 .formula-table th { background: var(--surface-alt); color: var(--navy); font-weight: 700; }
 .formula-code {
-  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Hind Siliguri', monospace;
+  font-family: var(--font-mono);
   font-size: 13px;
   color: var(--primary);
   font-weight: 700;
@@ -1181,7 +1197,7 @@ body {
   padding: 11px 14px;
   margin-bottom: 8px;
   font-size: 13.5px;
-  font-family: 'Hind Siliguri', sans-serif;
+  font-family: var(--font-sans);
 }
 
 .framework-card {
@@ -1191,7 +1207,7 @@ body {
   padding: 14px 16px;
   margin: 14px 0;
   font-size: 14px;
-  font-family: 'Hind Siliguri', sans-serif;
+  font-family: var(--font-sans);
 }
 
 .mcq-card {
@@ -1203,11 +1219,12 @@ body {
 }
 
 .mcq-question {
-  font-size: 15.5px;
-  font-weight: 700;
+  font-size: calc(16px * var(--reading-scale));
+  font-weight: 600;
   color: var(--navy);
-  margin: 6px 0 12px;
-  font-family: 'Plus Jakarta Sans', 'Hind Siliguri', sans-serif;
+  margin: 8px 0 13px;
+  line-height: 1.65;
+  font-family: var(--font-sans);
 }
 
 .mcq-options {
@@ -1218,18 +1235,19 @@ body {
 
 .mcq-opt {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   gap: 8px;
-  padding: 9px 12px;
-  border-radius: 8px;
+  padding: 10px 14px;
+  border-radius: 9px;
   border: 1.5px solid var(--border);
   background: var(--bg);
   color: var(--ink);
-  font-size: 13.5px;
-  font-weight: 600;
+  font-size: calc(14.5px * var(--reading-scale));
+  line-height: 1.58;
+  font-weight: 500;
   cursor: pointer;
   text-align: left;
-  font-family: inherit;
+  font-family: var(--font-sans);
 }
 
 .mcq-opt:hover:not(:disabled) { border-color: var(--primary); }
@@ -1238,16 +1256,16 @@ body {
 .mcq-opt.is-selected { background: var(--blue-soft); border-color: var(--blue); color: var(--blue); }
 
 .mcq-exp {
-  margin-top: 10px;
-  padding: 12px 15px;
-  border-radius: 8px;
+  margin-top: 12px;
+  padding: 13px 16px;
+  border-radius: 9px;
   background: var(--surface-alt);
   border-left: 3.5px solid var(--primary);
-  font-size: 13.5px;
-  line-height: 1.7;
+  font-size: calc(14.5px * var(--reading-scale));
+  line-height: 1.8;
   color: var(--ink);
   white-space: pre-line;
-  font-family: 'Plus Jakarta Sans', 'Hind Siliguri', sans-serif;
+  font-family: var(--font-sans);
 }
 
 .written-solution-pre {
@@ -1257,7 +1275,7 @@ body {
   border-radius: 9px;
   padding: 14px 16px;
   margin-top: 10px;
-  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Hind Siliguri', monospace;
+  font-family: var(--font-mono);
   font-size: 13.5px;
   line-height: 1.68;
   color: var(--ink);
@@ -1298,31 +1316,34 @@ body {
 }
 
 .tb-sec-heading {
-  font-size: 17.5px;
-  font-weight: 800;
+  font-size: calc(18px * var(--reading-scale));
+  font-weight: 700;
   color: var(--navy);
-  margin-bottom: 10px;
-  padding-bottom: 8px;
+  margin-bottom: 11px;
+  padding-bottom: 9px;
   border-bottom: 1px dashed var(--border);
-  font-family: 'Plus Jakarta Sans', 'Hind Siliguri', sans-serif;
+  line-height: 1.45;
+  font-family: var(--font-sans);
 }
 
 .tb-sec-body {
-  font-size: 15.5px;
-  line-height: 1.86;
+  font-family: var(--font-reading);
+  font-size: calc(16.5px * var(--reading-scale));
+  line-height: 1.92;
   color: var(--ink);
   white-space: pre-line;
-  margin-bottom: 12px;
+  margin-bottom: 13px;
 }
 
 .tb-bullets {
   padding-left: 22px;
   display: flex;
   flex-direction: column;
-  gap: 8px;
-  font-size: 15px;
-  line-height: 1.78;
-  color: var(--ink-soft);
+  gap: 9px;
+  font-family: var(--font-reading);
+  font-size: calc(15.5px * var(--reading-scale));
+  line-height: 1.86;
+  color: var(--ink);
 }
 
 .tb-sub-title {
@@ -1330,7 +1351,7 @@ body {
   font-size: 16.5px;
   font-weight: 800;
   margin: 22px 0 10px;
-  font-family: 'Plus Jakarta Sans', 'Hind Siliguri', sans-serif;
+  font-family: var(--font-sans);
 }
 
 .tb-table-block {
@@ -1538,7 +1559,7 @@ body {
   font-weight: 800;
   color: var(--navy);
   margin-bottom: 14px;
-  font-family: 'Plus Jakarta Sans', 'Hind Siliguri', sans-serif;
+  font-family: var(--font-sans);
 }
 
 .profile-hero {

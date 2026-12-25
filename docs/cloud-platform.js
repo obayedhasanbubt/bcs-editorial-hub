@@ -1103,11 +1103,11 @@
   // ==================== VIEW 12: CUSTOM MODEL TEST BUILDER & DAILY CHALLENGE ====================
   async function ensureExamSources() {
     if (!cloud.allCatalog) {
-      const res = await fetch('./data/study/catalog.json?v=20261226v13', { cache: 'no-cache' });
+      const res = await fetch('./data/study/catalog.json?v=20261226v14', { cache: 'no-cache' });
       cloud.allCatalog = await res.json();
     }
     if (!cloud.allBanks) {
-      const res = await fetch('./data/study/job-solution-banks.json?v=20261226v13', { cache: 'no-cache' });
+      const res = await fetch('./data/study/job-solution-banks.json?v=20261226v14', { cache: 'no-cache' });
       cloud.allBanks = await res.json();
     }
   }
@@ -1131,7 +1131,7 @@
 
     await Promise.all(subjects.map(async (s) => {
       try {
-        const res = await fetch(`./data/study/${s.file}?v=20261226v13`, { cache: 'no-cache' });
+        const res = await fetch(`./data/study/${s.file}?v=20261226v14`, { cache: 'no-cache' });
         const data = await res.json();
         (data.topics || []).forEach(t => {
           const tMcqs = t.mcqs || [];
@@ -2145,6 +2145,25 @@
     });
     document.getElementById('examReviewModal')?.addEventListener('click', (e) => {
       if (e.target.id === 'examReviewModal') document.getElementById('examReviewModal').classList.add('hidden');
+    });
+
+    // Global Reading Font Size Cycle (Normal -> Large -> XL)
+    const FONT_KEY = 'bcs_hub_font_scale_v1';
+    const scales = ['md', 'lg', 'xl'];
+    const labels = { md: 'Normal (100%)', lg: 'Large (+10%)', xl: 'Extra Large (+20%)' };
+    const applyFontScale = (val) => {
+      const clean = scales.includes(val) ? val : 'md';
+      document.documentElement.setAttribute('data-font-size', clean);
+      const btn = document.getElementById('btnFontScale');
+      if (btn) btn.textContent = clean === 'md' ? 'Aa' : clean === 'lg' ? 'Aa+' : 'Aa++';
+      try { localStorage.setItem(FONT_KEY, clean); } catch {}
+    };
+    applyFontScale(localStorage.getItem(FONT_KEY) || 'md');
+    document.getElementById('btnFontScale')?.addEventListener('click', () => {
+      const cur = document.documentElement.getAttribute('data-font-size') || 'md';
+      const next = scales[(scales.indexOf(cur) + 1) % scales.length];
+      applyFontScale(next);
+      toast(`🔤 ফন্ট সাইজ: ${labels[next]}`);
     });
 
     document.querySelectorAll('.nav-item').forEach(btn => {
