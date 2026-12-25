@@ -810,7 +810,7 @@
       el.innerHTML = `
         <div class="guest-wall-card">
           <div class="guest-wall-icon">🎓</div>
-          <h2 class="bn-text">আপনার ব্যক্তিগত BCS &amp; Job Study ড্যাশবোর্ড</h2>
+          <h2 class="bn-text">অধ্যবসায় — আপনার ব্যক্তিগত স্টাডি ও এক্সাম ড্যাশবোর্ড</h2>
           <p class="bn-text muted" style="max-width:580px;margin:10px auto 20px;">
             ফ্রি অ্যাকাউন্ট খুললে পাবেন: সব ক্যাটাগরির লাইভ OMR ও কাস্টম মডেল টেস্ট, তাৎক্ষণিক রেজাল্ট, কোন সাবজেক্টে দুর্বল তার অ্যানালাইসিস, ক্লাউড Mistake Bank, Daily Streak ও লাইভ Leaderboard!
           </p>
@@ -1048,7 +1048,7 @@
         <div class="scorecard-box" id="printableScorecard">
           <div class="row-gap" style="justify-content:space-between;margin-bottom:10px;">
             <div>
-              <div class="small" style="opacity:0.85;">BCS Editorial &amp; Exam Hub — Official Scorecard</div>
+              <div class="small" style="opacity:0.85;">অধ্যবসায় — Official Exam Scorecard</div>
               <h3 style="margin:2px 0;color:#fff;">${esc(attempt.exam_title)}</h3>
               <div class="small" style="opacity:0.9;">👤 ${esc(candidateName || 'Candidate')} • 📅 ${esc(formatDateBn(attempt.created_at))}</div>
             </div>
@@ -1103,11 +1103,11 @@
   // ==================== VIEW 12: CUSTOM MODEL TEST BUILDER & DAILY CHALLENGE ====================
   async function ensureExamSources() {
     if (!cloud.allCatalog) {
-      const res = await fetch('./data/study/catalog.json?v=20261226v18', { cache: 'no-cache' });
+      const res = await fetch('./data/study/catalog.json?v=20261226v19', { cache: 'no-cache' });
       cloud.allCatalog = await res.json();
     }
     if (!cloud.allBanks) {
-      const res = await fetch('./data/study/job-solution-banks.json?v=20261226v18', { cache: 'no-cache' });
+      const res = await fetch('./data/study/job-solution-banks.json?v=20261226v19', { cache: 'no-cache' });
       cloud.allBanks = await res.json();
     }
   }
@@ -1131,7 +1131,7 @@
 
     await Promise.all(subjects.map(async (s) => {
       try {
-        const res = await fetch(`./data/study/${s.file}?v=20261226v18`, { cache: 'no-cache' });
+        const res = await fetch(`./data/study/${s.file}?v=20261226v19`, { cache: 'no-cache' });
         const data = await res.json();
         (data.topics || []).forEach(t => {
           const tMcqs = t.mcqs || [];
@@ -1872,7 +1872,7 @@
       <div class="hero-banner" style="background:linear-gradient(135deg,#1e1b4b,#0f766e);margin-bottom:18px;">
         <div class="row-gap" style="justify-content:space-between;">
           <div>
-            <h2>👑 Owner Admin Panel — BCS Editorial &amp; Exam Hub</h2>
+            <h2>👑 Owner Admin Panel — অধ্যবসায়</h2>
             <p>সকল রেজিস্টার্ড ইউজার, প্রোফাইল, পরীক্ষার রেজাল্ট, নোটিশ বোর্ড ও রিপোর্ট — সম্পূর্ণ রিয়েল-টাইম কন্ট্রোল।</p>
           </div>
           <button class="btn btn-sm btn-light-ghost" id="btnRefreshAdmin">↻ Refresh Data</button>
