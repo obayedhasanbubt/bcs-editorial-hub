@@ -1,5 +1,244 @@
 [
   {
+    "id": "new-age-bd-1f029f6b33",
+    "date": "2026-12-25",
+    "newspaperId": "new-age-bd",
+    "newspaper": "New Age Bangladesh",
+    "shortName": "New Age",
+    "region": "BD English",
+    "language": "en",
+    "section": "Editorial & Opinion",
+    "accent": "#334155",
+    "paywall": false,
+    "title": "‘The realisation of a dream’: Why BAF’s Chinese gambit means so much",
+    "author": "Editorial Desk",
+    "publishedAt": "Fri, 25 Dec 2026 06:29:00 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWks1Y0lIaW8yVk1TR1VXaXdiSlRIc0ludE1RUzhfWVEtOHNELWpubW9oV3QwUVB5SklNMVJzbWtqUFhnMHFIZVdQbmdRT255c2o1dWNmYzFKSUVzUUVjX2tlc3ZIZ3UzMXBQYzZDV09UdEI2eFE0M1VzRVZfSkhubENpMmN2X2ZGbHB5MExzcTVBcEp3c25Fa1dvVHdvUTlvc3o2Ym1kb0hrbi1fNHl2dDVkcVI?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "‘The realisation of a dream’: Why BAF’s Chinese gambit means so much New Age BD",
+        "bn": "[Offline / Translation unavailable right now: HTTP 429]"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "‘The realisation of a dream’: Why BAF’s Chinese gambit means so much New Age BD"
+    ],
+    "summaryBn": [
+      "মূল বিষয় (New Age Bangladesh): \"‘The realisation of a dream’: Why BAF’s Chinese gambit means so much\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"‘The realisation of a dream’: Why BAF’s Chinese gambit means so much\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of New Age Bangladesh highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"‘The realisation of a dream’: Why BAF’s Chinese gambit means so much\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "‘The realisation of a dream’: Why BAF’s Chinese gambit means so much New Age BD",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
+    "id": "manabzamin-bn-efa5e7c8b7",
+    "date": "2026-12-25",
+    "newspaperId": "manabzamin-bn",
+    "newspaper": "Manab Zamin (মানবজমিন)",
+    "shortName": "মানবজমিন",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "মতামত ও সম্পাদকীয়",
+    "accent": "#b91c1c",
+    "paywall": false,
+    "title": "বেনাপোলে রেড অ্যালার্ট, পেট্রাপোলে ব্যারিকেড",
+    "author": "Editorial Desk",
+    "publishedAt": "Fri, 25 Dec 2026 18:08:33 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBCN19nYzBNLS0zeWNxaXRtTUVMMkd1VXJ1OVpJV3R2VmlHOVMxVXRuQ2YtbjJTdUdpSk1mTk9QTXpKWGwxbnRpWThobmM?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "বেনাপোলে রেড অ্যালার্ট, পেট্রাপোলে ব্যারিকেড Manab Zamin",
+        "bn": "বেনাপোলে রেড অ্যালার্ট, পেট্রাপোলে ব্যারিকেড Manab Zamin"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Manab Zamin (মানবজমিন): বেনাপোলে রেড অ্যালার্ট, পেট্রাপোলে ব্যারিকেড",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "বেনাপোলে রেড অ্যালার্ট, পেট্রাপোলে ব্যারিকেড Manab Zamin"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"বেনাপোলে রেড অ্যালার্ট, পেট্রাপোলে ব্যারিকেড\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Manab Zamin (মানবজমিন) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"বেনাপোলে রেড অ্যালার্ট, পেট্রাপোলে ব্যারিকেড\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "manabzamin-bn-a1c7833bfa",
+    "date": "2026-12-25",
+    "newspaperId": "manabzamin-bn",
+    "newspaper": "Manab Zamin (মানবজমিন)",
+    "shortName": "মানবজমিন",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "মতামত ও সম্পাদকীয়",
+    "accent": "#b91c1c",
+    "paywall": false,
+    "title": "উৎকণ্ঠার বিপরীতে কড়া নজরদারি",
+    "author": "Editorial Desk",
+    "publishedAt": "Fri, 25 Dec 2026 18:08:33 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1PYkV1Wl9SUzFTcU84MENWb3ZRUFlOSFdORUtibEZ2OGFWSW9weWU1bjczd3RfdzVKWHlDN0o0OG9vRzB4NFZMTG5GVF8?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "উৎকণ্ঠার বিপরীতে কড়া নজরদারি Manab Zamin",
+        "bn": "উৎকণ্ঠার বিপরীতে কড়া নজরদারি Manab Zamin"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Manab Zamin (মানবজমিন): উৎকণ্ঠার বিপরীতে কড়া নজরদারি",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "উৎকণ্ঠার বিপরীতে কড়া নজরদারি Manab Zamin"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"উৎকণ্ঠার বিপরীতে কড়া নজরদারি\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Manab Zamin (মানবজমিন) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"উৎকণ্ঠার বিপরীতে কড়া নজরদারি\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
+    "id": "manabzamin-bn-766763f94c",
+    "date": "2026-12-25",
+    "newspaperId": "manabzamin-bn",
+    "newspaper": "Manab Zamin (মানবজমিন)",
+    "shortName": "মানবজমিন",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "মতামত ও সম্পাদকীয়",
+    "accent": "#b91c1c",
+    "paywall": false,
+    "title": "২৬ নয় এখন ২৮",
+    "author": "Editorial Desk",
+    "publishedAt": "Fri, 25 Dec 2026 18:08:33 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9lbXBLVVRMeDhsQkJJem5ycWVNRnkxSDl2R0JQdlVKcEVmaFRUZ3FDZkJ5dGh1aTZxNENEUGZYUF9vUTRRV2E4NHcxSHc?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "২৬ নয় এখন ২৮ Manab Zamin",
+        "bn": "২৬ নয় এখন ২৮ Manab Zamin"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Manab Zamin (মানবজমিন): ২৬ নয় এখন ২৮",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "২৬ নয় এখন ২৮"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"২৬ নয় এখন ২৮\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Manab Zamin (মানবজমিন) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"২৬ নয় এখন ২৮\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
     "id": "ittefaq-bn-cffc321cd4",
     "date": "2026-12-25",
     "newspaperId": "ittefaq-bn",

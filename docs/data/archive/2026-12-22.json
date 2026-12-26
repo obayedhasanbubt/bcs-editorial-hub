@@ -1,5 +1,64 @@
 [
   {
+    "id": "bonik-barta-31d78b9306",
+    "date": "2026-12-22",
+    "newspaperId": "bonik-barta",
+    "newspaper": "Bonik Barta (বণিক বার্তা)",
+    "shortName": "বণিক বার্তা",
+    "region": "BD Bangla",
+    "language": "bn",
+    "section": "সম্পাদকীয় ও অভিমত",
+    "accent": "#9a3412",
+    "paywall": false,
+    "title": "দীর্ঘস্থায়ী যুদ্ধের অনিশ্চয়তা নিয়েই ২০২৭ সালে প্রবেশ করছে বিশ্ব",
+    "author": "Editorial Desk",
+    "publishedAt": "Tue, 22 Dec 2026 06:31:00 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9LY1hDZ3EzSHpjQkhLRmwzNGRnQnBVLTJBeUI5WTNaTE9VbllIZi1SSk5KWjJVUEhSTWc4NzREUEZCZ01XZnh3V1B2T2lYeGp0V0tsS3pqdFhGcmM4TlE?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "দীর্ঘস্থায়ী যুদ্ধের অনিশ্চয়তা নিয়েই ২০২৭ সালে প্রবেশ করছে বিশ্ব Bonik Barta",
+        "bn": "দীর্ঘস্থায়ী যুদ্ধের অনিশ্চয়তা নিয়েই ২০২৭ সালে প্রবেশ করছে বিশ্ব Bonik Barta"
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Core theme from Bonik Barta (বণিক বার্তা): দীর্ঘস্থায়ী যুদ্ধের অনিশ্চয়তা নিয়েই ২০২৭ সালে প্রবেশ করছে বিশ্ব",
+      "Relevant for BCS Bangladesh Affairs, International Affairs preparation."
+    ],
+    "summaryBn": [
+      "দীর্ঘস্থায়ী যুদ্ধের অনিশ্চয়তা নিয়েই ২০২৭ সালে প্রবেশ করছে বিশ্ব Bonik Barta"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"দীর্ঘস্থায়ী যুদ্ধের অনিশ্চয়তা নিয়েই ২০২৭ সালে প্রবেশ করছে বিশ্ব\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Bonik Barta (বণিক বার্তা) highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"দীর্ঘস্থায়ী যুদ্ধের অনিশ্চয়তা নিয়েই ২০২৭ সালে প্রবেশ করছে বিশ্ব\"?"
+      }
+    ],
+    "translationPractice": null
+  },
+  {
     "id": "kaler-kantho-bn-a671b0f00d",
     "date": "2026-12-22",
     "newspaperId": "kaler-kantho-bn",

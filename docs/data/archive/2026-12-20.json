@@ -1,5 +1,67 @@
 [
   {
+    "id": "daily-sun-bd-2b9d95c686",
+    "date": "2026-12-20",
+    "newspaperId": "daily-sun-bd",
+    "newspaper": "Daily Sun",
+    "shortName": "Daily Sun",
+    "region": "BD English",
+    "language": "en",
+    "section": "Editorial & Opinion",
+    "accent": "#d97706",
+    "paywall": false,
+    "title": "Opinion Poll - BGB on high alert along Khagrachhari border to prevent illegal entry. Do you support the move? - daily-sun.com",
+    "author": "Editorial Desk",
+    "publishedAt": "Sun, 20 Dec 2026 08:02:41 GMT",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9WSWwxTjF4YXVoZUkxbnFoem5WcEllM2pLRkI3QVF5V3F6NWcxekJPOFBEX1JhYmZtWWZpY1VlcDRHa2FVX01mRw?oc=5",
+    "readingMinutes": 2,
+    "isLiveFetched": true,
+    "isDeepAiAnalyzed": false,
+    "paragraphs": [
+      {
+        "original": "Opinion Poll - BGB on high alert along Khagrachhari border to prevent illegal entry. Do you support the move? daily-sun.com",
+        "bn": ""
+      }
+    ],
+    "bcsTags": [
+      "Bangladesh Affairs",
+      "International Affairs"
+    ],
+    "bcsRelevanceScore": "High",
+    "summaryEn": [
+      "Opinion Poll - BGB on high alert along Khagrachhari border to prevent illegal entry."
+    ],
+    "summaryBn": [
+      "মূল বিষয় (Daily Sun): \"Opinion Poll - BGB on high alert along Khagrachhari border to prevent illegal entry. Do you support the move? - daily-sun.com\" — এই সম্পাদকীয়টি বিসিএস-এর Bangladesh Affairs, International Affairs অংশের জন্য গুরুত্বপূর্ণ।",
+      "দ্রুত রিভিশনের জন্য \"Translate to Bangla\" বা \"Deep AI Notes\" বাটনে ক্লিক করে সম্পূর্ণ বাংলা অনুবাদ ও বিশ্লেষণ দেখুন।"
+    ],
+    "vocabulary": [],
+    "dataFacts": [
+      {
+        "label": "Study Tip",
+        "value": "No direct numeric statistic detected in the RSS snippet. Click \"Read Original Source\" or run Free AI Deep Notes to extract full figures."
+      }
+    ],
+    "writtenTopics": [
+      {
+        "type": "Focus Writing / Essay (50 Marks)",
+        "prompt": "Analyze the key challenges and policy way-forward regarding: \"Opinion Poll - BGB on high alert along Khagrachhari border to prevent illegal entry. Do you support the move? - daily-sun.com\""
+      },
+      {
+        "type": "Letter to the Editor (20 Marks)",
+        "prompt": "Write a formal letter to the editor of Daily Sun highlighting urgent reforms related to Bangladesh Affairs."
+      },
+      {
+        "type": "Viva Cross-Question",
+        "prompt": "As a future civil servant, what balanced short-term and long-term measures would you recommend on \"Opinion Poll - BGB on high alert along Khagrachhari border to prevent illegal entry. Do you support the move? - daily-sun.com\"?"
+      }
+    ],
+    "translationPractice": {
+      "source": "Opinion Poll - BGB on high alert along Khagrachhari border to prevent illegal entry. Do you support the move? daily-sun.com",
+      "modelBn": "বাংলা অনুবাদ দেখতে উপরের \"Translate Paragraph to Bangla\" বাটন ব্যবহার করুন অথবা Free Gemini API দিয়ে মডেল অনুবাদ তৈরি করুন।"
+    }
+  },
+  {
     "id": "daily-star-editorial-8416d8faec",
     "date": "2026-12-20",
     "newspaperId": "daily-star-editorial",
