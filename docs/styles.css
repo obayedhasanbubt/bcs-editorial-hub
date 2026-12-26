@@ -2224,16 +2224,32 @@ body {
 }
 
 .nav-group-items {
-  display: none;
+  display: flex;
   flex-direction: column;
   gap: 3px;
-  padding: 2px 0 6px 10px;
+  padding: 0 0 0 10px;
   margin-left: 10px;
-  border-left: 2px solid var(--border);
+  border-left: 2px solid transparent;
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+  transform: translateY(-4px);
+  pointer-events: none;
+  transition:
+    max-height 0.32s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.22s ease,
+    transform 0.26s cubic-bezier(0.22, 1, 0.36, 1),
+    padding 0.26s ease,
+    border-color 0.22s ease;
 }
 
 .nav-group.open > .nav-group-items {
-  display: flex;
+  max-height: 420px;
+  opacity: 1;
+  transform: translateY(0);
+  padding: 3px 0 7px 10px;
+  border-left-color: var(--border);
+  pointer-events: auto;
 }
 
 .nav-group-items .nav-item {
@@ -2262,18 +2278,64 @@ body {
   color: var(--primary);
 }
 
-/* Zen / Focus Reading Mode */
+/* Zen / Focus Reading Mode — Silky Smooth Slide & Expand */
+.app-shell {
+  transition: grid-template-columns 0.36s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.sidebar {
+  min-width: 0;
+  transition:
+    opacity 0.26s ease,
+    transform 0.36s cubic-bezier(0.22, 1, 0.36, 1),
+    padding 0.34s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.25s ease,
+    visibility 0.34s ease;
+}
+
+.main-area {
+  min-width: 0;
+}
+
+.page-container {
+  transition: max-width 0.36s cubic-bezier(0.22, 1, 0.36, 1), padding 0.3s ease;
+}
+
 body.zen-mode .app-shell {
-  grid-template-columns: 1fr;
+  grid-template-columns: 0px 1fr;
 }
 
 body.zen-mode .sidebar {
-  display: none !important;
+  opacity: 0;
+  transform: translateX(-24px);
+  padding-left: 0;
+  padding-right: 0;
+  border-right-color: transparent;
+  overflow: hidden;
+  pointer-events: none;
+  visibility: hidden;
 }
 
 body.zen-mode .page-container {
   max-width: 960px;
   margin: 0 auto;
+}
+
+.sidebar-collapse-btn {
+  transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1), background 0.16s ease, border-color 0.16s ease, color 0.16s ease;
+}
+
+.sidebar-collapse-btn:hover {
+  background: var(--primary-soft);
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+.sidebar-collapse-btn.active {
+  background: var(--primary-soft);
+  border-color: var(--primary);
+  color: var(--primary);
+  transform: rotate(180deg);
 }
 
 .zen-exit-chip {
@@ -2293,12 +2355,119 @@ body.zen-mode .page-container {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  transition: transform 0.15s ease, background 0.15s ease;
+  animation: oddhoChipRise 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+  transition: transform 0.16s ease, background 0.16s ease, box-shadow 0.16s ease;
 }
 
 .zen-exit-chip:hover {
   background: var(--primary-soft);
   transform: translateY(-2px);
+}
+
+/* ============================================================================
+   POLISHED MICRO-ANIMATIONS (VIEWS, MENUS, CARDS, BUTTONS & THEMES)
+   ============================================================================ */
+@keyframes oddhoFadeSlideUp {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes oddhoPopIn {
+  from { opacity: 0; transform: translateY(-6px) scale(0.97); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes oddhoChipRise {
+  from { opacity: 0; transform: translateY(14px) scale(0.96); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+body,
+.topbar,
+.subject-card,
+.card-panel,
+.mcq-card,
+.textbook-section,
+.tracker-kpi-card,
+.tracker-subject-card,
+.note-card-item {
+  transition: background-color 0.24s ease, color 0.2s ease, border-color 0.22s ease, transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.2s ease;
+}
+
+.view-section.active {
+  animation: oddhoFadeSlideUp 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.theme-picker-menu:not(.hidden),
+.universal-search-dropdown:not(.hidden) {
+  transform-origin: top right;
+  animation: oddhoPopIn 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.modal-card {
+  animation: oddhoPopIn 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.toast:not(.hidden) {
+  animation: oddhoChipRise 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.mcq-exp,
+.tracker-chapter-list {
+  animation: oddhoFadeSlideUp 0.2s ease;
+}
+
+.subject-card:hover,
+.note-card-item:hover,
+.tracker-kpi-card:hover,
+.preset-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lg);
+}
+
+.btn:active,
+.nav-item:active,
+.chip:active,
+.topic-pill-btn:active,
+.nav-group-toggle:active {
+  transform: scale(0.97);
+}
+
+.nav-item {
+  transition: background-color 0.16s ease, color 0.16s ease, transform 0.14s ease, padding-left 0.16s ease;
+}
+
+.nav-group-items .nav-item:hover {
+  padding-left: 13px;
+}
+
+@media (max-width: 1040px) {
+  .sidebar {
+    max-height: 1400px;
+    overflow: hidden;
+    transition:
+      max-height 0.36s cubic-bezier(0.22, 1, 0.36, 1),
+      opacity 0.26s ease,
+      padding 0.3s ease,
+      border-color 0.25s ease;
+  }
+  body.zen-mode .app-shell {
+    grid-template-columns: 1fr;
+  }
+  body.zen-mode .sidebar {
+    max-height: 0;
+    padding-top: 0;
+    padding-bottom: 0;
+    transform: translateY(-8px);
+    border-bottom-color: transparent;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
 }
 
 /* Subject Care Card Mini Progress Bar */
