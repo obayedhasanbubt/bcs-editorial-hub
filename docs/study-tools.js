@@ -938,11 +938,48 @@
     renderQuickNotes
   };
 
+  function initReadingProgressBar() {
+    let track = document.getElementById('readingProgressTrack');
+    if (!track) {
+      track = document.createElement('div');
+      track.id = 'readingProgressTrack';
+      track.className = 'reading-progress-track';
+      track.innerHTML = '<div class="reading-progress-bar" id="readingProgressBar"></div>';
+      document.body.appendChild(track);
+    }
+    const bar = document.getElementById('readingProgressBar');
+    if (!bar) return;
+
+    let rafId = null;
+    const update = () => {
+      rafId = null;
+      const docEl = document.documentElement;
+      const scrollTop = window.scrollY || docEl.scrollTop || 0;
+      const maxScroll = Math.max(0, docEl.scrollHeight - window.innerHeight);
+      if (maxScroll < 180 || scrollTop < 12) {
+        bar.style.width = '0%';
+        bar.classList.remove('is-visible');
+        return;
+      }
+      const pct = Math.min(100, Math.max(0, (scrollTop / maxScroll) * 100));
+      bar.style.width = `${pct.toFixed(1)}%`;
+      bar.classList.add('is-visible');
+    };
+
+    const schedule = () => {
+      if (!rafId) rafId = requestAnimationFrame(update);
+    };
+    window.addEventListener('scroll', schedule, { passive: true });
+    window.addEventListener('resize', schedule, { passive: true });
+    update();
+  }
+
   function boot() {
     initLogoRefresh();
     initThemePicker();
     initAccordionSidebar();
     initZenMode();
+    initReadingProgressBar();
     updateNotesBadge();
     updateSidebarProgressBadge();
     syncTimerDisplays();

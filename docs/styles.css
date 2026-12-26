@@ -2815,3 +2815,176 @@ body,
 @media (max-width: 900px) {
   .pomo-grid { grid-template-columns: 1fr; }
 }
+
+
+/* ============================================================================
+   COHESIVE STUDY-SAFE MOTION SYSTEM (FAST 180–280ms, ZERO BLOAT, NATIVE FEEL)
+   ============================================================================ */
+.reading-progress-track {
+  position: fixed;
+  top: 64px;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: transparent;
+  z-index: 45;
+  pointer-events: none;
+}
+
+.reading-progress-bar {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, var(--primary), #14b8a6);
+  border-radius: 0 3px 3px 0;
+  transition: width 0.1s linear;
+  opacity: 0;
+}
+
+.reading-progress-bar.is-visible {
+  opacity: 0.92;
+}
+
+@keyframes oddhoCorrectPop {
+  0% { transform: scale(1); }
+  45% { transform: scale(1.014); box-shadow: 0 0 0 3px var(--primary-soft); }
+  100% { transform: scale(1); box-shadow: none; }
+}
+
+@keyframes oddhoWrongShake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-4px); }
+  55% { transform: translateX(4px); }
+  80% { transform: translateX(-2px); }
+}
+
+@keyframes oddhoCardEnter {
+  from { opacity: 0; transform: translateY(10px) scale(0.99); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes oddhoSoftReveal {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Smooth entrance whenever switching chapters, tabs, editorials, or study workspaces */
+#topicStudyPanel,
+.study-companion,
+.reader-column > .reader-header,
+.reader-column > .reader-article,
+.textbook-section,
+.worked-example-card,
+.written-card,
+.written-solution-pre,
+.score-banner,
+.guest-wall-card {
+  animation: oddhoSoftReveal 0.22s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Subtle fast stagger for card grids (capped at first 10 so big lists stay instant!) */
+.subject-grid .subject-card,
+.article-list .article-card,
+.ca-grid .ca-card,
+.notes-grid .note-card-item,
+.tracker-subject-list .tracker-subject-card,
+.track-grid .track-card {
+  animation: oddhoCardEnter 0.26s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.subject-grid .subject-card:nth-child(1),
+.article-list .article-card:nth-child(1),
+.ca-grid .ca-card:nth-child(1),
+.notes-grid .note-card-item:nth-child(1),
+.tracker-subject-list .tracker-subject-card:nth-child(1) { animation-delay: 0ms; }
+.subject-grid .subject-card:nth-child(2),
+.article-list .article-card:nth-child(2),
+.ca-grid .ca-card:nth-child(2),
+.notes-grid .note-card-item:nth-child(2),
+.tracker-subject-list .tracker-subject-card:nth-child(2) { animation-delay: 22ms; }
+.subject-grid .subject-card:nth-child(3),
+.article-list .article-card:nth-child(3),
+.ca-grid .ca-card:nth-child(3),
+.notes-grid .note-card-item:nth-child(3),
+.tracker-subject-list .tracker-subject-card:nth-child(3) { animation-delay: 44ms; }
+.subject-grid .subject-card:nth-child(4),
+.article-list .article-card:nth-child(4),
+.ca-grid .ca-card:nth-child(4),
+.notes-grid .note-card-item:nth-child(4),
+.tracker-subject-list .tracker-subject-card:nth-child(4) { animation-delay: 66ms; }
+.subject-grid .subject-card:nth-child(5),
+.article-list .article-card:nth-child(5),
+.ca-grid .ca-card:nth-child(5),
+.notes-grid .note-card-item:nth-child(5),
+.tracker-subject-list .tracker-subject-card:nth-child(5) { animation-delay: 88ms; }
+.subject-grid .subject-card:nth-child(6),
+.article-list .article-card:nth-child(6),
+.ca-grid .ca-card:nth-child(6),
+.notes-grid .note-card-item:nth-child(6),
+.tracker-subject-list .tracker-subject-card:nth-child(6) { animation-delay: 110ms; }
+.subject-grid .subject-card:nth-child(7),
+.article-list .article-card:nth-child(7),
+.ca-grid .ca-card:nth-child(7) { animation-delay: 132ms; }
+.subject-grid .subject-card:nth-child(8),
+.article-list .article-card:nth-child(8),
+.ca-grid .ca-card:nth-child(8) { animation-delay: 154ms; }
+.subject-grid .subject-card:nth-child(9),
+.article-list .article-card:nth-child(9),
+.ca-grid .ca-card:nth-child(9) { animation-delay: 176ms; }
+.subject-grid .subject-card:nth-child(10),
+.article-list .article-card:nth-child(10),
+.ca-grid .ca-card:nth-child(10) { animation-delay: 198ms; }
+
+/* Interactive Study Feedback (MCQ, Flashcard, Popover, Pills, Tabs) */
+.mcq-opt {
+  transition: background-color 0.16s ease, border-color 0.16s ease, transform 0.14s ease, box-shadow 0.16s ease;
+}
+
+.mcq-opt:not(:disabled):hover {
+  transform: translateX(3px);
+  border-color: var(--primary);
+}
+
+.mcq-opt.is-correct {
+  animation: oddhoCorrectPop 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.mcq-opt.is-wrong {
+  animation: oddhoWrongShake 0.26s ease;
+}
+
+.word-popover:not(.hidden),
+.flashcard-answer:not(.hidden) {
+  animation: oddhoPopIn 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.study-tab,
+.topic-pill-btn,
+.article-card,
+.ca-card,
+.vocab-card,
+.spell-card,
+.date-btn {
+  transition: background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease, transform 0.16s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.18s ease;
+}
+
+.article-card:hover,
+.ca-card:hover,
+.vocab-card:hover,
+.spell-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lg);
+}
+
+.topic-pill-btn:hover {
+  transform: translateY(-1px);
+}
+
+.study-tab.active {
+  transition: color 0.18s ease, border-color 0.22s ease, background-color 0.18s ease;
+}
+
+@media (max-width: 1040px) {
+  .reading-progress-track {
+    top: 0;
+  }
+}
