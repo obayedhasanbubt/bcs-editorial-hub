@@ -1103,11 +1103,11 @@
   // ==================== VIEW 12: CUSTOM MODEL TEST BUILDER & DAILY CHALLENGE ====================
   async function ensureExamSources() {
     if (!cloud.allCatalog) {
-      const res = await fetch('./data/study/catalog.json?v=20261226v25', { cache: 'no-cache' });
+      const res = await fetch('./data/study/catalog.json?v=20261226v26', { cache: 'no-cache' });
       cloud.allCatalog = await res.json();
     }
     if (!cloud.allBanks) {
-      const res = await fetch('./data/study/job-solution-banks.json?v=20261226v25', { cache: 'no-cache' });
+      const res = await fetch('./data/study/job-solution-banks.json?v=20261226v26', { cache: 'no-cache' });
       cloud.allBanks = await res.json();
     }
   }
@@ -1131,7 +1131,7 @@
 
     await Promise.all(subjects.map(async (s) => {
       try {
-        const res = await fetch(`./data/study/${s.file}?v=20261226v25`, { cache: 'no-cache' });
+        const res = await fetch(`./data/study/${s.file}?v=20261226v26`, { cache: 'no-cache' });
         const data = await res.json();
         (data.topics || []).forEach(t => {
           const tMcqs = t.mcqs || [];
@@ -1458,7 +1458,7 @@
       startCustomExam({
         title: `Daily 10-MCQ Challenge (${todayStr})`,
         category: 'daily-challenge',
-        subjectIds: ['bn-grammar', 'bn-literature', 'en-grammar', 'en-literature', 'gk-bd-constitution', 'gk-intl'],
+        subjectIds: ['bn-grammar', 'bn-literature', 'en-grammar', 'en-literature', 'gk-bd-constitution', 'gk-intl', 'math-general', 'general-science', 'bcs-ict', 'mental-ability', 'ethics-governance', 'geo-environment'],
         count: 10,
         negMark: 0.5,
         timeMin: 7,
@@ -1467,12 +1467,12 @@
     });
 
     const presetMap = {
-      'bcs-mega': { title: 'BCS Mega Mixed Model Test (50 Q)', category: 'bcs-constitution', subjectIds: ['bn-grammar', 'bn-literature', 'en-grammar', 'en-literature', 'gk-bd-constitution', 'gk-intl', 'math-bcs', 'science-general', 'ict-bcs'], count: 50, negMark: 0.5, timeMin: 35 },
+      'bcs-mega': { title: 'BCS Mega Mixed Model Test (50 Q)', category: 'bcs-constitution', subjectIds: ['bn-grammar', 'bn-literature', 'en-grammar', 'en-literature', 'gk-bd-constitution', 'gk-intl', 'math-general', 'general-science', 'bcs-ict', 'mental-ability', 'ethics-governance', 'geo-environment'], count: 50, negMark: 0.5, timeMin: 35 },
       'bangla-30': { title: 'সম্পূর্ণ বাংলা মডেল টেস্ট (৩০ প্রশ্ন)', category: 'bcs-constitution', subjectIds: ['bn-grammar', 'bn-literature'], count: 30, negMark: 0.5, timeMin: 20 },
       'english-30': { title: 'Complete English Model Test (30 Q)', category: 'bcs-constitution', subjectIds: ['en-grammar', 'en-literature'], count: 30, negMark: 0.5, timeMin: 20 },
       'bd-const-25': { title: 'বাংলাদেশ ও সংবিধান স্পেশাল টেস্ট (২৫ প্রশ্ন)', category: 'bcs-constitution', subjectIds: ['gk-bd-constitution'], count: 25, negMark: 0.5, timeMin: 18 },
-      'eee-tech': { title: 'EEE Power Sector & BCS Tech Test (30 Q)', category: 'eee-power-tech', subjectIds: ['eee-circuits', 'eee-machines', 'eee-power', 'eee-electronics', 'eee-comm-ctrl-digital'], count: 30, negMark: 0.25, timeMin: 25 },
-      'bank-it': { title: 'Bangladesh Bank & IT Combined Test (30 Q)', category: 'bb-combined-bank', subjectIds: ['en-grammar', 'bank-math', 'banking-gk', 'it-prog-dsa', 'it-dbms-net'], count: 30, negMark: 0.25, timeMin: 25 }
+      'eee-tech': { title: 'EEE Power Sector & BCS Tech Test (30 Q)', category: 'eee-power-tech', subjectIds: ['eee-circuits', 'eee-machines', 'eee-power-systems', 'eee-electronics', 'eee-comm-control-digital'], count: 30, negMark: 0.25, timeMin: 25 },
+      'bank-it': { title: 'Bangladesh Bank & IT Combined Test (30 Q)', category: 'bb-combined-bank', subjectIds: ['en-grammar', 'bank-math', 'banking-finance', 'it-programming-dsa', 'it-dbms', 'it-networks-security', 'it-os-se'], count: 30, negMark: 0.25, timeMin: 25 }
     };
 
     el.querySelectorAll('.preset-card').forEach(btn => {

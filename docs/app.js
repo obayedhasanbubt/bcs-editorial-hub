@@ -366,11 +366,11 @@ async function init() {
     if (!loadedViaApi) {
       state.isStaticMode = true;
       const [manifestRes, bpRes, dictRes, spellRes, caRes] = await Promise.all([
-        fetch('./data/manifest.json?v=20261226v25', { cache: 'no-cache' }),
-        fetch('./data/blueprint.json?v=20261226v25', { cache: 'no-cache' }),
-        fetch('./data/dictionary.json?v=20261226v25', { cache: 'no-cache' }),
-        fetch('./data/spelling.json?v=20261226v25', { cache: 'no-cache' }),
-        fetch('./data/current-affairs.json?v=20261226v25', { cache: 'no-cache' })
+        fetch('./data/manifest.json?v=20261226v26', { cache: 'no-cache' }),
+        fetch('./data/blueprint.json?v=20261226v26', { cache: 'no-cache' }),
+        fetch('./data/dictionary.json?v=20261226v26', { cache: 'no-cache' }),
+        fetch('./data/spelling.json?v=20261226v26', { cache: 'no-cache' }),
+        fetch('./data/current-affairs.json?v=20261226v26', { cache: 'no-cache' })
       ]);
       const manifest = await manifestRes.json();
       state.blueprint = await bpRes.json();
@@ -1362,6 +1362,10 @@ function switchView(viewName) {
   $('#sidebarFilterSection').classList.toggle('hidden', !showSidebarFilters);
 
   if (viewName === 'bookmarks') renderBookmarksView();
+  if (window.StudyTools?.expandGroupForView) window.StudyTools.expandGroupForView(viewName);
+  if (viewName === 'syllabus-tracker' && window.StudyTools?.renderSyllabusTracker) window.StudyTools.renderSyllabusTracker();
+  if (viewName === 'study-timer' && window.StudyTools?.renderStudyTimer) window.StudyTools.renderStudyTimer();
+  if (viewName === 'quick-notes' && window.StudyTools?.renderQuickNotes) window.StudyTools.renderQuickNotes();
 
   // On narrow/mobile/split viewports where sidebar stacks above main, scroll directly to the opened view!
   if (window.innerWidth <= 1040 && targetSec) {
@@ -1471,12 +1475,7 @@ $('#btnSyncLive').addEventListener('click', async () => {
   }
 });
 
-$('#btnThemeToggle').addEventListener('click', () => {
-  const cur = document.documentElement.getAttribute('data-theme');
-  const next = cur === 'dark' ? 'light' : 'dark';
-  document.documentElement.setAttribute('data-theme', next);
-  $('#btnThemeToggle').textContent = next === 'dark' ? '☀️' : '🌙';
-});
+// Theme switching is managed by study-tools.js (4 Eye-Care Themes)
 
 $('#btnOpenSettings')?.addEventListener('click', openSettingsModal);
 $('#btnCloseSettings')?.addEventListener('click', () => $('#settingsModal')?.classList.add('hidden'));

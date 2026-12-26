@@ -96,7 +96,7 @@
 
   async function ensureCatalogLoaded() {
     if (hub.catalog) return hub.catalog;
-    const res = await fetch('./data/study/catalog.json?v=20261226v25', { cache: 'no-cache' });
+    const res = await fetch('./data/study/catalog.json?v=20261226v26', { cache: 'no-cache' });
     hub.catalog = await res.json();
     updateBadges();
     return hub.catalog;
@@ -104,7 +104,7 @@
 
   async function ensureBanksLoaded() {
     if (hub.banksData) return hub.banksData;
-    const res = await fetch('./data/study/job-solution-banks.json?v=20261226v25', { cache: 'no-cache' });
+    const res = await fetch('./data/study/job-solution-banks.json?v=20261226v26', { cache: 'no-cache' });
     hub.banksData = await res.json();
     updateBadges();
     return hub.banksData;
@@ -112,7 +112,7 @@
 
   async function loadSubjectData(subjectObj) {
     if (hub.loadedSubjects[subjectObj.id]) return hub.loadedSubjects[subjectObj.id];
-    const res = await fetch(`./data/study/${subjectObj.file}?v=20261226v25`, { cache: 'no-cache' });
+    const res = await fetch(`./data/study/${subjectObj.file}?v=20261226v26`, { cache: 'no-cache' });
     const data = await res.json();
     hub.loadedSubjects[subjectObj.id] = data;
     return data;
@@ -204,6 +204,9 @@
         ${filtered.map(s => {
           const isLive = s.status === 'live';
           const masteredCount = hub.progress.masteredTopics.filter(k => k.startsWith(s.id + ':')).length;
+          const chMatch = String(s.marks || '').match(/(\d+)\s*Ch/i);
+          const estTotal = hub.loadedSubjects[s.id]?.topics?.length || (chMatch ? Number(chMatch[1]) : 1);
+          const pct = Math.min(100, Math.round((masteredCount / Math.max(1, estTotal)) * 100));
           return `
             <div class="subject-card ${isLive ? '' : 'upcoming'}" data-subjid="${esc(s.id)}" data-live="${isLive ? '1' : '0'}">
               <div class="track-head">
@@ -213,6 +216,12 @@
               <div class="track-title bn-text">${esc(s.icon)} ${esc(s.name)}</div>
               <div class="small muted bn-text">📚 ${esc(s.textbook)}</div>
               <div class="tag-row">${s.exams.map(ex => `<span class="bcs-tag">${esc(ex)}</span>`).join('')}</div>
+              ${masteredCount > 0 ? `
+                <div class="subj-progress-mini">
+                  <div class="subj-progress-meta"><span>সম্পন্ন: ${masteredCount}/${estTotal} অধ্যায়</span><span>${pct}%</span></div>
+                  <div class="progress-bar-track"><div class="progress-bar-fill" style="width:${pct}%"></div></div>
+                </div>
+              ` : ''}
             </div>
           `;
         }).join('')}
@@ -252,8 +261,9 @@
         <div class="row-gap">
           <span class="bcs-tag">Progress: ${doneTopics}/${totalTopics} Topics Revised</span>
           <button class="btn btn-sm ${isMastered ? 'btn-primary' : 'btn-outline'}" id="btnMarkMastered">
-            ${isMastered ? '✓ Topic Mastered' : '☐ Mark Topic Revised'}
+            ${isMastered ? '✓ পড়া শেষ (Mastered)' : '☐ পড়া শেষ টিক দিন'}
           </button>
+          <button class="btn btn-sm btn-outline" id="btnChapterZen" title="Focus / Zen Reading Mode">🧘 Focus</button>
         </div>
       </div>
 
@@ -277,6 +287,13 @@
         </div>
         <div class="study-panel" id="topicStudyPanel">
           ${renderTopicTabBody(topic, subjData.name)}
+          <div class="chapter-note-box">
+            <div class="row-gap" style="justify-content:space-between;">
+              <strong style="font-size:13.5px;color:var(--navy);">📝 এই অধ্যায়ের ব্যক্তিগত নোট (Personal Revision Note)</strong>
+              <button class="btn btn-sm btn-primary" id="btnSaveChapterNote">💾 Save Note</button>
+            </div>
+            <textarea id="chapterPersonalNote" class="chapter-note-textarea" placeholder="এই অধ্যায়ের গুরুত্বপূর্ণ সূত্র, শর্টকাট বা মনে রাখার ট্রিক এখানে লিখে Save করুন (Study Tools → Quick Revision Notes-এও পাবেন)...">${esc(window.StudyTools ? window.StudyTools.getChapterNote(topicKey) : '')}</textarea>
+          </div>
         </div>
       </div>
     `;
@@ -287,12 +304,36 @@
       renderSubjectCare();
     });
 
+    el.querySelector('#btnChapterZen')?.addEventListener('click', () => {
+      if (window.StudyTools) window.StudyTools.setZenMode(!document.body.classList.contains('zen-mode'));
+    });
+
+    el.querySelector('#btnSaveChapterNote')?.addEventListener('click', () => {
+      const txt = el.querySelector('#chapterPersonalNote')?.value || '';
+      if (window.StudyTools) {
+        window.StudyTools.setChapterNote(topicKey, txt, {
+          subjectId: subjMeta.id,
+          subjectName: subjData.name,
+          topicIdx: hub.activeTopicIdx,
+          topicTitle: topic.title
+        });
+      }
+      const toast = document.getElementById('toast');
+      if (toast) {
+        toast.textContent = txt.trim() ? '✅ এই অধ্যায়ের নোট সেভ হয়েছে!' : 'নোট খালি করা হয়েছে।';
+        toast.classList.remove('hidden');
+        clearTimeout(toast._t);
+        toast._t = setTimeout(() => toast.classList.add('hidden'), 2400);
+      }
+    });
+
     el.querySelector('#btnMarkMastered').addEventListener('click', () => {
       const set = new Set(hub.progress.masteredTopics);
       if (set.has(topicKey)) set.delete(topicKey);
       else set.add(topicKey);
       hub.progress.masteredTopics = [...set];
       saveProgress();
+      if (window.StudyTools?.updateSidebarProgressBadge) window.StudyTools.updateSidebarProgressBadge();
       if (window.BCSCloud?.isLoggedIn()) window.BCSCloud.syncMasteredTopics(hub.progress.masteredTopics);
       renderSubjectCare();
     });
@@ -357,8 +398,58 @@
                 <div class="written-type">Example ${ei + 1}: ${esc(ex.title)}</div>
                 <div class="written-prompt bn-text" style="margin-bottom:6px;">${esc(ex.problem)}</div>
                 <pre class="written-solution-pre">${esc(ex.steps)}</pre>
+                ${ex.shortcut ? `<div class="worked-shortcut-box bn-text"><strong>⚡ শর্টকাট / কৌশল:</strong> ${esc(ex.shortcut)}</div>` : ''}
               </div>
             `).join('')}
+          `
+        : '';
+
+      const formulasList = Array.isArray(topic.formulas) ? topic.formulas : [];
+      const formulasHtml = formulasList.length > 0
+        ? (typeof formulasList[0] === 'string'
+            ? `
+                <h4 class="tb-sub-title">📐 Must-Know Textbook Formulas &amp; Key Rules</h4>
+                <table class="formula-table bn-text">
+                  <thead><tr><th style="width:52px;">#</th><th>গুরুত্বপূর্ণ সূত্র / ফ্রেমওয়ার্ক / নিয়ম</th></tr></thead>
+                  <tbody>
+                    ${formulasList.map((f, fi) => `
+                      <tr>
+                        <td><strong>${fi + 1}</strong></td>
+                        <td><span class="formula-code" style="white-space:pre-line;">${esc(typeof f === 'string' ? f : (f.name + ': ' + f.eq))}</span></td>
+                      </tr>
+                    `).join('')}
+                  </tbody>
+                </table>
+              `
+            : `
+                <h4 class="tb-sub-title">📐 Must-Know Textbook Formulas &amp; Key Rules</h4>
+                <table class="formula-table bn-text">
+                  <thead><tr><th>Concept / Law</th><th>Formula / Key Condition</th></tr></thead>
+                  <tbody>
+                    ${formulasList.map(f => `
+                      <tr>
+                        <td><strong>${esc(f.name)}</strong></td>
+                        <td><span class="formula-code" style="white-space:pre-line;">${esc(f.eq)}</span></td>
+                      </tr>
+                    `).join('')}
+                  </tbody>
+                </table>
+              `)
+        : '';
+
+      const trapsHtml = Array.isArray(topic.setterTraps) && topic.setterTraps.length > 0
+        ? `
+            <h4 style="color:var(--red);margin:18px 0 8px;">🔥 BUET / BIBM / BPSC Question Setter's Favorite Traps</h4>
+            ${topic.setterTraps.map(tr => `<div class="trap-card">${esc(tr)}</div>`).join('')}
+          `
+        : '';
+
+      const fwHtml = topic.uncommonFramework
+        ? `
+            <div class="framework-card">
+              <strong>🧠 কমন না পড়লেও বেসিক থেকে লেখার কৌশল (Uncommon Question Attack Formula):</strong><br/>
+              ${esc(topic.uncommonFramework)}
+            </div>
           `
         : '';
 
@@ -371,29 +462,10 @@
 
         ${sectionsHtml}
         ${tablesHtml}
-
-        <h4 class="tb-sub-title">📐 Must-Know Textbook Formulas &amp; Key Rules</h4>
-        <table class="formula-table">
-          <thead><tr><th>Concept / Law</th><th>Formula / Key Condition</th></tr></thead>
-          <tbody>
-            ${(topic.formulas || []).map(f => `
-              <tr>
-                <td><strong>${esc(f.name)}</strong></td>
-                <td><span class="formula-code">${esc(f.eq)}</span></td>
-              </tr>
-            `).join('')}
-          </tbody>
-        </table>
-
+        ${formulasHtml}
         ${workedHtml}
-
-        <h4 style="color:var(--red);margin:18px 0 8px;">🔥 BUET / BIBM / BPSC Question Setter's Favorite Traps</h4>
-        ${(topic.setterTraps || []).map(tr => `<div class="trap-card">${esc(tr)}</div>`).join('')}
-
-        <div class="framework-card">
-          <strong>🧠 কমন না পড়লেও বেসিক থেকে লেখার কৌশল (Uncommon Question Attack Formula):</strong><br/>
-          ${esc(topic.uncommonFramework)}
-        </div>
+        ${trapsHtml}
+        ${fwHtml}
       `;
     }
 
@@ -442,18 +514,26 @@
 
     // Written tab
     return `
-      <div class="framework-card" style="margin-top:0;">
-        <strong>🧠 Uncommon Written Question Attack Framework (কমন না পড়লেও নম্বর পাওয়ার নিয়ম):</strong><br/>
-        ${esc(topic.uncommonFramework)}
-      </div>
-      ${(topic.written || []).map((w, i) => `
-        <div class="written-card">
-          <div class="written-type">✍️ Written Problem ${i + 1} — ${esc(w.title)}</div>
-          <div class="written-prompt" style="margin-bottom:8px;">${esc(w.question)}</div>
-          <button class="btn btn-sm btn-primary btn-toggle-sol" data-widx="${i}">👁 Show / Hide Step-by-Step Textbook Solution</button>
-          <pre class="written-solution-pre" id="wsol-${i}">${esc(w.solution)}</pre>
+      ${topic.uncommonFramework ? `
+        <div class="framework-card" style="margin-top:0;">
+          <strong>🧠 Uncommon Written Question Attack Framework (কমন না পড়লেও নম্বর পাওয়ার নিয়ম):</strong><br/>
+          ${esc(topic.uncommonFramework)}
         </div>
-      `).join('')}
+      ` : ''}
+      ${(topic.written || []).map((w, i) => {
+        const wTitle = w.title || (w.marks ? `BCS Written • ${w.marks} নম্বর` : 'BCS Written / Analytical');
+        const wPrompt = w.question || w.q || '';
+        const wSol = w.solution || w.modelAnswer || '';
+        return `
+          <div class="written-card">
+            <div class="written-type">✍️ Written Problem ${i + 1} — ${esc(wTitle)}</div>
+            <div class="written-prompt bn-text" style="margin-bottom:8px;">${esc(wPrompt)}</div>
+            ${w.framework ? `<div class="small muted bn-text" style="margin-bottom:8px;"><strong>📐 উত্তর কাঠামো:</strong> ${esc(w.framework)}</div>` : ''}
+            <button class="btn btn-sm btn-primary btn-toggle-sol" data-widx="${i}">👁 Show / Hide Step-by-Step Textbook Solution</button>
+            <pre class="written-solution-pre" id="wsol-${i}">${esc(wSol)}</pre>
+          </div>
+        `;
+      }).join('')}
     `;
   }
 
@@ -789,6 +869,15 @@
       if (v === 'mistake-bank') renderMistakeBank();
     });
   });
+
+  window.StudyHub = {
+    refreshProgressFromStorage: () => {
+      hub.progress = loadProgress();
+      updateBadges();
+      const scView = document.getElementById('view-subject-care');
+      if (scView && scView.classList.contains('active')) renderSubjectCare();
+    }
+  };
 
   window.openStudySubjectTopic = (subjectId, topicIdx = 0) => {
     hub.activeSubjectId = subjectId;

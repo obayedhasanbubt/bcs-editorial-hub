@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en" data-theme="mint">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -9,16 +9,19 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./styles.css?v=20261226v25" />
+  <link rel="stylesheet" href="./styles.css?v=20261226v26" />
 </head>
 <body>
   <!-- Top Header -->
   <header class="topbar">
-    <div class="brand">
-      <div class="brand-logo" aria-label="অধ্যবসায় লোগো">অ</div>
-      <div>
-        <div class="brand-title">অধ্যবসায়</div>
-        <div class="brand-sub" id="modeSubtitle">বিসিএস, ব্যাংক, প্রকৌশল • লাইভ এক্সাম ও দৈনিক সম্পাদকীয়</div>
+    <div class="brand-cluster">
+      <button class="btn btn-icon sidebar-collapse-btn" id="btnZenMode" title="Zen / Focus Reading Mode (সাইডবার লুকান বা দেখান)">☰</button>
+      <div class="brand brand-clickable" id="brandLogoRefresh" role="button" tabindex="0" title="অধ্যবসায় — ক্লিক করলে পেজ রিফ্রেশ হবে">
+        <div class="brand-logo" aria-label="অধ্যবসায় লোগো">অ</div>
+        <div>
+          <div class="brand-title">অধ্যবসায়</div>
+          <div class="brand-sub" id="modeSubtitle">বিসিএস, ব্যাংক, প্রকৌশল • লাইভ এক্সাম ও দৈনিক সম্পাদকীয়</div>
+        </div>
       </div>
     </div>
 
@@ -27,67 +30,143 @@
     </div>
 
     <div class="topbar-actions">
+      <button class="btn btn-sm topbar-timer-pill hidden" id="topbarTimerPill" title="Open Study Timer">🍅 <span id="topbarTimerText">25:00</span></button>
       <div id="topbarAccountSlot"></div>
       <button class="btn btn-outline btn-sm" id="btnSyncLive" title="Refresh latest daily editorials &amp; current affairs">
         <span id="syncIcon">↻</span> <span id="syncLabel">Refresh</span>
       </button>
       <button class="btn btn-icon" id="btnFontScale" title="Change Reading Font Size (Normal / Large / XL)" style="font-size:13px;font-weight:700;">Aa</button>
-      <button class="btn btn-icon" id="btnThemeToggle" title="Toggle Dark/Light Reading Mode">🌙</button>
+      <div class="theme-picker-wrap" id="themePickerWrap">
+        <button class="btn btn-icon theme-picker-btn" id="btnThemeToggle" title="পড়ার জন্য কালার থিম পরিবর্তন করুন (Mint / Paper / Sky / Dark)" aria-haspopup="true" aria-expanded="false">🎨</button>
+        <div class="theme-picker-menu hidden" id="themePickerMenu" role="menu">
+          <div class="theme-menu-title">🎨 স্টাডি কালার থিম</div>
+          <button class="theme-option" data-theme-choice="mint" role="menuitem">
+            <span class="theme-swatch swatch-mint"></span>
+            <span class="theme-opt-info"><strong>🌿 Mint Sage</strong><small>স্নিগ্ধ ও চোখ-আরামদায়ক (ডিফল্ট)</small></span>
+            <span class="theme-check">✓</span>
+          </button>
+          <button class="theme-option" data-theme-choice="paper" role="menuitem">
+            <span class="theme-swatch swatch-paper"></span>
+            <span class="theme-opt-info"><strong>📜 Warm Paper</strong><small>একটানা বই পড়ার জন্য সেরা (Kindle)</small></span>
+            <span class="theme-check">✓</span>
+          </button>
+          <button class="theme-option" data-theme-choice="sky" role="menuitem">
+            <span class="theme-swatch swatch-sky"></span>
+            <span class="theme-opt-info"><strong>🌊 Calm Sky</strong><small>ক্লিন ও প্রফেশনাল নীল-সাদা</small></span>
+            <span class="theme-check">✓</span>
+          </button>
+          <button class="theme-option" data-theme-choice="dark" role="menuitem">
+            <span class="theme-swatch swatch-dark"></span>
+            <span class="theme-opt-info"><strong>🌙 Midnight Slate</strong><small>রাতের বেলা পড়ার ডার্ক মোড</small></span>
+            <span class="theme-check">✓</span>
+          </button>
+        </div>
+      </div>
     </div>
   </header>
 
   <!-- Main App Shell -->
   <div class="app-shell">
     <!-- Left Sidebar -->
-    <aside class="sidebar">
-      <nav class="nav-menu">
-        <div class="sidebar-group-label">🏆 Account &amp; Live Exams</div>
-        <button class="nav-item" data-view="profile">
+    <aside class="sidebar" id="appSidebar">
+      <nav class="nav-menu" id="sidebarNavMenu">
+        <!-- Standalone Top Profile & Admin -->
+        <button class="nav-item nav-item-standalone" data-view="profile">
           <span>👤</span> My Profile &amp; Stats
         </button>
-        <button class="nav-item" data-view="custom-exam">
-          <span>🎯</span> Custom Model Test <span class="badge">Live</span>
-        </button>
-        <button class="nav-item" data-view="leaderboard">
-          <span>🏆</span> Live Leaderboard
-        </button>
-        <button class="nav-item" data-view="mistake-bank">
-          <span>❌</span> Mistake Bank <span class="badge" id="navMistakeCount">0</span>
-        </button>
-        <button class="nav-item hidden" id="navAdminBtn" data-view="admin">
+        <button class="nav-item nav-item-standalone hidden" id="navAdminBtn" data-view="admin">
           <span>👑</span> Admin Panel <span class="badge">Owner</span>
         </button>
 
-        <div class="sidebar-group-label" style="margin-top:10px;">🎓 Study Hub &amp; Books</div>
-        <button class="nav-item active" data-view="subject-care">
-          <span>📖</span> Subject Care <span class="badge" id="navSubjectCount">24</span>
-        </button>
-        <button class="nav-item" data-view="job-solution">
-          <span>💼</span> Job Solution Banks <span class="badge" id="navBankCount">6</span>
-        </button>
-        <button class="nav-item" data-view="exam-tracks">
-          <span>🏛</span> Exam Tracks &amp; Patterns <span class="badge">7</span>
-        </button>
+        <div class="sidebar-divider"></div>
 
-        <div class="sidebar-group-label" style="margin-top:10px;">📰 Daily Editorial &amp; English</div>
-        <button class="nav-item" data-view="editorials">
-          <span>📰</span> Daily Editorials
-        </button>
-        <button class="nav-item" data-view="current-affairs">
-          <span>🔥</span> Current Affairs <span class="badge" id="navCaCount">0</span>
-        </button>
-        <button class="nav-item" data-view="vocab">
-          <span>📚</span> BCS Word Master <span class="badge" id="navVocabCount">0</span>
-        </button>
-        <button class="nav-item" data-view="spelling">
-          <span>✅</span> Spelling (Right/Wrong) <span class="badge" id="navSpellCount">0</span>
-        </button>
-        <button class="nav-item" data-view="blueprint">
-          <span>🎯</span> BCS Newspaper Guide
-        </button>
-        <button class="nav-item" data-view="bookmarks">
-          <span>🔖</span> Saved for Revision <span class="badge" id="navBookmarkCount">0</span>
-        </button>
+        <!-- Group 1: Study Hub & Books (Open by default) -->
+        <div class="nav-group open" data-group="study-hub">
+          <button type="button" class="nav-group-toggle" aria-expanded="true">
+            <span class="nav-group-title"><span>🎓</span> Study Hub &amp; Books</span>
+            <span class="nav-group-chevron">▾</span>
+          </button>
+          <div class="nav-group-items">
+            <button class="nav-item active" data-view="subject-care">
+              <span>📖</span> Subject Care <span class="badge" id="navSubjectCount">24</span>
+            </button>
+            <button class="nav-item" data-view="job-solution">
+              <span>💼</span> Job Solution Banks <span class="badge" id="navBankCount">6</span>
+            </button>
+            <button class="nav-item" data-view="exam-tracks">
+              <span>🏛</span> Exam Tracks &amp; Patterns <span class="badge">7</span>
+            </button>
+            <button class="nav-item" data-view="bookmarks">
+              <span>🔖</span> Saved for Revision <span class="badge" id="navBookmarkCount">0</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Group 2: Live Exams & Practice -->
+        <div class="nav-group" data-group="live-exams">
+          <button type="button" class="nav-group-toggle" aria-expanded="false">
+            <span class="nav-group-title"><span>🎯</span> Live Exams &amp; Practice</span>
+            <span class="nav-group-chevron">▾</span>
+          </button>
+          <div class="nav-group-items">
+            <button class="nav-item" id="navDailyChallengeBtn" data-view="daily-challenge">
+              <span>⚡</span> Daily 10-MCQ Challenge <span class="badge badge-amber">10 Q</span>
+            </button>
+            <button class="nav-item" data-view="custom-exam">
+              <span>🎯</span> Custom Model Test <span class="badge">Live</span>
+            </button>
+            <button class="nav-item" data-view="mistake-bank">
+              <span>❌</span> Mistake Bank <span class="badge" id="navMistakeCount">0</span>
+            </button>
+            <button class="nav-item" data-view="leaderboard">
+              <span>🏆</span> Live Leaderboard
+            </button>
+          </div>
+        </div>
+
+        <!-- Group 3: Daily Editorial & English -->
+        <div class="nav-group" data-group="daily-editorial">
+          <button type="button" class="nav-group-toggle" aria-expanded="false">
+            <span class="nav-group-title"><span>📰</span> Daily Editorial &amp; English</span>
+            <span class="nav-group-chevron">▾</span>
+          </button>
+          <div class="nav-group-items">
+            <button class="nav-item" data-view="editorials">
+              <span>📰</span> Daily Editorials
+            </button>
+            <button class="nav-item" data-view="current-affairs">
+              <span>🔥</span> Current Affairs <span class="badge" id="navCaCount">0</span>
+            </button>
+            <button class="nav-item" data-view="vocab">
+              <span>📚</span> BCS Word Master <span class="badge" id="navVocabCount">0</span>
+            </button>
+            <button class="nav-item" data-view="spelling">
+              <span>✅</span> Spelling (Right/Wrong) <span class="badge" id="navSpellCount">0</span>
+            </button>
+            <button class="nav-item" data-view="blueprint">
+              <span>🗞</span> BCS Newspaper Guide
+            </button>
+          </div>
+        </div>
+
+        <!-- Group 4: Study Tools -->
+        <div class="nav-group" data-group="study-tools">
+          <button type="button" class="nav-group-toggle" aria-expanded="false">
+            <span class="nav-group-title"><span>🛠️</span> Study Tools</span>
+            <span class="nav-group-chevron">▾</span>
+          </button>
+          <div class="nav-group-items">
+            <button class="nav-item" data-view="syllabus-tracker">
+              <span>📊</span> Syllabus Progress Tracker <span class="badge" id="navProgressPct">0%</span>
+            </button>
+            <button class="nav-item" data-view="study-timer">
+              <span>🍅</span> Study Timer (Pomodoro) <span class="badge" id="navTimerBadge">25m</span>
+            </button>
+            <button class="nav-item" data-view="quick-notes">
+              <span>📝</span> Quick Revision Notes <span class="badge" id="navNotesCount">0</span>
+            </button>
+          </div>
+        </div>
       </nav>
 
       <div class="sidebar-divider"></div>
@@ -293,8 +372,34 @@
           <div class="empty-state">Loading Admin Panel...</div>
         </div>
       </section>
+
+      <!-- VIEW 15: SYLLABUS PROGRESS TRACKER -->
+      <section class="view-section" id="view-syllabus-tracker">
+        <div class="page-container" id="syllabusTrackerContainer">
+          <div class="empty-state">Loading Syllabus Progress Tracker...</div>
+        </div>
+      </section>
+
+      <!-- VIEW 16: POMODORO STUDY TIMER & DAILY GOAL -->
+      <section class="view-section" id="view-study-timer">
+        <div class="page-container" id="studyTimerContainer">
+          <div class="empty-state">Loading Study Timer...</div>
+        </div>
+      </section>
+
+      <!-- VIEW 17: QUICK REVISION NOTES & SCRATCHPAD -->
+      <section class="view-section" id="view-quick-notes">
+        <div class="page-container" id="quickNotesContainer">
+          <div class="empty-state">Loading Quick Revision Notes...</div>
+        </div>
+      </section>
     </main>
   </div>
+
+  <!-- Floating Zen Mode Exit Chip -->
+  <button class="zen-exit-chip hidden" id="btnExitZenChip" title="Exit Focus / Zen Reading Mode (Esc)">
+    🧘 Zen Mode চালু • <strong>সাইডবার ফেরত আনুন (Esc)</strong>
+  </button>
 
   <!-- Floating Click-Any-Word Dictionary Popover -->
   <div class="word-popover hidden" id="wordPopover">
@@ -375,9 +480,10 @@
   <!-- Toast Notification -->
   <div class="toast hidden" id="toast"></div>
 
-  <script src="./app.js?v=20261226v25"></script>
-  <script src="./cloud-platform.js?v=20261226v25"></script>
-  <script src="./study-hub.js?v=20261226v25"></script>
-  <script src="./smart-search.js?v=20261226v25"></script>
+  <script src="./app.js?v=20261226v26"></script>
+  <script src="./cloud-platform.js?v=20261226v26"></script>
+  <script src="./study-hub.js?v=20261226v26"></script>
+  <script src="./smart-search.js?v=20261226v26"></script>
+  <script src="./study-tools.js?v=20261226v26"></script>
 </body>
 </html>
