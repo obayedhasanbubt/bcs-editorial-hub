@@ -1103,11 +1103,11 @@
   // ==================== VIEW 12: CUSTOM MODEL TEST BUILDER & DAILY CHALLENGE ====================
   async function ensureExamSources() {
     if (!cloud.allCatalog) {
-      const res = await fetch('./data/study/catalog.json?v=20261226v22', { cache: 'no-cache' });
+      const res = await fetch('./data/study/catalog.json?v=20261226v23', { cache: 'no-cache' });
       cloud.allCatalog = await res.json();
     }
     if (!cloud.allBanks) {
-      const res = await fetch('./data/study/job-solution-banks.json?v=20261226v22', { cache: 'no-cache' });
+      const res = await fetch('./data/study/job-solution-banks.json?v=20261226v23', { cache: 'no-cache' });
       cloud.allBanks = await res.json();
     }
   }
@@ -1131,7 +1131,7 @@
 
     await Promise.all(subjects.map(async (s) => {
       try {
-        const res = await fetch(`./data/study/${s.file}?v=20261226v22`, { cache: 'no-cache' });
+        const res = await fetch(`./data/study/${s.file}?v=20261226v23`, { cache: 'no-cache' });
         const data = await res.json();
         (data.topics || []).forEach(t => {
           const tMcqs = t.mcqs || [];
